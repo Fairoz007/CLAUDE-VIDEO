@@ -376,5 +376,17 @@
 "model": "gemini-flash-latest#key1",
 "status": 503,
 "detail": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+},
+{
+"t": "2026-12-16T11:46:24",
+"model": "gemini-3.8-flash-tts#key1",
+"status": 200,
+"detail": ""
+},
+{
+"t": "2026-12-16T11:46:26",
+"model": "gemini-flash-latest#key1",
+"status": 503,
+"detail": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
 }
 ]
