@@ -99,6 +99,12 @@ def write_one(num, prow, nxt, slot_idx):
              f"Date / slot line to use: {prow[1]} {date.day} {date.strftime('%b %Y')}, {t} (Oman)\nContent sheet #: {num}\n{teaser}\n"
              f"Shorts slots: take them from the upload plan; if unsure write the Short letter only.")
     ex = EXAMPLE.read_text(encoding="utf-8")
+    style = (ROOT / "reference" / "CHANNEL_STYLE.md").read_text(encoding="utf-8") if (ROOT / "reference" / "CHANNEL_STYLE.md").exists() else ""
+    covered = (ROOT / "reference" / "covered_topics.txt").read_text(encoding="utf-8") if (ROOT / "reference" / "covered_topics.txt").exists() else ""
+    brief += ("\n\nCHANNEL HOUSE STYLE (follow it):\n" + style + "\nTopics the channel ALREADY covered - do not retell them; "
+              "if this video touches one, focus on a clearly different angle:\n" + covered +
+              "\nAlso: write the Final title as 'Arabic title | English subtitle'. Write Short titles in the hook pattern "
+              "(surprising fact… second hook + emoji | Topic #shorts).")
     text = ask(RULES + "\n\nEXAMPLE (format and quality bar):\n" + ex + "\n\n" + brief)
     m = re.match(r"SLUG:\s*([a-z0-9-]+)\s*\n", text)
     slug = (m.group(1) if m else f"video-{num}")[:40]
