@@ -31,8 +31,18 @@ SCENE_GAP = 1.0
 USAGE = ROOT / "voice" / "gemini_usage.json"
 
 
+def keys():
+    """All Gemini keys (one per Google project = one free-tier quota each), first one first."""
+    if os.environ.get("GEMINI_API_KEY"):
+        return [os.environ["GEMINI_API_KEY"]]
+    d = pathlib.Path.home() / ".config/story-beyond"
+    f = d / "gemini_keys"
+    ks = [l.strip() for l in f.read_text().splitlines() if l.strip()] if f.exists() else []
+    return ks or [(d / "gemini_key").read_text().strip()]
+
+
 def key():
-    return os.environ.get("GEMINI_API_KEY") or (pathlib.Path.home() / ".config/story-beyond/gemini_key").read_text().strip()
+    return keys()[0]
 
 
 def log_usage(model, status, detail=""):
@@ -43,31 +53,34 @@ def log_usage(model, status, detail=""):
 
 
 def call(models, body, what):
+    """Try every (key, model) pair; a pair whose daily quota is used up is skipped for the rest of the run."""
     dead = set()
+    pairs = [(k, m) for k in keys() for m in models]
     for attempt in range(4):
-        for m in models:
+        for ki, (k, m) in enumerate(pairs):
+            if (k, m) in dead:
+                continue
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
             try:
-                r = requests.post(url, json=body, headers={"x-goog-api-key": key()}, timeout=300)
+                r = requests.post(url, json=body, headers={"x-goog-api-key": k}, timeout=300)
             except requests.RequestException as e:
                 print(f"  {what}: {m} network error {e}", file=sys.stderr); continue
-            log_usage(m, r.status_code, "" if r.status_code == 200 else r.text)
+            kid = keys().index(k) + 1
+            log_usage(f"{m}#key{kid}", r.status_code, "" if r.status_code == 200 else r.text)
             if r.status_code == 200:
                 try:
                     return m, r.json()["candidates"][0]["content"]["parts"]
                 except (KeyError, IndexError):
                     print(f"  {what}: {m} empty answer", file=sys.stderr); continue
-            print(f"  {what}: {m} HTTP {r.status_code} {r.text[:300]}", file=sys.stderr)
+            print(f"  {what}: {m} key{kid} HTTP {r.status_code} {r.text[:200]}", file=sys.stderr)
             if r.status_code == 429 and ("per day" in r.text or "PerDay" in r.text):
-                dead.add(m)  # daily quota for this model is used up
-                continue
-            if r.status_code == 400:
-                dead.add(m); continue
+                dead.add((k, m)); continue  # this key's daily quota for this model is used up
+            if r.status_code in (400, 403):
+                dead.add((k, m)); continue
             if r.status_code == 429:
                 time.sleep(30)
-        models = [x for x in models if x not in dead]
-        if not models:
-            sys.exit(f"{what}: daily free-tier quota used up on every model (resets at midnight US Pacific). Re-run later; finished chunks are kept.")
+        if all(p in dead for p in pairs):
+            sys.exit(f"{what}: daily free-tier quota used up on every key and model (resets at midnight US Pacific). Re-run later; finished chunks are kept.")
         time.sleep(min(120, 15 * (attempt + 1)))
     sys.exit(f"{what}: all models failed (see {USAGE})")
 
