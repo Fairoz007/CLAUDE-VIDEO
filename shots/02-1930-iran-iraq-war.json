@@ -1,0 +1,2366 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "map",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "map": {
+   "focus": [
+    48.0,
+    31.0
+   ],
+   "span": 14,
+   "highlight": [
+    "IRQ",
+    "IRN"
+   ],
+   "red": [
+    "IRQ"
+   ],
+   "dim": [
+    "SAU",
+    "KWT"
+   ],
+   "arrows": [
+    {
+     "from": [
+      47.5,
+      30.5
+     ],
+     "to": [
+      48.5,
+      30.8
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      48.0,
+      30.5
+     ],
+     "label": "شط العرب"
+    }
+   ]
+  },
+  "card": {
+   "date": "22 سبتمبر 1980",
+   "title": "حرب الخليج الأولى",
+   "sub": "بداية أطول صراع تقليدي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -1.5,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1.0,
+    "z": 3.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "tanks",
+   "smoke"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1.0,
+    "z": 3.0,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "run",
+    "face": "sad",
+    "x": 1.2,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "fx": [
+   "fires",
+   "smoke"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "aerial",
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "smoke",
+   "oilslick"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "room",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": -1.2,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "sad",
+    "x": 1.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "map_wall",
+   "documents"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 7,
+  "set": "council",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1.5,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "worried",
+    "x": 1.5,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 9,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    56.0,
+    24.0
+   ],
+   "span": 18,
+   "highlight": [
+    "OMN",
+    "SAU",
+    "KWT",
+    "UAE",
+    "QAT",
+    "BHR"
+   ],
+   "red": [
+    "IRQ",
+    "IRN"
+   ],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      56.5,
+      26.2
+     ],
+     "label": "مضيق هرمز"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 1,
+  "start": 10,
+  "set": "title",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "card": {
+   "title": "ما وراء الحكاية",
+   "sub": "حرب الخليج الأولى 1980 - 1988",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -0.8,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "map",
+  "light": "golden",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    48.5,
+    30.5
+   ],
+   "span": 10,
+   "highlight": [
+    "IRQ",
+    "IRN"
+   ],
+   "red": [],
+   "dim": [
+    "SAU",
+    "KWT"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      48.4,
+      30.4
+     ],
+     "label": "خط التالوك"
+    }
+   ]
+  },
+  "card": {
+   "date": "1975",
+   "title": "اتفاقية الجزائر",
+   "sub": "ترسيم حدود شط العرب",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1.2,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1.2,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "sign_border",
+   "palms"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -0.5,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "wave",
+    "face": "happy",
+    "x": 1.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 18,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "date": "مطلع 1979",
+   "title": "الثورة الإيرانية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "palace",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 9,
+  "set": "room",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": -1.0,
+    "z": 2.4,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "point",
+    "face": "stern",
+    "x": 0.8,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio",
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 10,
+  "set": "map",
+  "light": "dawn",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "map": {
+   "focus": [
+    48.2,
+    31.5
+   ],
+   "span": 11,
+   "highlight": [
+    "IRQ",
+    "IRN"
+   ],
+   "red": [
+    "IRQ",
+    "IRN"
+   ],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      48.2,
+      31.8
+     ],
+     "label": "اشتباكات حدودية"
+    },
+    {
+     "at": [
+      47.9,
+      32.2
+     ],
+     "label": "خروقات أمنية"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 11,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1.2,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "tanks",
+   "smoke"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": 0.0,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "17 سبتمبر 1980",
+   "title": "إلغاء اتفاقية الجزائر",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0.0,
+    "z": 3.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "jets",
+   "flashes",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "map",
+  "light": "smoke",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "tanks"
+  ],
+  "map": {
+   "focus": [
+    48.5,
+    31.2
+   ],
+   "span": 10,
+   "highlight": [
+    "IRQ",
+    "IRN"
+   ],
+   "red": [
+    "IRN"
+   ],
+   "dim": [
+    "SAU",
+    "KWT"
+   ],
+   "arrows": [
+    {
+     "from": [
+      47.5,
+      31.8
+     ],
+     "to": [
+      48.7,
+      31.5
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      47.6,
+      30.5
+     ],
+     "to": [
+      48.3,
+      30.4
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      46.8,
+      33.2
+     ],
+     "to": [
+      47.8,
+      33.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      48.7,
+      31.3
+     ],
+     "label": "خوزستان"
+    }
+   ]
+  },
+  "card": {
+   "date": "22 سبتمبر 1980",
+   "title": "الاجتياح البري",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -1.2,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1.0,
+    "z": 2.8,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "tanks",
+   "smoke",
+   "fires"
+  ],
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "حصار عبادان وخرمشهر",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 7,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "stern",
+    "x": 0.8,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 14,
+  "fx": [
+   "flags"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "desert",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1.2,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "convoy"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "stand",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "stern",
+    "x": 0.5,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "قوات البسيج والمتطوعين",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "map",
+  "light": "golden",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    48.2,
+    30.5
+   ],
+   "span": 10,
+   "highlight": [
+    "IRQ",
+    "IRN"
+   ],
+   "red": [
+    "IRQ"
+   ],
+   "dim": [
+    "SAU",
+    "KWT"
+   ],
+   "arrows": [
+    {
+     "from": [
+      48.8,
+      30.6
+     ],
+     "to": [
+      48.2,
+      30.4
+     ],
+     "color": "#27ae60"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      48.18,
+      30.43
+     ],
+     "label": "خرمشهر"
+    }
+   ]
+  },
+  "card": {
+   "date": "مايو 1982",
+   "title": "تحرير خرمشهر",
+   "sub": "عملية بيت المقدس",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 6,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "worried",
+    "x": -0.8,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "sad",
+    "x": 1.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "council",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0.0,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "عرض وقف إطلاق النار",
+   "sub": "صيف 1982",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 9,
+  "set": "palace",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 4,
+  "start": 11,
+  "set": "map",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "tanks"
+  ],
+  "map": {
+   "focus": [
+    46.5,
+    32.0
+   ],
+   "span": 12,
+   "highlight": [
+    "IRQ",
+    "IRN"
+   ],
+   "red": [
+    "IRQ"
+   ],
+   "dim": [
+    "SAU",
+    "KWT"
+   ],
+   "arrows": [
+    {
+     "from": [
+      48.0,
+      31.0
+     ],
+     "to": [
+      44.4,
+      32.0
+     ],
+     "color": "#27ae60"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      44.02,
+      32.61
+     ],
+     "label": "كربلاء"
+    },
+    {
+     "at": [
+      44.33,
+      31.99
+     ],
+     "label": "النجف"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "worried",
+    "x": -1.2,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "sad",
+    "x": 0.8,
+    "z": 2.8,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "barbed",
+   "smoke"
+  ],
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 2,
+  "set": "map",
+  "light": "smoke",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    47.6,
+    31.2
+   ],
+   "span": 9,
+   "highlight": [
+    "IRQ",
+    "IRN"
+   ],
+   "red": [
+    "IRQ",
+    "IRN"
+   ],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      48.0,
+      31.6
+     ],
+     "to": [
+      47.5,
+      31.5
+     ],
+     "color": "#27ae60"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      47.78,
+      30.5
+     ],
+     "label": "البصرة"
+    },
+    {
+     "at": [
+      47.7,
+      31.5
+     ],
+     "label": "هور الحويزة"
+    }
+   ]
+  },
+  "card": {
+   "title": "معارك البصرة والأهوار",
+   "sub": "1982 - 1986",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "desert",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "fx": [
+   "flashes",
+   "smoke",
+   "convoy"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "desert",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -0.8,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 1.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "tanks",
+   "barbed"
+  ],
+  "props": [
+   "sign_border"
+  ],
+  "card": {
+   "title": "بحيرة الأسماك الدفاعية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "nurse",
+    "act": "worried",
+    "face": "sad",
+    "x": -1.0,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "worried",
+    "x": 0.8,
+    "z": 2.4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 6,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "sad",
+    "x": 0.0,
+    "z": 3.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "palms",
+   "noroad"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "sea",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "map",
+  "light": "golden",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    41.0,
+    35.0
+   ],
+   "span": 16,
+   "highlight": [
+    "IRQ",
+    "SYR",
+    "TUR"
+   ],
+   "red": [
+    "SYR"
+   ],
+   "dim": [
+    "IRN",
+    "SAU"
+   ],
+   "arrows": [
+    {
+     "from": [
+      44.0,
+      35.5
+     ],
+     "to": [
+      35.9,
+      36.8
+     ],
+     "color": "#27ae60"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      35.9,
+      36.8
+     ],
+     "label": "ميناء جيهان"
+    }
+   ]
+  },
+  "card": {
+   "title": "حصار خطوط الأنابيب",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "map",
+  "light": "smoke",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "fires"
+  ],
+  "map": {
+   "focus": [
+    50.3,
+    29.2
+   ],
+   "span": 10,
+   "highlight": [
+    "IRN"
+   ],
+   "red": [
+    "IRN"
+   ],
+   "dim": [
+    "IRQ",
+    "SAU",
+    "KWT"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      50.3,
+      29.2
+     ],
+     "label": "جزيرة خرج"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "crane",
+  "crowd": 0,
+  "fx": [
+   "jets",
+   "smoke",
+   "ships"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 7,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": 0.0,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "fires",
+   "ships",
+   "oilslick"
+  ],
+  "card": {
+   "title": "حرب الناقلات",
+   "sub": "اشتعال مياه الخليج",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 9,
+  "set": "map",
+  "light": "night",
+  "cam": "pan",
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "map": {
+   "focus": [
+    52.0,
+    26.5
+   ],
+   "span": 13,
+   "highlight": [
+    "KWT",
+    "SAU",
+    "BHR",
+    "QAT",
+    "UAE",
+    "OMN"
+   ],
+   "red": [
+    "IRQ",
+    "IRN"
+   ],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      50.5,
+      27.5
+     ],
+     "label": "استهداف السفن"
+    },
+    {
+     "at": [
+      52.5,
+      26.0
+     ],
+     "label": "حقول ألغام"
+    }
+   ]
+  },
+  "card": {
+   "title": "أكثر من 500 سفينة",
+   "sub": "استهداف الملاحة الدولية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 10,
+  "set": "room",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1.0,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 1.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 11,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "track",
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "smoke",
+   "helis"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1.0,
+    "z": 2.5,
+    "flag": "kuwait"
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "sad",
+    "x": 1.0,
+    "z": 2.8,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers",
+   "palms"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 2,
+  "set": "council",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1.5,
+    "z": 2.2,
+    "flag": "uae"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0.0,
+    "z": 2.0,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1.5,
+    "z": 2.2,
+    "flag": "kuwait"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "مايو 1981",
+   "title": "مجلس التعاون الخليجي",
+   "sub": "قمة أبوظبي التأسيسية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1.0,
+    "z": 2.5,
+    "flag": "kuwait"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1.0,
+    "z": 2.5,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "convoy"
+  ],
+  "props": []
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "sea",
+  "light": "day",
+  "cam": "crane",
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "convoy"
+  ],
+  "card": {
+   "date": "1987",
+   "title": "عملية إرنست ويل",
+   "sub": "حماية الناقلات الكويتية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 6,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    56.5,
+    26.3
+   ],
+   "span": 10,
+   "highlight": [
+    "OMN"
+   ],
+   "red": [],
+   "dim": [
+    "IRN",
+    "IRQ"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      56.4,
+      26.2
+     ],
+     "label": "مضيق هرمز"
+    },
+    {
+     "at": [
+      58.5,
+      23.6
+     ],
+     "label": "مسقط"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 7,
+  "start": 8,
+  "set": "palace",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0.0,
+    "z": 2.0,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "الدبلوماسية العُمانية الحكيمة",
+   "sub": "قنوات اتصال مفتوحة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 9,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1.2,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0.0,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1.2,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 10,
+  "set": "sea",
+  "light": "golden",
+  "cam": "track",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "city",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": -0.8,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "sad",
+    "x": 1.0,
+    "z": 2.4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "حرب المدن",
+   "sub": "صواريخ سكود على العواصم",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 2,
+  "set": "map",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "map": {
+   "focus": [
+    47.5,
+    34.0
+   ],
+   "span": 14,
+   "highlight": [
+    "IRQ",
+    "IRN"
+   ],
+   "red": [
+    "IRQ",
+    "IRN"
+   ],
+   "dim": [
+    "SAU",
+    "KWT"
+   ],
+   "arrows": [
+    {
+     "from": [
+      44.4,
+      33.3
+     ],
+     "to": [
+      51.4,
+      35.7
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      51.4,
+      35.7
+     ],
+     "to": [
+      44.4,
+      33.3
+     ],
+     "color": "#27ae60"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      44.36,
+      33.31
+     ],
+     "label": "بغداد"
+    },
+    {
+     "at": [
+      51.38,
+      35.68
+     ],
+     "label": "طهران"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "start": 4,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "smoke",
+   "flashes"
+  ],
+  "card": {
+   "date": "أبريل 1988",
+   "title": "لغم الفرقاطة روبرتس",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "orbit",
+  "crowd": 0,
+  "fx": [
+   "fires",
+   "ships",
+   "helis"
+  ],
+  "props": [],
+  "card": {
+   "title": "عملية فرس النبي",
+   "sub": "تدمير المنصات البحرية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 6,
+  "set": "sea",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ],
+  "card": {
+   "date": "3 يوليو 1988",
+   "title": "كارثة الرحلة 655",
+   "sub": "إسقاط طائرة الركاب",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "room",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "sad",
+    "x": -1.0,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "worried",
+    "x": 1.0,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "map",
+  "light": "dawn",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "tanks"
+  ],
+  "map": {
+   "focus": [
+    48.5,
+    29.9
+   ],
+   "span": 9,
+   "highlight": [
+    "IRQ"
+   ],
+   "red": [
+    "IRQ"
+   ],
+   "dim": [
+    "IRN",
+    "KWT"
+   ],
+   "arrows": [
+    {
+     "from": [
+      48.0,
+      30.1
+     ],
+     "to": [
+      48.4,
+      29.9
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      48.46,
+      29.97
+     ],
+     "label": "شبه جزيرة الفاو"
+    }
+   ]
+  },
+  "card": {
+   "date": "ربيع 1988",
+   "title": "استعادة شبه جزيرة الفاو",
+   "sub": "عمليات توكلنا على الله",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "sad",
+    "x": -1.0,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "sad",
+    "x": 1.2,
+    "z": 2.8,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "smoke",
+   "tanks"
+  ],
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0.0,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "قرار مجلس الأمن 598",
+   "sub": "الدعوة لوقف إطلاق النار",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "room",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": -0.8,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1.0,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "room",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "sad",
+    "x": 0.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "radio"
+  ],
+  "card": {
+   "date": "20 يوليو 1988",
+   "title": "تجرّع كأس السم",
+   "sub": "إيران تقبل القرار 598",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "desert",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1.0,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1.0,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "date": "20 أغسطس 1988",
+   "title": "سكون المدافع الرسمي",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    48.0,
+    31.0
+   ],
+   "span": 12,
+   "highlight": [
+    "IRQ",
+    "IRN"
+   ],
+   "red": [],
+   "dim": [
+    "SAU",
+    "KWT"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      48.2,
+      30.5
+     ],
+     "label": "العودة لنقطة الصفر"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "city",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "sad",
+    "x": -1.0,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0.8,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "sad",
+    "x": -0.8,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 1.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "مليون ضحية وخسائر مليارية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "map",
+  "light": "smoke",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "tanks"
+  ],
+  "map": {
+   "focus": [
+    47.5,
+    29.8
+   ],
+   "span": 10,
+   "highlight": [
+    "IRQ",
+    "KWT"
+   ],
+   "red": [
+    "IRQ"
+   ],
+   "dim": [
+    "SAU",
+    "IRN"
+   ],
+   "arrows": [
+    {
+     "from": [
+      47.6,
+      30.2
+     ],
+     "to": [
+      47.8,
+      29.5
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      47.97,
+      29.37
+     ],
+     "label": "أزمة 1990"
+    }
+   ]
+  },
+  "card": {
+   "date": "1990",
+   "title": "مقدمات غزو الكويت",
+   "sub": "تبعات الديون والجيش المتضخم",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "council",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1.2,
+    "z": 2.0,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0.0,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1.2,
+    "z": 2.0,
+    "flag": "kuwait"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 6,
+  "set": "palace",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.2,
+    "flag": "saudi"
+   },
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1.0,
+    "z": 2.4,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "date": "25 مارس 1975",
+   "title": "قصر الحكم في الرياض",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 7,
+  "set": "palace",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0.0,
+    "z": 2.0,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "اغتيال الملك فيصل",
+   "sub": "الدقائق الصادمة التي غيرت المسار",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 8,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "stern",
+    "x": 0.0,
+    "z": 2.2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 9,
+  "set": "title",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "card": {
+   "title": "ما وراء الحكاية",
+   "sub": "اشترك للمزيد من القصص والوثائقيات",
+   "pos": "center"
+  }
+ }
+]
