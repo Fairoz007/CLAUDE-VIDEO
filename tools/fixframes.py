@@ -4,7 +4,7 @@ A glitch is 1-2 frames that differ strongly from both neighbours while the neigh
 a cut or a fast camera move does not match that test. Each glitch frame is replaced by the frame before it.
   python3 tools/fixframes.py VIDEO.mp4            -> rewrites VIDEO.mp4 (audio copied), prints the frames fixed
   python3 tools/fixframes.py VIDEO.mp4 --check    -> only lists them; exit 1 if any"""
-import json, os, subprocess, sys
+import json, os, pathlib, subprocess, sys
 import numpy as np
 
 SW, SH = 160, 90
@@ -43,6 +43,8 @@ def main():
     vid = sys.argv[1]
     n, bad = find_glitches(vid)
     print(f"{vid}: {n} frames, glitch frames: {bad[:40]}{'...' if len(bad) > 40 else ''} ({len(bad)})")
+    if bad and "--check" not in sys.argv:
+        pathlib.Path(vid + ".glitches.txt").write_text(" ".join(map(str, bad)) + "\n")  # full list, for review
     if "--check" in sys.argv: sys.exit(1 if bad else 0)
     if not bad: return
     w, h, rate = probe(vid)
