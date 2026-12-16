@@ -28,3 +28,4 @@ All times Oman (Asia/Muscat). Shorts live inside their long video's file (sectio
 | 2026-12-26 | 7:30 PM | **Long (#6)** | [02-1930-korea-divided-history.md](2026-12-26/02-1930-korea-divided-history.md) | خط رُسم في 30 دقيقة قسم شعباً إلى نصفين… قصة الكوريتين | Draft (Gemini), awaiting review |
 | 2026-12-26 | 10:00 PM | **Long (#7)** | [03-2200-zanzibar-revolution-1964.md](2026-12-26/03-2200-zanzibar-revolution-1964.md) | ثورة زنجبار 1964: كيف انتهى الحكم العُماني في ليلة واحدة؟ | Draft (Gemini), awaiting review |
 | 2027-01-07 | 3:00 PM | **Long (new)** | [01-1500-dilmun-island-immortality.md](2027-01-07/01-1500-dilmun-island-immortality.md) | دلمون: الجزيرة التي سمّاها السومريون أرض الخلود | Draft (Gemini), awaiting review |
+| 2027-01-07 | 7:30 PM | **Long (new)** | [02-1930-omani-sailors-tang-china.md](2027-01-07/02-1930-omani-sailors-tang-china.md) | سفينة سندباد: كيف أبحر العُمانيون من صحار إلى الصين قبل 1200 سنة؟ | Draft (Gemini), awaiting review |
