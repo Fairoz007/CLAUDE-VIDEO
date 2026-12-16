@@ -17,13 +17,15 @@
   },
   "2": {
    "scenes": [
-    5,
-    6
+    6,
+    7,
+    8,
+    9
    ],
    "model": "gemini-3.8-flash-tts",
-   "words": 435,
-   "dur": 229.93175,
-   "rate": 1.89,
+   "words": 716,
+   "dur": 356.70175,
+   "rate": 2.01,
    "long_silences": []
   }
  }
