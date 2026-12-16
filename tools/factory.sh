@@ -5,7 +5,8 @@
 #  render : renders prepared videos one after another (long video -> QA -> subtitles -> metadata -> Shorts).
 # Start:  setsid nohup tools/factory.sh > output/factory.log 2>&1 &      Stop: pkill -f factory.sh
 ROOT=$(cd "$(dirname "$0")/.." && pwd); cd "$ROOT"; mkdir -p output
-scripts() { ls scripts/20*/0[1-9]-*.md 2>/dev/null | sort; }
+# dates owned by another machine/session, one per line in output/EXCLUDE_DATES (e.g. 2026-12-25)
+scripts() { ls scripts/20*/0[1-9]-*.md 2>/dev/null | sort | grep -v -F -f <(cat output/EXCLUDE_DATES 2>/dev/null; echo "@@none@@"); }
 prep_worker() {
   while true; do
     did=0
