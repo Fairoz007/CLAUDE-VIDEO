@@ -8,7 +8,7 @@ SCRIPT=$1; shift || true
 EST=""; SHORTS=1
 for a in "$@"; do case $a in --estimate) EST="--estimate";; --no-shorts) SHORTS=0;; esac; done
 ROOT=$(cd "$(dirname "$0")/.." && pwd); STEM=$(basename "$SCRIPT" .md)
-OUT="$ROOT/output/$STEM"; mkdir -p "$OUT"
+OUT="$ROOT/output/$STEM"; mkdir -p "$OUT"; mkdir -p "$ROOT/output"
 cd "$ROOT"
 echo "== 1/5 voice";  python3 tools/gemini_tts.py "$SCRIPT" $EST
 echo "== 2/5 plan";   python3 tools/plan.py "$SCRIPT"
