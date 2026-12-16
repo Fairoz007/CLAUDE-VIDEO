@@ -239,7 +239,7 @@ export const DesertSet: React.FC<{shot: Shot}> = ({shot}) => {
     <>
       <mesh geometry={dunes} rotation={[-Math.PI / 2, 0, 0]} material={toon(smokeSky ? '#8e7457' : '#e2c48e')} />
       {!has(shot, 'noroad') && <Road z={0} w={9} />}
-      {has(shot, 'sign_border') && (
+      {has(shot, 'sign_border') && !blocked(ctx, [6, 0, 6.5], 2.2) && (
         <group position={[6, 0, 6.5]}>
           <T g={geo('cyl', 1, 1, 6)} c="#5a5a60" p={[-1.2, 1.4, 0]} s={[0.07, 2.8, 0.07]} ink={0.02} />
           <T g={geo('cyl', 1, 1, 6)} c="#5a5a60" p={[1.2, 1.4, 0]} s={[0.07, 2.8, 0.07]} ink={0.02} />

@@ -21,7 +21,7 @@ echo "== 4/5 render (1920x1080, ~4 fps here)"
 cd "$ROOT/studio"
 npx remotion bundle src/index.ts --out-dir=/tmp/sb-bundle --log=error >/dev/null
 npx remotion render /tmp/sb-bundle Story "$OUT/video_noaudio.mp4" --props="public/$STEM/plan.json" \
-  --codec=h264 --crf=18 --gl=swangle --browser-executable=/opt/pw-browsers/chromium --concurrency=4 --muted --log=error
+  --codec=h264 --crf=18 --gl=swangle --browser-executable=/opt/pw-browsers/chromium --concurrency=1 --muted --log=error
 ffmpeg -y -v error -i "$OUT/video_noaudio.mp4" -i "public/$STEM/mix.wav" -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest "$OUT/${STEM}_clean.mp4"
 rm -f "$OUT/video_noaudio.mp4"
 cd "$ROOT"
