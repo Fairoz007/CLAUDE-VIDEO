@@ -6,7 +6,7 @@ Only finished long video + 3 Shorts count. Check the Script column for duplicate
 | 1/100 | done (long + 3 Shorts) | worker 3 | 01-1500-ibn-battuta-oman-gulf | 2026-12-26 |
 | 2/100 | done (long + 3 Shorts) | worker 2 | 01-1500-dhofar-war-oman | 2026-12-25 |
 | 3/100 | done (long + 3 Shorts) | worker 2 | 02-1930-iran-iraq-war | 2026-12-25 |
-| 4/100 | in progress | worker 2 | 01-1500-saddam-rise-to-power | 2026-12-27 |
+| 4/100 | done (long + 3 Shorts) | worker 2 | 01-1500-saddam-rise-to-power | 2026-12-27 |
 | 5/100 | in progress | worker 2 | 02-1930-pearl-japan-collapse | 2026-12-27 |
 | 6/100 | in progress | worker 2 | 03-2200-putin-rise-kremlin | 2026-12-27 |
 | 7/100 | claimed | worker 2 | plan #19 Jebel Akhdar War | 2027-01-01 |

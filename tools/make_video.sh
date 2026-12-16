@@ -30,7 +30,7 @@ for ((a=0; a<NF; a+=CH)); do
   if [ ! -s "$part" ]; then
     echo "   frames $a-$b of $NF"
     npx remotion render /tmp/sb-bundle Story "$part.tmp.mp4" --props="public/$STEM/plan.json" --frames=$a-$b \
-      --codec=h264 --crf=18 --gl=swangle --browser-executable=/opt/pw-browsers/chromium --concurrency=${SB_CONC:-3} --muted --log=error
+      --codec=h264 --crf=18 --gl=swangle --browser-executable=/opt/pw-browsers/chromium --concurrency=${SB_CONC:-1} --muted --log=error
     mv "$part.tmp.mp4" "$part"
   fi
   echo "file '$part'" >> "$OUT/parts/list.txt"
