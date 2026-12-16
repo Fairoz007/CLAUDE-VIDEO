@@ -46,7 +46,7 @@ python3 tools/fixframes.py "$OUT/${STEM}_clean.mp4" --check
 python3 tools/qa.py "$OUT/${STEM}_clean.mp4" --shots "studio/public/$STEM/plan.json" || echo "   (qa.py spikes above are fast camera moves; glitches were checked by fixframes)"
 echo "== subtitles + metadata"
 python3 tools/subs.py "$SCRIPT"; python3 tools/metadata.py "$SCRIPT"
-ffmpeg -y -v error -i "$OUT/${STEM}_clean.mp4" -vf "subtitles=$OUT/$STEM.ass:fontsdir=$ROOT/studio/public/fonts" -c:v libx264 -crf 18 -preset medium -c:a copy "$OUT/$STEM.mp4"
+ffmpeg -y -v error -i "$OUT/${STEM}_clean.mp4" -vf "ass=$OUT/$STEM.ass:fontsdir=$ROOT/studio/public/fonts:shaping=complex" -c:v libx264 -crf 18 -preset medium -c:a copy "$OUT/$STEM.mp4"
 echo "== 5/5 shorts"
 [ $SHORTS = 1 ] && python3 tools/shorts.py "$SCRIPT" || true
 echo "Done: $OUT"
