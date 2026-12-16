@@ -1,0 +1,43 @@
+{
+ "voice": "Algenib",
+ "estimate": false,
+ "chunks": {
+  "1": {
+   "scenes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "model": "gemini-3.8-flash-tts",
+   "words": 739,
+   "dur": 409.75175,
+   "rate": 1.8,
+   "long_silences": []
+  },
+  "2": {
+   "scenes": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "model": "gemini-3.8-flash-tts",
+   "words": 588,
+   "dur": 341.37175,
+   "rate": 1.72,
+   "long_silences": []
+  },
+  "3": {
+   "scenes": [
+    10
+   ],
+   "model": "gemini-3.8-flash-tts",
+   "words": 183,
+   "dur": 97.02175,
+   "rate": 1.89,
+   "long_silences": []
+  }
+ }
+}
