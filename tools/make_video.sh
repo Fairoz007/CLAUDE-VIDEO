@@ -20,10 +20,23 @@ fi
 echo "== 4/5 render (1920x1080, ~4 fps here)"
 cd "$ROOT/studio"
 npx remotion bundle src/index.ts --out-dir=/tmp/sb-bundle --log=error >/dev/null
-npx remotion render /tmp/sb-bundle Story "$OUT/video_noaudio.mp4" --props="public/$STEM/plan.json" \
-  --codec=h264 --crf=18 --gl=swangle --browser-executable=/opt/pw-browsers/chromium --concurrency=4 --muted --log=error
+# Render in chunks: Chrome starts fresh for each chunk (a whole 14-min render runs it out of memory),
+# and finished chunks are kept, so a machine restart only loses the chunk in progress.
+NF=$(python3 -c "import json,math;p=json.load(open('public/$STEM/plan.json'))['plan'];print(math.ceil(p['duration']*p['fps']))")
+CH=${SB_CHUNK:-1800}; mkdir -p "$OUT/parts"; : > "$OUT/parts/list.txt"
+for ((a=0; a<NF; a+=CH)); do
+  b=$((a+CH-1)); [ $b -ge $NF ] && b=$((NF-1)); part="$OUT/parts/$(printf %06d $a).mp4"
+  if [ ! -s "$part" ]; then
+    echo "   frames $a-$b of $NF"
+    npx remotion render /tmp/sb-bundle Story "$part.tmp.mp4" --props="public/$STEM/plan.json" --frames=$a-$b \
+      --codec=h264 --crf=18 --gl=swangle --browser-executable=/opt/pw-browsers/chromium --concurrency=${SB_CONC:-3} --muted --log=error
+    mv "$part.tmp.mp4" "$part"
+  fi
+  echo "file '$part'" >> "$OUT/parts/list.txt"
+done
+ffmpeg -y -v error -f concat -safe 0 -i "$OUT/parts/list.txt" -c copy "$OUT/video_noaudio.mp4"
 ffmpeg -y -v error -i "$OUT/video_noaudio.mp4" -i "public/$STEM/mix.wav" -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest "$OUT/${STEM}_clean.mp4"
-rm -f "$OUT/video_noaudio.mp4"
+rm -f "$OUT/video_noaudio.mp4"; rm -rf "$OUT/parts"
 cd "$ROOT"
 echo "== QA (flash/glitch check)"; python3 tools/qa.py "$OUT/${STEM}_clean.mp4" --shots "studio/public/$STEM/plan.json"
 echo "== subtitles + metadata"
