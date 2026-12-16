@@ -5,7 +5,7 @@ Only finished long video + 3 Shorts count. Check the Script column for duplicate
 |---|---|---|---|---|
 | 1/100 | done (long + 3 Shorts) | worker 3 | 01-1500-ibn-battuta-oman-gulf | 2026-12-26 |
 | 2/100 | done (long + 3 Shorts) | worker 3 | 02-1930-korea-divided-history | 2026-12-26 |
-| 3/100 | pending | | | |
+| 3/100 | done (long + 3 Shorts) | worker 3 | 01-1500-dilmun-island-immortality | 2027-01-07 |
 | 4/100 | pending | | | |
 | 5/100 | pending | | | |
 | 6/100 | pending | | | |
