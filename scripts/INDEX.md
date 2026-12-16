@@ -21,3 +21,7 @@ All times Oman (Asia/Muscat). Shorts live inside their long video's file (sectio
 | 2026-12-25 | 3:00 PM | **Long (#3)** | [01-1500-dhofar-war-oman.md](2026-12-25/01-1500-dhofar-war-oman.md) | حرب ظفار: القصة الكاملة للحرب التي غيّرت عُمان (1965-1975) | Draft (Gemini), awaiting review |
 | 2026-12-25 | 7:30 PM | **Long (#4)** | [02-1930-iran-iraq-war.md](2026-12-25/02-1930-iran-iraq-war.md) | 8 سنوات بلا منتصر: لماذا لم تتوقف حرب العراق وإيران؟ | Draft (Gemini), awaiting review |
 | 2026-12-26 | 3:00 PM | **Long (#34)** | [01-1500-ibn-battuta-oman-gulf.md](2026-12-26/01-1500-ibn-battuta-oman-gulf.md) | ابن بطوطة: 29 عاماً حول العالم… ماذا رأى في عُمان والخليج؟ | Draft (Gemini), awaiting review |
+| 2026-12-27 | 3:00 PM | **Long (#8)** | [01-1500-saddam-rise-to-power.md](2026-12-27/01-1500-saddam-rise-to-power.md) | من قرية العوجة إلى قصر بغداد: كيف وصل صدام حسين إلى الحكم؟ | Draft (Gemini), awaiting review |
+| 2026-12-27 | 7:30 PM | **Long (#35)** | [02-1930-pearl-japan-collapse.md](2026-12-27/02-1930-pearl-japan-collapse.md) | اختراع ياباني واحد أنهى زمن اللؤلؤ في الخليج | Draft (Gemini), awaiting review |
+| 2026-12-27 | 10:00 PM | **Long (#9)** | [03-2200-putin-rise-kremlin.md](2026-12-27/03-2200-putin-rise-kremlin.md) | من ضابط مجهول إلى سيد الكرملين في أقل من 5 أشهر | Draft (Gemini), awaiting review |
+| 2026-12-28 | 3:00 PM | **Long (#10)** | [01-1500-strait-of-hormuz-chokepoint.md](2026-12-28/01-1500-strait-of-hormuz-chokepoint.md) | مضيق هرمز: لماذا يخاف العالم كله من هذه المسافة الصغيرة؟ | Draft (Gemini), awaiting review |
