@@ -1,0 +1,16 @@
+# one keyword (English or Arabic) per line; a plan row whose title or slug contains one is skipped
+magan
+مجان
+ubar
+عبار
+nabhani
+النباهنة
+portuguese
+البرتغال
+maritime empire
+الإمبراطورية البحرية
+zanzibar
+زنجبار
+oman before 1970
+قابوس
+qaboos

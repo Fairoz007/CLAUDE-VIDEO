@@ -25,13 +25,15 @@ Beat it: a sharper hook in the first 10 seconds, a clearer story line (backstory
 
 STYLE
 - Clear Gulf-friendly Arabic (fusha close to Gulf speech), warm and dramatic like a storyteller in a majlis, not a textbook.
-- Narration 1,500-1,900 words in about 10 scenes (each 110-220 words). Short sentences, one idea each. Write numbers as words.
+- Narration 1,500-1,900 words in about 20 scenes (each 75-95 words, 30-40 s) = 20 YouTube chapters: scene 1 titled "المقدمة", last scene "الخاتمة", the one before it usually "ما بقي". Short sentences, one idea each. Write numbers as words.
 - Structure: strong hook (first 10 s) -> backstory -> turning point -> consequences -> closing line that teases the NEXT story given below.
 - Accuracy first: real dates, names, places. Put [CHECK: reason] right after anything uncertain (numbers that vary by source, exact dates).
   Never invent quotes; if you report what someone said, paraphrase and say who reported it, plus [CHECK].
 - Sensitive topics (wars, conflicts, ethnic or religious tensions, racism): neutral tone, facts only, present each side's stated view
   as theirs ("تقول ... / ترى ..."), no political opinions, no insults, no graphic violence, respectful to every people and faith.
 - Royal families and leaders: respectful wording, no speculation presented as fact.
+
+HOUSE STYLE (older channel videos): title "Arabic | English"; description = Arabic paragraph, the same in English, "⏱️ Chapters" lines "Arabic — English", "📚 Sources" with real links only, hashtags; Shorts titles are stand-alone surprising hooks ending " | <topic> #shorts".
 
 FORMAT: copy the exact Markdown structure of the EXAMPLE (headings, bullet labels, ```narration blocks, ```narration short-A/B/C blocks,
 Visuals/Length lines, description with Chapters and Hashtags, Thumbnail, Shorts with **From:** Scene N, Sources). Visual notes in English,
@@ -73,7 +75,7 @@ def check(md):
     froms = re.findall(r"\*\*From:\*\* Scenes? (\d+)", md)
     problems = []
     if not 1350 <= words <= 2200: problems.append(f"narration has {words} words (need 1,500-1,900)")
-    if not 8 <= len(main) <= 13: problems.append(f"{len(main)} scenes (need about 10)")
+    if not 14 <= len(main) <= 24: problems.append(f"{len(main)} scenes (need about 20, each 30-40 s)")
     if sorted(shorts) != ["A", "B", "C"]: problems.append(f"Shorts blocks found: {sorted(shorts)} (need short-A, short-B, short-C)")
     for k, n in shorts.items():
         if not 85 <= n <= 150: problems.append(f"Short {k} has {n} words (need 95-135)")
@@ -81,6 +83,11 @@ def check(md):
     for h in ("## 1. Titles", "## 2. Narration script", "## 3. YouTube description", "## 4. Thumbnail", "## 5. Shorts"):
         if h not in md: problems.append(f"missing heading '{h}'")
     return words, problems
+
+
+def on_channel(text):
+    kws = [l.strip().lower() for l in (ROOT / "TOPICS_ON_CHANNEL.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
+    return any(k in text.lower() for k in kws)
 
 
 def ask(prompt):
@@ -129,8 +136,28 @@ def index_add(path, date, t, kind, title, status):
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--new", help="free topic (not in the plan): 'Arabic title | one-line angle'"); ap.add_argument("--date"); ap.add_argument("--slot", type=int, default=1)
     ap.add_argument("--row", type=int); ap.add_argument("--all", action="store_true"); ap.add_argument("--limit", type=int, default=99)
     a = ap.parse_args()
+    if a.new:
+        title, _, angle = a.new.partition("|"); title, angle = title.strip(), angle.strip()
+        if on_channel(title + " " + angle): sys.exit("topic already on the channel (TOPICS_ON_CHANNEL.txt)")
+        date = dt.date.fromisoformat(a.date); t = {1: "3:00 PM", 2: "7:30 PM", 3: "10:00 PM"}[a.slot]
+        brief = (f"WRITE THE SCRIPT FOR THIS VIDEO\nTitle idea: {title}\nAngle: {angle}\nDate / slot line to use: {date.strftime('%a')} {date.day} {date.strftime('%b %Y')}, {t} (Oman)\n"
+                 "Content sheet #: new (trending topic) · Risk: check sensitive-topic rules\nTease the channel's next story in general terms.\nShorts slots: Short letter only.")
+        text = ask(RULES + "\n\nEXAMPLE (format and quality bar):\n" + EXAMPLE.read_text(encoding="utf-8") + "\n\n" + brief)
+        m = re.match(r"SLUG:\s*([a-z0-9-]+)\s*\n", text); slug = (m.group(1) if m else "new-topic")[:40]
+        md = re.sub(r"^```(?:markdown)?\n|\n```\s*$", "", (text[m.end():] if m else text).strip())
+        words, problems = check(md)
+        if problems:
+            fix = ask(RULES + "\n\nThe draft fails: " + "; ".join(problems) + ". Return the COMPLETE corrected script (first line SLUG: " + slug + ").\n\n" + md)
+            fix = re.sub(r"^SLUG:.*\n", "", fix.strip()); fix = re.sub(r"^```(?:markdown)?\n|\n```\s*$", "", fix.strip())
+            w2, p2 = check(fix)
+            if len(p2) <= len(problems): md, words, problems = fix, w2, p2
+        folder = ROOT / "scripts" / date.isoformat(); folder.mkdir(parents=True, exist_ok=True)
+        path = folder / f"{a.slot:02d}-{hhmm(t)}-{slug}.md"; path.write_text(md.strip() + "\n", encoding="utf-8")
+        index_add(path, date.isoformat(), t, "Long (new)", title, "Draft (Gemini), awaiting review" if not problems else "DRAFT-CHECK: " + "; ".join(problems))
+        print(f"{path.relative_to(ROOT)}: {words} words {'OK' if not problems else problems}"); return
     P = [r for r in plan_rows() if r[3].startswith("Long")]
     S = sheet()
     done = 0
@@ -147,6 +174,8 @@ def main():
             continue  # another session owns this date
         if not a.row and folder.exists() and list(folder.glob(f"{slot_idx:02d}-{hhmm(r[2])}-*.md")):
             continue
+        if on_channel(r[4]):
+            continue  # topic already on the channel
         nxt = P[i + 1][4] if i + 1 < len(P) else None
         path, words, problems = write_one(num, r, nxt, slot_idx)
         status = "Draft (Gemini), awaiting review" if not problems else "DRAFT-CHECK: " + "; ".join(problems)
