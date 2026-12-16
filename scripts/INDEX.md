@@ -25,3 +25,5 @@ All times Oman (Asia/Muscat). Shorts live inside their long video's file (sectio
 | 2026-12-27 | 7:30 PM | **Long (#35)** | [02-1930-pearl-japan-collapse.md](2026-12-27/02-1930-pearl-japan-collapse.md) | اختراع ياباني واحد أنهى زمن اللؤلؤ في الخليج | Draft (Gemini), awaiting review |
 | 2026-12-27 | 10:00 PM | **Long (#9)** | [03-2200-putin-rise-kremlin.md](2026-12-27/03-2200-putin-rise-kremlin.md) | من ضابط مجهول إلى سيد الكرملين في أقل من 5 أشهر | Draft (Gemini), awaiting review |
 | 2026-12-28 | 3:00 PM | **Long (#10)** | [01-1500-strait-of-hormuz-chokepoint.md](2026-12-28/01-1500-strait-of-hormuz-chokepoint.md) | مضيق هرمز: لماذا يخاف العالم كله من هذه المسافة الصغيرة؟ | Draft (Gemini), awaiting review |
+| 2027-01-01 | 3:00 PM | **Long (#19)** | [01-1500-jebel-akhdar-war.md](2027-01-01/01-1500-jebel-akhdar-war.md) | حرب الجبل الأخضر 1957-1959: المعركة على قمة عُمان | Draft (Gemini), awaiting review |
+| 2026-12-29 | 10:00 PM | **Long (#14)** | [03-2200-october-war-1973.md](2026-12-29/03-2200-october-war-1973.md) | حرب أكتوبر 1973: لماذا يحتفل الطرفان بالنصر؟ | Draft (Gemini), awaiting review |
