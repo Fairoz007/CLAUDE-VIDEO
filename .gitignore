@@ -9,3 +9,4 @@ studio/public/*/mix.wav
 voice/
 studio/public/*/mix_raw.wav
 studio/public/*/*.wav
+__pycache__/
