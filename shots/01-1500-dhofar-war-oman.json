@@ -1,0 +1,2347 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1.5,
+    "z": 2.5,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "stern",
+    "x": 1.2,
+    "z": 2.8,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "date": "1965 – 1975",
+   "title": "حرب ظفار",
+   "sub": "أطول نزاع مسلح في الجزيرة العربية",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    54.0,
+    17.0
+   ],
+   "span": 12.0,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      54.1,
+      17.0
+     ],
+     "label": "ظفار"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "worried",
+    "x": -1.0,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": 1.0,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "jets",
+   "smoke",
+   "flashes"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "worried",
+    "x": -1.2,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 1.2,
+    "z": 2.3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "city",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "happy",
+    "x": -1.5,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "happy",
+    "x": 0.5,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "happy",
+    "x": 2.0,
+    "z": 2.4,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "wells"
+  ],
+  "props": [
+   "palms",
+   "mosque"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "stern",
+    "x": -0.8,
+    "z": 2.1,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "worried",
+    "face": "worried",
+    "x": 1.1,
+    "z": 2.3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 8,
+  "set": "title",
+  "light": "golden",
+  "cam": "pull",
+  "crowd": 0,
+  "fx": [
+   "flags"
+  ],
+  "card": {
+   "title": "من قلب الجبل",
+   "sub": "قصة حرب ظفار",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    56.0,
+    21.0
+   ],
+   "span": 14.0,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      58.5,
+      23.6
+     ],
+     "label": "مسقط"
+    },
+    {
+     "at": [
+      57.5,
+      22.9
+     ],
+     "label": "نزوى"
+    },
+    {
+     "at": [
+      54.1,
+      17.0
+     ],
+     "label": "صلالة"
+    }
+   ]
+  },
+  "card": {
+   "date": "مطلع الستينيات",
+   "title": "عُمان المعزولة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "palace",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": 0.0,
+    "z": 2.4,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": -2.0,
+    "z": 2.2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "shutters"
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "desert",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1.2,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0.8,
+    "z": 2.3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "desert",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": -0.8,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "sad",
+    "x": 1.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 6,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "stern",
+    "x": -1.2,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0.9,
+    "z": 2.1,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "barbed"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "sea",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "sad",
+    "x": -1.0,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "wave",
+    "face": "sad",
+    "x": 1.2,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "surprised",
+    "x": -1.0,
+    "z": 2.1,
+    "flag": "kuwait"
+   },
+   {
+    "role": "man",
+    "act": "point",
+    "face": "surprised",
+    "x": 1.2,
+    "z": 2.3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 10,
+  "set": "desert",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "worried",
+    "x": 1.0,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    54.1,
+    17.1
+   ],
+   "span": 9.5,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      54.12,
+      17.15
+     ],
+     "label": "وادي نحيز"
+    }
+   ]
+  },
+  "card": {
+   "date": "9 يونيو 1965",
+   "title": "أول رصاصة",
+   "sub": "وادي نحيز شمال صلالة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": -1.2,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "run",
+    "face": "stern",
+    "x": 1.1,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "smoke",
+   "flashes",
+   "convoy"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "stern",
+    "x": -0.8,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": 1.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "radio",
+   "documents"
+  ],
+  "card": {
+   "title": "جبهة تحرير ظفار",
+   "sub": "مطالب محلية وقومية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "sea",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1.2,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "stern",
+    "x": 1.0,
+    "z": 2.3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "barbed"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "point",
+    "face": "neutral",
+    "x": 1.2,
+    "z": 2.1,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 8,
+  "set": "desert",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "worried",
+    "face": "worried",
+    "x": -0.8,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "sad",
+    "x": 0.9,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 9,
+  "set": "map",
+  "light": "smoke",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    52.5,
+    16.5
+   ],
+   "span": 11.0,
+   "highlight": [
+    "YEM"
+   ],
+   "arrows": [
+    {
+     "from": [
+      51.0,
+      15.5
+     ],
+     "to": [
+      53.5,
+      16.8
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      52.0,
+      16.0
+     ],
+     "label": "الحدود الغربية"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "map",
+  "light": "dawn",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    48.0,
+    14.5
+   ],
+   "span": 13.0,
+   "red": [
+    "YEM"
+   ],
+   "pins": [
+    {
+     "at": [
+      45.0,
+      12.8
+     ],
+     "label": "عدن 1967"
+    }
+   ]
+  },
+  "card": {
+   "date": "أواخر 1967",
+   "title": "جنوب اليمن الاشتراكي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 2,
+  "set": "desert",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": -1.2,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1.0,
+    "z": 2.4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "convoy"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "surprised",
+    "x": 1.0,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "سبتمبر 1968",
+   "title": "مؤتمر حمرين",
+   "sub": "التحول الأيديولوجي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "room",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": -0.8,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "stern",
+    "x": 1.1,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 6,
+  "set": "map",
+  "light": "smoke",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    52.0,
+    22.0
+   ],
+   "span": 20.0,
+   "red": [
+    "YEM"
+   ],
+   "highlight": [
+    "OMN",
+    "ARE",
+    "KWT",
+    "BHR",
+    "QAT"
+   ],
+   "arrows": [
+    {
+     "from": [
+      53.0,
+      17.0
+     ],
+     "to": [
+      55.0,
+      24.0
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": -1.2,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1.0,
+    "z": 2.3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "convoy",
+   "flashes"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 8,
+  "set": "council",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1.2,
+    "z": 2.1,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 9,
+  "set": "desert",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": -1.3,
+    "z": 2.0,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "worried",
+    "face": "sad",
+    "x": 0.5,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1.8,
+    "z": 2.4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 10,
+  "set": "desert",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "sad",
+    "x": -1.0,
+    "z": 2.1,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "stern",
+    "x": 1.0,
+    "z": 2.3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "map",
+  "light": "smoke",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    54.0,
+    17.2
+   ],
+   "span": 10.0,
+   "red": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      54.1,
+      17.0
+     ],
+     "label": "صلالة المحاصرة"
+    }
+   ]
+  },
+  "card": {
+   "date": "1969 – 1970",
+   "title": "سقوط الجبل",
+   "sub": "85% تحت سيطرة المتمردين",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "sea",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "worried",
+    "x": -1.0,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "stern",
+    "x": 1.1,
+    "z": 2.0,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "barbed"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "run",
+    "face": "worried",
+    "x": -1.2,
+    "z": 2.4,
+    "flag": "oman"
+   },
+   {
+    "role": "woman",
+    "act": "run",
+    "face": "worried",
+    "x": 0.8,
+    "z": 2.1,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "smoke",
+   "flashes",
+   "fires"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1.2,
+    "z": 2.3,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "stern",
+    "x": 1.0,
+    "z": 2.1,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "barbed"
+  ],
+  "props": [
+   "sign_border"
+  ],
+  "card": {
+   "title": "سياج صلالة",
+   "sub": "خطوط دفاع محاصرة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 6,
+  "set": "palace",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": -0.8,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "worried",
+    "x": 1.2,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "sad",
+    "x": -1.0,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "stern",
+    "x": 1.1,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "palace",
+  "light": "dawn",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "happy",
+    "x": 0.0,
+    "z": 2.3,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "happy",
+    "x": -2.0,
+    "z": 2.0,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "23 يوليو 1970",
+   "title": "نهضة عُمان",
+   "sub": "تولي السلطان قابوس مقاليد الحكم",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": 0.0,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "happy",
+    "x": -1.5,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "happy",
+    "x": 1.5,
+    "z": 2.2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -0.8,
+    "z": 2.1,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1.1,
+    "z": 2.3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1.2,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "happy",
+    "x": 0.0,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1.2,
+    "z": 2.1,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "radio",
+   "mosque"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 8,
+  "set": "palace",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "happy",
+    "x": -0.8,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": 1.0,
+    "z": 2.0,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "عفو عام وشامل",
+   "sub": "العودة إلى حضن الوطن",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 9,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "happy",
+    "x": -1.2,
+    "z": 2.1,
+    "flag": "oman"
+   },
+   {
+    "role": "nurse",
+    "act": "walk",
+    "face": "happy",
+    "x": 0.5,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "happy",
+    "x": 1.8,
+    "z": 2.3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "wells"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 10,
+  "set": "desert",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "happy",
+    "x": -1.0,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1.0,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1.2,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "happy",
+    "x": 1.0,
+    "z": 2.0,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.1,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "happy",
+    "x": 1.0,
+    "z": 2.0,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "palace",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "happy",
+    "x": -0.8,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": 1.0,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "stern",
+    "x": -1.2,
+    "z": 2.1,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": 0.8,
+    "z": 2.3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "flags"
+  ],
+  "card": {
+   "title": "الفرق الوطنية",
+   "sub": "المقاتلون السابقون حماة للديار",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": 1.1,
+    "z": 2.4,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6
+ },
+ {
+  "scene": 7,
+  "start": 9,
+  "set": "desert",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "happy",
+    "x": -1.3,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 0.8,
+    "z": 2.2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "convoy"
+  ],
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 10,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": -1.0,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "happy",
+    "x": 1.0,
+    "z": 2.0,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "كسب القلوب والعقول",
+   "sub": "الحكمة العُمانية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "desert",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.1,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "happy",
+    "x": 1.0,
+    "z": 2.3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1.2,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "stern",
+    "x": 0.9,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "helis"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 4,
+  "set": "desert",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "happy",
+    "x": -1.5,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "nurse",
+    "act": "walk",
+    "face": "happy",
+    "x": 0.2,
+    "z": 2.3,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "happy",
+    "x": 1.6,
+    "z": 2.1,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "helis",
+   "wells"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "nurse",
+    "act": "talk",
+    "face": "happy",
+    "x": -1.2,
+    "z": 2.1,
+    "flag": "oman"
+   },
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "happy",
+    "x": 0.0,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "happy",
+    "x": 1.3,
+    "z": 2.2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "wells"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "مراكز التنمية في الجبل",
+   "sub": "مدارس، عيادات، وآبار مياه",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 6,
+  "set": "desert",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "happy",
+    "x": -0.9,
+    "z": 2.1,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "happy",
+    "x": 1.1,
+    "z": 2.3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    54.0,
+    17.1
+   ],
+   "span": 10.0,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      54.1,
+      17.0
+     ],
+     "label": "صلالة"
+    },
+    {
+     "at": [
+      53.8,
+      17.3
+     ],
+     "label": "مراكز التنمية"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "map",
+  "light": "dawn",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    54.7,
+    17.0
+   ],
+   "span": 9.2,
+   "highlight": [
+    "OMN"
+   ],
+   "arrows": [
+    {
+     "from": [
+      54.5,
+      17.2
+     ],
+     "to": [
+      54.69,
+      16.99
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      54.69,
+      16.99
+     ],
+     "label": "حصن مرباط"
+    }
+   ]
+  },
+  "card": {
+   "date": "19 يوليو 1972",
+   "title": "معركة مرباط",
+   "sub": "هجوم المتمردين الأخير",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "worried",
+    "x": 1.1,
+    "z": 2.0,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "flashes",
+   "smoke",
+   "fires"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1.2,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "run",
+    "face": "happy",
+    "x": 0.8,
+    "z": 2.3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "jets",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    54.0,
+    17.1
+   ],
+   "span": 11.0,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      54.69,
+      16.99
+     ],
+     "label": "مرباط: نقطة التحول"
+    }
+   ]
+  },
+  "card": {
+   "title": "نقطة التحول العسكري",
+   "sub": "انهيار هجوم الجبهة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "desert",
+  "light": "day",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1.0,
+    "z": 2.3,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 1.2,
+    "z": 2.1,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "barbed",
+   "tanks"
+  ],
+  "props": [
+   "sign_border"
+  ],
+  "card": {
+   "title": "خط هورنبيم ودماوند",
+   "sub": "عزل مسالك الإمداد",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 7,
+  "set": "desert",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": -1.2,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0.5,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "face": "happy",
+    "x": 1.8,
+    "z": 2.4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "helis",
+   "convoy"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 8,
+  "set": "map",
+  "light": "day",
+  "cam": "pull",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    53.0,
+    16.8
+   ],
+   "span": 11.5,
+   "highlight": [
+    "OMN"
+   ],
+   "red": [
+    "YEM"
+   ],
+   "pins": [
+    {
+     "at": [
+      52.2,
+      16.6
+     ],
+     "label": "إغلاق الحدود بالكامل"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "palace",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "happy",
+    "x": 0.0,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "happy",
+    "x": -1.5,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "happy",
+    "x": 1.5,
+    "z": 2.0,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "radio"
+  ],
+  "card": {
+   "date": "11 ديسمبر 1975",
+   "title": "إعلان النصر الكامل",
+   "sub": "انتهاء حرب ظفار",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "city",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1.2,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "wave",
+    "face": "happy",
+    "x": 0.0,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1.3,
+    "z": 2.1,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 10,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "date": "11 ديسمبر",
+   "title": "يوم القوات المسلحة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": -1.1,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "officer",
+    "act": "sit",
+    "face": "happy",
+    "x": 0.8,
+    "z": 2.2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 6,
+  "set": "city",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": -1.2,
+    "z": 2.2,
+    "flag": "oman"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": 0.2,
+    "z": 2.0,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "happy",
+    "x": 1.4,
+    "z": 2.3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "palms",
+   "towers"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 7,
+  "set": "title",
+  "light": "golden",
+  "cam": "pull",
+  "crowd": 0,
+  "fx": [
+   "flags"
+  ],
+  "card": {
+   "title": "النصر بالتنمية",
+   "sub": "وحدة الوطن وبناء الغد",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 8,
+  "set": "map",
+  "light": "smoke",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "fires"
+  ],
+  "map": {
+   "focus": [
+    48.0,
+    30.0
+   ],
+   "span": 16.0,
+   "red": [
+    "IRQ",
+    "IRN"
+   ],
+   "arrows": [
+    {
+     "from": [
+      47.5,
+      30.5
+     ],
+     "to": [
+      48.5,
+      31.0
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      49.0,
+      31.5
+     ],
+     "to": [
+      47.8,
+      30.8
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      48.5,
+      30.0
+     ],
+     "label": "شط العرب"
+    }
+   ]
+  },
+  "card": {
+   "title": "حرب الخليج الأولى",
+   "sub": "8 سنوات بلا منتصر",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 10,
+  "set": "title",
+  "light": "night",
+  "cam": "orbit",
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "card": {
+   "title": "ما وراء الحكاية",
+   "sub": "قريباً: حرب العراق وإيران",
+   "pos": "center"
+  }
+ }
+]
