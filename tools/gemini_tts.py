@@ -160,7 +160,7 @@ def sentence_times(wav, sents):
     return [(edges[i], edges[i + 1]) for i in range(len(sents))]
 
 
-def chunks_of(scenes, max_words=520):
+def chunks_of(scenes, max_words=760):
     """Group whole scenes into ~3 requests per long video (each request <= max_words)."""
     out, cur, n = [], [], 0
     for i, s in enumerate(scenes):
@@ -176,7 +176,7 @@ def chunks_of(scenes, max_words=520):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("script"); ap.add_argument("--voice"); ap.add_argument("--redo", default="", help="chunk numbers to regenerate")
-    ap.add_argument("--max-words", type=int, default=520)
+    ap.add_argument("--max-words", type=int, default=760)
     ap.add_argument("--estimate", action="store_true", help="no API calls: silent voice.wav + timeline at 2.0 words/s, for previews")
     a = ap.parse_args()
     sp = pathlib.Path(a.script)

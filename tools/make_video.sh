@@ -5,14 +5,18 @@
 # Steps are cached: re-running skips finished voice chunks and the saved shot plan.
 set -euo pipefail
 SCRIPT=$1; shift || true
-EST=""; SHORTS=1
-for a in "$@"; do case $a in --estimate) EST="--estimate";; --no-shorts) SHORTS=0;; esac; done
+EST=""; SHORTS=1; MODE=all
+for a in "$@"; do case $a in --estimate) EST="--estimate";; --no-shorts) SHORTS=0;; --prep) MODE=prep;; --render) MODE=render;; esac; done
 ROOT=$(cd "$(dirname "$0")/.." && pwd); STEM=$(basename "$SCRIPT" .md)
 OUT="$ROOT/output/$STEM"; mkdir -p "$OUT"; mkdir -p "$ROOT/output"
 cd "$ROOT"
+if [ $MODE != render ]; then
 echo "== 1/5 voice";  python3 tools/gemini_tts.py "$SCRIPT" $EST
 echo "== 2/5 plan";   python3 tools/plan.py "$SCRIPT"
 echo "== 3/5 sound";  python3 tools/sound.py "$SCRIPT"
+touch "$OUT/.prepared"
+fi
+[ $MODE = prep ] && { echo "prepared $STEM"; exit 0; }
 echo "== 4/5 render (1920x1080, ~4 fps here)"
 cd "$ROOT/studio"
 npx remotion bundle src/index.ts --out-dir=/tmp/sb-bundle --log=error >/dev/null
