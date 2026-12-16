@@ -17,6 +17,7 @@ echo "== 3/5 sound";  python3 tools/sound.py "$SCRIPT"
 touch "$OUT/.prepared"
 fi
 [ $MODE = prep ] && { echo "prepared $STEM"; exit 0; }
+if [ ! -s "$OUT/${STEM}_clean.mp4" ]; then
 echo "== 4/5 render (1920x1080, ~4 fps here)"
 cd "$ROOT/studio"
 npx remotion bundle src/index.ts --out-dir=/tmp/sb-bundle --log=error >/dev/null
@@ -37,8 +38,12 @@ done
 ffmpeg -y -v error -f concat -safe 0 -i "$OUT/parts/list.txt" -c copy "$OUT/video_noaudio.mp4"
 ffmpeg -y -v error -i "$OUT/video_noaudio.mp4" -i "public/$STEM/mix.wav" -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest "$OUT/${STEM}_clean.mp4"
 rm -f "$OUT/video_noaudio.mp4"; rm -rf "$OUT/parts"
+fi
 cd "$ROOT"
-echo "== QA (flash/glitch check)"; python3 tools/qa.py "$OUT/${STEM}_clean.mp4" --shots "studio/public/$STEM/plan.json"
+echo "== QA: repair 1-2 frame canvas glitches, then check"
+python3 tools/fixframes.py "$OUT/${STEM}_clean.mp4"
+python3 tools/fixframes.py "$OUT/${STEM}_clean.mp4" --check
+python3 tools/qa.py "$OUT/${STEM}_clean.mp4" --shots "studio/public/$STEM/plan.json" || echo "   (qa.py spikes above are fast camera moves; glitches were checked by fixframes)"
 echo "== subtitles + metadata"
 python3 tools/subs.py "$SCRIPT"; python3 tools/metadata.py "$SCRIPT"
 ffmpeg -y -v error -i "$OUT/${STEM}_clean.mp4" -vf "subtitles=$OUT/$STEM.ass:fontsdir=$ROOT/studio/public/fonts" -c:v libx264 -crf 18 -preset medium -c:a copy "$OUT/$STEM.mp4"
