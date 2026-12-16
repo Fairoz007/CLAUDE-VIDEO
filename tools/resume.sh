@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Restart production if the machine restarted (idempotent). Prints a short status line.
 cd "$(dirname "$0")/.."; mkdir -p output
+pgrep -f "tools/watchdog.sh" >/dev/null || { setsid nohup tools/watchdog.sh >/dev/null 2>&1 < /dev/null & echo "watchdog started"; }
 pgrep -f "tools/factory.sh" >/dev/null || { pkill -f "remotion render" ; rm -f output/*/video_noaudio.mp4; setsid nohup tools/factory.sh >> output/factory.log 2>&1 < /dev/null & echo "factory restarted"; }
 n=$(ls scripts/20*/0[1-9]-*.md | wc -l)
 [ "$n" -lt 42 ] && ! pgrep -f "write_all.sh" >/dev/null && { setsid nohup tools/write_all.sh >> output/scripts.log 2>&1 < /dev/null & echo "script writer restarted"; }
