@@ -15,7 +15,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from gemini_tts import call  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-MODELS = ["gemini-2.5-pro", "gemini-3.8-flash", "gemini-2.5-flash", "gemini-flash-latest"]
+MODELS = ["gemini-3.8-flash", "gemini-2.5-flash", "gemini-flash-latest"]
 EXAMPLE = ROOT / "scripts" / "2026-12-24" / "01-1500-kuwait-1990.md"
 
 RULES = """You are the head script writer of the Arabic YouTube history channel "STORY BEYOND - ما وراء الحكاية" for viewers in Oman and the GCC.

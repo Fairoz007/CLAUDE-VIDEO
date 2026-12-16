@@ -32,7 +32,7 @@ USAGE = ROOT / "voice" / "gemini_usage.json"
 
 
 def keys():
-    """All Gemini keys (one per Google project = one free-tier quota each), first one first."""
+    """The Gemini key(s) in ~/.config/story-beyond/gemini_keys. Use ONE key: the user asked not to spread requests over several projects to get past free-tier limits."""
     if os.environ.get("GEMINI_API_KEY"):
         return [os.environ["GEMINI_API_KEY"]]
     d = pathlib.Path.home() / ".config/story-beyond"
@@ -55,7 +55,9 @@ def log_usage(model, status, detail=""):
 def call(models, body, what):
     """Try every (key, model) pair; a pair whose daily quota is used up is skipped for the rest of the run."""
     dead = set()
-    pairs = [(k, m) for k in keys() for m in models]
+    ks = keys()
+    pairs = [(k, m) for k in ks for m in models]
+    kid_of = {k: i + 1 for i, k in enumerate(ks)}
     for attempt in range(4):
         for ki, (k, m) in enumerate(pairs):
             if (k, m) in dead:
@@ -65,7 +67,7 @@ def call(models, body, what):
                 r = requests.post(url, json=body, headers={"x-goog-api-key": k}, timeout=300)
             except requests.RequestException as e:
                 print(f"  {what}: {m} network error {e}", file=sys.stderr); continue
-            kid = keys().index(k) + 1
+            kid = kid_of[k]
             log_usage(f"{m}#key{kid}", r.status_code, "" if r.status_code == 200 else r.text)
             if r.status_code == 200:
                 try:
@@ -75,7 +77,7 @@ def call(models, body, what):
             print(f"  {what}: {m} key{kid} HTTP {r.status_code} {r.text[:200]}", file=sys.stderr)
             if r.status_code == 429 and ("per day" in r.text or "PerDay" in r.text):
                 dead.add((k, m)); continue  # this key's daily quota for this model is used up
-            if r.status_code in (400, 403):
+            if r.status_code in (400, 403, 404):
                 dead.add((k, m)); continue
             if r.status_code == 429:
                 time.sleep(30)

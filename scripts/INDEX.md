@@ -18,3 +18,5 @@ All times Oman (Asia/Muscat). Shorts live inside their long video's file (sectio
 | 2026-12-24 | 10:00 PM | **Long (#33)** | [03-2200-frankincense-dhofar.md](2026-12-24/03-2200-frankincense-dhofar.md) | اللبان: الذهب الأبيض الذي صنع ثروة ظفار | Draft, awaiting review |
 | 2026-12-24 | 11:00 PM | Short B (#33) | [03-2200-frankincense-dhofar.md](2026-12-24/03-2200-frankincense-dhofar.md#short-b-1100-pm) | سمهرم: الميناء الذي صدّر اللبان للعالم | Draft, awaiting review |
 | 2026-12-24 | 11:45 PM | Short C (#33) | [03-2200-frankincense-dhofar.md](2026-12-24/03-2200-frankincense-dhofar.md#short-c-1145-pm) | لماذا كان اللبان أغلى من الذهب؟ | Draft, awaiting review |
+| 2026-12-25 | 3:00 PM | **Long (#3)** | [01-1500-dhofar-war-oman.md](2026-12-25/01-1500-dhofar-war-oman.md) | حرب ظفار: القصة الكاملة للحرب التي غيّرت عُمان (1965-1975) | Draft (Gemini), awaiting review |
+| 2026-12-25 | 7:30 PM | **Long (#4)** | [02-1930-iran-iraq-war.md](2026-12-25/02-1930-iran-iraq-war.md) | 8 سنوات بلا منتصر: لماذا لم تتوقف حرب العراق وإيران؟ | Draft (Gemini), awaiting review |

@@ -1,0 +1,30 @@
+{
+ "voice": "Charon",
+ "estimate": false,
+ "chunks": {
+  "1": {
+   "scenes": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "model": "gemini-3.8-flash-tts",
+   "words": 503,
+   "dur": 276.50175,
+   "rate": 1.82,
+   "long_silences": []
+  },
+  "2": {
+   "scenes": [
+    5,
+    6
+   ],
+   "model": "gemini-3.8-flash-tts",
+   "words": 435,
+   "dur": 229.93175,
+   "rate": 1.89,
+   "long_silences": []
+  }
+ }
+}
