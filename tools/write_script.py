@@ -142,6 +142,9 @@ def main():
         day = [x for x in P if x[0] == r[0]]
         slot_idx = day.index(r) + 1
         folder = ROOT / "scripts" / date.isoformat()
+        ex = ROOT / "output" / "EXCLUDE_DATES"
+        if ex.exists() and date.isoformat() in ex.read_text().split():
+            continue  # another session owns this date
         if not a.row and folder.exists() and list(folder.glob(f"{slot_idx:02d}-{hhmm(r[2])}-*.md")):
             continue
         nxt = P[i + 1][4] if i + 1 < len(P) else None

@@ -1,0 +1,2472 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "10 أغسطس 1920",
+   "title": "معاهدة سيفر",
+   "sub": "الوعد المشطوب",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "card": {
+   "date": "",
+   "title": "30 - 40 مليون إنسان",
+   "sub": "شعب بلا دولة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "desert",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "wave",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    43.5,
+    36.5
+   ],
+   "span": 14,
+   "highlight": [],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      43.5,
+      36.5
+     ],
+     "label": "المناطق الكردية"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "pull",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.0,
+    35.0
+   ],
+   "span": 18,
+   "highlight": [
+    "IRQ",
+    "TUR",
+    "IRN",
+    "SYR"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      44.3,
+      33.3
+     ],
+     "label": "بغداد"
+    },
+    {
+     "at": [
+      32.8,
+      39.9
+     ],
+     "label": "أنقرة"
+    },
+    {
+     "at": [
+      51.4,
+      35.7
+     ],
+     "label": "طهران"
+    },
+    {
+     "at": [
+      36.3,
+      33.5
+     ],
+     "label": "دمشق"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -2,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 8,
+  "set": "title",
+  "light": "dawn",
+  "cam": "push",
+  "crowd": 0,
+  "card": {
+   "date": "",
+   "title": "كردستان",
+   "sub": "قصة الوعد والخرائط",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "desert",
+  "light": "day",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.5,
+    37.0
+   ],
+   "span": 12,
+   "highlight": [
+    "TUR",
+    "IRN",
+    "IRQ",
+    "SYR"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      46.0,
+      36.0
+     ],
+     "label": "جبال زاغروس"
+    },
+    {
+     "at": [
+      38.0,
+      38.0
+     ],
+     "label": "جبال طوروس"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    43.0,
+    37.0
+   ],
+   "span": 10,
+   "highlight": [],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      42.0,
+      38.0
+     ],
+     "label": "الكرمانجية"
+    },
+    {
+     "at": [
+      45.0,
+      35.5
+     ],
+     "label": "السورانية"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "desert",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "point",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ],
+  "card": {
+   "date": "",
+   "title": "لا أصدقاء إلا الجبال",
+   "sub": "مثل شعبي قديم",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "city",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "cheer",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "wave",
+    "face": "happy",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 15,
+  "fx": [
+   "fires"
+  ],
+  "card": {
+   "date": "21 مارس",
+   "title": "عيد النوروز",
+   "sub": "إشعال النيران في القمم",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 11,
+  "set": "palace",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "1187 م",
+   "title": "صلاح الدين الأيوبي",
+   "sub": "استعادة القدس",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 12,
+  "set": "council",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 13,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.0,
+    36.0
+   ],
+   "span": 20,
+   "highlight": [
+    "TUR",
+    "IRN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      35.0,
+      39.0
+     ],
+     "label": "الدولة العثمانية"
+    },
+    {
+     "at": [
+      51.0,
+      34.0
+     ],
+     "label": "الدولة الفارسية"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "council",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "1918",
+   "title": "نهاية الحرب الكبرى",
+   "sub": "سقوط العثمانيين",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "palace",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": -2,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "room",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "10 أغسطس 1920",
+   "title": "معاهدة سيفر",
+   "sub": "باريس",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    41.0,
+    38.0
+   ],
+   "span": 12,
+   "highlight": [],
+   "red": [],
+   "dim": [
+    "TUR"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      41.5,
+      38.5
+     ],
+     "label": "منطقة كردية مقترحة"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "tanks",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 8,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "smoke"
+  ],
+  "map": {
+   "focus": [
+    36.0,
+    39.0
+   ],
+   "span": 14,
+   "highlight": [
+    "TUR"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      32.8,
+      39.9
+     ],
+     "to": [
+      40.0,
+      39.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      32.8,
+      39.9
+     ],
+     "label": "أنقرة"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "24 يوليو 1923",
+   "title": "معاهدة لوزان",
+   "sub": "سويسرا",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    36.0,
+    38.5
+   ],
+   "span": 15,
+   "highlight": [
+    "TUR"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      32.8,
+      39.9
+     ],
+     "label": "الجمهورية التركية"
+    }
+   ]
+  },
+  "card": {
+   "date": "",
+   "title": "إسقاط البند الكردي",
+   "sub": "حدود جديدة في لوزان",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 6,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    43.0,
+    34.0
+   ],
+   "span": 14,
+   "highlight": [
+    "IRQ",
+    "SYR"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      44.3,
+      33.3
+     ],
+     "label": "الانتداب البريطاني"
+    },
+    {
+     "at": [
+      36.3,
+      33.5
+     ],
+     "label": "الانتداب الفرنسي"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "desert",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "wells"
+  ],
+  "card": {
+   "date": "1926",
+   "title": "نفط الموصل وكركوك",
+   "sub": "قرار عصبة الأمم لصالح العراق",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 8,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -2,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 9,
+  "set": "palace",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "العشرينيات",
+   "title": "حركة الشيخ محمود الحفيد",
+   "sub": "السليمانية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 10,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "flashes",
+   "smoke"
+  ],
+  "card": {
+   "date": "1925",
+   "title": "ثورة الشيخ سعيد",
+   "sub": "الأناضول",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 11,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.0,
+    35.0
+   ],
+   "span": 18,
+   "highlight": [
+    "TUR",
+    "IRN",
+    "IRQ",
+    "SYR"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      32.8,
+      39.9
+     ],
+     "label": "أنقرة"
+    },
+    {
+     "at": [
+      51.4,
+      35.7
+     ],
+     "label": "طهران"
+    },
+    {
+     "at": [
+      44.3,
+      33.3
+     ],
+     "label": "بغداد"
+    },
+    {
+     "at": [
+      36.3,
+      33.5
+     ],
+     "label": "دمشق"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    46.0,
+    36.5
+   ],
+   "span": 10,
+   "highlight": [
+    "IRN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      45.7,
+      36.7
+     ],
+     "label": "مهاباد"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 5,
+  "start": 2,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "tanks",
+   "convoy"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "fx": [
+   "flags"
+  ],
+  "card": {
+   "date": "22 يناير 1946",
+   "title": "جمهورية مهاباد",
+   "sub": "إعلان القاضي محمد",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    46.5,
+    37.5
+   ],
+   "span": 9,
+   "highlight": [
+    "IRN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      46.3,
+      38.0
+     ],
+     "label": "حكومة تبريز"
+    },
+    {
+     "at": [
+      45.7,
+      36.7
+     ],
+     "label": "مهاباد"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 5,
+  "start": 6,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "walk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "sign_border"
+  ],
+  "card": {
+   "date": "",
+   "title": "مصطفى البارزاني",
+   "sub": "قيادة القوات الكردية في مهاباد",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 8,
+  "set": "council",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 10,
+  "set": "city",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "fx": [
+   "tanks",
+   "smoke"
+  ],
+  "card": {
+   "date": "ديسمبر 1946",
+   "title": "دخول الجيش الإيراني",
+   "sub": "نهاية جمهورية مهاباد",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 12,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "date": "مارس 1947",
+   "title": "إعدام القاضي محمد",
+   "sub": "في الساحة العامة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 13,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "card": {
+   "date": "",
+   "title": "المسير نحو الاتحاد السوفيتي",
+   "sub": "عبر سلاسل الجبال",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.0,
+    34.0
+   ],
+   "span": 12,
+   "highlight": [
+    "IRQ"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      44.3,
+      33.3
+     ],
+     "label": "العراق"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "wave",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "cheer",
+    "face": "happy",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 16,
+  "fx": [
+   "flags"
+  ],
+  "card": {
+   "date": "1958",
+   "title": "عودة البارزاني",
+   "sub": "استقبال شعبي بعد ثورة تموز",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "flashes",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "11 مارس 1970",
+   "title": "اتفاق الحكم الذاتي",
+   "sub": "بين بغداد والقيادة الكردية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 8,
+  "set": "palace",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "1975",
+   "title": "اتفاقية الجزائر",
+   "sub": "توقف الدعم الإيراني",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 9,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "smoke"
+  ],
+  "card": {
+   "date": "16 مارس 1988",
+   "title": "مأساة حلبجة",
+   "sub": "الهجوم الكيميائي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 10,
+  "set": "desert",
+  "light": "golden",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "sad",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "sad",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 18,
+  "card": {
+   "date": "1991",
+   "title": "النزوح الجماعي",
+   "sub": "مئات الآلاف نحو الجبال والحدود",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 11,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "fx": [
+   "jets"
+  ],
+  "map": {
+   "focus": [
+    44.0,
+    36.5
+   ],
+   "span": 10,
+   "highlight": [
+    "IRQ"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      44.0,
+      36.5
+     ],
+     "label": "منطقة حظر الطيران (شمال خط 36)"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 6,
+  "start": 12,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "1998",
+   "title": "اتفاق واشنطن",
+   "sub": "إنهاء الاقتتال الداخلي الكردي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 14,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "documents",
+   "map_wall"
+  ],
+  "card": {
+   "date": "2005",
+   "title": "دستور العراق الجديد",
+   "sub": "الاعتراف الفيدرالي بإقليم كردستان",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 15,
+  "set": "palace",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "card": {
+   "date": "2005",
+   "title": "جلال الطالباني",
+   "sub": "أول رئيس كردي للعراق",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 16,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "tanks",
+   "smoke"
+  ],
+  "card": {
+   "date": "صيف 2014",
+   "title": "اجتياح داعش للموصل",
+   "sub": "انتشار البيشمركة في كركوك",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "helis"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "city",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "25 سبتمبر 2017",
+   "title": "استفتاء الاستقلال",
+   "sub": "إقليم كردستان العراق",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "",
+   "title": "92.7% نعم",
+   "sub": "نسبة مشاركة تقارب 72%",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "council",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "",
+   "title": "قرار المحكمة الاتحادية",
+   "sub": "الاستفتاء غير دستوري",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 8,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "shutters"
+  ],
+  "props": [
+   "sign_border"
+  ],
+  "card": {
+   "date": "أكتوبر 2017",
+   "title": "إغلاق المجال الجوي",
+   "sub": "تعليق الرحلات الدولية إلى مطاري أربيل والسليمانية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 9,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.0,
+    36.0
+   ],
+   "span": 14,
+   "highlight": [
+    "TUR",
+    "IRN",
+    "IRQ"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      32.8,
+      39.9
+     ],
+     "to": [
+      44.0,
+      37.0
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      51.4,
+      35.7
+     ],
+     "to": [
+      45.0,
+      36.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      44.0,
+      36.2
+     ],
+     "label": "إقليم كردستان"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 7,
+  "start": 10,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "tanks",
+   "smoke"
+  ],
+  "card": {
+   "date": "16 أكتوبر 2017",
+   "title": "دخول كركوك",
+   "sub": "إعادة انتشار القوات الاتحادية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 11,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    36.0,
+    39.0
+   ],
+   "span": 14,
+   "highlight": [
+    "TUR"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      32.8,
+      39.9
+     ],
+     "label": "أنقرة: الأمن والحدود"
+    }
+   ]
+  },
+  "card": {
+   "date": "الموقف التركي",
+   "title": "الأمن القومي والحدود",
+   "sub": "الخشية من تشجيع النزعة الانفصالية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    51.0,
+    34.0
+   ],
+   "span": 16,
+   "highlight": [
+    "IRN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      51.4,
+      35.7
+     ],
+     "label": "طهران: التنوع القومي"
+    }
+   ]
+  },
+  "card": {
+   "date": "الموقف الإيراني",
+   "title": "فسيفساء القوميات",
+   "sub": "مخاوف من تفكك النسيج الداخلي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 6,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.0,
+    34.0
+   ],
+   "span": 12,
+   "highlight": [
+    "IRQ"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      44.3,
+      35.5
+     ],
+     "label": "كركوك والنفط"
+    }
+   ]
+  },
+  "card": {
+   "date": "الموقف العراقي",
+   "title": "وحدة الأرض والموارد",
+   "sub": "ملف كركوك وعائدات النفط",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    39.0,
+    35.5
+   ],
+   "span": 10,
+   "highlight": [
+    "SYR"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      41.0,
+      36.5
+     ],
+     "label": "الشمال الشرقي"
+    }
+   ]
+  },
+  "card": {
+   "date": "الموقف السوري",
+   "title": "مستقبل الجزيرة",
+   "sub": "من إحصاء 1962 إلى الإدارة الذاتية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 9,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6
+ },
+ {
+  "scene": 8,
+  "start": 10,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "",
+   "title": "حق تقرير المصير",
+   "sub": "بين الدولة المستقلة والحكم الفيدرالي",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 11,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "desert",
+  "light": "golden",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "card": {
+   "date": "1920 - 2024",
+   "title": "مئة عام بعد سيفر",
+   "sub": "سؤال الهوية والحدود",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "council",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "map_wall",
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "city",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    127.5,
+    38.0
+   ],
+   "span": 10,
+   "highlight": [],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      126.0,
+      38.0
+     ],
+     "to": [
+      129.0,
+      38.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      127.0,
+      38.0
+     ],
+     "label": "خط عرض 38"
+    }
+   ]
+  },
+  "card": {
+   "date": "قريباً",
+   "title": "خط في نصف ساعة",
+   "sub": "قصة تقسيم شبه الجزيرة الكورية",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 7,
+  "set": "title",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "card": {
+   "date": "",
+   "title": "ما وراء الحكاية",
+   "sub": "اشترك للمزيد من القصص",
+   "pos": "center"
+  }
+ }
+]

@@ -6,3 +6,4 @@ voice/**/*.pcm
 voice/**/*.mp3
 studio/public/*/mix.wav
 *.log
+voice/
