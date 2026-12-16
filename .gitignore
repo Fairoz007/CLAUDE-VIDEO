@@ -1,0 +1,8 @@
+studio/node_modules/
+studio/out/
+output/
+voice/**/*.wav
+voice/**/*.pcm
+voice/**/*.mp3
+studio/public/*/mix.wav
+*.log

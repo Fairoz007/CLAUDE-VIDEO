@@ -1,0 +1,44 @@
+{
+ "voice": "Algenib",
+ "estimate": true,
+ "chunks": {
+  "1": {
+   "scenes": [
+    1,
+    2,
+    3
+   ],
+   "model": "estimate",
+   "words": 463,
+   "dur": 245.85
+  },
+  "2": {
+   "scenes": [
+    4,
+    5,
+    6
+   ],
+   "model": "estimate",
+   "words": 411,
+   "dur": 218.8
+  },
+  "3": {
+   "scenes": [
+    7,
+    8,
+    9
+   ],
+   "model": "estimate",
+   "words": 439,
+   "dur": 232.1
+  },
+  "4": {
+   "scenes": [
+    10
+   ],
+   "model": "estimate",
+   "words": 87,
+   "dur": 46.3
+  }
+ }
+}

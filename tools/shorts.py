@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""Cut vertical Shorts (1080x1920) from a finished long video. No new voice, no new scenes.
+
+  python3 tools/shorts.py SCRIPT.md
+
+For each '### Short X (...): title' with '**From:** Scene N' in the script, takes the narration of
+scene N from its first sentence, up to ~58 s (ending on a sentence end), and makes:
+  output/<stem>/shorts/<stem>-short-X.mp4   blurred full-height background + the 16:9 picture in the middle,
+                                            the Short's title on top, Arabic captions timed to each sentence.
+  output/<stem>/shorts/<stem>-short-X.txt   title + start/end in the long video
+"""
+import json, pathlib, re, subprocess, sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+FONTS = ROOT / "studio" / "public" / "fonts"
+MAXLEN = 58.0
+
+
+def ts(x):
+    h = int(x // 3600); m = int(x % 3600 // 60); s = x % 60
+    return f"{h}:{m:02d}:{s:05.2f}"
+
+
+def chunks(text, n=6):
+    w = text.split()
+    return [" ".join(w[i:i + n]) for i in range(0, len(w), n)]
+
+
+def main():
+    sp = pathlib.Path(sys.argv[1]); stem = sp.stem
+    md = sp.read_text(encoding="utf-8")
+    tl = json.loads((ROOT / "voice" / stem / "timeline.json").read_text(encoding="utf-8"))
+    video = ROOT / "output" / stem / f"{stem}_clean.mp4"  # no burned captions
+    out = ROOT / "output" / stem / "shorts"; out.mkdir(parents=True, exist_ok=True)
+    shorts = re.findall(r"### Short ([A-Z])[^:]*:\s*(.+?)\n- \*\*From:\*\* Scenes? (\d+)", md)
+    sents = tl["sentences"]
+    for key, title, scene in shorts:
+        scene = int(scene)
+        ss = [s for s in sents if s["scene"] >= scene]
+        start = ss[0]["s"] - 0.25
+        picked = []
+        for s in ss:
+            if s["e"] - start > MAXLEN:
+                break
+            picked.append(s)
+        end = picked[-1]["e"] + 0.7
+        # captions
+        ass = [
+            "[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "",
+            "[V4+ Styles]",
+            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+            "Style: Cap,Cairo,66,&H00FFFFFF,&H00FFFFFF,&H00261724,&H64000000,-1,0,0,0,100,100,0,0,1,6,2,2,60,60,330,1",
+            "Style: Title,Cairo,62,&H00261724,&H00261724,&H00EAF8FF,&H00EAF8FF,-1,0,0,0,100,100,0,0,3,18,0,8,70,70,230,1",
+            "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
+            f"Dialogue: 0,{ts(0)},{ts(end - start)},Title,,0,0,0,,{title.strip()}",
+        ]
+        for s in picked:
+            parts = chunks(s["text"]); L = sum(len(p) for p in parts); t0 = s["s"] - start
+            for p in parts:
+                d = (s["e"] - s["s"]) * len(p) / L
+                ass.append(f"Dialogue: 0,{ts(t0)},{ts(t0 + d)},Cap,,0,0,0,,{p}")
+                t0 += d
+        ap = out / f"{stem}-short-{key}.ass"; ap.write_text("\n".join(ass), encoding="utf-8")
+        mp4 = out / f"{stem}-short-{key}.mp4"
+        vf = (f"[0:v]split[a][b];[a]scale=-2:1920,crop=1080:1920,boxblur=24:2,eq=brightness=-0.12[bg];"
+              f"[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2,subtitles={ap}:fontsdir={FONTS}[v]")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{start:.3f}", "-to", f"{end:.3f}", "-i", str(video),
+                        "-filter_complex", vf, "-map", "[v]", "-map", "0:a:0", "-c:v", "libx264", "-crf", "20", "-preset", "medium",
+                        "-c:a", "aac", "-b:a", "160k", "-af", f"afade=t=out:st={end - start - 0.6:.2f}:d=0.6", str(mp4)], check=True)
+        (out / f"{stem}-short-{key}.txt").write_text(f"{title.strip()}\nfrom long video {start:.1f}s to {end:.1f}s ({end - start:.0f} s)\n", encoding="utf-8")
+        print(f"Short {key}: {end - start:.0f} s  {mp4}")
+
+
+if __name__ == "__main__":
+    main()
