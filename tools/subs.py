@@ -35,14 +35,14 @@ def ass_t(x):
     return f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}"
 
 
-def write(stem, tl, offset=0.0, end=None, w=1920, h=1080, size=54, margin=70, out_dir=None):
+def write(stem, tl, offset=0.0, end=None, w=1920, h=1080, size=60, margin=70, out_dir=None):
     out_dir = out_dir or ROOT / "output" / stem
     out_dir.mkdir(parents=True, exist_ok=True)
     cs = [(a - offset, b - offset, t) for a, b, t in cues(tl) if (end is None or a < end) and b > offset]
     srt = "\n".join(f"{i}\n{srt_t(max(0, a))} --> {srt_t(b)}\n{t}\n" for i, (a, b, t) in enumerate(cs, 1))
     ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {w}", f"PlayResY: {h}", "", "[V4+ Styles]",
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-           f"Style: Cap,Cairo,{size},&H00FFFFFF,&H00FFFFFF,&H00261724,&H78000000,-1,0,0,0,100,100,0,0,1,{max(3, size // 11)},2,2,80,80,{margin},1",
+           f"Style: Cap,Tajawal,{size},&H00FFFFFF,&H00FFFFFF,&H00261724,&H78000000,-1,0,0,0,100,100,0,0,1,{max(3, size // 11)},2,2,80,80,{margin},1",
            "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     ass += [f"Dialogue: 0,{ass_t(max(0, a))},{ass_t(b)},Cap,,0,0,0,,{t}" for a, b, t in cs]
     return srt, "\n".join(ass)
