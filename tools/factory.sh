@@ -6,7 +6,12 @@
 # Start:  setsid nohup tools/factory.sh > output/factory.log 2>&1 &      Stop: pkill -f factory.sh
 ROOT=$(cd "$(dirname "$0")/.." && pwd); cd "$ROOT"; mkdir -p output
 # dates owned by another machine/session, one per line in output/EXCLUDE_DATES (e.g. 2026-12-25)
-scripts() { ls scripts/20*/0[1-9]-*.md 2>/dev/null | sort | grep -v -F -f <(cat output/EXCLUDE_DATES 2>/dev/null; echo "@@none@@"); }
+# Only dates listed in output/MY_DATES (one per line, e.g. 2026-12-27) belong to this worker; empty/missing = do nothing.
+scripts() {
+  [ -s output/MY_DATES ] || return 0
+  for d in $(grep -E '^20[0-9-]+$' output/MY_DATES); do ls scripts/$d/0[1-9]-*.md 2>/dev/null; done | sort \
+    | grep -v -F -f <(cat output/EXCLUDE_DATES 2>/dev/null; echo "@@none@@")
+}
 prep_worker() {
   while true; do
     did=0
