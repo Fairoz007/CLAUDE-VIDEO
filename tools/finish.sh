@@ -6,3 +6,7 @@ echo "== QA (flash/glitch check)"; python3 tools/qa.py "$OUT/${STEM}_clean.mp4" 
 echo "== subtitles + metadata"; python3 tools/subs.py "$SCRIPT"; python3 tools/metadata.py "$SCRIPT"
 ffmpeg -y -v error -i "$OUT/${STEM}_clean.mp4" -vf "ass=$OUT/$STEM.ass:fontsdir=$ROOT/studio/public/fonts:shaping=complex" -c:v libx264 -crf 18 -preset medium -c:a copy "$OUT/$STEM.mp4"
 echo "== shorts"; python3 tools/shorts.py "$SCRIPT"
+echo "== Drive upload (non-fatal)"
+if [ -f "$HOME/.config/story-beyond/drive_token.json" ]; then
+  for f in "$OUT/$STEM.mp4" "$OUT"/shorts/*.mp4 "$OUT/$STEM.metadata.md" "$OUT/$STEM.srt"; do tools/drive_upload.sh "$f" "$(basename "$f")" >/dev/null || echo "upload failed: $f"; done
+fi
