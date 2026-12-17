@@ -39,6 +39,19 @@ const SetFor: React.FC<{shot: Shot}> = ({shot}) => {
 const Card: React.FC<{shot: Shot; t: number; dur: number}> = ({shot, t, dur}) => {
   const c = shot.card;
   if (!c) return null;
+  if (c.style === 'gold') { // big gold Arabic date/title on the words it belongs to (t0..t1 shot-local), fades in and out
+    const t0 = c.t0 ?? 0.2, t1 = c.t1 ?? dur - 0.1;
+    const k = interpolate(t, [t0, t0 + 0.4, t1 - 0.4, t1], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+    const sh = '0 0 2px #1a0f0a, 0 4px 0 #1a0f0a, 0 0 22px rgba(0,0,0,.55)';
+    return (
+      <AbsoluteFill style={{alignItems: 'center', paddingTop: 118, direction: 'rtl', fontFamily: FONT}}>
+        <div style={{opacity: k, transform: `translateY(${(1 - k) * 18}px) scale(${0.96 + 0.04 * k})`, textAlign: 'center'}}>
+          <div style={{color: '#f2c27a', fontWeight: 900, fontSize: 92, WebkitTextStroke: '7px #1a0f0a', paintOrder: 'stroke fill', textShadow: sh}}>{c.date ?? c.title}</div>
+          {c.sub ? <div style={{color: '#fff4e2', fontWeight: 800, fontSize: 46, marginTop: 4, WebkitTextStroke: '5px #1a0f0a', paintOrder: 'stroke fill', textShadow: sh}}>{c.sub}</div> : null}
+        </div>
+      </AbsoluteFill>
+    );
+  }
   const a = interpolate(t, [0.2, 0.6, dur - 0.5, dur - 0.1], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const y = interpolate(t, [0.2, 0.7], [24, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const pos = c.pos ?? (shot.set === 'title' ? 'center' : 'top');

@@ -14,7 +14,11 @@ export interface CastMember {
   x?: number; // metres, set-relative, -6..6 typical
   z?: number;
   flag?: 'kuwait' | 'oman' | 'saudi' | 'uae' | 'qatar' | 'bahrain' | 'plain';
+  path?: [number, number][]; // walk through these [x,z] points at 1.25 m/s (feet cycle from distance), then stand
+  t0?: number; // shot-local second the walk starts
+  gesture?: { act: Act; from: number; to: number }; // shot-local seconds, e.g. wave on a key word
 }
+export interface CamKey { t: number; pos: [number, number, number]; look: [number, number, number]; fov?: number } // t: shot-local seconds
 
 export interface Arrow { from: LonLat; to: LonLat; color?: string; t0?: number; t1?: number } // t in 0..1 of the shot
 export interface Pin { at: LonLat; label?: string; color?: string; t0?: number }
@@ -41,7 +45,9 @@ export interface Shot {
   fx?: string[]; // tanks, convoy, helis, jets, fires, smoke, flags, ships, oilslick, rain_of_paper, barbed, sandstorm
   props?: string[]; // towers, mosque, palms, sign_border, table_map, documents, radio, flag_kuwait, ...
   map?: MapSpec;
-  card?: { title?: string; sub?: string; date?: string; pos?: 'top' | 'center' | 'bottom' };
+  card?: { title?: string; sub?: string; date?: string; pos?: 'top' | 'center' | 'bottom'; style?: 'gold'; t0?: number; t1?: number };
+  camKeys?: CamKey[]; // explicit eased camera path (overrides cam); every shot keeps moving
+  aim?: number; // index in cast: the camera's look follows that character
   seed?: number;
 }
 

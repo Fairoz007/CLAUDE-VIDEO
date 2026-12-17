@@ -4,6 +4,7 @@ import * as THREE from 'three';
 import {flagTexture, personTexture} from './toon';
 import {LOOK, rng} from './world';
 import type {Act, CastMember, Face, Light, Role} from './types';
+import {castPos} from './camera';
 
 export type Ctx = {pos: THREE.Vector3; t: number; light: Light; frame: number; dur: number; path: {pos: THREE.Vector3; look: THREE.Vector3}[]};
 export const CamCtx = createContext<Ctx>({pos: new THREE.Vector3(0, 2, 10), t: 0, light: 'day', frame: 0, dur: 5, path: []});
@@ -32,18 +33,23 @@ function cardMat(tex: THREE.Texture, tint: string) {
   return m;
 }
 
-export const Person: React.FC<{role: Role; act?: Act; face?: Face; x: number; z: number; seed: number; flag?: string; scale?: number}> = ({role, act = 'stand', face = 'neutral', x, z, seed, flag, scale = 1}) => {
+export const Person: React.FC<{role: Role; act?: Act; face?: Face; x: number; z: number; seed: number; flag?: string; scale?: number; member?: CastMember; idx?: number; n?: number}> = ({role, act: act0 = 'stand', face = 'neutral', x: x0, z: z0, seed, flag, scale = 1, member, idx = 0, n = 1}) => {
   const {pos, t, light, frame} = useContext(CamCtx);
+  // walk paths (feet cycle from distance walked: no slide) and timed gestures
+  let act: Act = act0, x = x0, z = z0, walkDist = -1, walkDir = 1;
+  if (member?.path && member.path.length > 1) { const p = castPos(member, idx, n, t); x = p.x; z = p.z; walkDir = p.dir; if (p.moving) { act = 'walk'; walkDist = p.dist; } else if (act0 === 'walk') act = 'stand'; }
+  if (member?.gesture && t >= member.gesture.from && t < member.gesture.to && walkDist < 0) act = member.gesture.act;
   const r = rng(seed)();
   const moving = act === 'walk' || act === 'run';
   const speed = act === 'run' ? 3.2 : 1.25;
-  const dir = seed % 2 ? 1 : -1;
-  const px = moving ? x + dir * speed * t : x;
+  const pathWalk = walkDist >= 0;
+  const dir = pathWalk ? walkDir : seed % 2 ? 1 : -1;
+  const px = moving && !pathWalk ? x + dir * speed * t : x;
   const blinkPeriod = Math.floor(30 * (0.8 + r * 1.6));
   const blink = (frame + seed * 7) % blinkPeriod < 4;
   const mouth = false; // no lip flapping: the narrator speaks, not the characters (it read as flicker)
   // walk: 6-frame cycle; gestures: 16 smooth phases over a slow 2.4-4 s loop (small steps, no pops)
-  const wf = moving ? Math.floor(t * (act === 'run' ? 12 : 8)) % 6 : (act === 'cheer' || act === 'wave' || act === 'talk' ? Math.floor(((t + seed * 0.37) / (act === 'cheer' ? 2.4 : 4)) * 16) % 16 : 0);
+  const wf = moving ? (pathWalk ? Math.floor(walkDist / 0.16) % 6 : Math.floor(t * (act === 'run' ? 12 : 8)) % 6) : (act === 'cheer' || act === 'wave' || act === 'talk' ? Math.floor(((t + seed * 0.37) / (act === 'cheer' ? 2.4 : 4)) * 16) % 16 : 0);
   const tex = personTexture(role, {act, frame: wf, blink, mouth, face, skin: seed % 4});
   const yaw = Math.atan2(pos.x - px, pos.z - z);
   const flip = moving && dir < 0 ? -1 : 1;
@@ -76,7 +82,7 @@ export const Cast: React.FC<{cast?: CastMember[]; crowd?: number; seed: number; 
     <>
       {extras.map((e, i) => <Person key={'x' + i} {...e} />)}
       {cast.map((c, i) => (
-        <Person key={i} role={c.role} act={c.act} face={c.face} flag={c.flag}
+        <Person key={i} role={c.role} act={c.act} face={c.face} flag={c.flag} member={c} idx={i} n={n}
           x={c.x ?? (i - (n - 1) / 2) * 1.6} z={c.z ?? 0} seed={seed * 7 + i * 13 + 1} />
       ))}
     </>
