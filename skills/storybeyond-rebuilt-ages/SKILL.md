@@ -43,3 +43,18 @@ Status: **sample stage**. Fairoz reviews a 30 s sample first. Until they say go,
 - Narration clearly over everything else; captions readable at phone size.
 - Check every on-screen hand as stills and motion before rendering; if a hand pose can't be verified, don't show it.
 - Name the three weakest things after each render and fix the worst before delivery.
+
+## Speed (measured 2026-12-17, 4-core cloud box, SwiftShader, full 1920x1080, no quality change)
+- One headless page uses about one CPU core: 0.47 frames/s.
+- `WORKERS=4 OUT=video.mp4 python3 scripts/render.py pvideo <start> <end>` renders 4 contiguous frame ranges in parallel pages and joins them losslessly: **1.60 frames/s** (3.4x). A 13-minute long video ≈ 4.1 h. Pixels are identical to the single-page render (deterministic page).
+- Canvas antialias is off (the composer's 4x MSAA target does it); no visible change.
+
+## Using this skill from another maker session
+```
+git fetch origin claude/happy-noether-elcda2
+git checkout origin/claude/happy-noether-elcda2 -- skills/storybeyond-rebuilt-ages
+```
+Then follow this file. Assets are downloaded per machine with `scripts/polyhaven.py` (see LICENSES.md for the list); fonts come from `studio/public/fonts`.
+
+## Subtitles
+Burned-in captions and the `.srt` are in ENGLISH (owner's decision 2026-12-17); the narration stays Arabic.
