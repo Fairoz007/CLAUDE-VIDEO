@@ -3,7 +3,7 @@
   python3 tools/ledger_check.py studio/public/<stem>/plan.json   (prints a ledger and warnings; exit 0)"""
 import json, sys
 shots = json.load(open(sys.argv[1]))["plan"]["shots"]
-key = lambda s: (s["set"], s.get("light"), tuple((c["role"], c["act"]) for c in s["cast"]), s.get("cam"))
+key = lambda s: (s["set"], s.get("light"), tuple((c["role"], c["act"]) for c in s.get("cast", [])), s.get("cam"))
 warn = 0; run = 1
 for i in range(1, len(shots)):
     a, b = shots[i - 1], shots[i]
