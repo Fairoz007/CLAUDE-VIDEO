@@ -86,7 +86,7 @@ def folder(path):
 
 def upload(path, folder_path):
     path = pathlib.Path(path); pid = folder(folder_path)
-    mime = {".mp4": "video/mp4", ".srt": "text/plain", ".md": "text/plain", ".txt": "text/plain", ".json": "application/json"}.get(path.suffix, "application/octet-stream")
+    mime = {".jpg": "image/jpeg", ".mp4": "video/mp4", ".srt": "text/plain", ".md": "text/plain", ".txt": "text/plain", ".json": "application/json"}.get(path.suffix, "application/octet-stream")
     size = path.stat().st_size
     q = f"name = '{path.name}' and '{pid}' in parents and trashed = false"
     if requests.get("https://www.googleapis.com/drive/v3/files", headers=H(), params={"q": q, "fields": "files(id,size)"}, timeout=60).json().get("files"):
@@ -114,7 +114,7 @@ def upload(path, folder_path):
 
 def deliver(stem):
     out = ROOT / "output" / stem; dest = f"{TOP}/{stem}"
-    files = [out / f"{stem}.mp4", *sorted((out / "shorts").glob("*.mp4")), out / f"{stem}.srt", out / f"{stem}.metadata.md",
+    files = [out / f"{stem}.mp4", out / f"{stem}-thumbnail.jpg", *sorted((out / "shorts").glob("*.mp4")), out / f"{stem}.srt", out / f"{stem}.metadata.md",
              *ROOT.glob(f"scripts/*/{stem}.md")]
     for p in files:
         if p.exists(): upload(p, dest)
