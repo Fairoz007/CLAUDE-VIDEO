@@ -10,5 +10,6 @@ Each worker session appends here after a video passes QA (0 glitch frames) and i
 | 4/100 | 02-1930-pearl-japan-collapse | اختراع ياباني واحد أنهى زمن اللؤلؤ في الخليج | 2026-12-16 |
 | 5/100 | 03-2200-frankincense-dhofar | اللبان: الذهب الأبيض الذي صنع ثروة ظفار | 2026-12-16 |
 | 6/100 | 03-2200-putin-rise-kremlin | من ضابط مجهول إلى سيد الكرملين في أقل من 5 أشهر | 2026-12-16 |
-| 7/100 | 01-1500-abbasid-baghdad-rise-fall | بغداد العباسية: كيف صارت أعظم مدينة في العالم ثم سقطت في أيام؟ | Abbasid Baghdad, Rise and Fall | 2026-12-17 |
-| 8/100 | 01-1500-strait-of-hormuz-chokepoint | مضيق هرمز: لماذا يخاف العالم كله من هذه المسافة الصغيرة؟ | 2026-12-17 |
+| 7/100 | 01-1500-strait-of-hormuz-chokepoint | مضيق هرمز: لماذا يخاف العالم كله من هذه المسافة الصغيرة؟ | 2026-12-17 |
+| 8/100 | 02-1930-cordoba-tenth-century | قرطبة: كيف صارت أكبر مدن أوروبا في القرن العاشر؟ | Cordoba, Europe's Greatest City in the 10th Century | 2026-12-17 |
+| 9/100 | 01-1500-abbasid-baghdad-rise-fall | بغداد العباسية: كيف صارت أعظم مدينة في العالم ثم سقطت في أيام؟ | Abbasid Baghdad, Rise and Fall |
