@@ -46,8 +46,29 @@ def open_page(p, port):
     return b, pg
 
 
+def parallel(start, end, n, fps, out):
+    """Split [start,end) into n contiguous frame ranges, render each in its own headless page, concat losslessly."""
+    import math
+    f0, f1 = round(start * fps), round(end * fps); step = math.ceil((f1 - f0) / n)
+    parts, procs = [], []
+    for k in range(n):
+        a, b = f0 + k * step, min(f1, f0 + (k + 1) * step)
+        if a >= b: break
+        part = BUILD / f"_part{k}.mp4"; parts.append(part)
+        env = {**os.environ, "OUT": part.name}
+        procs.append(subprocess.Popen([sys.executable, __file__, "video", f"{a/fps:.6f}", f"{b/fps:.6f}"], env=env))
+    s = time.time()
+    for p in procs: p.wait()
+    lst = BUILD / "_parts.txt"; lst.write_text("".join(f"file '{p}'\n" for p in parts))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(BUILD / out)], check=True)
+    el = time.time() - s; print(f"parallel x{len(parts)}: {f1-f0} frames in {el:.0f}s = {(f1-f0)/el:.2f} fps", BUILD / out, flush=True)
+
+
 def main():
     mode = sys.argv[1]
+    if mode == "pvideo":  # WORKERS pages in parallel (one CPU core each with SwiftShader); same pixels as "video"
+        n = int(os.environ.get("WORKERS", "4")); fps = int(os.environ.get("FPS", "30"))
+        parallel(float(sys.argv[2]), float(sys.argv[3]), n, fps, os.environ.get("OUT", "video.mp4")); return
     port = serve()
     with sync_playwright() as p:
         b, pg = open_page(p, port)
