@@ -29,7 +29,12 @@ def chunks(text, n=6):
 def main():
     sp = pathlib.Path(sys.argv[1]); stem = sp.stem
     md = sp.read_text(encoding="utf-8")
+    import os
+    en_tl = ROOT / "voice" / stem / "timeline_en.json"
     tl = json.loads((ROOT / "voice" / stem / "timeline.json").read_text(encoding="utf-8"))
+    if os.environ.get("SB_SUB_LANG", "en") == "en" and en_tl.exists():  # same timing, English caption text
+        tl = json.loads(en_tl.read_text(encoding="utf-8"))
+    crop = "crop=1920:905:0:0," if os.environ.get("SB_STYLE") == "3d" else ""  # 3D frames carry their own caption band at the bottom
     video = ROOT / "output" / stem / f"{stem}_clean.mp4"  # no burned captions
     out = ROOT / "output" / stem / "shorts"; out.mkdir(parents=True, exist_ok=True)
     shorts = re.findall(r"### Short ([A-Z])(?: \([^)]*\))?:\s*(.+?)\n- \*\*From:\*\* Scenes? (\d+)", md)
@@ -67,7 +72,7 @@ def main():
         ap = out / f"{stem}-short-{key}.ass"; ap.write_text("\n".join(ass), encoding="utf-8")
         mp4 = out / f"{stem}-short-{key}.mp4"
         vf = (f"[0:v]split[a][b];[a]scale=-2:1920,crop=1080:1920,boxblur=24:2,eq=brightness=-0.12[bg];"
-              f"[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2,ass={ap}:fontsdir={FONTS}:shaping=complex[v]")
+              f"[b]{crop}scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2,ass={ap}:fontsdir={FONTS}:shaping=complex[v]")
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{start:.3f}", "-to", f"{end:.3f}", "-i", str(video),
                         "-filter_complex", vf, "-map", "[v]", "-map", "0:a:0", "-c:v", "libx264", "-crf", "20", "-preset", "medium",
                         "-c:a", "aac", "-b:a", "160k", "-af", f"afade=t=out:st={end - start - 0.6:.2f}:d=0.6", str(mp4)], check=True)

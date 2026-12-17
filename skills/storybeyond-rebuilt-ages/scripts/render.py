@@ -47,21 +47,28 @@ def open_page(p, port):
 
 
 def parallel(start, end, n, fps, out):
-    """Split [start,end) into n contiguous frame ranges, render each in its own headless page, concat losslessly."""
-    import math
-    f0, f1 = round(start * fps), round(end * fps); step = math.ceil((f1 - f0) / n)
-    parts, procs = [], []
-    for k in range(n):
-        a, b = f0 + k * step, min(f1, f0 + (k + 1) * step)
-        if a >= b: break
-        part = BUILD / f"_part{k}.mp4"; parts.append(part)
-        env = {**os.environ, "OUT": part.name}
-        procs.append(subprocess.Popen([sys.executable, __file__, "video", f"{a/fps:.6f}", f"{b/fps:.6f}"], env=env))
-    s = time.time()
-    for p in procs: p.wait()
-    lst = BUILD / "_parts.txt"; lst.write_text("".join(f"file '{p}'\n" for p in parts))
+    """Render [start,end) in 900-frame chunks, n pages at a time; finished chunks are kept (a restart resumes), then joined losslessly."""
+    f0, f1 = round(start * fps), round(end * fps); CH = 900
+    tag = Path(out).stem; parts = []; todo = []
+    for a in range(f0, f1, CH):
+        b = min(f1, a + CH); part = BUILD / f"_{tag}_{a:06d}.mp4"; parts.append(part)
+        if not (part.exists() and part.stat().st_size > 1000): todo.append((a, b, part))
+    s = time.time(); running = []
+    while todo or running:
+        while todo and len(running) < n:
+            a, b, part = todo.pop(0); tmp = part.with_suffix(".tmp.mp4")
+            env = {**os.environ, "OUT": tmp.name}
+            running.append((subprocess.Popen([sys.executable, __file__, "video", f"{a/fps:.6f}", f"{b/fps:.6f}"], env=env, stdout=subprocess.DEVNULL), tmp, part))
+        time.sleep(2)
+        for r in running[:]:
+            if r[0].poll() is not None:
+                running.remove(r)
+                if r[0].returncode == 0: r[1].rename(r[2]); print(f"chunk done {r[2].name} ({len(parts)-len(todo)-len(running)}/{len(parts)})", flush=True)
+                else: sys.exit(f"chunk failed {r[2].name}")
+    lst = BUILD / f"_{tag}_parts.txt"; lst.write_text("".join(f"file '{p}'\n" for p in parts))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(BUILD / out)], check=True)
-    el = time.time() - s; print(f"parallel x{len(parts)}: {f1-f0} frames in {el:.0f}s = {(f1-f0)/el:.2f} fps", BUILD / out, flush=True)
+    for p in parts: p.unlink()
+    el = time.time() - s; print(f"parallel x{n}: {f1-f0} frames in {el:.0f}s = {(f1-f0)/max(el,1):.2f} fps", BUILD / out, flush=True)
 
 
 def main():

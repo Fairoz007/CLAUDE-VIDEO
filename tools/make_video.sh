@@ -14,9 +14,21 @@ if [ $MODE != render ]; then
 echo "== 1/5 voice";  python3 tools/gemini_tts.py "$SCRIPT" $EST
 echo "== 2/5 plan";   python3 tools/plan.py "$SCRIPT"
 echo "== 3/5 sound";  python3 tools/sound.py "$SCRIPT"
+[ "${SB_SUB_LANG:-en}" = en ] && { echo "== English subtitles text"; python3 tools/translate_en.py "$SCRIPT"; }
 touch "$OUT/.prepared"
 fi
 [ $MODE = prep ] && { echo "prepared $STEM"; exit 0; }
+if [ "${SB_STYLE:-}" = 3d ] && [ ! -s "$OUT/${STEM}_clean.mp4" ]; then
+# Approved Story Beyond 3D look (skills/storybeyond-rebuilt-ages): painted 3D sets, cartoon Gulf characters,
+# English captions drawn in the frame, 4 parallel render pages (~1.6 frames/s at 1080p on 4 cores).
+echo "== 4/5 render 3D (1920x1080, parallel)"
+RA="$ROOT/output/ra"; python3 tools/subs.py "$SCRIPT" >/dev/null
+mkdir -p "$RA/videos/$STEM"; cp "studio/public/$STEM/plan.json" "$RA/videos/$STEM/plan.json"; cp "$OUT/captions.json" "$RA/videos/$STEM/captions.json"
+DUR=$(python3 -c "import json;print(json.load(open('studio/public/$STEM/plan.json'))['plan']['duration'])")
+(cd "$RA" && PAGE="src/story.html?v=$STEM" OUT="$STEM.mp4" WORKERS=${SB_WORKERS:-4} python3 tools/render.py pvideo 0 "$DUR")
+ffmpeg -y -v error -i "$RA/build/$STEM.mp4" -i "studio/public/$STEM/mix.wav" -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest "$OUT/${STEM}_clean.mp4"
+rm -f "$RA/build/$STEM.mp4"
+fi
 if [ ! -s "$OUT/${STEM}_clean.mp4" ]; then
 echo "== 4/5 render (1920x1080, ~4 fps here)"
 cd "$ROOT/studio"
@@ -46,7 +58,8 @@ python3 tools/fixframes.py "$OUT/${STEM}_clean.mp4" --check
 python3 tools/qa.py "$OUT/${STEM}_clean.mp4" --shots "studio/public/$STEM/plan.json" || echo "   (qa.py spikes above are fast camera moves; glitches were checked by fixframes)"
 echo "== subtitles + metadata"
 python3 tools/subs.py "$SCRIPT"; python3 tools/metadata.py "$SCRIPT"
-ffmpeg -y -v error -i "$OUT/${STEM}_clean.mp4" -vf "ass=$OUT/$STEM.ass:fontsdir=$ROOT/studio/public/fonts:shaping=complex" -c:v libx264 -crf 18 -preset medium -c:a copy "$OUT/$STEM.mp4"
+if [ "${SB_STYLE:-}" = 3d ]; then cp "$OUT/${STEM}_clean.mp4" "$OUT/$STEM.mp4"; else
+ffmpeg -y -v error -i "$OUT/${STEM}_clean.mp4" -vf "ass=$OUT/$STEM.ass:fontsdir=$ROOT/studio/public/fonts:shaping=complex" -c:v libx264 -crf 18 -preset medium -c:a copy "$OUT/$STEM.mp4"; fi
 echo "== 5/5 shorts"
 [ $SHORTS = 1 ] && python3 tools/shorts.py "$SCRIPT" || true
 echo "Done: $OUT"
