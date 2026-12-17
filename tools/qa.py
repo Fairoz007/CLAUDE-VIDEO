@@ -63,8 +63,13 @@ def main():
         for f in bad:
             if runs and f == runs[-1][1] + 1: runs[-1][1] = f
             else: runs.append([f, f])
-        filt = ",".join(f"freezeframes=first={a}:last={b}:replace={a - 1}" for a, b in runs)
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", vid, "-filter_complex", f"[0:v]{filt}[v]", "-map", "[v]", "-map", "0:a?",
+        # freezeframes takes the source stream twice: [main][replacement source]
+        chain, cur = [], "[0:v]"
+        for i, (a, b) in enumerate(runs):
+            chain.append(f"{cur}split[m{i}][r{i}];[m{i}][r{i}]freezeframes=first={a}:last={b}:replace={a - 1}[f{i}]")
+            cur = f"[f{i}]"
+        filt = ";".join(chain)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", vid, "-filter_complex", filt, "-map", cur, "-map", "0:a?",
                         "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "copy", out], check=True)
         dd = diffs(out); bad2, _ = bad_frames(dd, cuts)
         print(f"QA after repair {out}: glitch frames: {len(bad2)} {bad2[:15]}")
