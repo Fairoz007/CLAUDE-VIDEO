@@ -16,9 +16,9 @@ Each worker session appends here after a video passes QA (0 glitch frames) and i
 | 10/100 | 03-2200-october-war-1973 | حرب أكتوبر 1973: لماذا يحتفل الطرفان بالنصر؟ | 2026-12-17 (worker 2) |
 | 11/100 | 01-1500-jebel-akhdar-war | حرب الجبل الأخضر 1957-1959: المعركة على قمة عُمان | 2026-12-17 (worker 2) |
 | 12/100 | 02-1930-cuban-missile-crisis-nuclear | 13 يوماً كاد العالم ينتهي فيها: لماذا يخاف الجميع من النووي؟ | 2026-12-17 (worker 2) |
+| 13/100 | 02-1930-fall-of-the-shah | من شاه إيران إلى الخميني: كيف سقط عرش عمره 2500 عام في أشهر؟ | 2026-12-17 (worker 2) |
 
 ## Being made by worker 2 (do not start these)
-- 2027-01-01/02-1930-fall-of-the-shah (content plan #20)
 - 2027-01-02/03-2200-fall-of-gaddafi (content plan #23)
 
 ## Duplicates, not counted
