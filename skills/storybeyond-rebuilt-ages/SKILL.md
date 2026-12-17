@@ -1,0 +1,45 @@
+---
+name: storybeyond-rebuilt-ages
+description: Make Story Beyond (ما وراء الحكاية) Arabic history videos as painted 3D scenes with friendly cartoon Gulf characters (dishdasha, ghutra, abaya, officer), rendered frame by frame from a Three.js page with free CC0 assets, Arabic Gemini TTS narration, Arabic captions and the channel watermark. Adapted from the Rebuilt Ages workflow. Sample stage: production switches only after the owner approves.
+---
+
+# Story Beyond × Rebuilt Ages style
+
+A Story Beyond video built as a believable 3D place per scene (real textures, scanned props, rigged figures on mocap),
+rendered deterministically from a Three.js page, finished with a painted night look. Arabic only: narration, captions,
+titles, marks. Long videos 1920x1080 16:9; Shorts 1080x1920.
+
+Status: **sample stage**. Fairoz reviews a 30 s sample first. Until they say go, production stays in the repo's current style.
+
+## What changed from the Rebuilt Ages original
+- Language: Arabic only (Modern Standard, Gulf-friendly). No Malayalam/English/Hindi columns.
+- Voice: Gemini TTS with the channel's ONE shared key (`~/.config/story-beyond/gemini_keys`, never in git, never more keys),
+  voices by slot (01 Algenib, 02 Charon, 03 Gacrux) via the repo's `tools/gemini_tts.py`. No ElevenLabs, no cloning.
+- Captions: Arabic, one spoken segment at a time, Cairo ExtraBold, white with dark stroke, bottom safe zone; `.srt` as before.
+- Watermark: "ما وراء الحكاية" corner badge top-left at alpha ≤ 0.78 plus a faint straight "STORY BEYOND · ما وراء الحكاية" mark
+  inside the frame; illustration mark "رسم توضيحي — إعادة تمثيل" top-right.
+- Themes: Gulf/Arab history and geopolitics (wars, rulers, cities, trade, deserts). Sets: Arab city street, desert, Bedouin tent,
+  palace/majlis, fort, souq, harbour. Respect: no prophets depicted, no mocking of faiths, peoples or rulers, no gore.
+- Delivery: Drive "Story Beyond/Pending upload" via `tools/deliver.py` (samples go to "Story Beyond/Samples").
+- Kept from the original: deterministic page contract, believable environments, motivated night lighting, painted pass,
+  walks at the measured clip speed (no foot slide), hands checked before every render, delivery gate.
+- Dropped: the scary-score/jump-scare rule (not this channel), human-music requirement is kept as a goal but the
+  sample uses voice only until a licensed music source is chosen.
+
+## Pipeline
+1. Script and voice: as in the repo (`tools/write_script.py`, `tools/gemini_tts.py`). The voice timeline gives sentence times.
+2. Timeline: `videos/<slug>/timeline.json` = `{fps, duration, captions:[{s,e,text}]}` (split sentences at the Arabic comma).
+3. Assets: `scripts/polyhaven.py` (HDRI, textures, models; CC0) and the three.js-repo Mixamo `Soldier.glb` for figures.
+   Log every asset in `LICENSES.md` (name, author, source, licence). Hosts needed: api.polyhaven.com, dl.polyhaven.org.
+4. Scenes: a page per video following `templates/gaddafi-hook.scene.js` (zones, SHOTS list with camera keys, figures with
+   walk paths, overlay canvas for captions/cards/watermark). Read `references/scenes.md`.
+5. Check: `scripts/render.py stills ...` → contact sheet; full-size crops of every hand and figure; fix, re-check.
+6. Render: `PAGE=src/index.html OUT=video.mp4 python3 scripts/render.py video` (SwiftShader on CPU: ~3-4 s per 1080p frame).
+7. Mux voice (+ mix), frame/brightness checks, deliver.
+
+## Rules that never bend
+- Free CC0 / CC BY / CC BY-SA (and Mixamo) only; log every licence. No copyrighted characters, footage or music; no real faces.
+- Every frame computed from `t` and seeded noise; no clock, no Math.random.
+- Narration clearly over everything else; captions readable at phone size.
+- Check every on-screen hand as stills and motion before rendering; if a hand pose can't be verified, don't show it.
+- Name the three weakest things after each render and fix the worst before delivery.
