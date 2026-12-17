@@ -67,7 +67,13 @@ def main():
             parts = chunks(s["text"]); L = sum(len(p) for p in parts); t0 = s["s"] - start
             for p in parts:
                 d = (s["e"] - s["s"]) * len(p) / L
-                ass.append(f"Dialogue: 0,{ts(t0)},{ts(t0 + d)},Cap,,0,0,0,,{p}")
+                if os.environ.get("SB_STYLE") == "3d":  # one-word pop captions
+                    ws = p.split(); tw = sum(len(w) + 2 for w in ws); w0 = t0
+                    for w in ws:
+                        wd = d * (len(w) + 2) / tw
+                        ass.append(f"Dialogue: 0,{ts(w0)},{ts(w0 + wd)},Cap,,0,0,0,,{{\\fscx60\\fscy60\\t(0,90,\\fscx118\\fscy118)\\t(90,160,\\fscx100\\fscy100)}}{w}"); w0 += wd
+                else:
+                    ass.append(f"Dialogue: 0,{ts(t0)},{ts(t0 + d)},Cap,,0,0,0,,{p}")
                 t0 += d
         ap = out / f"{stem}-short-{key}.ass"; ap.write_text("\n".join(ass), encoding="utf-8")
         mp4 = out / f"{stem}-short-{key}.mp4"
