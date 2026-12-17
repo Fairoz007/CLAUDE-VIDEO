@@ -8,7 +8,7 @@
    Edit this file by hand if a shot is wrong, then re-run: it is never overwritten unless --replan.
 2. studio/public/<stem>/plan.json : the same shots in seconds, ready for Remotion.
 """
-import argparse, json, pathlib, re, sys, random
+import os, argparse, json, pathlib, re, sys, random
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from gemini_tts import call, scenes_of  # noqa: E402
 
@@ -172,6 +172,8 @@ def main():
         try:
             shots = make_shots(md, scenes)
         except (SystemExit, Exception) as e:  # keep going with a plain plan
+            if os.environ.get("SB_NO_FALLBACK"):  # wait for the quota instead of a generic plan
+                sys.exit(f"planner failed ({e}); no fallback (SB_NO_FALLBACK)")
             print(f"planner failed ({e}); using fallback plan", file=sys.stderr); shots = fallback(scenes)
         shots_p.write_text(json.dumps(shots, ensure_ascii=False, indent=1), encoding="utf-8")
     title = re.search(r"^# (.+)$", md, re.M).group(1).strip()
