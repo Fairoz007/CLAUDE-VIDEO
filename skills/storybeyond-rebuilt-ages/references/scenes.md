@@ -23,3 +23,8 @@
 
 ## Camera
 - Every shot moves, slowly; no static hold over ~4 s; frame heads in; vary sizes (street wide, low-angle leader, side dolly at the tent, crane-up pull-back at the end).
+
+## Friendly cartoon Gulf characters (v2, owner's request)
+- `templates/gulf.js` builds them in code: big head and eyes with catchlights and blinks, dishdasha with ghutra (white or red-check) and double agal, abaya with shayla, olive officer uniform with peaked cap and epaulettes. Skin tones vary; beards optional.
+- Feet move from distance walked (step 0.55 m, speed 1.15 m/s), so no foot slide; arms swing opposite; breathing and head sway always on; `f.gesture = {t0,t1}` raises the right hand.
+- Mood for this look: warm dusk sky, brighter hemisphere fill, lighter fog; keep the painted pass. No free rigged Arab-dress characters were downloadable from the cloud (Poly Pizza/Kenney/Quaternius block it), which is why they are code-built.

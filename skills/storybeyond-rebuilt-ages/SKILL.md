@@ -1,6 +1,6 @@
 ---
 name: storybeyond-rebuilt-ages
-description: Make Story Beyond (ما وراء الحكاية) Arabic history videos as painted, dark, cinematic 3D scenes rendered frame by frame from a Three.js page with free CC0/CC BY assets, Arabic Gemini TTS narration, Arabic captions and the channel watermark. Adapted from the Rebuilt Ages workflow. Use for a look test or sample in this style; production switches to it only after the owner approves a sample.
+description: Make Story Beyond (ما وراء الحكاية) Arabic history videos as painted 3D scenes with friendly cartoon Gulf characters (dishdasha, ghutra, abaya, officer), rendered frame by frame from a Three.js page with free CC0 assets, Arabic Gemini TTS narration, Arabic captions and the channel watermark. Adapted from the Rebuilt Ages workflow. Sample stage: production switches only after the owner approves.
 ---
 
 # Story Beyond × Rebuilt Ages style

@@ -9,6 +9,7 @@ import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
 import { ShaderPass } from "three/addons/postprocessing/ShaderPass.js";
 import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
+import { makeGulf } from "./gulf.js";
 
 const W = 1920, H = 1080;
 const TL = await (await fetch("/videos/gaddafi-hook/timeline.json")).json();
@@ -25,7 +26,7 @@ const V = (x, y, z) => new THREE.Vector3(x, y, z);
 /* ---------- renderer ---------- */
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setPixelRatio(1); renderer.setSize(W, H);
-renderer.toneMapping = THREE.AgXToneMapping; renderer.toneMappingExposure = 1.5;
+renderer.toneMapping = THREE.AgXToneMapping; renderer.toneMappingExposure = 1.75;
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
 document.body.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
@@ -61,20 +62,20 @@ const sky = new THREE.Mesh(new THREE.SphereGeometry(500, 48, 24), new THREE.Shad
   vertexShader: "varying vec3 vD; void main(){ vD = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }",
   fragmentShader: `varying vec3 vD; uniform vec3 uMoon;
     float h(vec3 p){return fract(sin(dot(p,vec3(127.1,311.7,74.7)))*43758.5453);}
-    void main(){ float y=max(vD.y,0.); vec3 c=mix(vec3(.11,.10,.12),vec3(.012,.02,.055),pow(y,.45));
-      c+=vec3(.16,.08,.04)*exp(-y*9.); // warm city/horizon haze
+    void main(){ float y=max(vD.y,0.); vec3 c=mix(vec3(.55,.30,.22),vec3(.06,.07,.2),pow(y,.38));
+      c+=vec3(.35,.16,.08)*exp(-y*7.); // warm dusk horizon
       vec3 g=floor(vD*900.); float st=step(.9985,h(g))*smoothstep(.05,.35,y); c+=vec3(.75,.8,1.)*st*(.5+.5*h(g+1.));
       float md=dot(vD,uMoon); c+=vec3(.9,.92,1.)*smoothstep(.9994,.99965,md)+vec3(.18,.2,.3)*pow(max(md,0.),300.);
       gl_FragColor=vec4(c,1.); }` }));
 scene.add(sky);
-scene.fog = new THREE.FogExp2(0x1a1d2b, 0.018);
+scene.fog = new THREE.FogExp2(0x3a3048, 0.014);
 const prop = (g, s = 1) => { const o = g.scene.clone(true); o.scale.setScalar(s); o.traverse((m) => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } }); return o; };
 
 /* ---------- moon + fills ---------- */
 const moon = new THREE.DirectionalLight(0x9db4ff, 1.1); moon.position.set(-40, 22, -60); moon.castShadow = true;
 moon.shadow.mapSize.set(2048, 2048); Object.assign(moon.shadow.camera, { left: -40, right: 40, top: 40, bottom: -40, near: 1, far: 200 });
 moon.shadow.bias = -0.0005; moon.shadow.normalBias = 0.03; scene.add(moon, moon.target);
-const hemi = new THREE.HemisphereLight(0x5a6b9a, 0x2a1d14, 0.35); scene.add(hemi);
+const hemi = new THREE.HemisphereLight(0x8a7fb0, 0x4a3020, 0.75); scene.add(hemi);
 const faceFill = new THREE.PointLight(0xffc89a, 0, 12, 2); scene.add(faceFill); // soft warm fill from camera side
 
 /* ================= ZONE A: Sirte street (x ~ 0) ================= */
@@ -217,6 +218,15 @@ function pose(f, t, { path, t0 = 0, idleOff = 0 }) {
   f.walk.time = Math.max(0, t - t0) % clips.Walk.duration; f.idle.time = (t + idleOff) % clips.Idle.duration;
   f.mixer.update(0); f.o.position.set(x, 0, z); f.o.rotation.y = hd + (FWD > 0 ? 0 : Math.PI);
 }
+const GV = 1.15;
+function poseG(f, t, { path, t0 = 0 }) {
+  let total = 0; const seg = []; for (let i = 1; i < path.length; i++) { const L = Math.hypot(path[i][0] - path[i - 1][0], path[i][1] - path[i - 1][1]); seg.push(L); total += L; }
+  const dist = Math.min(total, Math.max(0, (t - t0) * GV)); let acc = 0, x = path[0][0], z = path[0][1], hd = f.o.rotation.y;
+  for (let i = 0; i < seg.length; i++) { const a = path[i], b = path[i + 1]; hd = Math.atan2(b[0] - a[0], b[1] - a[1]);
+    if (dist <= acc + seg[i] || i === seg.length - 1) { const k = seg[i] ? Math.min(1, (dist - acc) / seg[i]) : 0; x = lerp(a[0], b[0], k); z = lerp(a[1], b[1], k); break; } acc += seg[i]; }
+  const tStop = t0 + total / GV; const w = path.length > 1 ? (t < t0 ? 0 : t < tStop ? Math.min(1, (t - t0) / 0.4) : 1 - ease((t - tStop) / 0.5)) : 0;
+  f.o.position.set(x, 0, z); if (path.length > 1) f.o.rotation.y = hd; f.anim(t, w, dist);
+}
 // phone held up to film (right arm): pose override after the clip, eased in
 const phoneMat = new THREE.MeshStandardMaterial({ color: 0x111111, emissive: 0x9fc4ff, emissiveIntensity: 2.2 });
 function holdPhone(f, k) {
@@ -225,10 +235,12 @@ function holdPhone(f, k) {
   if (!f.phone) { f.phone = new THREE.Mesh(new THREE.BoxGeometry(7, 14, 0.8), phoneMat); f.phone.position.set(0, 9, 3); B.RightHand.add(f.phone); }
   f.phone.visible = k > 0.2;
 }
-const crowd = Array.from({ length: 7 }, (_, i) => { const f = figure(); street.add(f.o); return f; });
+const CROWD = [{ ghutra: "red", skin: 0 }, { kind: "woman", skin: 2 }, { ghutra: "white", beard: false, skin: 1 }, { ghutra: "red", robe: 0xe9e1cf, skin: 3 },
+  { ghutra: "white", robe: 0xdedad2, skin: 2 }, { kind: "woman", skin: 0 }, { ghutra: "red", robe: 0x8a6a4a, skin: 1 }];
+const crowd = CROWD.map((c, i) => { const f = makeGulf({ ...c, seed: i + 1 }); street.add(f.o); return f; });
 const crowdSpots = [[-2.2, -3], [1.4, -4.2], [-0.4, -6.5], [3.2, -7.5], [-3.6, -8.8], [2.0, -10.5], [-1.5, -12]];
-const leader = figure(); scene.add(leader.o);
-const guests = [figure(), figure()]; guests.forEach((g) => desert.add(g.o));
+const leader = makeGulf({ kind: "officer", skin: 1, beard: false, seed: 9 }); scene.add(leader.o); leader.gesture = { t0: 8.9, t1: 11.6 };
+const guests = [makeGulf({ ghutra: "white", seed: 11 }), makeGulf({ ghutra: "red", robe: 0xe8e0cc, skin: 2, seed: 12 })]; guests.forEach((g) => desert.add(g.o));
 
 /* ================= shots ================= */
 // camera keys: [t, pos, look]; eased between keys
@@ -319,21 +331,21 @@ window.renderAt = (t) => {
   // figures
   if (sh.from === 0) crowd.forEach((f, i) => {
     const sp = crowdSpots[i], walker = i % 2 === 0;
-    pose(f, t, { path: walker ? [sp, [sp[0] + (hash(i) - 0.5) * 2, sp[1] - 14]] : [sp], t0: 0.4 + i * 0.5, idleOff: i * 0.37 });
-    if (!walker) f.o.rotation.y = (hash(i) - 0.5) * 0.7; // standing, watching down the street
+    poseG(f, t, { path: walker ? [sp, [sp[0] + (hash(i) - 0.5) * 2, sp[1] - 14]] : [sp], t0: 0.4 + i * 0.5 });
+    if (!walker) f.o.rotation.y = (i === 3 ? 0.4 : Math.PI + (hash(i) - 0.5) * 0.8); // most watch down the street, one turns to the camera
   });
-  if (sh.zone === "street" && sh.from > 0) { pose(leader, t, { path: [[0, -1]] }); leader.o.rotation.y = FWD > 0 ? 0 : Math.PI; }
+  if (sh.zone === "street" && sh.from > 0) { poseG(leader, t, { path: [[0, -1]] }); leader.o.rotation.y = 0.15; leader.talk = 0; }
   if (sh.zone === "desert") {
     leader.o.parent !== desert && desert.add(leader.o);
-    pose(leader, t, { path: [[-6, 4], [-1.4, -3.6]], t0: 12.6 });
-    pose(guests[0], t, { path: [[9, 3], [2.6, -3.4]], t0: 18.9, idleOff: 0.5 });
-    pose(guests[1], t, { path: [[11, 4.5], [3.8, -4.2]], t0: 19.3, idleOff: 1.1 });
-    if (t > 12.6 + 9.3 / WALK_V + 0.3) leader.o.rotation.y = Math.atan2(2.6 - -1.4, -3.4 - -3.6) + (FWD > 0 ? 0 : Math.PI);
+    poseG(leader, t, { path: [[-6, 4], [-1.4, -3.6]], t0: 12.6 });
+    poseG(guests[0], t, { path: [[9, 3], [2.6, -3.4]], t0: 18.9 });
+    poseG(guests[1], t, { path: [[11, 4.5], [3.8, -4.2]], t0: 19.3 });
+    if (t > 12.6 + 9.3 / GV + 0.3) leader.o.rotation.y = Math.atan2(2.6 - -1.4, -3.4 - -3.6);
   } else if (leader.o.parent !== scene) scene.add(leader.o);
-  if (sh.zone === "ruin") { pose(leader, t, { path: [[0.4, -2], [0, -4.2]], t0: 22.8 }); }
+  if (sh.zone === "ruin") { poseG(leader, t, { path: [[0.4, -2], [0, -4.2]], t0: 22.8 }); }
   // camera
   const [p, look0, fov] = camAt(sh.cam, t); let look = look0;
-  if (sh.aim) { const hp = new THREE.Vector3(); const fig = sh.aim === "leader" ? leader : null; fig.o.updateMatrixWorld(true); fig.bones.Spine2.getWorldPosition(hp); hp.y += sh.aimY ?? 0.2; look = look0.clone().lerp(hp, sh.aimK ?? 1); } camera.position.copy(p); camera.lookAt(look); camera.fov = fov; camera.updateProjectionMatrix();
+  if (sh.aim) { const hp = new THREE.Vector3(); const fig = sh.aim === "leader" ? leader : null; fig.o.updateMatrixWorld(true); fig.head.getWorldPosition(hp); hp.y -= 0.45; hp.y += sh.aimY ?? 0.2; look = look0.clone().lerp(hp, sh.aimK ?? 1); } camera.position.copy(p); camera.lookAt(look); camera.fov = fov; camera.updateProjectionMatrix();
   // warm fill from the camera side, a couple of metres ahead (no black near side at night)
   const dir = look.clone().sub(p).normalize(); faceFill.position.copy(p).addScaledVector(dir, 2.2).add(V(0.6, 0.3, 0)); faceFill.intensity = sh.zone === "street" ? 2.5 : 1.2;
   moon.position.copy(p).add(V(-40, 22, -60)); moon.target.position.copy(p).addScaledVector(dir, 12); moon.target.updateMatrixWorld();
