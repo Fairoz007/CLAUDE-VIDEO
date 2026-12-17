@@ -13,9 +13,9 @@ Each worker session appends here after a video passes QA (0 glitch frames) and i
 | 7/100 | 01-1500-strait-of-hormuz-chokepoint | مضيق هرمز: لماذا يخاف العالم كله من هذه المسافة الصغيرة؟ | 2026-12-17 |
 | 8/100 | 01-1500-dhofar-war-oman | حرب ظفار: القصة الكاملة للحرب التي غيّرت عُمان (1965-1975) | 2026-12-16 (worker 2) |
 | 9/100 | 02-1930-iran-iraq-war | 8 سنوات بلا منتصر: لماذا لم تتوقف حرب العراق وإيران؟ | 2026-12-16 (worker 2) |
+| 10/100 | 03-2200-october-war-1973 | حرب أكتوبر 1973: لماذا يحتفل الطرفان بالنصر؟ | 2026-12-17 (worker 2) |
 
 ## Being made by worker 2 (do not start these)
-- 2026-12-29/03-2200-october-war-1973 (content plan #14)
 - 2027-01-01/01-1500-jebel-akhdar-war (content plan #19)
 - 2027-01-03/02-1930-cuban-missile-crisis-nuclear (content plan #24)
 
