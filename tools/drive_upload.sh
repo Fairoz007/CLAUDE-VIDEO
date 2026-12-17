@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Upload a file to the "Story Beyond" Drive folder (any size). Usage: tools/drive_upload.sh FILE [NAME]
 # Needs a one-time sign-in: python3 tools/drive_auth.py url / code (token stays in ~/.config/story-beyond, never in git).
-FOLDER=1X4Yoxepb-DBWbYrSg9-DDber_95QL44c
+FOLDER=${DRIVE_FOLDER:-1wKZWCOcAyOSCzEQdprnkfXpFABhilXco}  # "Pending upload" inside Story Beyond
 F="$1"; NAME="${2:-$(basename "$F")}"; TOK=$(python3 "$(dirname "$0")/drive_auth.py" token) || exit 1
 MIME=$(file -b --mime-type "$F")
 LOC=$(curl -s -D - -o /dev/null -X POST "https://www.googleapis.com/upload/drive/v3/files?uploadType=resumable&supportsAllDrives=true&fields=id,name,size" \
