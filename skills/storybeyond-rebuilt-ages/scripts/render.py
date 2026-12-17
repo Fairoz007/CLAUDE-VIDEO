@@ -48,7 +48,7 @@ def open_page(p, port):
 
 def parallel(start, end, n, fps, out):
     """Render [start,end) in 900-frame chunks, n pages at a time; finished chunks are kept (a restart resumes), then joined losslessly."""
-    f0, f1 = round(start * fps), round(end * fps); CH = 900
+    f0, f1 = round(start * fps), round(end * fps); CH = int(os.environ.get("CHUNK", "900"))
     tag = Path(out).stem; parts = []; todo = []
     for a in range(f0, f1, CH):
         b = min(f1, a + CH); part = BUILD / f"_{tag}_{a:06d}.mp4"; parts.append(part)
