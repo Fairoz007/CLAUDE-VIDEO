@@ -184,8 +184,8 @@
 ```
 - **Visuals:** Fast push-in on an illustrated red alert klaxon, submarine cutaway, tense portraits of officers voting, portrait stamp of Vasili Arkhipov, text overlay "أنقذ العالم".
 
-### Short B: ماذا يحدث لو انفجرت قنبلة نووية؟
-- **From:** Scene 2 (with Scene 9 context)
+### Short B: النادي النووي: من يملك القنبلة اليوم؟
+- **From:** Scene 8
 - **Length:** ~50 s
 ```narration short-B
 ماذا يحدث بالضبط في أول ثانية لانفجار قنبلة نووية؟
