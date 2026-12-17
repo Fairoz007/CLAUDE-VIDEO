@@ -14,11 +14,15 @@ const SKIN = [0xc68e5e, 0xb27a4c, 0xd29d6e, 0x9c6a42];
 const shadowy = (o) => { o.traverse((m) => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } }); return o; };
 
 export function makeGulf(opts = {}) {
-  const { kind = "man", robe = 0xf3efe6, ghutra = "white", beard = true, skin = 0, scale = 1 } = opts;
+  let { kind = "man", robe = 0xf3efe6, ghutra = "white", beard = true, skin = 0, scale = 1, beardColor = 0x1c140f } = opts;
+  // roles from the shot planner map onto these looks
+  if (kind === "elder") { kind = "man"; beardColor = 0xdcdcd8; robe = 0xeeeae0; }
+  if (kind === "kid") { kind = "man"; beard = false; scale *= 0.68; }
+  const uniform = { officer: 0x56603a, soldier: 0x6b6a3e, diplomat: 0x2b3146, worker: 0xd06a2a, nurse: 0xf2f2ee }[kind];
   const o = new THREE.Group(); const body = new THREE.Group(); o.add(body);
   const skinM = M(SKIN[skin % SKIN.length], 0.7);
-  const isOfficer = kind === "officer", isWoman = kind === "woman";
-  const clothM = isWoman ? M(0x16161a, 0.75) : isOfficer ? M(0x56603a, 0.8) : M(robe, 0.9);
+  const isOfficer = uniform !== undefined, isWoman = kind === "woman";
+  const clothM = isWoman ? M(0x16161a, 0.75) : isOfficer ? M(uniform, 0.8) : M(robe, 0.9);
   // robe / tunic (lathe), hem to the ground for robes
   const prof = isOfficer
     ? [[0, 0.62], [0.2, 0.62], [0.24, 0.8], [0.25, 1.05], [0.22, 1.22], [0.12, 1.3], [0, 1.31]]
@@ -27,7 +31,7 @@ export function makeGulf(opts = {}) {
   if (!isWoman && !isOfficer) { // collar line + buttons of a dishdasha
     const placket = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.28, 0.01), M(0xd8d2c6)); placket.position.set(0, 1.12, 0.235); body.add(placket);
   }
-  if (isOfficer) { // belt, epaulettes, medal ribbons
+  if (kind === "officer") { // belt, epaulettes, medal ribbons
     const belt = new THREE.Mesh(new THREE.TorusGeometry(0.245, 0.025, 8, 32), M(0x2a1d12, 0.5)); belt.rotation.x = Math.PI / 2; belt.position.y = 0.86; body.add(belt);
     for (const s of [-1, 1]) { const ep = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.03, 0.09), M(0xc8a43c, 0.35, { metalness: 0.7 })); ep.position.set(s * 0.2, 1.27, 0); body.add(ep); }
     const rib = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.06, 0.01), M(0x8a1f2b)); rib.position.set(-0.1, 1.12, 0.235); body.add(rib);
@@ -68,12 +72,18 @@ export function makeGulf(opts = {}) {
   const mouth = new THREE.Mesh(new THREE.TorusGeometry(0.045, 0.011, 8, 16, Math.PI), M(0x5a2a1c, 0.5)); mouth.rotation.z = Math.PI; mouth.position.set(0, -0.1, 0.225); head.add(mouth);
   if (!beard && isOfficer) { const m2 = new THREE.Mesh(new THREE.CapsuleGeometry(0.016, 0.08, 4, 8), M(0x1c140f)); m2.rotation.z = Math.PI / 2; m2.position.set(0, -0.065, 0.24); head.add(m2); }
   if (beard && !isWoman) {
-    const b = new THREE.Mesh(new THREE.SphereGeometry(0.255, 24, 16, Math.PI * 0.15, Math.PI * 0.7, Math.PI * 0.55, Math.PI * 0.4), M(0x1c140f, 0.9));
+    const b = new THREE.Mesh(new THREE.SphereGeometry(0.255, 24, 16, Math.PI * 0.15, Math.PI * 0.7, Math.PI * 0.55, Math.PI * 0.4), M(beardColor, 0.9));
     b.rotation.y = Math.PI * 0.5 - Math.PI * 0.5; b.scale.set(1.02, 1.08, 1.0); head.add(b);
-    const mous = new THREE.Mesh(new THREE.CapsuleGeometry(0.014, 0.07, 4, 8), M(0x1c140f)); mous.rotation.z = Math.PI / 2; mous.position.set(0, -0.07, 0.235); head.add(mous);
+    const mous = new THREE.Mesh(new THREE.CapsuleGeometry(0.014, 0.07, 4, 8), M(beardColor)); mous.rotation.z = Math.PI / 2; mous.position.set(0, -0.07, 0.235); head.add(mous);
   }
   // headwear
-  if (isOfficer) {
+  if (kind === "soldier") {
+    const hel = new THREE.Mesh(new THREE.SphereGeometry(0.29, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.5), M(0x5a5a34, 0.7)); hel.position.y = 0.04; head.add(hel);
+    const rim = new THREE.Mesh(new THREE.TorusGeometry(0.29, 0.02, 8, 32), M(0x4a4a2c)); rim.rotation.x = Math.PI / 2; rim.position.y = 0.04; head.add(rim);
+  } else if (kind === "diplomat" || kind === "worker" || kind === "nurse") {
+    const hair = new THREE.Mesh(new THREE.SphereGeometry(0.262, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.42), M(kind === "nurse" ? 0xf4f4f2 : 0x22180f, 0.8)); hair.position.y = 0.02; head.add(hair);
+    if (kind === "diplomat") { const tie = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.25, 0.01), M(0x8a1f2b)); tie.position.set(0, 1.1, 0.236); body.add(tie); }
+  } else if (isOfficer) {
     const cap = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.23, 0.12, 24), clothM); cap.position.y = 0.2; head.add(cap);
     const top = new THREE.Mesh(new THREE.CylinderGeometry(0.29, 0.25, 0.05, 24), clothM); top.position.y = 0.28; head.add(top);
     const visor = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, 0.015, 24, 1, false, -Math.PI / 2.4, Math.PI / 1.2), M(0x111111, 0.3)); visor.position.set(0, 0.15, 0.08); head.add(visor);
@@ -106,6 +116,10 @@ export function makeGulf(opts = {}) {
       const sw = Math.sin(ph + (i ? 0 : Math.PI)); sh.rotation.x = walkW * sw * 0.45 + (1 - walkW) * Math.sin(t * 0.9 + seed + i) * 0.04;
       sh.rotation.z = s * (0.12 + Math.sin(t * 1.3 + seed) * 0.01); el.rotation.x = -0.25 - walkW * 0.2;
     });
+    if (f.pose === "cheer") arms.forEach(({ sh, el, s }) => { sh.rotation.x = -2.6 - Math.sin(t * 6 + seed) * 0.15; sh.rotation.z = s * 0.4; el.rotation.x = -0.2; });
+    if (f.pose === "worried") arms.forEach(({ sh, el, s }) => { sh.rotation.x = -1.2; sh.rotation.z = -s * 0.25; el.rotation.x = -1.9; });
+    if (f.pose === "talk") { const a = arms[1]; a.sh.rotation.x = -0.7 + Math.sin(t * 2.2 + seed) * 0.15; a.el.rotation.x = -0.9; f.talk = 1; } else if (f.pose) f.talk = 0;
+    if (f.pose === "point") { const a = arms[1]; a.sh.rotation.x = -1.45; a.sh.rotation.z = a.s * 0.25; a.el.rotation.x = -0.05; }
     const g = f.gesture; // raise right hand (greeting / authority), eased in and out
     if (g && t > g.t0 && t < g.t1) { const k = Math.min(1, (t - g.t0) / 0.6, (g.t1 - t) / 0.6); const k2 = k * k * (3 - 2 * k);
       const a = arms[1]; a.sh.rotation.x = -2.3 * k2; a.sh.rotation.z = a.s * (0.12 + 0.35 * k2); a.el.rotation.x = -0.25 - 0.5 * k2; }
