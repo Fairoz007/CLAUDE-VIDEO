@@ -11,7 +11,7 @@ Each worker session appends here after a video passes QA (0 glitch frames) and i
 | 5/100 | 03-2200-frankincense-dhofar | اللبان: الذهب الأبيض الذي صنع ثروة ظفار | 2026-12-16 |
 | 6/100 | 03-2200-putin-rise-kremlin | من ضابط مجهول إلى سيد الكرملين في أقل من 5 أشهر | 2026-12-16 |
 | 7/100 | 01-1500-strait-of-hormuz-chokepoint | مضيق هرمز: لماذا يخاف العالم كله من هذه المسافة الصغيرة؟ | 2026-12-17 |
-| 8/100 | 03-2200-rise-fall-umayyads | الدولة الأموية: من دمشق إلى حدود الصين… لماذا سقطت فجأة؟ | The Umayyad Caliphate | 2026-12-17 |
+| 8/100 | 01-1500-taiwan-microchip-conflict | جزيرة صغيرة تصنع معظم رقائق العالم… لماذا قد تشعل تايوان حرباً كبرى؟ | The Taiwan Dilemma: Microchips, Geopolitics, and Global Power | 2026-12-17 |
 | 9/100 | 01-1500-abbasid-baghdad-rise-fall | بغداد العباسية: كيف صارت أعظم مدينة في العالم ثم سقطت في أيام؟ | Abbasid Baghdad, Rise and Fall |
 | 10/100 | 02-1930-cordoba-tenth-century | قرطبة: كيف صارت أكبر مدن أوروبا في القرن العاشر؟ | Cordoba, Europe's Greatest City in the 10th Century |
 | 11/100 | 03-2200-gulf-oil-discovery | من البحرين إلى الدمام: القصة الكاملة لاكتشاف النفط في الخليج | From Bahrain to Dammam: The Discovery of Gulf Oil |
@@ -19,3 +19,4 @@ Each worker session appends here after a video passes QA (0 glitch frames) and i
 | 13/100 | 02-1930-siege-of-mecca-1979 | أسبوعان داخل الحرم المكي: القصة الكاملة لحادثة 1979 | The 1979 Siege of Mecca: Two Weeks That Shook the Muslim World |
 | 14/100 | 02-1930-kingdom-of-saba | مملكة سبأ: لماذا ما زال العالم يبحث عن بلقيس؟ | The Kingdom of Saba |
 | 15/100 | 03-2200-nabataeans-petra-lost-empire | الأنباط: كيف بنى العرب مدينة في قلب الصخر ثم اختفوا؟ | The Nabataeans of Petra |
+| 16/100 | 03-2200-rise-fall-umayyads | الدولة الأموية: من دمشق إلى حدود الصين… لماذا سقطت فجأة؟ | The Umayyad Caliphate |
