@@ -1,0 +1,17 @@
+# Next topics (Genius History format: one empire/country/city - why it rose, why it fell, or why it still exists).
+# One per line: Arabic title | English subtitle. Drafted before the plan sheet. Claimed in PROGRESS.md when drafted.
+بغداد العباسية: كيف صارت أعظم مدينة في العالم ثم سقطت في أيام؟ | Abbasid Baghdad, rise and fall
+الأندلس: 800 عام من الحضارة… لماذا انتهت؟ | Al-Andalus, why it ended
+الأنباط: كيف بنى العرب مدينة في قلب الصخر ثم اختفوا؟ | The Nabataeans of Petra
+تدمر وزنوبيا: الملكة العربية التي تحدّت روما | Palmyra and Queen Zenobia
+دلمون: الجنة المفقودة في البحرين | Dilmun, the lost paradise of Bahrain
+مملكة سبأ: لماذا ما زال العالم يبحث عن بلقيس؟ | The Kingdom of Saba
+الدولة الأموية: من دمشق إلى حدود الصين… لماذا سقطت فجأة؟ | The Umayyad Caliphate
+المماليك: العبيد الذين هزموا المغول وحكموا مصر | The Mamluks
+الإمبراطورية العثمانية: 600 عام… كيف انهارت؟ | Why the Ottoman Empire fell
+البرتغاليون في الخليج: 150 عاماً من القلاع ثم الرحيل | Portugal's empire in the Gulf
+صحار: الميناء العُماني الذي وصل إلى الصين | Sohar, Oman's gateway to China
+البصرة: المدينة التي صنعت علوم العرب | Basra, city of Arab learning
+سمرقند: جوهرة طريق الحرير | Samarkand on the Silk Road
+الحيرة: مملكة المناذرة العربية قبل الإسلام | Al-Hira, the Lakhmid kingdom
+القسطنطينية 1453: كيف سقطت المدينة التي لا تسقط؟ | The fall of Constantinople
