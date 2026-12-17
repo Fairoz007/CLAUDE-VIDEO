@@ -8,3 +8,4 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - تدمر وزنوبيا: الملكة العربية التي تحدّت روما — claimed by session story-beyond-1 (2026-12-20)
 - مملكة سبأ: لماذا ما زال العالم يبحث عن بلقيس؟ — claimed by session story-beyond-1 (2026-12-20)
 - الدولة الأموية: من دمشق إلى حدود الصين… لماذا سقطت فجأة؟ — claimed by session story-beyond-1 (2026-12-20)
+- المماليك: العبيد الذين هزموا المغول وحكموا مصر — claimed by session worker-3 (2027-01-09)
