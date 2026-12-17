@@ -1,0 +1,618 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "desert",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "room",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 9,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 2,
+  "start": 11,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "desert",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 7,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 9,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 3,
+  "start": 11,
+  "set": "desert",
+  "light": "day",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 13,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 4,
+  "start": 9,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "desert",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 5,
+  "start": 9,
+  "set": "desert",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 6,
+  "start": 7,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 9,
+  "set": "room",
+  "light": "day",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "desert",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "desert",
+  "light": "day",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 9,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "room",
+  "light": "day",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 9,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "desert",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 7,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk"
+   }
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "map": {
+   "focus": [
+    47.5,
+    29.3
+   ],
+   "span": 14
+  }
+ },
+ {
+  "scene": 10,
+  "start": 9,
+  "set": "city",
+  "light": "day",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk"
+   }
+  ]
+ }
+]

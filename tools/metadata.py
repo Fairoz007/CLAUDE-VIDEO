@@ -67,32 +67,31 @@ def main():
     final = re.search(r"\*\*Final:\*\*\s*(.+)", titles).group(1).strip()
     alts = re.findall(r"\*\*Alt \d:\*\*\s*(.+)", titles)
     desc_block = sec(md, "3. YouTube description")
-    new_style = "⏱️" in desc_block and "**Hashtags:**" not in desc_block
-    if new_style:  # house style: Arabic para, English para, ⏱️ Chapters (Arabic — English), 📚 Sources, hashtags
-        head, _, rest = desc_block.partition("⏱️")
-        paras = [p.strip() for p in head.split("\n\n") if p.strip()]
-        ch_lines = [re.sub(r"^\d+:\d+(:\d+)?\s*", "", l.strip()) for l in rest.splitlines() if re.match(r"^\s*\d+:\d+", l)]
-        tail = rest[rest.find("📚"):] if "📚" in rest else ""
-        hashtags = [w for w in tail.splitlines()[-1].split() if w.startswith("#")] if tail else []
-        for l in reversed(rest.splitlines()):
-            if l.strip().startswith("#"): hashtags = l.split(); break
-        sources = "\n".join(l for l in tail.splitlines() if not l.strip().startswith("#")).strip()
-        names = ch_lines
-        chapters = [f"{mmss(0 if i == 0 else s_['s'])} {ch_lines[i] if i < len(ch_lines) else ''}".strip() for i, s_ in enumerate(tl["scenes"])]
-        extra = ("\n\n" + sources) if sources else ""
-        description = "\n\n".join(paras) + "\n\n⏱️ Chapters:\n" + "\n".join(chapters) + extra + "\n\n" + " ".join(hashtags)
-    else:
-        paras = [p.strip() for p in desc_block.split("\n\n") if p.strip() and not p.strip().startswith("**")]
-        hashtags = re.search(r"\*\*Hashtags:\*\*\s*(.+)", desc_block).group(1).split()
-        names = re.findall(r"^### Scene \d+: (.+?)(?: \(\d+:\d+-\d+:\d+\))?$", md, re.M)
-        ar_ch = re.search(r"\*\*Chapters:\*\*\s*(.+)", desc_block)
-        ar_names = [re.sub(r"^\d+:\d+\s*", "", c.strip()) for c in ar_ch.group(1).split("·")] if ar_ch else names
-        chapters = [f"{mmss(0 if i == 0 else s_['s'])} {ar_names[i] if i < len(ar_names) else names[i]}" for i, s_ in enumerate(tl["scenes"])]
+    blocks = [p.strip() for p in desc_block.split("\n\n") if p.strip()]
+    stop = next((i for i, b in enumerate(blocks) if b.startswith(("⏱", "**Chapters", "📚", "#"))), len(blocks))
+    body = [b for b in blocks[:stop] if not b.startswith(("**", "---"))]
+    paras = [b for b in body if re.search(r"[\u0600-\u06FF]", b)]
+    paras_en = [b for b in body if not re.search(r"[\u0600-\u06FF]", b)]
+    m = re.search(r"\*\*Hashtags:\*\*\s*(.+)", desc_block)
+    hashtags = m.group(1).split() if m else list(dict.fromkeys(re.findall(r"#[\w_]+", desc_block)))[:12]
+    # chapters: scene headings in the script, times from the timeline
+    names = re.findall(r"^### Scene \d+: (.+?)(?: \(\d+:\d+-\d+:\d+\))?$", md, re.M)
+    ar_ch = re.search(r"\*\*Chapters:\*\*\s*(.+)", desc_block)
+    if not ar_ch:  # bilingual drafts: lines "0:45 عربي — English"
+        lines = re.findall(r"^\d+:\d+\s+(.+)$", desc_block, re.M)
+        names = [l.split("—")[0].strip() for l in lines] or names
+    ar_names = [re.sub(r"^\d+:\d+\s*", "", c.strip()) for c in ar_ch.group(1).split("·")] if ar_ch else names
+    chapters = [f"{mmss(0 if i == 0 else s['s'])} {ar_names[i] if i < len(ar_names) else names[i]}" for i, s in enumerate(tl["scenes"])]
+    draft = re.findall(r"^(\d+):(\d+)\s+(.+)$", desc_block, re.M)
+    if len(draft) >= 8:  # bilingual draft chapter list: keep its names, scale its estimated times to the real narration
+        est = [int(m) * 60 + int(s) for m, s, _ in draft]
+        scale = tl["duration"] / max(1, est[-1] + 45)
+        chapters = [f"{mmss(round(e * scale) if i else 0)} {n.strip()}" for i, (e, (_, _, n)) in enumerate(zip(est, draft))]
     thumb = sec(md, "4. Thumbnail")
     img = re.search(r"\*\*Image:\*\*\s*(.+)", thumb); txt = re.search(r"\*\*Text.*?\*\*\s*\*?\*?(.+?)\*?\*?$", thumb, re.M)
     slot = re.search(r"\*\*Date / slot:\*\*\s*(.+)", md).group(1)
     tags = sorted({h.lstrip('#').replace('_', ' ') for h in hashtags} | {"ما وراء الحكاية", "Story Beyond", "تاريخ", "قصص تاريخية", "الخليج", "عمان", "وثائقي"})
-    if not new_style: description = "\n\n".join(paras) + "\n\n⏱️ الفصول:\n" + "\n".join(chapters) + "\n\n" + " ".join(hashtags)
+    description = "\n\n".join(paras + paras_en) + "\n\n⏱️ الفصول:\n" + "\n".join(chapters) + "\n\n" + " ".join(hashtags)
     e = enrich(stem, md, tl, final, paras, [{"key": k, "title": t_.strip()} for k, _, t_, _ in re.findall(r"### Short ([A-Z]) \(([^)]+)\):\s*(.+?)\n(.*?)(?=\n### |\n## |\Z)", md, re.S)])
     sources_note = ""
     if e and e.get("chapters") and len(e["chapters"]) == len(e["chapter_times"]):
