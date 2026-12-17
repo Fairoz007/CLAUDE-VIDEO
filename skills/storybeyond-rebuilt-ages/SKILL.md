@@ -67,3 +67,8 @@ Burned-in captions and the `.srt` are in ENGLISH (owner's decision 2026-12-17); 
    council/room/palace interiors, sea with dhows, 3D map with Arabic labels, pins and arrows; cast roles → cartoon Gulf characters)
    in 900-frame chunks, 4 pages at a time (a restart resumes) → mux → QA → metadata → 3 Shorts (English captions) → `tools/deliver.py`.
 4. Measured: 1.6 frames/s at full 1920x1080 → about 4 h per 13-minute video, plus minutes for Shorts and upload.
+
+## Sound (every new-style video and its Shorts)
+The Arabic narration is kept as recorded. `tools/sound.py` (run in the prep step) adds the same synthesized music bed and
+sound effects as the old cartoon videos (no paid API, nothing downloaded) and mixes to -14 LUFS: `studio/public/<stem>/mix.wav`.
+The 3D render is muxed with that mix, and the Shorts are cut from the mixed video, so they carry music and effects too.
