@@ -27,3 +27,4 @@ All times Oman (Asia/Muscat). Shorts live inside their long video's file (sectio
 | 2026-12-28 | 3:00 PM | **Long (#10)** | [01-1500-strait-of-hormuz-chokepoint.md](2026-12-28/01-1500-strait-of-hormuz-chokepoint.md) | مضيق هرمز: لماذا يخاف العالم كله من هذه المسافة الصغيرة؟ | Draft (Gemini), awaiting review |
 | 2027-01-01 | 3:00 PM | **Long (#19)** | [01-1500-jebel-akhdar-war.md](2027-01-01/01-1500-jebel-akhdar-war.md) | حرب الجبل الأخضر 1957-1959: المعركة على قمة عُمان | Draft (Gemini), awaiting review |
 | 2026-12-29 | 10:00 PM | **Long (#14)** | [03-2200-october-war-1973.md](2026-12-29/03-2200-october-war-1973.md) | حرب أكتوبر 1973: لماذا يحتفل الطرفان بالنصر؟ | Draft (Gemini), awaiting review |
+| 2027-01-03 | 7:30 PM | **Long (#24)** | [02-1930-cuban-missile-crisis-nuclear.md](2027-01-03/02-1930-cuban-missile-crisis-nuclear.md) | 13 يوماً كاد العالم ينتهي فيها: لماذا يخاف الجميع من النووي؟ | Draft (Gemini), awaiting review |

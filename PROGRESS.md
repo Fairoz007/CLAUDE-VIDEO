@@ -17,7 +17,7 @@ Each worker session appends here after a video passes QA (0 glitch frames) and i
 ## Being made by worker 2 (do not start these)
 - 2026-12-29/03-2200-october-war-1973 (content plan #14)
 - 2027-01-01/01-1500-jebel-akhdar-war (content plan #19)
-- content plan #24, 13 days in 1962 (script after the Gemini quota resets)
+- 2027-01-03/02-1930-cuban-missile-crisis-nuclear (content plan #24)
 
 ## Duplicates, not counted
 - worker 2 also rendered Saddam's rise, the pearl collapse and Putin's rise (2026-12-27) before seeing VIDEO GEN's copies.
