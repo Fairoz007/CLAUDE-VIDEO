@@ -34,8 +34,12 @@ def main():
     out = ROOT / "output" / stem / "shorts"; out.mkdir(parents=True, exist_ok=True)
     shorts = re.findall(r"### Short ([A-Z])(?: \([^)]*\))?:\s*(.+?)\n- \*\*From:\*\* Scenes? (\d+)", md)
     sents = tl["sentences"]
+    used = set(); nscenes = max(s["scene"] for s in sents)
     for key, title, scene in shorts:
         scene = int(scene)
+        while scene in used and scene < nscenes:  # two Shorts from one scene would be the same clip
+            scene += 1
+        used.add(scene)
         ss = [s for s in sents if s["scene"] >= scene]
         start = ss[0]["s"] - 0.25
         picked = []
