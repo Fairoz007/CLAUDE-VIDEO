@@ -15,7 +15,7 @@ prep_worker() {
     todo=""; for s in $(mine); do st=$(basename "$s" .md); [ -f "output/$st/.prepared" ] || { todo=$s; break; }; done
     if [ -z "$todo" ] && [ $ready -lt 2 ]; then
       todo=$(python3 tools/fn_draft.py 2>>output/fn_draft.log | tail -1)
-      [ -n "$todo" ] && log prep "drafted $todo" && git add "$todo" scripts/INDEX.md && git commit -qm "Script: $(basename "$todo" .md) (fervent-newton)" && git push -q origin $BR
+      [ -n "$todo" ] && log prep "drafted $todo" && { python3 tools/fn_proof.py "$todo" 2>>output/fn_draft.log | tail -1; true; } && git add "$todo" scripts/INDEX.md && git commit -qm "Script: $(basename "$todo" .md) (fervent-newton)" && git push -q origin $BR
       [ -z "$todo" ] && { log prep "no script drafted (queue empty or Gemini busy)"; sleep 1800; continue; }
     fi
     [ -z "$todo" ] && { sleep 600; continue; }

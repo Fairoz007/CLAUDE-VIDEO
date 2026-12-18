@@ -36,3 +36,4 @@ All times Oman (Asia/Muscat). Shorts live inside their long video's file (sectio
 | 2026-12-20 | 10:00 PM | **Long (topic list)** | [03-2200-rise-fall-umayyads.md](2026-12-20/03-2200-rise-fall-umayyads.md) | الدولة الأموية: من دمشق إلى حدود الصين… لماذا سقطت فجأة؟ | The Umayyad Caliphate | Draft (Gemini, topic list), awaiting review |
 | 2026-12-29 | 7:30 PM | **Long (#13)** | [02-1930-oman-renaissance-1970.md](2026-12-29/02-1930-oman-renaissance-1970.md) | 23 يوليو 1970: اليوم الذي بدأت فيه عُمان من جديد | Draft (Gemini), awaiting review |
 | 2026-12-29 | 10:00 PM | **Long (#14)** | [03-2200-october-war-1973.md](2026-12-29/03-2200-october-war-1973.md) | حرب أكتوبر 1973: لماذا يحتفل الطرفان بالنصر؟ | Draft (Gemini), awaiting review |
+| 2027-02-01 | 3:00 PM | **Long** | [01-1500-kingdom-of-hormuz.md](2027-02-01/01-1500-kingdom-of-hormuz.md) | مملكة هرمز: الجزيرة الجرداء التي كانت أغنى سوق في العالم | Draft (Gemini), fervent-newton |

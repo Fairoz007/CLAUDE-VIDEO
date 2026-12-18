@@ -19,8 +19,8 @@ import argparse, base64, difflib, json, os, pathlib, re, statistics, subprocess,
 import requests
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts"]  # free tier: 10 requests/day each; 2.5-pro-tts has 0
-CHECK_MODELS = ["gemini-2.5-flash", "gemini-3.8-flash"]
+TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts", "gemini-3.8-flash-lite-tts"]  # free tier: 10 requests/day each; 2.5-pro-tts has 0
+CHECK_MODELS = ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.5-flash", "gemini-3.5-flash-lite"]
 ROTATION = ["Algenib", "Charon", "Gacrux"]
 STYLE = ("You are the narrator of an Arabic history storytelling channel for viewers in Oman and the Gulf. "
          "Read the user's text aloud exactly as written, word for word, and nothing else. "
@@ -125,8 +125,10 @@ def tts(text, voice, wav):
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
     m, parts = call(TTS_MODELS, body, "tts")
-    raw = wav.with_suffix(".pcm"); raw.write_bytes(base64.b64decode(parts[0]["inlineData"]["data"]))
-    sh("ffmpeg", "-y", "-v", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(raw), "-af",
+    data = base64.b64decode(parts[0]["inlineData"]["data"]); riff = data[:4] == b"RIFF"
+    raw = wav.with_suffix(".in.wav" if riff else ".pcm"); raw.write_bytes(data)
+    fmt = [] if riff else ["-f", "s16le", "-ar", "24000", "-ac", "1"]
+    sh("ffmpeg", "-y", "-v", "error", *fmt, "-i", str(raw), "-af",
        "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,"
        "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1,areverse,aresample=48000",
        "-ar", "48000", str(wav))
