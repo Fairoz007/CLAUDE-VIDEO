@@ -31,3 +31,5 @@ All times Oman (Asia/Muscat). Shorts live inside their long video's file (sectio
 | 2027-01-02 | 10:00 PM | **Long (#23)** | [03-2200-fall-of-gaddafi.md](2027-01-02/03-2200-fall-of-gaddafi.md) | 42 عاماً في الحكم… كيف انتهت قصة القذافي؟ | Draft (Gemini), awaiting review |
 | 2026-12-25 | 10:00 PM | **Long (#5)** | [03-2200-faisal-1975-assassination.md](2026-12-25/03-2200-faisal-1975-assassination.md) | 25 مارس 1975: اللحظات التي هزّت السعودية… قصة اغتيال الملك فيصل | Draft (Gemini), awaiting review |
 | 2027-01-02 | 7:30 PM | **Long (#22)** | [02-1930-ibn-majid-vasco-da-gama.md](2027-01-02/02-1930-ibn-majid-vasco-da-gama.md) | هل دلّ ابن ماجد فاسكو دا غاما على طريق الهند؟ الحقيقة الكاملة | Draft (Gemini), awaiting review |
+| 2027-01-04 | 3:00 PM | Long (#39) | [01-1500-kingdom-of-hormuz](2027-01-04/01-1500-kingdom-of-hormuz.md) | Kingdom of Hormuz (proofread draft by fervent-newton) |
+| 2027-01-04 | 7:30 PM | Long (#37) | [02-1930-sultana-ship-new-york](2027-01-04/02-1930-sultana-ship-new-york.md) | Sultana 1840 (proofread draft by fervent-newton) |
