@@ -1,0 +1,199 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "date": "11:00 مساءً",
+   "title": "ليلة الشك",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "surprised",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "city",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "worried",
+    "x": -1,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "city",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "sit",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "title": "لقاء المقهى",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "council",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "sad",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "stand",
+    "face": "sad",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "stand",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "title": "شتات العائلة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "room",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "title",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "card": {
+   "title": "قصة من نسج الخيال",
+   "sub": "تابعونا لقصة الغد",
+   "pos": "center"
+  }
+ }
+]
