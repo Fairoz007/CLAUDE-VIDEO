@@ -1,0 +1,180 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "الذكرى السنوية",
+   "title": "ليلة العمر",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "room",
+  "light": "dawn",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "date": "منتصف الليل",
+   "title": "انتظار طويل",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "surprised",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "date": "صدمة الحقيقة",
+   "title": "رسالة غير متوقعة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "worried",
+    "x": -2,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": 2,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "room",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 4,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "date": "النهاية",
+   "title": "قرار هادئ",
+   "pos": "bottom"
+  }
+ }
+]
