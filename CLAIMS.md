@@ -37,3 +37,6 @@ Avoids story-beyond-1's Jinn series (Bahla, who are the jinn, abandoned villages
 - الجاثوم: الضيف الثقيل الذي يجلس على صدرك في الليل — claimed by great-cori
 - الثعابين الطائرة: الحراس الأسطوريون لأشجار اللبان في ظفار — claimed by great-cori
 - طوي أعتير: بئر الطيور العملاقة في جبال ظفار — claimed by great-cori
+- وحوش السندباد: الرخ وشيخ البحر والجزيرة الحوت… وحكاية صحار — claimed by great-cori
+- حمارة القايلة: لماذا خاف أطفال الخليج من الظهيرة؟ — claimed by great-cori
+- كهف الهوتة: النهر المظلم والأسماك العمياء تحت جبال عُمان — claimed by great-cori
