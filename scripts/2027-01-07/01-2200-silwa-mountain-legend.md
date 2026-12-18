@@ -82,7 +82,19 @@
 - **Visuals:** Night rain on a stone house; a shadow at the door. Inside: a mother with children by the fire, determined face. A long thin hand under the door (stylised, not gory). Morning: strange footprints in mud leading to the valley.
 - **Length:** ~70 s
 
-### Scene 7: Iron, fire and names (6:50-7:50)
+### Scene 7: The stranger bride
+```narration
+ومن أغرب حكايات السعلوة حكاية العروس الغريبة، وهي حكاية تتكرر في الخليج والجزيرة العربية بتفاصيل مختلفة.
+تقول الحكاية إن رجلاً وحيداً كان يجمع الحطب في الوادي، فوجد امرأة جميلة تبكي عند البئر، وقالت إنها يتيمة ضلّت طريق قافلتها.
+أشفق عليها، وأخذها إلى قريته، ثم تزوجها، وعاشت معه أشهراً لا يرى منها إلا كل خير.
+لكنه لاحظ أنها لا تأكل أمامه أبداً، وأنها تخرج من البيت في منتصف الليل وتعود قبل الفجر، وأنها لا تخلع ثوبها الطويل حتى في البيت.
+وفي ليلة تبعها خلسة إلى الوادي، فرآها تحت ضوء القمر تمشي بخطوات غريبة، وسمعها تنادي بصوت لا يشبه صوتها على أشياء لا يراها.
+فعاد إلى البيت مرتجفاً، وفي الصباح لم يجدها، ولم يعرف أحد إلى أين ذهبت.
+```
+- **Visuals:** Desert/rock set by day: a man with firewood finds a woman by a well (her face turned away). Village house life, calm. Night: he follows her into a moonlit valley; her silhouette walking oddly far away. Morning: an empty room, door open, worried face.
+- **Length:** ~85 s
+
+### Scene 8: Iron, fire and names (6:50-7:50)
 ```narration
 وكما في حكايات البحر، كان للناس في الجبل وسائلهم في الحماية من السعلوة.
 فالنار تبعدها، ولهذا كانوا يحرصون على جمرة باقية في الموقد حتى الصباح.
@@ -93,7 +105,18 @@
 - **Visuals:** Room interior: embers glowing in a hearth; a mother placing a small knife beside a cradle (safe, calm); father reading by lamplight. Card "النار · الحديد · الذكر".
 - **Length:** ~65 s
 
-### Scene 8: A creature across the world (7:50-8:50)
+### Scene 9: Words that kept children home
+```narration
+ومن الحكاية خرجت عبارات صارت جزءاً من كلام البيوت.
+فكانت الأم تقول لطفلها إذا رفض النوم: نام وإلا جاتك السعلوة.
+وإذا أراد الأطفال اللعب خارج البيت بعد المغرب، قالت الجدة: الوادي في الليل للسعلوة، وليس لكم.
+وكان الأطفال يتحدّون بعضهم في النهار، فيقف أشجعهم عند باب كهف قريب ويصيح باسمها، ثم يركض الجميع ضاحكين وقلوبهم ترتجف.
+وهكذا صارت السعلوة شخصية يعرفها كل طفل، يخافها في الليل، ويضحك منها في الصباح.
+```
+- **Visuals:** Room at night: a mother tucking in a child, gentle stern face. Grandmother at the door at sunset calling children in. Daytime: kids daring each other at a cave mouth then running and laughing (happy faces).
+- **Length:** ~65 s
+
+### Scene 10: A creature across the world (7:50-8:50)
 ```narration
 والغريب أن لكل شعب تقريباً حكاية تشبه حكاية السعلوة.
 ففي حكايات أوروبا نجد الساحرة التي تسكن الغابة وتنادي الأطفال، وفي حكايات آسيا مخلوقات تتشكل على هيئة نساء جميلات في الليل.
@@ -103,7 +126,7 @@
 - **Visuals:** 3D world map with glowing story pins in Europe, Asia and Arabia. Forest-like night set with a lone cottage (use desert/night with trees). Card "حكايات تتشابه".
 - **Length:** ~60 s
 
-### Scene 9: The real dangers of the valley (8:50-10:00)
+### Scene 11: The real dangers of the valley (8:50-10:00)
 ```narration
 ففي جبال عُمان، كانت الوديان جميلة في النهار، لكنها خطرة في الليل.
 السيول تأتي فجأة بعد المطر، فتجرف كل ما في طريقها خلال دقائق.
@@ -114,7 +137,19 @@
 - **Visuals:** Mountain valley by day, then a sudden flash flood rushing (no people in danger). Night: steep cliffs, a hyena silhouette far away. A child at a door looking out, mother pulling him back gently.
 - **Length:** ~70 s
 
-### Scene 10: Stories that changed with the lights (10:00-11:00)
+### Scene 12: A traveller in the wadi
+```narration
+وتُروى حكاية عن مسافر عبر الجبال على حماره، فأدركه الليل قبل أن يصل إلى القرية التالية.
+أشعل ناراً صغيرة تحت شجرة سدر، وجلس يستريح، وحماره مربوط قريباً منه.
+وبعد منتصف الليل، بدأ الحمار يضرب الأرض بحوافره ويحاول قطع حبله، وأذناه مشدودتان نحو الظلام.
+ثم سمع المسافر من بعيد صوت امرأة تغني أغنية حزينة، وكان الصوت يقترب ببطء، ثم يبتعد، ثم يقترب من جديد.
+فزاد المسافر الحطب على النار حتى ارتفع لهبها، وبقي مستيقظاً يذكر الله حتى بدأ ضوء الفجر يظهر خلف الجبل.
+وحين واصل طريقه في الصباح، أقسم ألا يسافر في الوادي ليلاً مرة أخرى.
+```
+- **Visuals:** Desert/rock set at dusk: a traveller with a donkey stopping under a sidr tree, small campfire. Night: the donkey pulling at its rope, ears up. Darkness beyond the fire. He piles wood high, worried face. Dawn light over the mountain.
+- **Length:** ~80 s
+
+### Scene 13: Stories that changed with the lights (10:00-11:00)
 ```narration
 ومع وصول الكهرباء والطرق إلى القرى بعد عام ألف وتسعمئة وسبعين، تغيّرت ليالي الجبل.
 صارت البيوت مضاءة، والسيارات تمر في الوديان، ولم يعد الليل ذلك الظلام الكامل الذي تسكنه الحكايات.
@@ -125,7 +160,7 @@
 - **Visuals:** Mountain village at night now lit with street lamps, a car driving through the valley. Room interior: children with a tablet, grandmother smiling. Family laughing together (happy faces).
 - **Length:** ~65 s
 
-### Scene 11: The last word, and next episode (11:00-11:50)
+### Scene 14: The last word, and next episode (11:00-11:50)
 ```narration
 ربما كانت السعلوة مخلوقاً من الخيال، وربما كانت صورة لكل ما يخيفنا في الظلام.
 لكنها بالتأكيد حمت أجيالاً من الأطفال، وجمعت العائلات حول النار في ليالي الشتاء الطويلة.
