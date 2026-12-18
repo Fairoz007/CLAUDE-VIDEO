@@ -44,7 +44,8 @@ A video counts once it is delivered (long + 3 Shorts + .srt + metadata) and its 
 | 37/100 | jinn-legends-part-1-bahla | 32 Oman's Jinn Legends, Part 1: Bahla (made on main) |
 | 38/100 | 02-1930-gulf-oil-plan-1973 | 33 Secret 1973 plan for Gulf oil (made by worker 2, happy-noether) |
 | 39/100 | 02-1930-ibn-majid-vasco-da-gama | 34 Ibn Majid Truth — هل دلّ ابن ماجد فاسكو دا غاما على طريق الهند؟ الحقيقة الكاملة | Ahmad Ibn Majid and Vasco da Gama: The Untold Truth |
-| 40/100 | 01-1500-kingdom-of-hormuz | 36 01-1500-kingdom-of-hormuz — مملكة هرمز: الجزيرة الجرداء التي كانت أغنى سوق في العالم | Kingdom of Hormuz: The World's Richest Barren Island |
+| 40/100 | bu-daryah-sea-creature | 35 Bu Daryah - The Sea Creature Oman's Sailors Feared (made by great-cori) |
+| 41/100 | 01-1500-kingdom-of-hormuz | 36 Kingdom of Hormuz — مملكة هرمز: الجزيرة الجرداء التي كانت أغنى سوق في العالم | Kingdom of Hormuz: The World's Richest Barren Island |
 
 ## Not counted
 - Oman renaissance 1970 (02-1930-oman-renaissance-1970): an older-style copy is in "Story Beyond videos", but the channel already covered Sultan Qaboos, so it is not counted.

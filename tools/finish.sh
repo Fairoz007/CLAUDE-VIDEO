@@ -5,7 +5,19 @@ cd "$(dirname "$0")/.."; S=$1; touch output/UNDELIVERED.txt
 grep -qxF "$S" output/UNDELIVERED.txt || echo "$S" >> output/UNDELIVERED.txt
 for s in $(cat output/UNDELIVERED.txt); do
   stem=$(basename "$s" .md)
-  name=$(python3 -c "import json,sys;e=json.load(open('output/$stem/enrich.json'));print((e.get('topic_en') or e.get('title_en') or '$stem').strip())" 2>/dev/null || echo "$stem")
+  name=$(python3 - "$s" "$stem" <<'PY' 2>/dev/null || echo "$stem"
+import json, re, sys, pathlib
+s, stem = sys.argv[1], sys.argv[2]
+try: e = json.load(open(f"output/{stem}/enrich.json"))
+except Exception: e = {}
+n = (e.get("topic_en") or e.get("title_en") or "").strip()
+if not n:  # English half of the script title: "# عربي | English: subtitle"
+    t = next((l[2:] for l in pathlib.Path(s).read_text(encoding="utf-8").splitlines() if l.startswith("# ")), "")
+    n = t.split("|", 1)[1].split(":")[0].strip() if "|" in t else ""
+n = re.sub(r'[\\/:*?"<>]', "", n)[:60].strip()
+print(n or stem)
+PY
+)
   echo "[finish] $(date -u +%FT%TZ) delivering $stem as '$name'"
   python3 tools/drive_auth.py token >/dev/null 2>&1 || { echo "[finish] no Drive sign-in yet; kept for later"; exit 1; }
   python3 tools/deliver.py "$s" "$name" > "output/$stem.deliver.log" 2>&1 || { echo "[finish] upload failed:"; tail -3 "output/$stem.deliver.log"; exit 1; }
