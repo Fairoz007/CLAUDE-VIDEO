@@ -39,7 +39,11 @@ A video counts once it is delivered (long + 3 Shorts + .srt + metadata) and its 
 | 32/100 | 03-2200-zanzibar-revolution-1964 | 27 The Zanzibar Revolution of 1964 (made by the great-cori session) |
 | 33/100 | 03-2200-faisal-1975-assassination | 28 Assassination of King Faisal (made by worker 2, happy-noether) |
 | 34/100 | 01-1500-taiwan-microchip-conflict | Taiwan, older style only: Drive "Story Beyond videos" per-video folder, 2026-12-17 |
-| 35/100 | 02-1930-ibn-majid-vasco-da-gama | 34 Ibn Majid Truth — هل دلّ ابن ماجد فاسكو دا غاما على طريق الهند؟ الحقيقة الكاملة | Ahmad Ibn Majid and Vasco da Gama: The Untold Truth |
+| 35/100 | constantinople-1453 | 30 The Fall of Constantinople 1453 (made by worker-3, upbeat-mendel) |
+| 36/100 | majlis-al-jinn | 31 Majlis al Jinn: The Giant Cave (made by great-cori) |
+| 37/100 | jinn-legends-part-1-bahla | 32 Oman's Jinn Legends, Part 1: Bahla (made on main) |
+| 38/100 | 02-1930-gulf-oil-plan-1973 | 33 Secret 1973 plan for Gulf oil (made by worker 2, happy-noether) |
+| 39/100 | 02-1930-ibn-majid-vasco-da-gama | 34 Ibn Majid Truth — هل دلّ ابن ماجد فاسكو دا غاما على طريق الهند؟ الحقيقة الكاملة | Ahmad Ibn Majid and Vasco da Gama: The Untold Truth |
 
 ## Not counted
 - Oman renaissance 1970 (02-1930-oman-renaissance-1970): an older-style copy is in "Story Beyond videos", but the channel already covered Sultan Qaboos, so it is not counted.
