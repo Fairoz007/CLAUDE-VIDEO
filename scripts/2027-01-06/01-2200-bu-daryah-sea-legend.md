@@ -2,7 +2,7 @@
 
 - **Date / slot:** Wed 6 Jan 2027, 10:00 PM (Oman)
 - **Content sheet #:** horror line (great-cori) · Risk: Low · Note: Gulf/Omani sea folklore, told as what sailors said; real pearling and sailing dangers explained; no gore, nobody shown drowning.
-- **Target length:** ~12-14 min (~2,100 words)
+- **Target length:** ~11-12 min (~1,400 words)
 - **Shorts from this video:** Short A · Short B · Short C
 
 ## 1. Titles
@@ -74,7 +74,19 @@
 - **Visuals:** Sea set at night: a young sailor waking, walking toward the edge, dark water. An elder captain grabbing his shoulder (stern, then relieved faces). Water going still. Card "حكاية شعبية".
 - **Length:** ~100 s
 
-### Scene 6: Sisters of the legend (7:00-8:20)
+### Scene 6: The empty mat (7:00-8:20)
+```narration
+وفي حكاية أخرى تتناقلها القرى الساحلية، استيقظ بحارة سفينة غوص ذات فجر فوجدوا حصيراً فارغاً بين النائمين.
+كان صاحبه رجلاً هادئاً قليل الكلام، نام في المساء بين رفاقه كعادته، ولم يسمع أحد صوت سقوط أو استغاثة.
+بحثوا عنه في كل زاوية من السفينة، ونادوه باسمه طويلاً فوق الماء، وأنزلوا القارب الصغير ودارو حول السفينة حتى ارتفعت الشمس.
+لم يجدوا شيئاً، لا أثراً ولا ثوباً ولا صوتاً.
+جلس النوخذة صامتاً طويلاً، ثم قال لرجاله كلمة واحدة: من الليلة، لا ينام أحد وحده، ولا يطفأ الفانوس حتى الفجر.
+ولم يذكر أحد على السفينة اسم بو درياه بصوت مرتفع حتى انتهى الموسم وعادوا إلى الساحل.
+```
+- **Visuals:** Dawn on a dhow deck: sailors waking around one empty sleeping mat (worried faces). Small boat circling the dhow on a calm grey sea. Captain sitting silent by the mast, stern face. Lantern kept burning.
+- **Length:** ~80 s
+
+### Scene 7: Sisters of the legend (7:00-8:20)
 ```narration
 بو درياه ليس وحيداً في حكايات البحر.
 ففي الخليج والجزيرة العربية حكايات عن مخلوقات بحرية كثيرة، منها أم السعف والليف، ومنها جنيات البحر التي تغني للبحارة.
@@ -85,7 +97,18 @@
 - **Visuals:** 3D world map with glowing pins: Gulf, Mediterranean, North Europe, each with a card "حكاية". Night sea with soft singing mist. Elder telling stories in a majlis-style room.
 - **Length:** ~80 s
 
-### Scene 7: The real dangers of the sea (8:20-9:50)
+### Scene 8: How the story travelled (9:40-10:50)
+```narration
+لم تُكتب حكاية بو درياه في كتاب واحد، بل عاشت في الأفواه.
+كان البحارة يروونها على ظهر السفن، ثم يحملونها معهم إلى البيوت حين يعودون، فترويها الجدات للأطفال في ليالي الشتاء.
+ولهذا تختلف تفاصيلها من ساحل إلى ساحل، ففي بعض الروايات ينادي بو درياه ثلاث مرات قبل أن يقترب، وفي بعضها يظهر على هيئة رجل يجلس على صخرة بعيدة في الماء.
+وفي بعضها يكون له صوت حزين كالبكاء، وفي أخرى يضحك ضحكة طويلة تتردد فوق الموج.
+لكن القاعدة في كل الروايات واحدة: لا تُجب، ولا تقترب من الماء في الليل.
+```
+- **Visuals:** Room interior at night: grandmother with a lantern telling the story to wide-eyed children. 3D map of Gulf coasts lighting up one by one with small story pins. Night sea with a distant figure on a rock (silhouette only).
+- **Length:** ~70 s
+
+### Scene 9: The real dangers of the sea (8:20-9:50)
 ```narration
 لكن خلف الحكاية، كان هناك خطر حقيقي يعرفه كل بحّار.
 الغوص على اللؤلؤ كان من أقسى الأعمال في العالم، فالغواص ينزل عشرات المرات في اليوم، ويحبس أنفاسه دقيقة أو أكثر في كل مرة.
@@ -97,7 +120,7 @@
 - **Visuals:** Sea set by day: divers going down on ropes with stones, pullers hauling. Evening: exhausted sailors lying on deck (sad/worried faces). Night: an empty deck edge, a lantern swinging. Card "عشرات المرات في اليوم".
 - **Length:** ~90 s
 
-### Scene 8: What the voices might be (9:50-11:10)
+### Scene 10: What the voices might be (9:50-11:10)
 ```narration
 وماذا عن الأصوات التي تنادي من الماء؟
 البحر في الليل مليء بالأصوات: صرير الحبال، وارتطام الموج بالخشب، وصفير الريح بين الأشرعة.
@@ -108,7 +131,18 @@
 - **Visuals:** Close shots of creaking ropes and a sail at night. Dolphins surfacing near a dhow in moonlight. A tired sailor half-asleep, eyes opening, worried face. Card "بين النوم واليقظة".
 - **Length:** ~80 s
 
-### Scene 9: When the sea changed (11:10-12:30)
+### Scene 11: The return of the ships (14:10-15:20)
+```narration
+وفي نهاية موسم الغوص، كان يوم العودة الذي يسمونه القفال يوماً لا يُنسى على الساحل.
+تخرج النساء والأطفال والشيوخ إلى الشاطئ منذ الفجر، وأعينهم على الأفق، ينتظرون أشرعة السفن البيضاء.
+وحين تظهر السفن، ترتفع الأصوات بالفرح والزغاريد، ويركض الأطفال نحو الماء.
+لكن في كل موسم تقريباً، كان هناك بيت ينتظر رجلاً لا يعود، أخذه البحر بمرض أو غرق أو حادثة.
+ومن هذا الانتظار الطويل، ومن هذه الخسارات التي لا تُفسّر، كبرت حكايات البحر المخيفة وصارت جزءاً من الذاكرة.
+```
+- **Visuals:** Harbour set at dawn: families on the beach looking at the horizon; white sails appearing; children running, happy faces; one woman standing apart, sad face, looking at the sea.
+- **Length:** ~70 s
+
+### Scene 12: When the sea changed (11:10-12:30)
 ```narration
 في ثلاثينيات القرن العشرين انهار سوق اللؤلؤ الطبيعي، بعد انتشار اللؤلؤ المزروع ثم الأزمة الاقتصادية العالمية، وبعدها بسنوات جاء النفط.
 ترك الرجال الغوص، وتحولت السفن الكبيرة إلى ذكريات في الموانئ والمتاحف.
@@ -119,7 +153,7 @@
 - **Visuals:** Harbour set: old dhows resting on the shore at golden hour; a modern lit boat passing. City/coast village: a fisherman with his son at dusk, gentle faces. Elder with grandchildren in a room, children hiding under a blanket (happy-scared).
 - **Length:** ~80 s
 
-### Scene 10: The last word, and next episode (12:30-13:20)
+### Scene 13: The last word, and next episode (12:30-13:20)
 ```narration
 ربما كان بو درياه مخلوقاً من عالم لا نراه، وربما كان صوت الريح والتعب والحنين، وربما كان حكاية ذكية صنعها الآباء لحماية أبنائهم من البحر المظلم.
 لكن الشيء المؤكد أن آلاف البحارة عاشوا ونجوا لأنهم احترموا قاعدة واحدة: في الليل، ابقَ بعيداً عن الحافة.
@@ -137,7 +171,7 @@
 
 هل سمعت حكاية بو درياه من قبل؟ كيف كانوا يروونها في منطقتك؟ شاركنا في التعليقات.
 
-**Chapters:** 0:00 المقدمة · 0:50 الحياة على البحر · 2:20 الذي ينادي · 3:50 قواعد البحارة · 5:20 ليلة سالم · 7:00 أخوات الأسطورة · 8:20 أخطار البحر الحقيقية · 9:50 ما هي الأصوات؟ · 11:10 حين تغيّر البحر · 12:30 الكلمة الأخيرة
+**Chapters:** (filled from the voice timeline by tools/metadata.py)
 
 **Hashtags:** #بو_درياه #عمان #رعب #أساطير_الخليج #الغوص_على_اللؤلؤ #قصص_رعب #البحر #ما_وراء_الحكاية #حكايات_شعبية #وثائقي
 
@@ -148,7 +182,7 @@
 ## 5. Shorts cut from this video
 
 ### Short A: إذا ناداك البحر باسمك… لا تُجب
-- **From:** Scene 1 and 3
+- **From:** Scene 3
 - **Length:** ~50 s
 ```narration short-A
 إذا سمعت اسمك من البحر في منتصف الليل… فلا تُجب.
@@ -174,7 +208,7 @@
 - **Visuals:** Young sailor walking to the edge, black water, elder grabbing his shoulder, sea going still.
 
 ### Short C: أقسى عمل في العالم: الغوص على اللؤلؤ
-- **From:** Scene 7
+- **From:** Scene 9
 - **Length:** ~45 s
 ```narration short-C
 هل تعلم أن الغوص على اللؤلؤ كان من أقسى الأعمال في العالم؟
