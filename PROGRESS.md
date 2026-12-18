@@ -25,5 +25,6 @@ Each worker session appends here after a video passes QA (0 glitch frames) and i
 | 19/100 | w2-dhofar-war | حرب ظفار: القصة الكاملة للحرب التي غيّرت عُمان (1965-1975) | 2026-12-17 |
 | 20/100 | w2-iran-iraq-war | 8 سنوات بلا منتصر: لماذا لم تتوقف حرب العراق وإيران؟ | 2026-12-17 |
 | 21/100 | w2-jebel-akhdar-war | حرب الجبل الأخضر 1957-1959: المعركة على قمة عُمان | 2026-12-17 |
+| 22/100 | 01-1500-zanzibar-revolution-1964 | ثورة زنجبار 1964: كيف انتهى الحكم العُماني في ليلة واحدة؟ — The Zanzibar Revolution of 1964 (Drive #27, great-cori, 3D style) | 2026-12-18 |
 
 Note: October 1973 was made by two workers; it counts once (stem 03-2200-october-war-1973). Worker 2's Saddam, pearl and Putin copies don't count.

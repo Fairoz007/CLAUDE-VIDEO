@@ -1,0 +1,854 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "city",
+  "light": "dawn",
+  "cam": "push",
+  "card": {
+   "date": "قبل ٥٠ عاماً",
+   "title": "حمارة القايلة",
+   "pos": "top"
+  },
+  "cast": [
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "neutral",
+    "x": 2,
+    "z": 4
+   }
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 2
+   }
+  ],
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "worried",
+    "x": -2,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 2
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "crane",
+  "card": {
+   "title": "القايلة = الظهيرة",
+   "sub": "ساعات الراحة والحر الشديد",
+   "pos": "center"
+  },
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "worried",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": -1,
+    "z": 2
+   },
+   {
+    "role": "man_red",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 2
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "city",
+  "light": "golden",
+  "cam": "pull",
+  "card": {
+   "title": "لا يخرج أحد",
+   "pos": "bottom"
+  },
+  "cast": [
+   {
+    "role": "kid",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 4
+   }
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    55.0,
+    24.0
+   ],
+   "span": 15,
+   "highlight": [
+    "OMN",
+    "ARE",
+    "SAU"
+   ],
+   "pins": [
+    {
+     "at": [
+      57.5,
+      22.5
+     ],
+     "label": "عُمان والخليج"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   }
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "surprised",
+    "x": 1,
+    "z": 2
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "neutral",
+    "x": -2,
+    "z": 3
+   },
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3
+   },
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "neutral",
+    "x": 2,
+    "z": 3
+   }
+  ],
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "desert",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2
+   },
+   {
+    "role": "kid",
+    "act": "worried",
+    "face": "surprised",
+    "x": 1,
+    "z": 2
+   }
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "worried",
+    "x": -2,
+    "z": 3
+   },
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "worried",
+    "x": 0,
+    "z": 3
+   },
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "worried",
+    "x": 2,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "city",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "happy",
+    "x": -2,
+    "z": 3
+   },
+   {
+    "role": "kid",
+    "act": "cheer",
+    "face": "happy",
+    "x": 0,
+    "z": 3
+   },
+   {
+    "role": "kid",
+    "act": "cheer",
+    "face": "happy",
+    "x": 2,
+    "z": 3
+   }
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "desert",
+  "light": "day",
+  "cam": "crane",
+  "card": {
+   "title": "٤٥+ درجة في الظل",
+   "sub": "مخاطر ضربات الشمس",
+   "pos": "top"
+  },
+  "cast": [
+   {
+    "role": "kid",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "desert",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "worried",
+    "x": -1,
+    "z": 2
+   }
+  ],
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "point",
+    "face": "surprised",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 6,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "card": {
+   "title": "حارسة الأبواب",
+   "pos": "bottom"
+  },
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    45.0,
+    25.0
+   ],
+   "span": 30,
+   "highlight": [
+    "OMN",
+    "SAU",
+    "EGY",
+    "POL"
+   ],
+   "pins": [
+    {
+     "at": [
+      57.5,
+      22.5
+     ],
+     "label": "الخليج"
+    },
+    {
+     "at": [
+      31.2,
+      30.0
+     ],
+     "label": "مصر"
+    },
+    {
+     "at": [
+      19.1,
+      52.2
+     ],
+     "label": "أوروبا"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "card": {
+   "title": "الظهيرة القاتلة",
+   "pos": "top"
+  },
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "worried",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "desert",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 2
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 2
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "happy",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "cheer",
+    "face": "happy",
+    "x": -2,
+    "z": 3
+   },
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "happy",
+    "x": 0,
+    "z": 3
+   },
+   {
+    "role": "kid",
+    "act": "wave",
+    "face": "happy",
+    "x": 2,
+    "z": 3
+   }
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "city",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "diplomat",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "happy",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 4,
+  "set": "room",
+  "light": "day",
+  "cam": "track",
+  "card": {
+   "title": "فقدت عملها… لكنها لم تمت",
+   "pos": "center"
+  },
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2
+   },
+   {
+    "role": "kid",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 4
+   }
+  ],
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "desert",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "desert",
+  "light": "night",
+  "cam": "push",
+  "card": {
+   "date": "الحلقة القادمة",
+   "title": "كهف الهوتة",
+   "sub": "جبال عُمان والأسماك العميقة",
+   "pos": "center"
+  },
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "surprised",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2
+   },
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 2
+   }
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "title",
+  "light": "golden",
+  "cam": "orbit",
+  "card": {
+   "title": "ما وراء الحكاية",
+   "pos": "center"
+  },
+  "cast": [
+   {
+    "role": "kid",
+    "act": "wave",
+    "face": "happy",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ }
+]
