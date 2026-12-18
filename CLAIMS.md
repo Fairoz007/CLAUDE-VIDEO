@@ -16,3 +16,4 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - 42 عاماً في الحكم… كيف انتهت قصة القذافي؟ (plan #23) — claimed by worker 2 (2026-12-17)
 - المماليك: العبيد الذين هزموا المغول وحكموا مصر — claimed by session worker-3 (2027-01-09)
 - القسطنطينية 1453: كيف سقطت المدينة التي لا تسقط؟ — claimed by session worker-3 (2027-01-09)
+- plan #22 — claimed by sharp-fermi (2026-12-18)
