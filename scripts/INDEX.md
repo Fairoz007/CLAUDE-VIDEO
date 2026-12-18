@@ -40,3 +40,4 @@ All times Oman (Asia/Muscat). Shorts live inside their long video's file (sectio
 | 2027-02-01 | 7:30 PM | **Long** | [02-1930-sultana-ship-new-york.md](2027-02-01/02-1930-sultana-ship-new-york.md) | سفينة سلطانة: أول سفينة عربية تصل نيويورك عام 1840 | Draft (Gemini), fervent-newton |
 | 2027-02-02 | 3:00 PM | **Long (fiction)** | [01-1500-last-dhow-builder-sur.md](2027-02-02/01-1500-last-dhow-builder-sur.md) | صانع السفن الأخير في صور | Draft (Gemini), fervent-newton |
 | 2027-02-02 | 3:00 PM | **Long (fiction)** | [01-1500-message-at-midnight.md](2027-02-02/01-1500-message-at-midnight.md) | الرسالة التي وصلت في منتصف الليل | Draft (Gemini), fervent-newton |
+| 2027-02-02 | 7:30 PM | **Long (fiction)** | [02-1930-wife-who-came-home-late.md](2027-02-02/02-1930-wife-who-came-home-late.md) | الزوجة التي كانت تعود متأخرة | Draft (Gemini), fervent-newton |
