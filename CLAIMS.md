@@ -35,4 +35,3 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - هل دلّ ابن ماجد فاسكو دا غاما على طريق الهند؟ (plan #22) — claimed by fervent-newton
 - إعصار جونو 2007 (plan #42) — claimed by fervent-newton
 - الأفلاج: نظام عُماني عمره قرون (plan #41) — claimed by fervent-newton
-- 25 مارس 1975: اغتيال الملك فيصل (plan #5) — claimed by fervent-newton

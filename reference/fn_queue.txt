@@ -1,0 +1,39 @@
+# fervent-newton topic queue, in order. "sheet:N" = Content_sheet row N; otherwise "Arabic title | English subtitle" (free topic).
+# Claim each in CLAIMS.md before drafting (tools/fn_draft.py does it and skips anything already claimed/made elsewhere).
+sheet:39
+sheet:37
+sheet:22
+sheet:42
+sheet:41
+sheet:15
+sheet:18
+sheet:28
+البصرة: المدينة التي صنعت علوم العرب | Basra, city of Arab learning
+الحيرة: مملكة المناذرة العربية قبل الإسلام | Al-Hira, the Lakhmid kingdom
+سمرقند: جوهرة طريق الحرير | Samarkand on the Silk Road
+الإمبراطورية العثمانية: 600 عام… كيف انهارت؟ | Why the Ottoman Empire fell
+قناة السويس 1956: الأزمة التي أنهت زمن الإمبراطوريات | The Suez Crisis 1956
+القاهرة الفاطمية: كيف بُنيت مدينة الألف مئذنة؟ | Fatimid Cairo
+صلاح الدين وحطين 1187: كيف عادت القدس؟ | Saladin and Hattin 1187
+الثورة العربية الكبرى 1916: الوعود التي لم تتحقق | The Arab Revolt 1916
+عين جالوت 1260: المعركة التي أوقفت المغول | Ain Jalut 1260
+مملكة كندة: أول مملكة عربية وحّدت القبائل | The Kingdom of Kinda
+جلفار ورأس الخيمة: ميناء الملاحين القدماء | Julfar, the old sailors' port
+قلعة البحرين: 4000 عام من التاريخ في تل واحد | Qal'at al-Bahrain through 4,000 years
+طريق البخور: القوافل التي ربطت اليمن بروما | The Incense Road caravans
+الحجاز وسكة حديد الحجاز: القطار الذي لم يكمل رحلته | The Hejaz Railway
+الكويت والغوص قبل النفط: حياة على البحر | Kuwait before oil: life on the sea
+الأندلس: طليطلة 1085… بداية النهاية | Toledo 1085, the beginning of the end of al-Andalus
+الإسكندرية ومكتبتها: أين ذهبت أعظم مكتبة في العالم؟ | The Library of Alexandria
+تمبكتو: مدينة الذهب والكتب في الصحراء | Timbuktu, city of gold and books
+مانسا موسى: أغنى رجل في التاريخ؟ | Mansa Musa
+بابل: لماذا سقطت أعظم مدن العالم القديم؟ | Babylon, why it fell
+قرطاج: المدينة التي تحدّت روما ثم مُسحت | Carthage against Rome
+الصومال وزيلع: موانئ العرب في القرن الأفريقي | Zeila and the Horn of Africa ports
+إمبراطورية المغول في الهند: من بابر إلى تاج محل | The Mughal Empire
+الصفويون: كيف صنعوا إيران الحديثة؟ | The Safavids and modern Iran
+الموريسكيون: ماذا حدث لمسلمي الأندلس بعد 1492؟ | The Moriscos after 1492
+حصار فيينا 1683: اليوم الذي توقف فيه العثمانيون | The Siege of Vienna 1683
+محمد علي باشا: الرجل الذي أراد إمبراطورية من مصر | Muhammad Ali of Egypt
+الدولة السعودية الأولى: الدرعية 1744-1818 | The First Saudi State, Diriyah
+اليمن القديم: حضرموت ومدينة شبام ناطحات الطين | Shibam, the mud skyscrapers of Hadramawt
