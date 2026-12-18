@@ -1,0 +1,226 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1,
+    "z": 4
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "title": "قصة خيالية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "room",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "happy",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "stern",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "worried",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "title": "بداية الشك",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "stern",
+    "x": -2,
+    "z": 4
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "worried",
+    "x": 2,
+    "z": 4
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "worried",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 1,
+  "card": {
+   "title": "أطراف المدينة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "sad",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "man_red",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "title": "الحقيقة الغائبة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "room",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3
+   },
+   {
+    "role": "man_red",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 0
+ }
+]
