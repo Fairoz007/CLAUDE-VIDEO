@@ -65,6 +65,9 @@ def main():
         m = re.match(r"\s*SLUG:\s*([a-z0-9-]+)\s*\n", text)
         slug = (m.group(1) if m else re.sub(r"[^a-z0-9]+", "-", en.lower()).strip("-"))[:40]
         md = re.sub(r"^```(?:markdown)?\n|\n```\s*$", "", (text[m.end():] if m else text).strip())
+        first = re.search(r"```narration\n(.*?)```", md, re.S)  # scene 1 must say plainly that the story is fiction
+        if first and "قصة من نسج الخيال" not in first.group(1).replace("هذه القصة", "قصة"):
+            md = md[:first.end(1)].rstrip("\n") + "\nهذه قصة من نسج الخيال.\n" + md[first.end(1):]
         n = len(list(OUT.glob("[0-9][0-9][0-9]-*.md"))) + 1
         path = OUT / f"{n:03d}-{slug}.md"; path.write_text(md.strip() + "\n", encoding="utf-8")
         with (OUT / "USED.txt").open("a", encoding="utf-8") as f: f.write(line + "\n")
