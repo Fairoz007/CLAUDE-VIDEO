@@ -10,6 +10,7 @@ for a in "$@"; do case $a in --estimate) EST="--estimate";; --no-shorts) SHORTS=
 ROOT=$(cd "$(dirname "$0")/.." && pwd); STEM=$(basename "$SCRIPT" .md)
 OUT="$ROOT/output/$STEM"; mkdir -p "$OUT"; mkdir -p "$ROOT/output"
 cd "$ROOT"
+[ -z "${SB_STYLE:-}" ] && [ -s output/SB_STYLE ] && SB_STYLE=$(tr -d " \n" < output/SB_STYLE) && export SB_STYLE  # style survives restarts
 if [ $MODE != render ]; then
 echo "== 1/5 voice";  python3 tools/gemini_tts.py "$SCRIPT" $EST
 echo "== 2/5 plan";   python3 tools/plan.py "$SCRIPT"
@@ -52,6 +53,7 @@ ffmpeg -y -v error -i "$OUT/video_noaudio.mp4" -i "public/$STEM/mix.wav" -map 0:
 rm -f "$OUT/video_noaudio.mp4"; rm -rf "$OUT/parts"
 fi
 cd "$ROOT"
+[ -z "${SB_STYLE:-}" ] && [ -s output/SB_STYLE ] && SB_STYLE=$(tr -d " \n" < output/SB_STYLE) && export SB_STYLE  # style survives restarts
 echo "== QA: repair 1-2 frame canvas glitches, then check"
 python3 tools/fixframes.py "$OUT/${STEM}_clean.mp4"
 python3 tools/fixframes.py "$OUT/${STEM}_clean.mp4" --check
