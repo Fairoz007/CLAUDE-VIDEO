@@ -33,3 +33,4 @@ All times Oman (Asia/Muscat). Shorts live inside their long video's file (sectio
 | 2027-01-02 | 7:30 PM | **Long (#22)** | [02-1930-ibn-majid-vasco-da-gama.md](2027-01-02/02-1930-ibn-majid-vasco-da-gama.md) | هل دلّ ابن ماجد فاسكو دا غاما على طريق الهند؟ الحقيقة الكاملة | Draft (Gemini), awaiting review |
 | 2027-01-04 | 3:00 PM | Long (#39) | [01-1500-kingdom-of-hormuz](2027-01-04/01-1500-kingdom-of-hormuz.md) | Kingdom of Hormuz (proofread draft by fervent-newton) |
 | 2027-01-04 | 7:30 PM | Long (#37) | [02-1930-sultana-ship-new-york](2027-01-04/02-1930-sultana-ship-new-york.md) | Sultana 1840 (proofread draft by fervent-newton) |
+| 2027-01-04 | 7:30 PM | **Long (#41)** | [02-1930-aflaj-ancient-water-system.md](2027-01-04/02-1930-aflaj-ancient-water-system.md) | الأفلاج: نظام عُماني عمره قرون ما زال يسقي القرى | Draft (Gemini), awaiting review |
