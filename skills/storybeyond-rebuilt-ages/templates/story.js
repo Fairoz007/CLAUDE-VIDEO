@@ -205,19 +205,21 @@ const WALK = 1.15;
 // follows them, and every camera move keeps a non-zero speed from the first frame to the last (no ease-to-zero holds).
 const glide = (x) => { const k = Math.max(0, Math.min(1, x)); return 0.85 * k + 0.15 * ease(k); }; // speed never below 85% of mean
 function castLayout(sh, si) {
-  const cast = sh.cast ?? []; const n = cast.length; const r = rng((sh.seed ?? si) * 13 + 7); const dur = Math.max(0.5, sh.to - sh.from);
-  const zone = zoneOf(sh); const allWalk = n > 0 && cast.every((c) => c.act === "walk" || c.act === "run");
-  // solo/all-walker shots in open sets walk along the road toward (or away from) the camera; mixed shots pass by sideways
-  const along = allWalk && (zone === "city" || zone === "desert"); const toward = r() < 0.7; const side = r() < 0.5 ? -1 : 1;
-  const halfW = zone === "interior" ? 16 : zone === "city" ? 8.5 : zone === "sea" ? 3 : 14; // room to walk sideways in this set
-  return cast.map((c, i) => { const x = c.x ?? (i - (n - 1) / 2) * 1.6, z = c.z ?? 0; const walks = c.act === "walk" || c.act === "run";
-    if (!walks) return { c, i, x0: x, z0: z, dx: 0, dz: 0, v: 0, walks };
-    let v = WALK * (c.act === "run" ? 2 : 1);
-    if (along) { const L = v * dur, dir = toward ? 1 : -1; // centred on the planned spot at mid-shot
-      return { c, i, x0: x, z0: z - dir * L / 2, dx: 0, dz: dir, v, walks }; }
-    v = Math.min(v, (2 * halfW) / dur); v = Math.max(v, 0.45); const L = v * dur; // slower cadence in small sets; feet still planted
-    const x0 = Math.max(-halfW, Math.min(halfW - L, x - L / 2)); const fwd = side > 0;
-    return { c, i, x0: fwd ? x0 : x0 + L, z0: z, dx: fwd ? 1 : -1, dz: 0, v, walks }; });
+  // FULL MOTION (owner, 2026-12-18): every character travels for the whole shot; nobody stands in one place.
+  // The cast moves as a group (formation kept) at the group pace: run 2.3 m/s if anyone runs, walk 1.15 if anyone walks,
+  // otherwise a stroll (0.7 m/s) while they talk/point/look worried. Open sets: along the road toward (70%) or away from
+  // the camera; small sets: sideways across, slowed to fit (never below 0.45 m/s).
+  // a set with nobody in it reads as a still frame (title/empty shots): a lone figure walks the road instead
+  const lone = !sh.cast?.length; const cast = lone ? [{ role: "man", act: "walk", x: 0.6, z: -4 }] : sh.cast; const n = cast.length; const r = rng((sh.seed ?? si) * 13 + 7); const dur = Math.max(0.5, sh.to - sh.from);
+  const zone = zoneOf(sh); const along = zone === "city" || zone === "desert"; const toward = r() < 0.7 && !lone; const side = r() < 0.5 ? -1 : 1; // the lone figure walks away into the distance
+  const halfW = zone === "interior" ? 16 : zone === "sea" ? 3 : 14; // room to walk sideways in this set
+  let v = cast.some((c) => c.act === "run") ? WALK * 2 : cast.some((c) => c.act === "walk") ? WALK : 0.7;
+  const pts = cast.map((c, i) => [c.x ?? (i - (n - 1) / 2) * 1.6, c.z ?? 0]);
+  if (along) { const L = v * dur, dir = toward ? 1 : -1; // centred on the planned spots at mid-shot
+    return cast.map((c, i) => ({ c, i, x0: pts[i][0], z0: pts[i][1] - dir * L / 2, dx: 0, dz: dir, v, walks: true, lone })); }
+  v = Math.max(0.45, Math.min(v, (2 * halfW - 3) / dur)); const L = v * dur; const fwd = side > 0;
+  return cast.map((c, i) => { const x0 = Math.max(-halfW, Math.min(halfW - L, pts[i][0] - L / 2));
+    return { c, i, x0: fwd ? x0 : x0 + L, z0: pts[i][1], dx: fwd ? 1 : -1, dz: 0, v, walks: true, lone }; });
 }
 const posAt = (l, lt) => [l.x0 + l.dx * l.v * lt, l.z0 + l.dz * l.v * lt];
 function camFor(sh, si, t, lay) {
@@ -228,12 +230,13 @@ function camFor(sh, si, t, lay) {
     const off = V(side * d * 0.22 * (u - 0.5), d * (1.05 - 0.38 * amt * mv), d * (0.66 - 0.26 * amt * mv)).applyAxisAngle(V(0, 1, 0), side * 0.22 * (u - 0.5));
     return { pos: c.clone().add(off), look: c.clone().add(V(side * d * 0.08 * (u - 0.5), 0, -span * 0.12)), fov: 40 }; }
   const zx = ZONES[zoneOf(sh)].position.x;
-  // framing centre: planned spots of the standing cast, CURRENT spots of walkers (camera travels with them)
-  let cx = 0, cz = 0, wx = 0, wz = 0, nw = 0; const n = lay.length;
-  lay.forEach((l) => { const [x, z] = posAt(l, lt); if (l.walks) { wx += x; wz += z; nw++; } else { cx += x; cz += z; } });
-  if (n) { const ns = n - nw; if (nw && ns) { cx = (cx / ns) * 0.55 + (wx / nw) * 0.45; cz = (cz / ns) * 0.55 + (wz / nw) * 0.45; } else if (nw) { cx = wx / nw; cz = wz / nw; } else { cx /= n; cz /= n; } }
+  // framing centre: the cast's mid-shot spot plus part of their travel, so they visibly move THROUGH the frame (approach,
+  // recede or cross by up to ~3.5 m) while the camera travels with them; a fully locked follow looks like a still
+  const lone = lay[0]?.lone; const n = lone ? 0 : lay.length; let cx = 0, cz = 0;
+  if (lay.length) { const L = lay[0].v * dur, k = 1 - Math.min(0.5, 3.5 / Math.max(L, 0.01)); const ltF = dur / 2 + k * (lt - dur / 2);
+    lay.forEach((l) => { const [x, z] = posAt(l, ltF); cx += x; cz += z; }); cx /= lay.length; cz /= lay.length; }
   const dist = n ? 4.8 + n * 0.9 + r() * 1.6 : 14 + r() * 6; let ang = (r() - 0.5) * 1.0;
-  const lead = lay.find((l) => l.walks && l.dz); if (lead && n === nw) ang *= 0.5; // walking toward/away: camera leads (or follows) down the road
+  if (lay[0]?.dz) ang *= 0.5; // walking toward/away: camera leads (or follows) down the road
   const tgt = V(zx + cx, n ? 1.35 : 2.4, cz); let pos = tgt.clone().add(V(Math.sin(ang) * dist, n ? 1.5 + r() * 0.8 : 3.5 + r() * 2, Math.cos(ang) * dist)); let look = tgt.clone();
   const toT = look.clone().sub(pos);
   switch (sh.cam ?? ["push", "orbit", "pan", "crane"][Math.floor(r() * 4)]) {
@@ -326,21 +329,26 @@ window.renderAt = (t) => {
     f.pose = ["cheer", "worried", "talk", "point"].includes(l.c.act) ? l.c.act : null; f.gesture = l.c.act === "wave" ? { t0: sh.from + 0.4, t1: sh.to } : null;
     f.anim(t, l.walks ? 1 : 0, dist); }); // walkers keep walking until the cut
   const extras = z === "map" ? 0 : Math.min(14, sh.crowd ?? 0); const xr = rng((sh.seed ?? si) * 31 + 2); const xroles = ["man", "man_red", "woman", "man", "elder", "man_red", "kid", "man"];
-  const cheering = (sh.cast ?? []).some((c) => c.act === "cheer"); const open = z === "city" || z === "desert";
+  const cheering = (sh.cast ?? []).some((c) => c.act === "cheer");
   for (let i = 0; i < extras; i++) { const role = sh.cast?.some((c) => c.role === "soldier") && i % 2 ? "soldier" : xroles[Math.floor(xr() * xroles.length)]; const f = person(role, 6 + i);
     const ex = -9 + xr() * 18, ez = -3.5 - xr() * 5, er = (xr() - 0.5) * 1.2, ew = xr(), edir = xr() < 0.5 ? 1 : -1;
-    const lead = lay.find((l) => l.walks && l.dz);
-    if (lead && open) { // walk-down-the-road shot: the crowd walks with the leader (same speed), a few metres further from the camera
-      const [, lz] = posAt(lead, lt), d = lead.v * lt + ew * 0.55; f.o.position.set(zx + Math.max(-6.5, Math.min(6.5, ex)), 0, lz + (ez + 1.5)); f.o.rotation.y = Math.atan2(0, lead.dz); f.pose = null; f.gesture = null; f.anim(t, 1, d); continue; }
-    if (open && !cheering && ew < 0.45) { // background passers-by cross the street all shot long, staying in the background band
-      const v = Math.min(WALK * (0.8 + ew * 0.5), 17 / Math.max(1, sh.to - sh.from)), d = v * lt; f.o.position.set(zx - edir * 8.5 + edir * d, 0, ez); f.o.rotation.y = edir > 0 ? Math.PI / 2 : -Math.PI / 2; f.pose = null; f.gesture = null; f.anim(t, 1, d); continue; }
-    f.o.position.set(zx + ex, 0, ez); f.o.rotation.y = er; f.pose = cheering ? "cheer" : null; f.gesture = null; f.anim(t, 0, 0); }
+    const lead = lay.find((l) => l.dz);
+    if (lead) { // walk-down-the-road shot: the crowd walks with the cast (same pace), a few metres further from the camera
+      const [, lz] = posAt(lead, lt), d = lead.v * lt + ew * 0.55; f.o.position.set(zx + Math.max(-6.5, Math.min(6.5, ex)), 0, lz + (ez + 1.5)); f.o.rotation.y = Math.atan2(0, lead.dz); f.pose = cheering ? "cheer" : null; f.gesture = null; f.anim(t, 1, d); continue; }
+    // otherwise every extra crosses the background all shot long (none stands still)
+    const span = z === "sea" ? 6 : 17, bz = z === "interior" ? -5 - (-3.5 - ez) * 0.6 : ez;
+    const v = Math.min(WALK * (0.7 + ew * 0.6), span / Math.max(1, sh.to - sh.from)), d = v * lt; f.o.position.set(zx - edir * span / 2 + edir * d, 0, bz); f.o.rotation.y = edir > 0 ? Math.PI / 2 : -Math.PI / 2; f.pose = cheering ? "cheer" : null; f.gesture = null; f.anim(t, 1, d); }
   for (const k in pools) pools[k].o.visible = used.has(k);
   // camera
   const cm = camFor(sh, si, t, lay); camera.position.copy(cm.pos); camera.lookAt(cm.look); camera.fov = cm.fov; camera.updateProjectionMatrix();
   const dir = cm.look.clone().sub(cm.pos).normalize(); faceFill.position.copy(cm.pos).addScaledVector(dir, 2.2).add(V(0.6, 0.3, 0));
   sun.position.copy(cm.look).add(V(-40, 30, 25)); sun.target.position.copy(cm.look); sun.target.updateMatrixWorld();
   // scene fade at scene changes and video ends
+  if (window.PROBE) { // scripts/charcheck.py: where every on-screen character is (no drawing), to catch anyone standing still
+    camera.updateMatrixWorld(); const out = [];
+    for (const k of used) { const o = pools[k].o, p = new THREE.Vector3(); o.getWorldPosition(p); const q = p.clone().setY(1).project(camera);
+      if (Math.abs(q.x) < 1 && Math.abs(q.y) < 1 && q.z < 1) out.push({ k, x: p.x, z: p.z, sx: q.x, sy: q.y }); }
+    return JSON.stringify({ shot: si, figs: out }); }
   composer.render();
   return overlay(t, sh);
 };

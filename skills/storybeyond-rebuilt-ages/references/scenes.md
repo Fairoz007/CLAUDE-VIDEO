@@ -23,16 +23,19 @@
 
 ## Camera and continuous motion (fixed 2026-12-18 after the freezes in videos 25 and 26)
 - Nothing on screen may stall: no still frame, no camera that slows to a stop, no character that stops mid-shot.
-- Walkers/runners walk for the WHOLE shot: path length = speed x shot length, centred on their planned spot at mid-shot.
-  Solo/all-walker shots in the city or desert walk along the road toward the camera (70%) or away, with the camera leading or
-  following at their speed; mixed shots (walker + standing cast) pass by sideways, slowed (never below 0.45 m/s) to fit the set.
-  The old rule (a fixed 4.4 m path, then idle) froze every walk shot longer than ~3.8 s (run: ~1.9 s).
+- FULL MOTION for characters (owner: "characters need to be in full motion"; nobody may stand in one place ~2 s or more):
+  every cast member travels for the whole shot. The cast moves as a group (formation kept) at the group pace: run 2.3 m/s if
+  anyone runs, walk 1.15 m/s if anyone walks, otherwise a 0.7 m/s stroll while they talk/point/look worried (walk-and-talk).
+  City/desert: along the road toward (70%) or away from the camera, which travels with them; rooms/sea: sideways across,
+  slowed to fit (never below 0.45 m/s). Poses keep moving too (talk gestures, sweeping point, rocking worried, hopping cheer),
+  heads look around. Every extra walks (with the cast down the road, or across the background). "sit" is not drawn seated.
+  The old rule (a fixed 4.4 m path, then idle; standing/talking cast never moved) froze every walk shot after ~3.8 s.
 - Camera moves use `glide()` (85% linear + 15% smoothstep): speed never drops below 85% of the mean, so no ease-out hold
   before a cut. Move size grows with shot length (x dur/8, 0.8-1.6) so long shots don't crawl. A few cm of slow seeded drift on top.
 - Map shots move too: a visible push/pull (about 25% of the height) and a slight lateral slide.
-- Background extras in open sets: about half walk along the street all shot long.
 - Frame heads in; vary sizes (street wide, low-angle leader, side dolly at the tent, crane-up pull-back at the end).
-- Gate: `python3 scripts/motioncheck.py video.mp4` must pass (no freezedetect hit, no mpdecimate run, no still run >= 0.5 s)
+- Gates: before rendering, `scripts/charcheck.py` (page probe, no drawing: no on-screen character moves < 0.3 m in any 2 s);
+  after, `python3 scripts/motioncheck.py video.mp4` must pass (no freezedetect hit, no mpdecimate run, no still run >= 0.5 s)
   before delivery; look at frames around anything it lists.
 
 ## Friendly cartoon Gulf characters (v2, owner's request)

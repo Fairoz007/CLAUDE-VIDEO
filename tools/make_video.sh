@@ -26,6 +26,7 @@ RA="$ROOT/output/ra"; python3 tools/subs.py "$SCRIPT" >/dev/null
 cp skills/storybeyond-rebuilt-ages/templates/{story.js,story.html,gulf.js} "$RA/src/"  # always the current skill (motion fix 2026-12-18)
 mkdir -p "$RA/videos/$STEM"; cp "studio/public/$STEM/plan.json" "$RA/videos/$STEM/plan.json"; cp "$OUT/captions.json" "$RA/videos/$STEM/captions.json"
 DUR=$(python3 -c "import json;print(json.load(open('studio/public/$STEM/plan.json'))['plan']['duration'])")
+(cd "$RA" && PAGE="src/story.html?v=$STEM" python3 "$ROOT/skills/storybeyond-rebuilt-ages/scripts/charcheck.py") || { echo "!! a character stands still >= 2 s (full-motion rule): not rendered"; exit 1; }
 (cd "$RA" && PAGE="src/story.html?v=$STEM" OUT="$STEM.mp4" WORKERS=${SB_WORKERS:-4} python3 tools/render.py pvideo 0 "$DUR")
 ffmpeg -y -v error -i "$RA/build/$STEM.mp4" -i "studio/public/$STEM/mix.wav" -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest "$OUT/${STEM}_clean.mp4"
 rm -f "$RA/build/$STEM.mp4"

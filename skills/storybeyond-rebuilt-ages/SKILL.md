@@ -44,7 +44,8 @@ Status: **sample stage**. Fairoz reviews a 30 s sample first. Until they say go,
 - Narration clearly over everything else; captions readable at phone size.
 - Check every on-screen hand as stills and motion before rendering; if a hand pose can't be verified, don't show it.
 - Name the three weakest things after each render and fix the worst before delivery.
-- Continuous cinematic motion: walkers keep walking until the cut, cameras never ease to a stop, no still runs >= 0.5 s (motioncheck.py).
+- Full motion: every character keeps travelling the whole shot (nobody stands in one place >= 2 s: scripts/charcheck.py before
+  rendering), cameras never ease to a stop, no still picture >= 0.5 s (scripts/motioncheck.py after). make_video.sh runs both.
 
 ## Speed (measured 2026-12-17, 4-core cloud box, SwiftShader, full 1920x1080, no quality change)
 - One headless page uses about one CPU core: 0.47 frames/s.
