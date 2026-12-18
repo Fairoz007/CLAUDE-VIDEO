@@ -1,0 +1,216 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 2
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "ليلة الاكتشاف",
+   "title": "صدمة غير متوقعة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "room",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "title",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "card": {
+   "date": "",
+   "title": "قصة خيالية",
+   "sub": "من نسج الخيال",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    46.6753,
+    24.7136
+   ],
+   "span": 12,
+   "highlight": [
+    "SAU"
+   ]
+  },
+  "card": {
+   "date": "",
+   "title": "البحث عن الحقيقة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "city",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "worried",
+    "x": -2,
+    "z": 4
+   },
+   {
+    "role": "worker",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "city",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 4
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 4
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "بعد ستة أشهر",
+   "title": "المواجهة الصامتة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 2
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "city",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "sad",
+    "x": 0,
+    "z": 5
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "",
+   "title": "الرحيل الأخير",
+   "sub": "بيوت من ورق",
+   "pos": "center"
+  }
+ }
+]
