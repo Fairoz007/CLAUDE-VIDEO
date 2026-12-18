@@ -72,3 +72,10 @@ Burned-in captions and the `.srt` are in ENGLISH (owner's decision 2026-12-17); 
 The Arabic narration is kept as recorded. `tools/sound.py` (run in the prep step) adds the same synthesized music bed and
 sound effects as the old cartoon videos (no paid API, nothing downloaded) and mixes to -14 LUFS: `studio/public/<stem>/mix.wav`.
 The 3D render is muxed with that mix, and the Shorts are cut from the mixed video, so they carry music and effects too.
+
+## Captions in the picture: one-word pop (owner's request 2026-12-17)
+English captions are drawn ONE WORD AT A TIME, centred low (y ≈ 86%), 84 px Cairo Black, white with a thick dark stroke
+(every third word gold), each word popping in (scale 0.6 → 1.15 → 1.0 over 0.16 s). Word timing = the cue's time split by
+word length. Shorts use the same pop style through ASS transforms (`tools/shorts.py` with SB_STYLE=3d).
+The uploaded `.srt` stays normal (phrases of up to ~10 words). Reference look: SAMPLE-gaddafi-3d-english-music-10s.mp4
+(approved) plus these pop captions.

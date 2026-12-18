@@ -249,9 +249,14 @@ for (const [n, f] of [["Cairo", "Cairo.ttf"], ["Tajawal", "Tajawal-Bold.ttf"]]) 
 function wrap(txt, maxW) { const words = txt.split(" "), lines = [""]; for (const w of words) { const tr = (lines.at(-1) + " " + w).trim(); if (g2.measureText(tr).width > maxW && lines.at(-1)) lines.push(w); else lines[lines.length - 1] = tr; } return lines; }
 function overlay(t, sh) {
   g2.clearRect(0, 0, W, H); g2.drawImage(renderer.domElement, 0, 0); g2.lineJoin = "round";
-  const c = CAPS.find((x) => t >= x.s && t < x.e + 0.05);
-  if (c) { const a = Math.max(0, Math.min(1, (t - c.s) / 0.15, (c.e + 0.05 - t) / 0.15)); g2.globalAlpha = a; g2.direction = "ltr"; g2.textAlign = "center"; g2.font = "700 50px Cairo";
-    const lines = wrap(c.text, 1500); lines.forEach((ln, i) => { const y = H * 0.885 - (lines.length - 1 - i) * 60; g2.lineWidth = 10; g2.strokeStyle = "rgba(10,8,12,.95)"; g2.strokeText(ln, W / 2, y); g2.fillStyle = "#fff4e2"; g2.fillText(ln, W / 2, y); }); g2.globalAlpha = 1; }
+  // one-word "pop" captions: each word of the cue in turn, timed by its length, pops in with a small overshoot
+  const c = CAPS.find((x) => t >= x.s && t < x.e);
+  if (c) { const ws = c.text.split(/\s+/).filter(Boolean); const tot = ws.reduce((n, w) => n + w.length + 2, 0); let w0 = c.s, wi = ws.length - 1;
+    for (let i = 0; i < ws.length; i++) { const d = ((c.e - c.s) * (ws[i].length + 2)) / tot; if (t < w0 + d) { wi = i; break; } w0 += d; }
+    const k = Math.min(1, (t - w0) / 0.16); const pop = k < 1 ? 0.6 + 0.55 * Math.sin(k * Math.PI * 0.75) : 1; // 0.6 -> ~1.15 -> 1
+    g2.save(); g2.translate(W / 2, H * 0.865); g2.scale(pop, pop); g2.direction = "ltr"; g2.textAlign = "center"; g2.textBaseline = "middle";
+    g2.font = "900 84px Cairo"; g2.lineWidth = 14; g2.strokeStyle = "rgba(10,8,12,.95)"; g2.strokeText(ws[wi], 0, 0);
+    g2.fillStyle = wi % 3 === 2 ? "#f2c27a" : "#ffffff"; g2.fillText(ws[wi], 0, 0); g2.restore(); }
   const cd = sh.card; if (cd && (cd.date || cd.title)) { const lt = t - sh.from, dur = sh.to - sh.from; const a = Math.max(0, Math.min(1, (lt - 0.3) / 0.4, (dur - 0.2 - lt) / 0.4));
     g2.globalAlpha = a; g2.direction = "rtl"; g2.textAlign = "center"; const big = sh.set === "title"; g2.font = `900 ${big ? 96 : 70}px Tajawal`; g2.lineWidth = 10; g2.strokeStyle = "rgba(12,8,6,.92)"; g2.fillStyle = "#f2c27a";
     const y = big ? H * 0.42 : H * 0.15; const main = cd.date ?? cd.title; g2.strokeText(main, W / 2, y); g2.fillText(main, W / 2, y);
