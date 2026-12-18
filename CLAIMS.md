@@ -29,3 +29,4 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - البصرة: المدينة التي صنعت علوم العرب — claimed by session story-beyond-1 (2026-12-23)
 - سمرقند: جوهرة طريق الحرير — claimed by session story-beyond-1 (2026-12-23)
 - الحيرة: مملكة المناذرة العربية قبل الإسلام — claimed by session story-beyond-1 (2026-12-23)
+- القسطنطينية 1453: كيف سقطت المدينة التي لا تسقط؟ — claimed by session story-beyond-1 (2026-12-24)
