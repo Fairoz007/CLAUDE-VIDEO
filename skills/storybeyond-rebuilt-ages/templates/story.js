@@ -224,6 +224,12 @@ const ROLE = { man: { kind: "man", ghutra: "white" }, man_red: { kind: "man", gh
 // pre-modern stories (plan.era === "old", set by tools/fn_era.py): no overalls, suits or nurses; robed townsfolk instead
 if (PLAN.era === "old") { ROLE.worker = { kind: "man", ghutra: "red" }; ROLE.diplomat = { kind: "elder" }; ROLE.nurse = { kind: "woman" }; }
 const pools = {}; const used = new Set();
+// mouth by emotion (the rig's mouth is a smile arc): frown for sad/worried/stern/angry, open for surprised, flat for neutral
+function face(f, fc = "neutral") { const m = f.mouth; if (!m) return; const ty = m.scale.y;
+  if (["sad", "worried", "stern", "angry", "crying"].includes(fc)) { m.rotation.z = 0; m.position.y = -0.125; m.scale.set(1, Math.min(ty, 1.2), 1); }
+  else if (fc === "surprised" || fc === "shocked") { m.rotation.z = Math.PI; m.position.y = -0.1; m.scale.set(0.6, 2.2, 1); }
+  else if (fc === "happy" || fc === "smile") { m.rotation.z = Math.PI; m.position.y = -0.1; m.scale.set(1, ty, 1); }
+  else { m.rotation.z = Math.PI; m.position.y = -0.11; m.scale.set(1, Math.max(0.25, ty * 0.25), 1); } }
 function person(role, idx) { const key = role + idx; if (!pools[key]) { const f = makeGulf({ ...(ROLE[role] ?? ROLE.man), skin: idx % 4, seed: idx * 3 + role.length, robe: [0xf3efe6, 0xe9e1cf, 0xdedad2, 0xf6f2ea][idx % 4] }); scene.add(f.o); pools[key] = f; } used.add(key); return pools[key]; }
 
 /* ================= shots ================= */
@@ -331,10 +337,10 @@ window.renderAt = (t) => {
   lay.forEach((l, i) => { const f = person(l.c.role, i); const dist = l.walks ? Math.min(Math.abs(l.x1 - l.x0), lt * WALK * (l.c.act === "run" ? 2 : 1)) : 0;
     const x = l.walks ? l.x0 + Math.sign(l.x1 - l.x0) * dist : l.x0; f.o.position.set(zx + x, z === "sea" ? 0.57 : 0, l.z0); f.o.rotation.y = l.walks ? (l.x1 > l.x0 ? Math.PI / 2 : -Math.PI / 2) : Math.atan2(camera.position.x - f.o.position.x, camera.position.z - f.o.position.z) * 0.6;
     f.pose = ["cheer", "worried", "talk", "point"].includes(l.c.act) ? l.c.act : null; f.gesture = l.c.act === "wave" ? { t0: sh.from + 0.4, t1: sh.to } : null;
-    const moving = l.walks && dist < Math.abs(l.x1 - l.x0); f.anim(t, moving ? 1 : 0, dist); });
+    const moving = l.walks && dist < Math.abs(l.x1 - l.x0); f.anim(t, moving ? 1 : 0, dist); face(f, l.c.face); });
   const extras = z === "map" ? 0 : Math.min(14, sh.crowd ?? 0); const xr = rng((sh.seed ?? si) * 31 + 2); const xroles = ["man", "man_red", "woman", "man", "elder", "man_red", "kid", "man"];
   for (let i = 0; i < extras; i++) { const role = sh.cast?.some((c) => c.role === "soldier") && i % 2 ? "soldier" : xroles[Math.floor(xr() * xroles.length)]; const f = person(role, 6 + i);
-    f.o.position.set(zx - 9 + xr() * 18, z === "sea" ? 0.57 : 0, -3.5 - xr() * 5); f.o.rotation.y = (xr() - 0.5) * 1.2; f.pose = (sh.cast ?? []).some((c) => c.act === "cheer") ? "cheer" : null; f.gesture = null; f.anim(t, 0, 0); }
+    f.o.position.set(zx - 9 + xr() * 18, z === "sea" ? 0.57 : 0, -3.5 - xr() * 5); f.o.rotation.y = (xr() - 0.5) * 1.2; f.pose = (sh.cast ?? []).some((c) => c.act === "cheer") ? "cheer" : null; f.gesture = null; f.anim(t, 0, 0); face(f, PLAN.genre === "fiction" ? "neutral" : "happy"); }
   for (const k in pools) pools[k].o.visible = used.has(k);
   // camera
   const cm = camFor(sh, si, t, lay); camera.position.copy(cm.pos); camera.lookAt(cm.look); camera.fov = cm.fov * (VERT ? 1.5 : 1); camera.updateProjectionMatrix();

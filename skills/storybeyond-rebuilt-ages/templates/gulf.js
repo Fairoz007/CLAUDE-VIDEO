@@ -69,12 +69,12 @@ export function makeGulf(opts = {}) {
     head.add(eye); eyes.push({ eye, lid, pupil });
   }
   const nose = new THREE.Mesh(new THREE.SphereGeometry(0.035, 12, 10), skinM); nose.position.set(0, -0.03, 0.24); nose.scale.set(0.9, 1, 1.1); head.add(nose);
-  const mouth = new THREE.Mesh(new THREE.TorusGeometry(0.045, 0.011, 8, 16, Math.PI), M(0x5a2a1c, 0.5)); mouth.rotation.z = Math.PI; mouth.position.set(0, -0.1, 0.225); head.add(mouth);
+  const mouth = new THREE.Mesh(new THREE.TorusGeometry(0.045, 0.011, 8, 16, Math.PI), M(0x7a2a22, 0.5)); mouth.rotation.z = Math.PI; mouth.position.set(0, -0.1, 0.262); head.add(mouth); // in front of the chin beard so expressions read
   if (!beard && isOfficer) { const m2 = new THREE.Mesh(new THREE.CapsuleGeometry(0.016, 0.08, 4, 8), M(0x1c140f)); m2.rotation.z = Math.PI / 2; m2.position.set(0, -0.065, 0.24); head.add(m2); }
   if (beard && !isWoman) {
-    const b = new THREE.Mesh(new THREE.SphereGeometry(0.255, 24, 16, Math.PI * 0.15, Math.PI * 0.7, Math.PI * 0.55, Math.PI * 0.4), M(beardColor, 0.9));
+    const b = new THREE.Mesh(new THREE.SphereGeometry(0.252, 24, 16, Math.PI * 0.18, Math.PI * 0.64, Math.PI * 0.66, Math.PI * 0.3), M(beardColor, 0.9));
     b.rotation.y = Math.PI * 0.5 - Math.PI * 0.5; b.scale.set(1.02, 1.08, 1.0); head.add(b);
-    const mous = new THREE.Mesh(new THREE.CapsuleGeometry(0.014, 0.07, 4, 8), M(beardColor)); mous.rotation.z = Math.PI / 2; mous.position.set(0, -0.07, 0.235); head.add(mous);
+    const mous = new THREE.Mesh(new THREE.CapsuleGeometry(0.014, 0.07, 4, 8), M(beardColor)); mous.rotation.z = Math.PI / 2; mous.position.set(0, -0.06, 0.245); head.add(mous);
   }
   // headwear
   if (kind === "soldier") {

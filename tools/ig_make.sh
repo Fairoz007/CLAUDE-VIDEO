@@ -19,7 +19,7 @@ fi
 echo "== render 3D vertical"
 python3 tools/subs.py "$SCRIPT" >/dev/null
 mkdir -p "$RA/videos/$STEM"; cp "studio/public/$STEM/plan.json" "$RA/videos/$STEM/plan.json"; cp "$OUT/captions.json" "$RA/videos/$STEM/captions.json"
-python3 tools/fn_era.py "$SCRIPT" "$RA/videos/$STEM/plan.json"; cp skills/storybeyond-rebuilt-ages/templates/story.js "$RA/src/story.js"
+python3 tools/fn_era.py "$SCRIPT" "$RA/videos/$STEM/plan.json"; cp skills/storybeyond-rebuilt-ages/templates/story.js skills/storybeyond-rebuilt-ages/templates/gulf.js "$RA/src/"
 DUR=$(python3 -c "import json;print(json.load(open('studio/public/$STEM/plan.json'))['plan']['duration'])")
 CH=$(python3 -c "import math;print(math.ceil($DUR*30/${SB_WORKERS:-4})+1)")
 (cd "$RA" && SIZE=1080x1920 CHUNK=${SB_CHUNK:-$CH} PAGE="src/story.html?v=$STEM&size=1080x1920" OUT="ig_$STEM.mp4" WORKERS=${SB_WORKERS:-4} \
