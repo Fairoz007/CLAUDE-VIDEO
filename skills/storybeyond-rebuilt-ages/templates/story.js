@@ -239,18 +239,20 @@ function camFor(sh, si, t, lay) {
     const off = V(side * d * 0.22 * (u - 0.5), d * (1.05 - 0.38 * amt * mv), d * (0.66 - 0.26 * amt * mv)).applyAxisAngle(V(0, 1, 0), side * 0.22 * (u - 0.5));
     return { pos: c.clone().add(off), look: c.clone().add(V(side * d * 0.08 * (u - 0.5), 0, -span * 0.12)), fov: 40 }; }
   const zx = ZONES[zoneOf(sh)].position.x;
+  // (approach toward the lens is capped at 2.5 m)
   // framing centre: the cast's mid-shot spot plus part of their travel, so they visibly move THROUGH the frame (approach,
   // recede or cross by up to ~3.5 m) while the camera travels with them; a fully locked follow looks like a still
   const lone = lay[0]?.lone; const n = lone ? 0 : lay.length; let cx = 0, cz = 0;
-  if (lay.length) { const L = lay[0].v * dur, k = 1 - Math.min(0.5, 3.5 / Math.max(L, 0.01)); const ltF = dur / 2 + k * (lt - dur / 2);
+  if (lay.length) { const L = lay[0].v * dur, k = 1 - Math.min(0.5, (lay[0].dz > 0 ? 2.5 : 3.5) / Math.max(L, 0.01)); const ltF = dur / 2 + k * (lt - dur / 2);
     lay.forEach((l) => { const [x, z] = posAt(l, ltF); cx += x; cz += z; }); cx /= lay.length; cz /= lay.length; }
   const dist = n ? 4.8 + n * 0.9 + r() * 1.6 : 14 + r() * 6; let ang = (r() - 0.5) * 1.0;
   if (lay[0]?.dz) ang *= 0.5; // walking toward/away: camera leads (or follows) down the road
-  // lone figure (empty/title set): low follow ~7.5 m behind, figure large in the lower third under the centre card
-  const tgt = V(zx + cx, lone ? 2.3 : n ? 1.35 : 2.4, cz); const hgt = n ? 1.5 + r() * 0.8 : 3.5 + r() * 2;
-  let pos = tgt.clone().add(lone ? V(Math.sin(ang) * 7.5, -0.3, Math.cos(ang) * 7.5) : V(Math.sin(ang) * dist, hgt, Math.cos(ang) * dist)); let look = tgt.clone();
+  // lone figure (empty/title set): eye-level follow ~10 m behind, whole figure in the lower third under the centre card
+  const tgt = V(zx + cx, lone ? 2.6 : n ? 1.35 : 2.4, cz); const hgt = n ? 1.5 + r() * 0.8 : 3.5 + r() * 2;
+  let pos = tgt.clone().add(lone ? V(Math.sin(ang) * 10, 0, Math.cos(ang) * 10) : V(Math.sin(ang) * dist, hgt, Math.cos(ang) * dist)); let look = tgt.clone();
   const toT = look.clone().sub(pos);
-  switch (sh.cam ?? ["push", "orbit", "pan", "crane"][Math.floor(r() * 4)]) {
+  let cam = sh.cam ?? ["push", "orbit", "pan", "crane"][Math.floor(r() * 4)]; if (cam === "push" && lay[0]?.dz > 0 && !lone) cam = "pull"; // cast coming toward us: back away, don't push into them
+  switch (cam) {
     case "push": pos.addScaledVector(toT, 0.24 * amt * u); break;
     case "pull": pos.addScaledVector(toT, 0.24 * amt * (1 - u)); break;
     case "orbit": { const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * 0.5 * amt * (u - 0.5)); pos = look.clone().add(off); break; }
