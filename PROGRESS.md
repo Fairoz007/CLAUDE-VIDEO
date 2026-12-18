@@ -34,6 +34,7 @@ A video counts once it is delivered (long + 3 Shorts + .srt + metadata) and its 
 | 27/100 | 01-1500-the-mamluks-empire | The Mamluks |
 | 28/100 | 03-2200-bab-al-mandab-strait | Bab al-Mandab |
 | 29/100 | 03-2200-fall-of-gaddafi | 25 Fall of Gaddafi (delivered by the old worker session) |
+| 30/100 | 02-1930-kingdom-of-saba | 26 Kingdom of Saba — مملكة سبأ: لماذا ما زال العالم يبحث عن بلقيس؟ | The Kingdom of Saba |
 
 ## Not counted
 - Duplicates rendered twice by different workers (Saddam, pearls, Putin) count once.
