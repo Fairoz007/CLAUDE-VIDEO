@@ -28,5 +28,6 @@ Each worker session appends here after a video passes QA (0 glitch frames) and i
 | 22/100 | 01-1500-zanzibar-revolution-1964 | ثورة زنجبار 1964: كيف انتهى الحكم العُماني في ليلة واحدة؟ — The Zanzibar Revolution of 1964 (Drive #27, great-cori, 3D style) | 2026-12-18 |
 | 23/100 | 01-2200-majlis-al-jinn-cave | مجلس الجن: الكهف العملاق الذي يخشاه أهل جبال عُمان — Majlis al Jinn (Drive #31, great-cori, horror line) | 2026-12-18 |
 | 24/100 | 01-2200-bu-daryah-sea-legend | بو درياه: وحش البحر الذي يخشاه بحارة عُمان — Bu Daryah (Drive #35, great-cori, horror line) | 2026-12-18 |
+| 25/100 | 01-2200-silwa-mountain-legend | السعلوة: المرأة الوحش في حكايات جبال عُمان — Al-Si'lwa (Drive #37, great-cori, horror line) | 2026-12-18 |
 
 Note: October 1973 was made by two workers; it counts once (stem 03-2200-october-war-1973). Worker 2's Saddam, pearl and Putin copies don't count.
