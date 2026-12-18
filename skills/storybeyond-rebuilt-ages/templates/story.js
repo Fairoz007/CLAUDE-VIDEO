@@ -126,6 +126,15 @@ const ZONES = {};
   for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), d = Math.hypot(x, y); p.setZ(i, (Math.sin(x * 0.07 + y * 0.03) * 1.6 + Math.sin(x * 0.021 - y * 0.05) * 2.4) * Math.min(1, Math.max(0, (d - 16) / 30))); }
   sg.computeVertexNormals(); const sand = new THREE.Mesh(sg, pbr("aerial_sand", 60, 60, 0xd2ae7e)); sand.rotation.x = -Math.PI / 2; sand.receiveShadow = true; g.add(sand);
   const track = new THREE.Mesh(new THREE.PlaneGeometry(6, 300), pbr("road_damaged", 1.5, 60, 0x8a7a62)); track.rotation.x = -Math.PI / 2; track.position.set(0, 0.02, 0); track.rotation.z = Math.PI / 2; g.add(track); g.userData.road = track;
+  // rocks and dry shrubs scattered over the dunes: landmarks, so camera moves read as motion (plain night sand looked still)
+  { const hgt = (x, z) => { const y = -z, d = Math.hypot(x, y); return (Math.sin(x * 0.07 + y * 0.03) * 1.6 + Math.sin(x * 0.021 - y * 0.05) * 2.4) * Math.min(1, Math.max(0, (d - 16) / 30)); };
+    const rr = rng(4242), m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler();
+    const rocks = new THREE.InstancedMesh(new THREE.DodecahedronGeometry(1, 0), M(0x7d6450, 0.95), 700), bush = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 0), M(0x5a5230, 1), 260);
+    for (const [im, N, s0, s1] of [[rocks, 700, 0.15, 0.9], [bush, 260, 0.25, 0.6]]) for (let i = 0; i < N; i++) { let x, z;
+      do { x = (rr() - 0.5) * 300; z = (rr() - 0.5) * 300; } while (Math.abs(z) < 4 || (Math.abs(x) < 5.5 && Math.abs(z) < 40) || (Math.abs(x) < 11 && z > -20 && z < -4));
+      const sc = s0 + rr() * (s1 - s0); e.set(rr() * 3, rr() * 6, rr() * 3); q.setFromEuler(e);
+      m4.compose(V(x, hgt(x, z) + sc * 0.25, z), q, V(sc * (0.8 + rr() * 0.6), sc * (im === bush ? 0.7 : 0.45), sc * (0.8 + rr() * 0.6))); im.setMatrixAt(i, m4); }
+    rocks.receiveShadow = bush.receiveShadow = true; g.add(rocks, bush); }
   // tent (only with props tent / majlis) at z=-10
   const tent = new THREE.Group(); g.add(tent); g.userData.tent = tent; tent.position.set(0, 0, -12);
   const weave = canvasTex(512, 512, (c) => { const r = rng(3); for (let y = 0; y < 512; y += 4) { const b = 34 + r() * 22; c.fillStyle = `rgb(${b + 26},${b + 14},${b + 2})`; c.fillRect(0, y, 512, 4); } for (let y = 0; y < 512; y += 64) { c.fillStyle = "rgba(150,110,60,.55)"; c.fillRect(0, y, 512, 6); } });
@@ -237,7 +246,9 @@ function camFor(sh, si, t, lay) {
     lay.forEach((l) => { const [x, z] = posAt(l, ltF); cx += x; cz += z; }); cx /= lay.length; cz /= lay.length; }
   const dist = n ? 4.8 + n * 0.9 + r() * 1.6 : 14 + r() * 6; let ang = (r() - 0.5) * 1.0;
   if (lay[0]?.dz) ang *= 0.5; // walking toward/away: camera leads (or follows) down the road
-  const tgt = V(zx + cx, n ? 1.35 : 2.4, cz); let pos = tgt.clone().add(V(Math.sin(ang) * dist, n ? 1.5 + r() * 0.8 : 3.5 + r() * 2, Math.cos(ang) * dist)); let look = tgt.clone();
+  // lone figure (empty/title set): low follow ~7.5 m behind, figure large in the lower third under the centre card
+  const tgt = V(zx + cx, lone ? 2.3 : n ? 1.35 : 2.4, cz); const hgt = n ? 1.5 + r() * 0.8 : 3.5 + r() * 2;
+  let pos = tgt.clone().add(lone ? V(Math.sin(ang) * 7.5, -0.3, Math.cos(ang) * 7.5) : V(Math.sin(ang) * dist, hgt, Math.cos(ang) * dist)); let look = tgt.clone();
   const toT = look.clone().sub(pos);
   switch (sh.cam ?? ["push", "orbit", "pan", "crane"][Math.floor(r() * 4)]) {
     case "push": pos.addScaledVector(toT, 0.24 * amt * u); break;
@@ -247,9 +258,13 @@ function camFor(sh, si, t, lay) {
     case "crane": pos.y += 4.5 * u - 1.2; pos.addScaledVector(toT, 0.08 * u); break;
     case "aerial": { pos.y += 14; pos.addScaledVector(toT, -0.6); const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * 0.3 * amt * u); pos = look.clone().add(off); break; }
   }
+  // parallax: push/pull/crane also arc gently round the subject so the background slides; the lone figure in an empty/title
+  // set gets a slow orbit (a wide shot over plain ground otherwise reads as a still)
+  { const cm = sh.cam ?? "", arc = lone ? 0.6 : ["push", "pull", "crane", ""].includes(cm) ? 0.16 * amt : 0;
+    if (arc) { const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * arc * (u - 0.5)); pos = look.clone().add(off); } }
   // slow seeded drift (a few cm) so even a gentle move never reads as a locked-off still
   const sd = (sh.seed ?? si) * 7.3; pos.x += (vnoise(t * 0.35 + sd) - 0.5) * 0.12; pos.y += (vnoise(t * 0.3 + sd + 40) - 0.5) * 0.08;
-  return { pos, look, fov: n === 1 ? 32 : 36 };
+  return { pos, look, fov: lone ? 34 : n === 1 ? 32 : 36 };
 }
 
 /* ================= post: bloom -> paint ================= */
@@ -348,7 +363,7 @@ window.renderAt = (t) => {
     camera.updateMatrixWorld(); const out = [];
     for (const k of used) { const o = pools[k].o, p = new THREE.Vector3(); o.getWorldPosition(p); const q = p.clone().setY(1).project(camera);
       if (Math.abs(q.x) < 1 && Math.abs(q.y) < 1 && q.z < 1) out.push({ k, x: p.x, z: p.z, sx: q.x, sy: q.y }); }
-    return JSON.stringify({ shot: si, figs: out }); }
+    return JSON.stringify({ shot: si, figs: out, cam: camera.position.toArray().map((v) => +v.toFixed(2)), look: cm.look.toArray().map((v) => +v.toFixed(2)) }); }
   composer.render();
   return overlay(t, sh);
 };

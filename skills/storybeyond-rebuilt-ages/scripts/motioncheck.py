@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Freeze gate for a finished render (run before delivery; exit 1 if the picture stalls).
 Checks 3 ways: ffmpeg freezedetect, mpdecimate (runs of near-identical frames) and per-frame motion
-(estimated displacement in px/frame at 1080p = |frame diff| / |gradient| on 320x180 gray frames, top 80% of the
-picture so captions popping in don't hide a frozen shot). Still = moving less than --low px/frame (default 0.5).
+(estimated displacement in px/frame at 1080p = |frame diff| / |gradient| per region of an 8x6 grid on 320x180 gray frames,
+upper-quartile region per frame, top 80% of the picture so captions popping in don't hide a frozen shot). Still = moving less than --low px/frame (default 0.5).
   python3 scripts/motioncheck.py VIDEO.mp4 [--low 0.35] [--max 0.5]
 A "still run" is >= --max seconds where every frame moves less than --low. Cuts and fades are not stills."""
 import argparse, re, subprocess, sys
@@ -26,9 +26,15 @@ while True:
     b = p.stdout.read(SW * SH)
     if len(b) < SW * SH: break
     f = np.frombuffer(b, np.uint8).reshape(SH, SW)[: int(SH * 0.8)].astype(np.float32)
-    if prev is not None:  # |frame diff| / |image gradient| on textured pixels ~ how far the picture moved, in px (flat maps aren't penalised)
-        m = (f + prev) / 2; g = np.abs(np.diff(m, axis=1))[:-1, :] + np.abs(np.diff(m, axis=0))[:, :-1]; w = g > 4
-        d.append(float(np.abs(f - prev)[:-1, :-1][w].mean() / g[w].mean()) * 1920 / SW if w.sum() > 50 else 0.0)
+    if prev is not None:  # estimated displacement (px/frame at 1080p) = |diff| / |gradient| per region of an 8x6 grid; the frame
+        # scores its upper-quartile region, so static text (title cards, watermark) can't mask a moving picture or vice versa
+        m = (f + prev) / 2; g = np.zeros_like(m); g[:-1, :-1] = np.abs(np.diff(m, axis=1))[:-1, :] + np.abs(np.diff(m, axis=0))[:, :-1]; dd = np.abs(f - prev)
+        bh, bw, vals = f.shape[0] // 6, SW // 8, []
+        for by in range(6):
+            for bx in range(8):
+                gg = g[by * bh:(by + 1) * bh, bx * bw:(bx + 1) * bw]; w = gg > 3
+                if w.sum() > 20: vals.append(dd[by * bh:(by + 1) * bh, bx * bw:(bx + 1) * bw][w].mean() / gg[w].mean())
+        d.append(float(np.percentile(vals, 75)) * 1920 / SW if len(vals) >= 4 else 0.0)
     prev = f
 d = np.array(d); runs, i = [], 0
 while i < len(d):

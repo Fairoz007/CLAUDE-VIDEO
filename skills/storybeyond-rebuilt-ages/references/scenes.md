@@ -32,6 +32,10 @@
   The old rule (a fixed 4.4 m path, then idle; standing/talking cast never moved) froze every walk shot after ~3.8 s.
 - Camera moves use `glide()` (85% linear + 15% smoothstep): speed never drops below 85% of the mean, so no ease-out hold
   before a cut. Move size grows with shot length (x dur/8, 0.8-1.6) so long shots don't crawl. A few cm of slow seeded drift on top.
+- Push/pull/crane also arc gently round the subject (parallax); the camera follows only part of the cast's travel, so they
+  visibly approach, recede or cross the frame (up to ~3.5 m). An empty or title set gets a lone figure walking away into the
+  distance, framed low behind them (lower third, under the centre card) with a slow orbit.
+- The desert has scattered rocks and dry shrubs (landmarks): plain night sand gave a moving camera nothing to show.
 - Map shots move too: a visible push/pull (about 25% of the height) and a slight lateral slide.
 - Frame heads in; vary sizes (street wide, low-angle leader, side dolly at the tent, crane-up pull-back at the end).
 - Gates: before rendering, `scripts/charcheck.py` (page probe, no drawing: no on-screen character moves < 0.3 m in any 2 s);
