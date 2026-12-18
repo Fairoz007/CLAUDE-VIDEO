@@ -1,0 +1,164 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "sad",
+    "x": -2,
+    "z": 4
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "stern",
+    "x": 2,
+    "z": 2
+   }
+  ],
+  "props": [
+   "radio"
+  ],
+  "card": {
+   "date": "الليلة",
+   "title": "التجاهل الزوجي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "map",
+  "light": "night",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    46.6753,
+    24.7136
+   ],
+   "span": 12,
+   "highlight": [
+    "SAU"
+   ],
+   "pins": [
+    {
+     "at": [
+      46.6753,
+      24.7136
+     ],
+     "label": "الرياض"
+    }
+   ]
+  },
+  "card": {
+   "date": "بعد 9 سنوات",
+   "title": "مدينة الرياض",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "city",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "neutral",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "البحث عن الاهتمام",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "room",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "surprised",
+    "x": -1,
+    "z": 4
+   }
+  ],
+  "fx": [
+   "smoke",
+   "shutters"
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "council",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": -2,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": 2,
+    "z": 3
+   }
+  ],
+  "card": {
+   "title": "المواجهة الصعبة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "city",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "sad",
+    "x": 0,
+    "z": 5
+   }
+  ],
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "البيوت تبنى بالاهتمام",
+   "sub": "قصة خيالية",
+   "pos": "bottom"
+  }
+ }
+]
