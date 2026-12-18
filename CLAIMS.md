@@ -18,3 +18,4 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - القسطنطينية 1453: كيف سقطت المدينة التي لا تسقط؟ — claimed by session worker-3 (2027-01-09)
 - plan #22 — claimed by sharp-fermi (2026-12-18)
 - plan #39 Kingdom of Hormuz and plan #37 Sultana 1840 (proofread drafts released by fervent-newton) — claimed by sharp-fermi (2026-12-18)
+- plan #41 — claimed by sharp-fermi (2026-12-18)
