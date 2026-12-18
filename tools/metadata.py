@@ -50,7 +50,7 @@ def enrich(stem, md, tl, final, paras, shorts):
               "Chapter chunks (in order):\n" + "\n".join(f"{i+1}. {g['text']}" for i, g in enumerate(groups)))
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": 0.4}}
     try:
-        _, parts = call(["gemini-3.8-flash", "gemini-flash-latest"], body, "metadata")
+        _, parts = call(["gemini-3.8-flash", "gemini-3.5-flash", "gemini-flash-latest", "gemini-3.5-flash-lite"], body, "metadata")
         e = json.loads("".join(p.get("text", "") for p in parts))
     except (SystemExit, Exception) as ex:
         print(f"metadata enrichment skipped: {ex}"); return None
