@@ -95,6 +95,12 @@ def make_shots(md, scenes):
         lines += [f"{i}.{k} {s}" for k, s in enumerate(sents, 1)]
     n_sent = sum(len(s) for s in scenes)
     need = f"\nYou MUST output at least {int(n_sent / 1.5)} shots in total (about {n_sent} sentences). Count them.\n"
+    if "Content sheet #:** fiction" in md:  # fictional family drama: people and places, not maps
+        need += ("\nTHIS IS A FICTIONAL MODERN FAMILY DRAMA (invented characters): use mostly 'room' (home, office) and 'city' (streets, cafes, "
+                 "night) sets, sometimes 'council' (family majlis) or 'palace' (a wedding hall); at most 3 'map' shots in the whole video and only "
+                 "when a city is named; no 'desert', 'sea' or 'title' unless the story goes there. Cast: the couple as 'man'/'woman' with "
+                 "faces matching the emotion (worried, sad, stern, surprised; happy only in good moments), parents as 'elder', children as 'kid'. "
+                 "Never show intimacy: two people may stand or sit apart and talk. Cards: short neutral Arabic titles (place, time like 'بعد شهرين').\n")
     prompt = GUIDE + need + "\nMENU = " + json.dumps(MENU) + "\n\nNARRATION (scene.sentence):" + "\n".join(lines)
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.6, "maxOutputTokens": 60000}}

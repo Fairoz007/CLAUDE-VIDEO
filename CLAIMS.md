@@ -29,11 +29,11 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - كيف وُلدت الإمارات؟ القصة الكاملة لاتحاد 1971 (plan #16) — claimed by great-cori
 - كيف طرد العُمانيون البرتغاليين وبنوا إمبراطورية بحرية؟ (plan #25) — claimed by great-cori
 
-## Maker fervent-newton (branch claude/fervent-newton-n3hiqj, v2 3D style, replaces upbeat-mendel, 2026-12-18)
-- مملكة هرمز: الجزيرة الجرداء التي كانت أغنى سوق في العالم (plan #39) — claimed by fervent-newton (rendering)
-- سفينة سلطانة: أول سفينة عربية تصل نيويورك عام 1840 (plan #37) — claimed by fervent-newton (prepared, rendering next)
-- (released by fervent-newton 2026-12-18: plan #22 Ibn Majid, #41 Aflaj, #42 Cyclone Gonu are free again)
+## Maker fervent-newton (branch claude/fervent-newton-n3hiqj, v2 3D style, 2026-12-18)
+Released for the history session (owner's request 2026-12-18): plan #39 Kingdom of Hormuz, #37 Sultana 1840, #22 Ibn Majid,
+#41 Aflaj, #42 Cyclone Gonu, #5 King Faisal 1975 (never made here). Proofread drafts of Hormuz and Sultana (with fact fixes) are in
+scripts/released-by-fervent-newton/ for whoever makes them; nothing of them was delivered. The Omani-tale draft (Sur dhow builder) is dropped.
 
-### fervent-newton topic line from 2026-12-18 (owner's request): Omani FICTIONAL stories — original made-up tales set in Oman
-Not history, not horror/jinn (great-cori, story-beyond-1). Titles claimed below as they are drafted.
-- صانع السفن الأخير في صور — claimed by fervent-newton
+### fervent-newton topic line from 2026-12-18 (owner's request): FICTIONAL marital-infidelity dramas
+Made-up stories (a husband or a wife who cheats; suspicion, emotion, consequences), YouTube-safe, no explicit scenes, every video says it is fiction.
+Titles claimed below as they are drafted.
