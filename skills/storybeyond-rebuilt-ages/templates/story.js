@@ -15,6 +15,8 @@ import { makeGulf } from "./gulf.js";
 const W = 1920, H = 1080, FPS = 30;
 const stem = new URLSearchParams(location.search).get("v");
 const PLAN = (await (await fetch(`/videos/${stem}/plan.json`)).json()).plan;
+// era "old" (before ~1850, tools/era.py): no cars, street lamps, towers, concrete barriers, suits or modern uniforms
+const OLD = PLAN.era === "old";
 const CAPS = await (await fetch(`/videos/${stem}/captions.json`)).json(); // [{s,e,text}] English
 window.TIMELINE = { fps: FPS, duration: PLAN.duration };
 
@@ -90,7 +92,7 @@ const flagTex = (k) => canvasTex(120, 72, (g) => { const c = FLAGS[k] ?? FLAGS.p
 const ZONES = {};
 // CITY (x=0): street along z, buildings both sides, lamps, cars, palms, mosque, towers
 { const g = new THREE.Group(); scene.add(g); ZONES.city = g; const r0 = rng(7);
-  const road = new THREE.Mesh(new THREE.PlaneGeometry(14, 160), pbr("road_damaged", 3, 34, 0x8a8478)); road.rotation.x = -Math.PI / 2; road.receiveShadow = true; g.add(road);
+  const road = new THREE.Mesh(new THREE.PlaneGeometry(14, 160), OLD ? pbr("aerial_sand", 3, 34, 0xb89870) : pbr("road_damaged", 3, 34, 0x8a8478)); road.rotation.x = -Math.PI / 2; road.receiveShadow = true; g.add(road);
   const ground = new THREE.Mesh(new THREE.PlaneGeometry(600, 600), pbr("aerial_sand", 60, 60, 0xb8986a)); ground.rotation.x = -Math.PI / 2; ground.position.y = -0.02; ground.receiveShadow = true; g.add(ground);
   const walkMat = pbr("damaged_plaster", 2, 40, 0x9b8f7e); for (const sx of [-1, 1]) box(4, 0.18, 160, walkMat, sx * 9, 0.09, 0, g);
   const winDark = M(0x0b0c10, 0.4);
@@ -99,11 +101,12 @@ const ZONES = {};
     const floors = Math.floor(h / 3.2), cols = Math.max(2, Math.floor(L / 2.6));
     for (let f = 0; f < floors; f++) for (let c = 0; c < cols; c++) { const lit = r0() < 0.22, wx = -L / 2 + (c + 0.5) * (L / cols), wy = 1.9 + f * 3.2;
       box(1.1, 1.6, 0.25, lit ? M(0x1a120a, 0.5, { emissive: 0xffa95a, emissiveIntensity: 0.9 + r0() * 0.8 }) : winDark, wx, wy, 3.94, b); box(1.35, 0.12, 0.3, mat, wx, wy - 0.86, 4.0, b);
-      if (r0() < 0.22) box(0.8, 0.5, 0.45, M(0xbdb8ad, 0.6), wx + 0.9, wy - 0.5, 4.2, b); }
+      if (r0() < 0.22 && !OLD) box(0.8, 0.5, 0.45, M(0xbdb8ad, 0.6), wx + 0.9, wy - 0.5, 4.2, b); }
     box(1.4, 2.3, 0.3, M(0x2b1d12, 0.8), r0() * 2 - 1, 1.15, 3.95, b); return b; };
   for (const sx of [-1, 1]) { let z = -75; while (z < 75) { const L = 7 + r0() * 6, h = 7 + r0() * 9; const b = building(L, h); b.rotation.y = sx < 0 ? Math.PI / 2 : -Math.PI / 2; b.position.set(sx * 15, 0, z + L / 2); g.add(b); z += L + 0.6; } }
-  for (let i = 0; i < 8; i++) { const z = -56 + i * 16, sx = i % 2 ? 1 : -1; const l = prop(lampG); l.position.set(sx * 7.3, 0.18, z); l.rotation.y = sx > 0 ? Math.PI : 0; g.add(l); }
-  for (let i = 0; i < 5; i++) { const c = prop(carG); c.position.set((i % 2 ? 1 : -1) * 5.6, 0, -40 + i * 18); c.rotation.y = i % 2 ? 0.05 : Math.PI - 0.07; g.add(c); }
+  if (!OLD) for (let i = 0; i < 8; i++) { const z = -56 + i * 16, sx = i % 2 ? 1 : -1; const l = prop(lampG); l.position.set(sx * 7.3, 0.18, z); l.rotation.y = sx > 0 ? Math.PI : 0; g.add(l); }
+  if (OLD) for (let i = 0; i < 8; i++) { const z = -56 + i * 16, sx = i % 2 ? 1 : -1; const l = prop(lanternG, 1.6); l.position.set(sx * 10.2, 0.18, z); g.add(l); }
+  if (!OLD) for (let i = 0; i < 5; i++) { const c = prop(carG); c.position.set((i % 2 ? 1 : -1) * 5.6, 0, -40 + i * 18); c.rotation.y = i % 2 ? 0.05 : Math.PI - 0.07; g.add(c); }
   for (let i = 0; i < 8; i++) { const b = prop(i % 3 ? barrelG : crateG); b.position.set((i % 2 ? 1 : -1) * (7.6 + hash(i) * 0.8), 0.18, -26 + i * 6.5); b.rotation.y = hash(i + 3) * 6; g.add(b); }
   const lamps = []; for (let i = 0; i < 4; i++) { const pl = new THREE.PointLight(0xffa860, 25, 26, 2); pl.position.set((i % 2 ? 1 : -1) * 6.3, 6.2, -24 + i * 16); g.add(pl); lamps.push(pl); } g.userData.lamps = lamps;
   // palms (leaf-by-leaf), mosque, far towers
@@ -117,7 +120,7 @@ const ZONES = {};
   const towers = new THREE.Group(); g.add(towers); g.userData.towers = towers; for (let i = 0; i < 7; i++) box(8, 25 + hash(i) * 45, 8, M(0x9fb0c4, 0.3, { metalness: 0.4 }), -60 + i * 18, 0, -160 - hash(i + 4) * 30, towers).position.y = (25 + hash(i) * 45) / 2;
   // war dressing
   const war = new THREE.Group(); g.add(war); g.userData.war = war;
-  for (let i = 0; i < 7; i++) { const b = prop(barrierG); b.position.set(-4.5 + i * 1.5, 0, -12 - hash(i + 9) * 1.5); b.rotation.y = (hash(i + 2) - 0.5) * 0.6; war.add(b); }
+  if (!OLD) for (let i = 0; i < 7; i++) { const b = prop(barrierG); b.position.set(-4.5 + i * 1.5, 0, -12 - hash(i + 9) * 1.5); b.rotation.y = (hash(i + 2) - 0.5) * 0.6; war.add(b); }
   const fires = [fireAt(war, -3.2, -7, 1.6), fireAt(war, 4.1, -15, 1.9)]; g.userData.fires = fires;
 }
 // DESERT (x=400): dunes, Bedouin tent, oil wells, border sign
@@ -195,7 +198,8 @@ const mapLabels = new THREE.Group(); MAPZ.add(mapLabels);
 const ROLE = { man: { kind: "man", ghutra: "white" }, man_red: { kind: "man", ghutra: "red" }, woman: { kind: "woman" }, kid: { kind: "kid" }, elder: { kind: "elder" },
   soldier: { kind: "soldier", beard: false }, officer: { kind: "officer", beard: false }, diplomat: { kind: "diplomat", beard: false }, worker: { kind: "worker", beard: false }, nurse: { kind: "nurse", beard: false } };
 const pools = {}; const used = new Set();
-function person(role, idx) { const key = role + idx; if (!pools[key]) { const f = makeGulf({ ...(ROLE[role] ?? ROLE.man), skin: idx % 4, seed: idx * 3 + role.length, robe: [0xf3efe6, 0xe9e1cf, 0xdedad2, 0xf6f2ea][idx % 4] }); scene.add(f.o); pools[key] = f; } used.add(key); return pools[key]; }
+const OLD_ROLE = { officer: "man_red", diplomat: "elder", worker: "man", nurse: "woman", soldier: "man_red" };
+function person(role, idx) { if (OLD) role = OLD_ROLE[role] ?? role; const key = role + idx; if (!pools[key]) { const f = makeGulf({ ...(ROLE[role] ?? ROLE.man), skin: idx % 4, seed: idx * 3 + role.length, robe: [0xf3efe6, 0xe9e1cf, 0xdedad2, 0xf6f2ea][idx % 4] }); scene.add(f.o); pools[key] = f; } used.add(key); return pools[key]; }
 
 /* ================= shots ================= */
 const SHOTS = PLAN.shots;
@@ -281,7 +285,7 @@ window.renderAt = (t) => {
   scene.fog.color.set(L.fog); scene.fog.density = z === "map" ? 0 : z === "interior" ? 0.004 : has("smoke") || has("sandstorm") ? 0.03 : 0.012;
   fireMat.uniforms.uT.value = t;
   // set dressing per shot
-  if (z === "city") { const c = ZONES.city.userData; c.palms.visible = has("palms") || !has("noroad"); c.mosque.visible = has("mosque"); c.towers.visible = has("towers");
+  if (z === "city") { const c = ZONES.city.userData; c.palms.visible = has("palms") || !has("noroad"); c.mosque.visible = has("mosque"); c.towers.visible = has("towers") && !OLD;
     c.war.visible = has("fires") || has("smoke") || has("barbed") || has("tanks"); c.fires.forEach((f, i) => (f.userData.light.intensity = 40 + 14 * vnoise(t * 7 + i * 13)));
     c.lamps.forEach((l) => (l.intensity = sh.light === "night" ? 25 : 4)); }
   if (z === "desert") { const d = ZONES.desert.userData; d.tent.visible = has("tent") || has("majlis") || (sh.cast ?? []).some((c) => c.act === "sit") || (sh.seed ?? si) % 3 === 0;
