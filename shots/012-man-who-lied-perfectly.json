@@ -1,0 +1,269 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "city",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "قصة خيالية",
+   "title": "حياتان مختلفتان",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "map",
+  "light": "golden",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    50.0,
+    25.0
+   ],
+   "span": 20,
+   "highlight": [
+    "SAU",
+    "ARE"
+   ],
+   "arrows": [
+    {
+     "from": [
+      46.6,
+      24.7
+     ],
+     "to": [
+      55.2,
+      25.2
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": -1,
+    "z": 4
+   },
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 4
+   }
+  ],
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "city",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "worried",
+    "x": -2,
+    "z": 2
+   }
+  ],
+  "card": {
+   "title": "بداية النهاية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "surprised",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "surprised",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 4
+   },
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 4
+   }
+  ],
+  "card": {
+   "title": "صدفة قاتلة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "map": {
+   "focus": [
+    55.2,
+    25.2
+   ],
+   "span": 10,
+   "pins": [
+    {
+     "at": [
+      55.2,
+      25.2
+     ],
+     "label": "المستشفى"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "room",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "sad",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "sad",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 2
+   }
+  ],
+  "card": {
+   "title": "انهيار الإمبراطورية",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "city",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "stern",
+    "x": -2,
+    "z": 5
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "stern",
+    "x": 2,
+    "z": 5
+   }
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "title",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "card": {
+   "title": "تابعونا للمزيد",
+   "sub": "قصص من الواقع",
+   "pos": "center"
+  }
+ }
+]
