@@ -29,3 +29,4 @@ All times Oman (Asia/Muscat). Shorts live inside their long video's file (sectio
 | 2026-12-29 | 10:00 PM | **Long (#14)** | [03-2200-october-war-1973.md](2026-12-29/03-2200-october-war-1973.md) | حرب أكتوبر 1973: لماذا يحتفل الطرفان بالنصر؟ | Draft (Gemini), awaiting review |
 | 2027-01-03 | 7:30 PM | **Long (#24)** | [02-1930-cuban-missile-crisis-nuclear.md](2027-01-03/02-1930-cuban-missile-crisis-nuclear.md) | 13 يوماً كاد العالم ينتهي فيها: لماذا يخاف الجميع من النووي؟ | Draft (Gemini), awaiting review |
 | 2027-01-02 | 10:00 PM | **Long (#23)** | [03-2200-fall-of-gaddafi.md](2027-01-02/03-2200-fall-of-gaddafi.md) | 42 عاماً في الحكم… كيف انتهت قصة القذافي؟ | Draft (Gemini), awaiting review |
+| 2026-12-25 | 10:00 PM | **Long (#5)** | [03-2200-faisal-1975-assassination.md](2026-12-25/03-2200-faisal-1975-assassination.md) | 25 مارس 1975: اللحظات التي هزّت السعودية… قصة اغتيال الملك فيصل | Draft (Gemini), awaiting review |

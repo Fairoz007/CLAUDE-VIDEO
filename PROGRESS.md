@@ -33,7 +33,7 @@ A video counts once it is delivered (long + 3 Shorts + .srt + metadata) and its 
 | 26/100 | 01-1500-zenobia-palmyra-rome | Palmyra and Zenobia |
 | 27/100 | 01-1500-the-mamluks-empire | The Mamluks |
 | 28/100 | 03-2200-bab-al-mandab-strait | Bab al-Mandab |
+| 29/100 | 03-2200-fall-of-gaddafi | 25 Fall of Gaddafi (delivered by the old worker session) |
 
 ## Not counted
-- Kingdom of Saba (02-1930-kingdom-of-saba): listed by worker 3 but never delivered to Drive; to be made.
 - Duplicates rendered twice by different workers (Saddam, pearls, Putin) count once.
