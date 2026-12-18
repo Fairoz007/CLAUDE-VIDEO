@@ -34,7 +34,7 @@ def main():
     tl = json.loads((ROOT / "voice" / stem / "timeline.json").read_text(encoding="utf-8"))
     if os.environ.get("SB_SUB_LANG", "en") == "en" and en_tl.exists():  # same timing, English caption text
         tl = json.loads(en_tl.read_text(encoding="utf-8"))
-    crop = "crop=1920:905:0:0," if os.environ.get("SB_STYLE") == "3d" else ""  # 3D frames carry their own caption band at the bottom
+    crop = "crop=1920:850:0:0," if os.environ.get("SB_STYLE") == "3d" else ""  # 3D frames carry their own caption band at the bottom
     video = ROOT / "output" / stem / f"{stem}_clean.mp4"  # no burned captions
     out = ROOT / "output" / stem / "shorts"; out.mkdir(parents=True, exist_ok=True)
     shorts = re.findall(r"### Short ([A-Z])(?: \([^)]*\))?:\s*(.+?)\n- \*\*From:\*\* Scenes? (\d+)", md)
@@ -58,7 +58,7 @@ def main():
             "[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "",
             "[V4+ Styles]",
             "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-            "Style: Cap,Cairo,66,&H00FFFFFF,&H00FFFFFF,&H00261724,&H64000000,-1,0,0,0,100,100,0,0,1,6,2,2,60,60,330,1",
+            f"Style: Cap,Cairo,{110 if os.environ.get('SB_STYLE') == '3d' else 66},&H00FFFFFF,&H00FFFFFF,&H00261724,&H64000000,-1,0,0,0,100,100,0,0,1,6,2,2,60,60,330,1",
             "Style: Title,Cairo,62,&H00261724,&H00261724,&H00EAF8FF,&H00EAF8FF,-1,0,0,0,100,100,0,0,3,18,0,8,70,70,230,1",
             "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
             f"Dialogue: 0,{ts(0)},{ts(end - start)},Title,,0,0,0,,{title.strip()}",
@@ -77,8 +77,8 @@ def main():
                 t0 += d
         ap = out / f"{stem}-short-{key}.ass"; ap.write_text("\n".join(ass), encoding="utf-8")
         mp4 = out / f"{stem}-short-{key}.mp4"
-        vf = (f"[0:v]split[a][b];[a]scale=-2:1920,crop=1080:1920,boxblur=24:2,eq=brightness=-0.12[bg];"
-              f"[b]{crop}scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2,ass={ap}:fontsdir={FONTS}:shaping=complex[v]")
+        vf = (f"[0:v]{crop}split[a][b];[a]scale=-2:1920,crop=1080:1920,boxblur=24:2,eq=brightness=-0.12[bg];"
+              f"[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2,ass={ap}:fontsdir={FONTS}:shaping=complex[v]")
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{start:.3f}", "-to", f"{end:.3f}", "-i", str(video),
                         "-filter_complex", vf, "-map", "[v]", "-map", "0:a:0", "-c:v", "libx264", "-crf", "20", "-preset", "medium",
                         "-c:a", "aac", "-b:a", "160k", "-af", f"afade=t=out:st={end - start - 0.6:.2f}:d=0.6", str(mp4)], check=True)
