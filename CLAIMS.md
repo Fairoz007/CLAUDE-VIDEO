@@ -31,3 +31,6 @@ Avoids story-beyond-1's Jinn series (Bahla, who are the jinn, abandoned villages
 - مجلس الجن: الكهف العملاق الذي يخشاه أهل جبال عُمان — claimed by great-cori
 - بو درياه: وحش البحر الذي يخشاه بحارة عُمان — claimed by great-cori
 - السعلوة: المرأة الوحش في حكايات جبال عُمان — claimed by great-cori
+- جزيرة التلغراف: الجزيرة التي أفقدت الرجال عقولهم في مسندم — claimed by great-cori
+- المضبوع: الضبع الذي يسحر الإنسان في حكايات عُمان — claimed by great-cori
+- أم الدويس: الجميلة ذات المنجل في حكايات الخليج — claimed by great-cori
