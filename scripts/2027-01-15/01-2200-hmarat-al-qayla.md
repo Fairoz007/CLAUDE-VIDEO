@@ -1,5 +1,6 @@
 # حمارة القايلة: لماذا خاف أطفال الخليج من الظهيرة؟
 
+- **English title:** Hmarat al-Qayla - Why Gulf Children Feared the Noon
 - **Date / slot:** Fri 15 Jan 2027, 10:00 PM (Oman)
 - **Content sheet #:** horror line (great-cori) · Risk: Low · Note: Gulf/Omani children's folklore told warmly; real summer dangers explained; no violence.
 - **Target length:** ~8-9 min (~950 words)

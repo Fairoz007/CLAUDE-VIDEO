@@ -1,5 +1,6 @@
 # كهف الهوتة: النهر المظلم والأسماك العمياء تحت جبال عُمان
 
+- **English title:** Al Hoota Cave - The Dark River and Blind Fish Under Oman's Mountains
 - **Date / slot:** Sat 16 Jan 2027, 10:00 PM (Oman)
 - **Content sheet #:** horror line (great-cori) · Risk: Low · Note: natural wonder with local tales; tales presented as what people say; figures approximate; safety and conservation at the end.
 - **Target length:** ~8-9 min (~950 words)

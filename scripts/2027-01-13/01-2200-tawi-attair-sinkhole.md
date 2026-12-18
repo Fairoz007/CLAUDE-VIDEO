@@ -1,5 +1,6 @@
 # طوي أعتير: بئر الطيور العملاقة في جبال ظفار
 
+- **English title:** Tawi Attair - The Giant Well of Birds in Dhofar
 - **Date / slot:** Wed 13 Jan 2027, 10:00 PM (Oman)
 - **Content sheet #:** horror line (great-cori) · Risk: Low · Note: natural wonder with local tales; measurements given as approximate; tales presented as what people say; safety at the end.
 - **Target length:** ~8-10 min (~1,000 words)

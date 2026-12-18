@@ -1,5 +1,6 @@
 # وحوش السندباد: الرخ وشيخ البحر والجزيرة الحوت… وحكاية صحار
 
+- **English title:** Sindbad's Monsters - The Roc, the Old Man of the Sea and Sohar
 - **Date / slot:** Thu 14 Jan 2027, 10:00 PM (Oman)
 - **Content sheet #:** horror line (great-cori) · Risk: Low · Note: literary legend (Thousand and One Nights) told as story; Sohar's claim presented as a popular tradition, not fact; real-world inspirations given as theories; no gore.
 - **Target length:** ~9-10 min (~1,000 words)

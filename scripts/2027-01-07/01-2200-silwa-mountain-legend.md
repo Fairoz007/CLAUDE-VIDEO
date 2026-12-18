@@ -1,5 +1,6 @@
 # السعلوة: المرأة الوحش في حكايات جبال عُمان
 
+- **English title:** Al-Si'lwa - The Monster Woman of Oman's Mountain Tales
 - **Date / slot:** Thu 7 Jan 2027, 10:00 PM (Oman)
 - **Content sheet #:** horror line (great-cori) · Risk: Low · Note: Arabian/Omani folklore told as tradition; classical Arabic sources quoted only by paraphrase; no gore; respectful toward belief.
 - **Target length:** ~12 min (~1,450 words)

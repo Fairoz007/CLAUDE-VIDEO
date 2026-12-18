@@ -1,5 +1,6 @@
 # جزيرة التلغراف: الجزيرة التي أفقدت الرجال عقولهم في مسندم
 
+- **English title:** Telegraph Island - The Rock That Broke Men's Minds in Musandam
 - **Date / slot:** Fri 8 Jan 2027, 10:00 PM (Oman)
 - **Content sheet #:** horror line (great-cori) · Risk: Low · Note: real history with an eerie tone; madness told as reported hardship, no mockery of mental illness; the "round the bend" saying presented as a popular story, not proven.
 - **Target length:** ~8-10 min (~1,050 words)

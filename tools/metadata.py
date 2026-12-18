@@ -94,6 +94,9 @@ def main():
     description = "\n\n".join(paras + paras_en) + "\n\n⏱️ الفصول:\n" + "\n".join(chapters) + "\n\n" + " ".join(hashtags)
     e = enrich(stem, md, tl, final, paras, [{"key": k, "title": t_.strip()} for k, _, t_, _ in re.findall(r"### Short ([A-Z]) \(([^)]+)\):\s*(.+?)\n(.*?)(?=\n### |\n## |\Z)", md, re.S)])
     sources_note = ""
+    m_en = re.search(r"^- \*\*English title:\*\*\s*(.+)$", md, re.M)  # used when the Gemini enrichment is skipped (quota)
+    if m_en and " | " not in final and not (e and e.get("title_en")):
+        final = f"{final} | {m_en.group(1).strip()}"
     if e and e.get("chapters") and len(e["chapters"]) == len(e["chapter_times"]):
         if " | " not in final and e.get("title_en"):
             final = f"{final} | {e['title_en']}"

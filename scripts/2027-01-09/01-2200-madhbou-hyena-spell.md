@@ -1,5 +1,6 @@
 # المضبوع: الضبع الذي يسحر الإنسان في حكايات عُمان
 
+- **English title:** Al-Madhbou' - The Hyena Said to Bewitch People in Oman
 - **Date / slot:** Sat 9 Jan 2027, 10:00 PM (Oman)
 - **Content sheet #:** horror line (great-cori) · Risk: Low · Note: Arabian folk belief told as tradition; the real striped hyena shown as a shy, protected animal; no attack shown, no blood.
 - **Target length:** ~8-10 min (~1,100 words)

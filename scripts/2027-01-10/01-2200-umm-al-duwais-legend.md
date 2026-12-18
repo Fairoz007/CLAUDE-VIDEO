@@ -1,5 +1,6 @@
 # أم الدويس: الجميلة ذات المنجل في حكايات الخليج
 
+- **English title:** Umm al-Duwais - The Sickle-Handed Beauty of Gulf Folklore
 - **Date / slot:** Sun 10 Jan 2027, 10:00 PM (Oman)
 - **Content sheet #:** horror line (great-cori) · Risk: Low · Note: Gulf folklore (UAE, Oman, Qatar, Bahrain) told as tradition; no violence shown; respectful to belief; women are never mocked — the tale is about temptation and caution.
 - **Target length:** ~8-10 min (~1,050 words)

@@ -1,5 +1,6 @@
 # الثعابين الطائرة: الحراس الأسطوريون لأشجار اللبان في ظفار
 
+- **English title:** The Winged Serpents - Legendary Guardians of Dhofar's Frankincense
 - **Date / slot:** Tue 12 Jan 2027, 10:00 PM (Oman)
 - **Content sheet #:** horror line (great-cori) · Risk: Low · Note: ancient legend (Herodotus) told as legend, then explained; complements, does not repeat, the earlier frankincense economy video; no gore.
 - **Target length:** ~8-10 min (~1,050 words)

@@ -1,5 +1,6 @@
 # الجاثوم: الضيف الثقيل الذي يجلس على صدرك في الليل
 
+- **English title:** Al-Jathoom - The Heavy Visitor Who Sits on Your Chest at Night
 - **Date / slot:** Mon 11 Jan 2027, 10:00 PM (Oman)
 - **Content sheet #:** horror line (great-cori) · Risk: Low · Note: Gulf folk belief about sleep paralysis told respectfully (religious protection mentioned with respect, no fatwas); medical explanation clear and calm; reassure viewers; no claim that it is dangerous.
 - **Target length:** ~8-10 min (~1,050 words)

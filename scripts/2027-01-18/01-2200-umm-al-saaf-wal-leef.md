@@ -1,5 +1,6 @@
 # أم السعف والليف: الكائن الذي يسكن النخيل في حكايات الخليج
 
+- **English title:** Umm al-Sa'af wal-Leef - The Palm-Frond Creature of Gulf Folklore
 - **Date / slot:** Mon 18 Jan 2027, 10:00 PM (Oman)
 - **Content sheet #:** horror line (great-cori) · Risk: Low · Note: Gulf palm-grove folklore told warmly; real dangers of groves at night explained; celebrates date-palm heritage; no violence.
 - **Target length:** ~8 min (~900 words)
