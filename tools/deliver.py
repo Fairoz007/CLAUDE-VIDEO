@@ -23,10 +23,12 @@ def token():
 
 
 def next_number(tok):
-    q = urllib.parse.quote(f"'{F['long']}' in parents and trashed = false")
-    r = requests.get(f"https://www.googleapis.com/drive/v3/files?q={q}&fields=files(name)&pageSize=1000",
-                     headers={"Authorization": f"Bearer {tok}"}).json()
-    nums = [int(m.group(1)) for f in r.get("files", []) if (m := re.match(r"(\d+)\s", f["name"]))]
+    nums = []
+    for folder in (F["long"], F["short"], F["subs"]):  # other makers sometimes deliver Shorts/subs before the long file
+        q = urllib.parse.quote(f"'{folder}' in parents and trashed = false")
+        r = requests.get(f"https://www.googleapis.com/drive/v3/files?q={q}&fields=files(name)&pageSize=1000",
+                         headers={"Authorization": f"Bearer {tok}"}).json()
+        nums += [int(m.group(1)) for f in r.get("files", []) if (m := re.match(r"(\d+)\s", f["name"]))]
     return max(nums, default=0) + 1
 
 
