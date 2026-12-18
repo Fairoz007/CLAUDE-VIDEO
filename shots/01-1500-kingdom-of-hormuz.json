@@ -1,0 +1,2301 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "map",
+  "light": "dawn",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    56.46,
+    27.06
+   ],
+   "span": 12,
+   "pins": [
+    {
+     "at": [
+      56.46,
+      27.06
+     ],
+     "label": "جزيرة هرمز"
+    }
+   ]
+  },
+  "card": {
+   "date": "مملكة هرمز",
+   "title": "خاتم الدنيا",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "desert",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "point",
+    "face": "surprised",
+    "x": 1.5,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "sea",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    60.0,
+    24.0
+   ],
+   "span": 24,
+   "arrows": [
+    {
+     "from": [
+      72.87,
+      19.07
+     ],
+     "to": [
+      56.46,
+      27.06
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      56.46,
+      27.06
+     ],
+     "to": [
+      47.78,
+      30.51
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      56.46,
+      27.06
+     ],
+     "label": "هرمز"
+    },
+    {
+     "at": [
+      72.87,
+      19.07
+     ],
+     "label": "الهند"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "sea",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1.5,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "title",
+  "light": "smoke",
+  "cam": "crane",
+  "crowd": 0,
+  "fx": [
+   "flags"
+  ],
+  "card": {
+   "title": "إمبراطورية الملح والتجارة",
+   "sub": "قصة الصعود والسقوط",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    57.0,
+    29.0
+   ],
+   "span": 18,
+   "pins": [
+    {
+     "at": [
+      57.07,
+      30.28
+     ],
+     "label": "كرمان"
+    },
+    {
+     "at": [
+      56.46,
+      27.06
+     ],
+     "label": "جزيرة جرون"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "run",
+    "face": "worried",
+    "x": -2,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "run",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "sad",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "fires",
+   "smoke"
+  ],
+  "card": {
+   "date": "عام 1300 م",
+   "title": "غارات المغول",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "council",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "surprised",
+    "x": -1.8,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "worried",
+    "x": 1.8,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    56.5,
+    27.2
+   ],
+   "span": 10,
+   "arrows": [
+    {
+     "from": [
+      57.0,
+      27.5
+     ],
+     "to": [
+      56.46,
+      27.06
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      56.46,
+      27.06
+     ],
+     "label": "هرمز الجديدة"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "desert",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "sad",
+    "x": 1.2,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 2,
+  "start": 6,
+  "set": "sea",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "pull",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    56.45,
+    26.56
+   ],
+   "span": 12,
+   "pins": [
+    {
+     "at": [
+      56.45,
+      26.56
+     ],
+     "label": "مضيق هرمز"
+    }
+   ]
+  },
+  "card": {
+   "title": "مضيق هرمز",
+   "sub": "بوابة الخليج العربي",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "sea",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1.5,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 9,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "happy",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": 0.5,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "happy",
+    "x": 2,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "towers",
+   "palms"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    56.46,
+    27.06
+   ],
+   "span": 22,
+   "pins": [
+    {
+     "at": [
+      56.46,
+      27.06
+     ],
+     "label": "مركز الترانزيت"
+    }
+   ]
+  },
+  "card": {
+   "title": "عاصمة الترانزيت",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "sea",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": 1.2,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "map",
+  "light": "golden",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    52.0,
+    25.0
+   ],
+   "span": 26,
+   "arrows": [
+    {
+     "from": [
+      56.46,
+      27.06
+     ],
+     "to": [
+      47.78,
+      30.51
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      56.46,
+      27.06
+     ],
+     "to": [
+      59.37,
+      22.69
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      59.37,
+      22.69
+     ],
+     "to": [
+      45.03,
+      12.78
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      47.78,
+      30.51
+     ],
+     "label": "البصرة"
+    },
+    {
+     "at": [
+      59.37,
+      22.69
+     ],
+     "label": "قلهات"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1.5,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "تجارة الخيول الأصيلة",
+   "sub": "من الجزيرة إلى الهند",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "sit",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1.2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": -1.5,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": 0.5,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "happy",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 7,
+  "set": "desert",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    59.37,
+    22.69
+   ],
+   "span": 14,
+   "pins": [
+    {
+     "at": [
+      59.37,
+      22.69
+     ],
+     "label": "مدينة قلهات"
+    }
+   ]
+  },
+  "card": {
+   "title": "قلهات التاريخية",
+   "sub": "جوهرة بحر عُمان",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 2,
+  "set": "sea",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "point",
+    "face": "happy",
+    "x": 1.5,
+    "z": 2.5,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1.5,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers",
+   "mosque"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "desert",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "happy",
+    "x": -1.2,
+    "z": 2.5,
+    "flag": "oman"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "sea",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 6,
+  "set": "city",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "surprised",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "wave",
+    "face": "happy",
+    "x": 1.8,
+    "z": 2.5,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "رحلة ابن بطوطة",
+   "sub": "مسجد بيبي مريم",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    58.0,
+    24.5
+   ],
+   "span": 16,
+   "arrows": [
+    {
+     "from": [
+      59.37,
+      22.69
+     ],
+     "to": [
+      56.46,
+      27.06
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      59.37,
+      22.69
+     ],
+     "label": "سلة الغذاء - قلهات"
+    },
+    {
+     "at": [
+      56.46,
+      27.06
+     ],
+     "label": "المركز المالي - هرمز"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 8,
+  "set": "sea",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "sea",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1.5,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 2,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": -0.8,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "neutral",
+    "x": 1.2,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1.5,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "city",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "walk",
+    "face": "surprised",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": 2,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 7,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "شهادة الرحالة بالبي",
+   "sub": "وفرة في قلب الجفاف",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": -2,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "happy",
+    "x": 2,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 6,
+  "set": "palace",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "sea",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "worried",
+    "x": 1.5,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ],
+  "card": {
+   "date": "سبتمبر 1507 م",
+   "title": "وصول الأرمادا البرتغالية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    45.0,
+    15.0
+   ],
+   "span": 35,
+   "arrows": [
+    {
+     "from": [
+      18.42,
+      -33.92
+     ],
+     "to": [
+      56.46,
+      27.06
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      18.42,
+      -33.92
+     ],
+     "label": "رأس الرجاء الصالح"
+    },
+    {
+     "at": [
+      56.46,
+      27.06
+     ],
+     "label": "هرمز"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    56.45,
+    26.56
+   ],
+   "span": 10,
+   "pins": [
+    {
+     "at": [
+      56.46,
+      27.06
+     ],
+     "label": "الهدف الرئيسي"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "council",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": -1.5,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "worried",
+    "x": 1.2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "palace",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "سيف الدين وخواجه عطار",
+   "sub": "رفض الإنذار البرتغالي",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 7,
+  "set": "sea",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "stern",
+    "x": -1.5,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "run",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 8,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "fires",
+   "smoke",
+   "flashes"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 9,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "sad",
+    "x": 1.2,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "fires",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 10,
+  "set": "city",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "sad",
+    "x": 1.5,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "قلعة سيدة الحمل",
+   "sub": "بداية السيطرة العسكرية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    56.46,
+    27.06
+   ],
+   "span": 12,
+   "pins": [
+    {
+     "at": [
+      56.46,
+      27.06
+     ],
+     "label": "هرمز 1515"
+    }
+   ]
+  },
+  "card": {
+   "date": "عام 1515 م",
+   "title": "تثبيت السيطرة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 2,
+  "set": "palace",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "sad",
+    "x": -1.5,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1.2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "run",
+    "face": "worried",
+    "x": -1.5,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "woman",
+    "act": "run",
+    "face": "sad",
+    "x": 0.5,
+    "z": 2.5,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "fires",
+   "smoke"
+  ],
+  "props": [
+   "mosque",
+   "towers"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": -1.2,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": 0.8,
+    "z": 2.2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "sad",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "map",
+  "light": "golden",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    55.0,
+    25.0
+   ],
+   "span": 22,
+   "pins": [
+    {
+     "at": [
+      58.59,
+      23.61
+     ],
+     "label": "عُمان"
+    },
+    {
+     "at": [
+      51.42,
+      35.68
+     ],
+     "label": "الدولة الصفوية"
+    }
+   ]
+  },
+  "card": {
+   "title": "القرن السابع عشر",
+   "sub": "موازين القوى تتغير",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 6,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1.2,
+    "z": 2.2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1.5,
+    "z": 2.5,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "worried",
+    "x": 0.5,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6
+ },
+ {
+  "scene": 8,
+  "start": 2,
+  "set": "sea",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "ships"
+  ],
+  "card": {
+   "title": "شركة الهند الشرقية",
+   "sub": "لاعب جديد في الخليج",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "council",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1.2,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "face": "neutral",
+    "x": 1.2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 4,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "يناير 1622 م",
+   "title": "التحالف الإنجليزي الفارسي",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    56.35,
+    27.15
+   ],
+   "span": 10,
+   "pins": [
+    {
+     "at": [
+      56.28,
+      27.18
+     ],
+     "label": "القوات البرية"
+    },
+    {
+     "at": [
+      56.46,
+      27.06
+     ],
+     "label": "السفن والمدفعية"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "start": 6,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "happy",
+    "x": -1.5,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ],
+  "card": {
+   "title": "حصار هرمز الكبير",
+   "sub": "قطع خطوط الإمداد",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "stern",
+    "x": -1.8,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 0.5,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "sad",
+    "x": -1.2,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "smoke",
+   "fires"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "city",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "23 أبريل 1622 م",
+   "title": "سقوط قلعة هرمز",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "palace",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    56.35,
+    27.15
+   ],
+   "span": 8,
+   "arrows": [
+    {
+     "from": [
+      56.46,
+      27.06
+     ],
+     "to": [
+      56.28,
+      27.18
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      56.28,
+      27.18
+     ],
+     "label": "ميناء بندر عباس"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 9,
+  "start": 7,
+  "set": "desert",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "sea",
+  "light": "golden",
+  "cam": "aerial",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ],
+  "card": {
+   "title": "تحول تاريخي",
+   "sub": "انكسار الهيمنة البرتغالية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 2,
+  "set": "map",
+  "light": "day",
+  "cam": "pull",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    55.0,
+    25.0
+   ],
+   "span": 24,
+   "pins": [
+    {
+     "at": [
+      56.46,
+      27.06
+     ],
+     "label": "الخليج العربي"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    58.59,
+    23.61
+   ],
+   "span": 18,
+   "pins": [
+    {
+     "at": [
+      58.59,
+      23.61
+     ],
+     "label": "تحرير مسقط 1650 م"
+    },
+    {
+     "at": [
+      39.2,
+      -6.16
+     ],
+     "label": "زنجبار"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      58.59,
+      23.61
+     ],
+     "to": [
+      39.2,
+      -6.16
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  },
+  "card": {
+   "date": "عام 1650 م",
+   "title": "صعود الإمبراطورية العُمانية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "desert",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "point",
+    "face": "neutral",
+    "x": 1.2,
+    "z": 2.5,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "sea",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 6,
+  "set": "sea",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 2.5,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "ships"
+  ],
+  "card": {
+   "date": "عام 1840 م",
+   "title": "السفينة سلطانة",
+   "sub": "رحلة إلى نيويورك",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    -20.0,
+    30.0
+   ],
+   "span": 40,
+   "arrows": [
+    {
+     "from": [
+      58.59,
+      23.61
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      58.59,
+      23.61
+     ],
+     "label": "مسقط"
+    },
+    {
+     "at": [
+      -74.0,
+      40.71
+     ],
+     "label": "نيويورك"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 10,
+  "start": 8,
+  "set": "room",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": 1.2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 9,
+  "set": "title",
+  "light": "dawn",
+  "cam": "push",
+  "crowd": 0,
+  "card": {
+   "title": "ما وراء الحكاية",
+   "sub": "انتظرونا في الحلقة القادمة",
+   "pos": "center"
+  }
+ }
+]
