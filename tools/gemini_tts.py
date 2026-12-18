@@ -120,16 +120,20 @@ def silences(p, db=-38, d=0.22):
     return list(zip(st, en))
 
 
+PIN = {}  # the TTS model this video's voice already uses: every chunk of one video must come from the same model
+
+
 def tts(text, voice, wav):
     body = {"contents": [{"role": "user", "parts": [{"text": text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
     # one model per video if at all possible: wait out per-minute limits on a model before falling back to the next
     # (mixing TTS models inside one video changes the narrator's pitch). SB_TTS_MODEL forces a model.
-    models = [os.environ["SB_TTS_MODEL"]] if os.environ.get("SB_TTS_MODEL") else TTS_MODELS
+    pin = os.environ.get("SB_TTS_MODEL") or PIN.get("m")
+    models = [pin] if pin else TTS_MODELS
     for i, mm in enumerate(models):
         try:
-            m, parts = call([mm], body, "tts"); break
+            m, parts = call([mm], body, "tts"); PIN["m"] = m; break
         except SystemExit:
             if i == len(models) - 1: raise
     data = base64.b64decode(parts[0]["inlineData"]["data"]); riff = data[:4] == b"RIFF"
@@ -202,6 +206,9 @@ def main():
     redo = {int(x) for x in a.redo.split(",") if x}
     print(f"{sp.name}: {len(scenes)} scenes in {len(chunks)} requests, voice {voice}{' (ESTIMATE, silent)' if a.estimate else ''}")
     C = rep.setdefault("chunks", {})
+    kept = [v.get("model") for k, v in sorted(C.items()) if int(k) not in redo and v.get("model") not in (None, "estimate")]
+    if kept and not os.environ.get("SB_TTS_MODEL"):
+        PIN["m"] = kept[0]  # finish the video on the model its earlier chunks used (waits for that model's quota)
     for ci, idx in enumerate(chunks, 1):
         if str(ci) in C and ci not in redo and all((out / f"scene_{i+1:02d}.wav").exists() for i in idx):
             continue
