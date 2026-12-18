@@ -32,7 +32,7 @@ def main():
     tl = json.loads((ROOT / "voice" / stem / "timeline.json").read_text(encoding="utf-8"))
     video = ROOT / "output" / stem / f"{stem}_clean.mp4"  # no burned captions
     out = ROOT / "output" / stem / "shorts"; out.mkdir(parents=True, exist_ok=True)
-    shorts = re.findall(r"### Short ([A-Z])(?: \([^)]*\))?:\s*(.+?)\n- \*\*From:\*\* Scenes? (\d+)", md)
+    shorts = re.findall(r"### Short ([A-Z])(?: \([^)]*\))?:\s*(.+?)\n(?:(?!###).*\n){0,6}?- \*\*From:\*\* Scenes? (\d+)", md)
     sents = tl["sentences"]
     for key, title, scene in shorts:
         scene = int(scene)
