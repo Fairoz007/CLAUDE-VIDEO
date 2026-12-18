@@ -40,3 +40,5 @@ Avoids story-beyond-1's Jinn series (Bahla, who are the jinn, abandoned villages
 - وحوش السندباد: الرخ وشيخ البحر والجزيرة الحوت… وحكاية صحار — claimed by great-cori
 - حمارة القايلة: لماذا خاف أطفال الخليج من الظهيرة؟ — claimed by great-cori
 - كهف الهوتة: النهر المظلم والأسماك العمياء تحت جبال عُمان — claimed by great-cori
+- سفينة دارا 1961: الليلة التي احترقت فيها سفينة الركاب قبالة ساحل الخليج — claimed by great-cori
+- أم السعف والليف: الكائن الذي يسكن النخيل في حكايات الخليج — claimed by great-cori
