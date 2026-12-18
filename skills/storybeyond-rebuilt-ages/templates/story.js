@@ -172,8 +172,8 @@ const ZONES = {};
   box(0.36, 0.03, 0.18, M(0x111111, 0.3), 0.5, 0.56, -3.5, home); box(0.3, 0.005, 0.14, M(0x9fd8ff, 0.3, { emissive: 0x6fb8ff, emissiveIntensity: 1.6 }), 0.5, 0.578, -3.5, home); // the phone
   box(0.5, 0.25, 0.5, M(0xc8a43c, 0.35, { metalness: 0.7 }), -0.6, 0.67, -3.7, home); // dallah-like coffee pot base
   box(6, 0.7, 0.6, M(0x4a3426, 0.5), 0, 0.35, -9.4, home); box(4.2, 2.3, 0.1, M(0x0c0e12, 0.25, { emissive: 0x1a2a40, emissiveIntensity: 0.5 }), 0, 2.6, -9.6, home); // TV
-  for (const x of [-8.5, 8.5]) { box(0.08, 2.6, 0.08, M(0x2a2a2a), x, 1.3, -7.5, home); const sh_ = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.55, 0.6, 16, 1, true), M(0xf2e2c2, 0.9, { side: THREE.DoubleSide, emissive: 0xffd9a0, emissiveIntensity: 0.6 })); sh_.position.set(x, 2.7, -7.5); home.add(sh_);
-    const pl = new THREE.PointLight(0xffc98a, 10, 12, 2); pl.position.set(x, 2.5, -7.2); home.add(pl); }
+  for (const x of [-8.5, 8.5]) { box(0.08, 2.6, 0.08, M(0x2a2a2a), x, 1.3, -7.5, home); const sh_ = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.55, 0.6, 16, 1, true), M(0xf2e2c2, 0.9, { side: THREE.DoubleSide, emissive: 0xffd9a0, emissiveIntensity: 1.1 })); sh_.position.set(x, 2.7, -7.5); home.add(sh_);
+  } // lamp shades glow (emissive) without extra point lights: each light costs render time on every pixel
   const rug2 = new THREE.Mesh(new THREE.PlaneGeometry(9, 6), M(0x6a4a7a, 0.95)); rug2.rotation.x = -Math.PI / 2; rug2.position.set(0, 0.03, -3.6); home.add(rug2);
   const pot = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.28, 0.7, 12), M(0xb86a3a)); pot.position.set(-8, 0.35, -9); home.add(pot); for (let i = 0; i < 6; i++) { const lf = new THREE.Mesh(new THREE.ConeGeometry(0.18, 1.6, 6), M(0x3f7a3a)); lf.position.set(-8 + Math.sin(i) * 0.25, 1.3, -9 + Math.cos(i) * 0.25); lf.rotation.z = Math.sin(i * 2) * 0.4; home.add(lf); }
   // MAJLIS for fictional dramas (set "council"): floor cushions on three sides of the rug, coffee tray with dallah and cups
