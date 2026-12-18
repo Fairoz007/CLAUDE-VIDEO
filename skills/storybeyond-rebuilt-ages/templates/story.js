@@ -249,7 +249,7 @@ function camFor(sh, si, t, lay) {
   if (lay[0]?.dz) ang *= 0.5; // walking toward/away: camera leads (or follows) down the road
   // lone figure (empty/title set): eye-level follow ~10 m behind, whole figure in the lower third under the centre card
   const tgt = V(zx + cx, lone ? 2.6 : n ? 1.35 : 2.4, cz); const hgt = n ? 1.5 + r() * 0.8 : 3.5 + r() * 2;
-  let pos = tgt.clone().add(lone ? V(Math.sin(ang) * 10, 0, Math.cos(ang) * 10) : V(Math.sin(ang) * dist, hgt, Math.cos(ang) * dist)); let look = tgt.clone();
+  let pos = tgt.clone().add(lone ? V(Math.sin(ang) * 10, 0, Math.cos(ang) * 10) : V(Math.sin(ang) * dist, hgt, Math.cos(ang) * dist)); let look = tgt.clone(); if (lone) look.y -= 0.75; // tilt down: whole figure below the card
   const toT = look.clone().sub(pos);
   let cam = sh.cam ?? ["push", "orbit", "pan", "crane"][Math.floor(r() * 4)]; if (cam === "push" && lay[0]?.dz > 0 && !lone) cam = "pull"; // cast coming toward us: back away, don't push into them
   switch (cam) {
