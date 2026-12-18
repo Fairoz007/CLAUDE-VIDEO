@@ -38,3 +38,4 @@ All times Oman (Asia/Muscat). Shorts live inside their long video's file (sectio
 | 2026-12-29 | 10:00 PM | **Long (#14)** | [03-2200-october-war-1973.md](2026-12-29/03-2200-october-war-1973.md) | حرب أكتوبر 1973: لماذا يحتفل الطرفان بالنصر؟ | Draft (Gemini), awaiting review |
 | 2027-02-01 | 3:00 PM | **Long** | [01-1500-kingdom-of-hormuz.md](2027-02-01/01-1500-kingdom-of-hormuz.md) | مملكة هرمز: الجزيرة الجرداء التي كانت أغنى سوق في العالم | Draft (Gemini), fervent-newton |
 | 2027-02-01 | 7:30 PM | **Long** | [02-1930-sultana-ship-new-york.md](2027-02-01/02-1930-sultana-ship-new-york.md) | سفينة سلطانة: أول سفينة عربية تصل نيويورك عام 1840 | Draft (Gemini), fervent-newton |
+| 2027-02-02 | 3:00 PM | **Long (fiction)** | [01-1500-last-dhow-builder-sur.md](2027-02-02/01-1500-last-dhow-builder-sur.md) | صانع السفن الأخير في صور | Draft (Gemini), fervent-newton |
