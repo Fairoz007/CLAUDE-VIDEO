@@ -34,8 +34,13 @@ A video counts once it is delivered (long + 3 Shorts + .srt + metadata) and its 
 | 27/100 | 01-1500-the-mamluks-empire | The Mamluks |
 | 28/100 | 03-2200-bab-al-mandab-strait | Bab al-Mandab |
 | 29/100 | 03-2200-fall-of-gaddafi | 25 Fall of Gaddafi (delivered by the old worker session) |
-| 30/100 | 02-1930-kingdom-of-saba | 26 Kingdom of Saba — مملكة سبأ: لماذا ما زال العالم يبحث عن بلقيس؟ | The Kingdom of Saba |
-| 31/100 | 03-2200-rise-fall-umayyads | 29 Umayyad Caliphate — الدولة الأموية: من دمشق إلى حدود الصين… لماذا سقطت فجأة؟ | The Umayyad Caliphate |
+| 30/100 | 02-1930-kingdom-of-saba | 26 Kingdom of Saba — مملكة سبأ: لماذا ما زال العالم يبحث عن بلقيس؟ | The Kingdom of Saba (3D remake: an older-style copy is in Drive "Story Beyond videos" from 2026-12-17) |
+| 31/100 | 03-2200-rise-fall-umayyads | 29 Umayyad Caliphate — الدولة الأموية: من دمشق إلى حدود الصين… لماذا سقطت فجأة؟ | The Umayyad Caliphate (3D remake: an older-style copy is in Drive "Story Beyond videos" from 2026-12-17) |
+| 32/100 | 03-2200-zanzibar-revolution-1964 | 27 The Zanzibar Revolution of 1964 (made by the great-cori session) |
+| 33/100 | 03-2200-faisal-1975-assassination | 28 Assassination of King Faisal (made by worker 2, happy-noether) |
+| 34/100 | 01-1500-taiwan-microchip-conflict | Taiwan, older style only: Drive "Story Beyond videos" per-video folder, 2026-12-17 |
 
 ## Not counted
+- Oman renaissance 1970 (02-1930-oman-renaissance-1970): an older-style copy is in "Story Beyond videos", but the channel already covered Sultan Qaboos, so it is not counted.
+- Counting rule: one row per unique topic, whichever session made it and in whichever Drive folder ("Pending upload", "uploaded", or the older "Story Beyond videos" per-video folders).
 - Duplicates rendered twice by different workers (Saddam, pearls, Putin) count once.

@@ -17,6 +17,7 @@ prep_worker() {
     for s in $(scripts); do
       stem=$(basename "$s" .md)
       [ -f "output/$stem/.prepared" ] && continue
+      if python3 tools/claimed.py script "$s"; then echo "[prep] $stem is claimed or made by another worker, skipped"; echo "$stem" >> output/SKIP.txt; continue; fi
       grep -q "DRAFT-CHECK" scripts/INDEX.md && grep "DRAFT-CHECK" scripts/INDEX.md | grep -q "$stem" && continue
       echo "[prep] $(date -u +%FT%TZ) $stem"
       if tools/make_video.sh "$s" --prep > "output/$stem.prep.log" 2>&1; then did=1
@@ -35,6 +36,9 @@ render_worker() {
       [ -f "output/$stem/$stem.mp4" ] && continue
       [ -f "output/$stem/.failed" ] && continue
       while pgrep -f "remotion render" >/dev/null; do sleep 60; done
+      grep -qx "$stem" output/SKIP.txt output/DONE.txt 2>/dev/null && continue
+      python3 tools/claimed.py refresh
+      if python3 tools/claimed.py script "$s"; then echo "[render] $stem is claimed or made by another worker, skipped"; echo "$stem" >> output/SKIP.txt; continue; fi
       echo "[render] $(date -u +%FT%TZ) $stem"
       if tools/make_video.sh "$s" --render > "output/$stem.render.log" 2>&1; then
         echo "[render] DONE $(date -u +%FT%TZ) $stem"; echo "$stem" >> output/DONE.txt; did=1

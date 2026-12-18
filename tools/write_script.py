@@ -10,12 +10,12 @@ Checks: 10 scenes or so, 1,400-2,000 narration words, 3 Shorts of 95-135 words e
 A draft that fails the checks gets one fix-up request; if it still fails it is saved with "DRAFT-CHECK" in the
 INDEX status so a human (or Claude) looks at it before production.
 """
-import argparse, csv, datetime as dt, json, pathlib, re, sys
+import subprocess, argparse, csv, datetime as dt, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from gemini_tts import call  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-MODELS = ["gemini-3.8-flash", "gemini-2.5-flash", "gemini-flash-latest"]
+MODELS = ["gemini-3.8-flash", "gemini-flash-latest", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"]
 EXAMPLE = ROOT / "scripts" / "2026-12-24" / "01-1500-kuwait-1990.md"
 
 RULES = """You are the head script writer of the Arabic YouTube history channel "STORY BEYOND - ما وراء الحكاية" for viewers in Oman and the GCC.
@@ -162,15 +162,17 @@ def main():
             key = re.sub(r"[^\w]", "", ar)[:20]
             if key in re.sub(r"[^\w\n]", "", claims):
                 continue
+            if subprocess.run(["python3", str(ROOT / "tools/claimed.py"), "text", ar]).returncode == 0:
+                continue  # claimed or made by another worker session
             day = dt.date(2026, 12, 19) + dt.timedelta(days=k // 3)
             slot = k % 3 + 1
             nxt = lines[k + 1] if k + 1 < len(lines) else None
-            claims += f"- {ar} — claimed by session story-beyond-1 ({day})\n"
+            claims += f"- {ar} — claimed by sharp-fermi ({day})\n"
             claims_p.write_text(claims, encoding="utf-8")
             try:
                 path, words, problems = write_topic(line, day.isoformat(), slot, nxt)
             except BaseException:
-                claims_p.write_text(claims.replace(f"- {ar} — claimed by session story-beyond-1 ({day})\n", ""), encoding="utf-8")
+                claims_p.write_text(claims.replace(f"- {ar} — claimed by sharp-fermi ({day})\n", ""), encoding="utf-8")
                 raise  # e.g. quota used up: release the claim and retry later
             status = "Draft (Gemini, topic list), awaiting review" if not problems else "DRAFT-CHECK: " + "; ".join(problems)
             index_add(path, day.isoformat(), ["3:00 PM", "7:30 PM", "10:00 PM"][slot - 1], "Long (topic list)", line, status)
