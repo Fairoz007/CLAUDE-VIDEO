@@ -42,3 +42,4 @@ All times Oman (Asia/Muscat). Shorts live inside their long video's file (sectio
 | 2027-02-02 | 3:00 PM | **Long (fiction)** | [01-1500-message-at-midnight.md](2027-02-02/01-1500-message-at-midnight.md) | الرسالة التي وصلت في منتصف الليل | Draft (Gemini), fervent-newton |
 | 2027-02-02 | 7:30 PM | **Long (fiction)** | [02-1930-wife-who-came-home-late.md](2027-02-02/02-1930-wife-who-came-home-late.md) | الزوجة التي كانت تعود متأخرة | Draft (Gemini), fervent-newton |
 | 2027-02-02 | 10:00 PM | **Long (fiction)** | [03-2200-perfume-secret-shame.md](2027-02-02/03-2200-perfume-secret-shame.md) | عطر لا يعرفه | Draft with notes: Shorts blocks found: ['A', 'B'] (need short-A, short-B, short-C) |
+| 2027-02-03 | 3:00 PM | **Long (fiction)** | [01-1500-too-many-business-trips.md](2027-02-03/01-1500-too-many-business-trips.md) | السفر الكثير | Draft (Gemini), fervent-newton |
