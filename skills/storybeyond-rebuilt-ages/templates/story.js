@@ -12,7 +12,8 @@ import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js"
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
 import { makeGulf } from "./gulf.js";
 
-const W = 1920, H = 1080, FPS = 30;
+const SZ = new URLSearchParams(location.search).get("size"); // "1080x1920" for vertical Reels/Shorts
+const [W, H] = SZ ? SZ.split("x").map(Number) : [1920, 1080], FPS = 30, VERT = H > W;
 const stem = new URLSearchParams(location.search).get("v");
 const PLAN = (await (await fetch(`/videos/${stem}/plan.json`)).json()).plan;
 const CAPS = await (await fetch(`/videos/${stem}/captions.json`)).json(); // [{s,e,text}] English
@@ -231,7 +232,7 @@ const zoneOf = (s) => (s.set === "map" ? "map" : ["room", "council", "palace"].i
 const WALK = 1.15;
 function castLayout(sh, si) {
   const cast = sh.cast ?? []; const n = cast.length; const r = rng((sh.seed ?? si) * 13 + 7);
-  return cast.map((c, i) => { const x = c.x ?? (i - (n - 1) / 2) * 1.6, z = c.z ?? 0; const walks = c.act === "walk" || c.act === "run";
+  return cast.map((c, i) => { const x = (c.x ?? (i - (n - 1) / 2) * 1.6) * (VERT ? 0.55 : 1), z = c.z ?? 0; const walks = c.act === "walk" || c.act === "run";
     const dir = r() < 0.5 ? -1 : 1; return { c, i, x0: walks ? x - dir * 2.2 : x, z0: z, x1: walks ? x + dir * 2.2 : x, walks }; });
 }
 function camFor(sh, si, t, lay) {
@@ -282,7 +283,7 @@ function overlay(t, sh) {
   if (c) { const ws = c.text.split(/\s+/).filter(Boolean); const tot = ws.reduce((n, w) => n + w.length + 2, 0); let w0 = c.s, wi = ws.length - 1;
     for (let i = 0; i < ws.length; i++) { const d = ((c.e - c.s) * (ws[i].length + 2)) / tot; if (t < w0 + d) { wi = i; break; } w0 += d; }
     const k = Math.min(1, (t - w0) / 0.16); const pop = k < 1 ? 0.6 + 0.55 * Math.sin(k * Math.PI * 0.75) : 1; // 0.6 -> ~1.15 -> 1
-    g2.save(); g2.translate(W / 2, H * 0.865); g2.scale(pop, pop); g2.direction = "ltr"; g2.textAlign = "center"; g2.textBaseline = "middle";
+    g2.save(); g2.translate(W / 2, H * (VERT ? 0.7 : 0.865)); g2.scale(pop, pop); g2.direction = "ltr"; g2.textAlign = "center"; g2.textBaseline = "middle";
     g2.font = "900 84px Cairo"; g2.lineWidth = 14; g2.strokeStyle = "rgba(10,8,12,.95)"; g2.strokeText(ws[wi], 0, 0);
     g2.fillStyle = wi % 3 === 2 ? "#f2c27a" : "#ffffff"; g2.fillText(ws[wi], 0, 0); g2.restore(); }
   const cd = sh.card; if (cd && (cd.date || cd.title)) { const lt = t - sh.from, dur = sh.to - sh.from; const a = Math.max(0, Math.min(1, (lt - 0.3) / 0.4, (dur - 0.2 - lt) / 0.4));
@@ -291,7 +292,7 @@ function overlay(t, sh) {
     const sub = cd.date ? cd.title : cd.sub; if (sub) { g2.font = `800 ${big ? 50 : 38}px Cairo`; g2.lineWidth = 8; g2.fillStyle = "#fff4e2"; g2.strokeText(sub, W / 2, y + (big ? 80 : 62)); g2.fillText(sub, W / 2, y + (big ? 80 : 62)); } g2.globalAlpha = 1; }
   g2.direction = "rtl"; g2.globalAlpha = 0.74; g2.fillStyle = "rgba(15,10,8,.55)"; g2.beginPath(); g2.roundRect(34, 30, 300, 64, 14); g2.fill();
   g2.fillStyle = "#f2c27a"; g2.font = "800 34px Cairo"; g2.textAlign = "center"; g2.fillText("ما وراء الحكاية", 184, 74);
-  g2.globalAlpha = 0.28; g2.font = "700 24px Cairo"; g2.fillStyle = "#ffffff"; g2.fillText("STORY BEYOND · ما وراء الحكاية", W - 260, H * 0.62);
+  g2.globalAlpha = 0.28; g2.font = "700 24px Cairo"; g2.fillStyle = "#ffffff"; g2.fillText("STORY BEYOND · ما وراء الحكاية", VERT ? W / 2 : W - 260, H * 0.62);
   g2.globalAlpha = 0.55; g2.font = "600 22px Cairo"; g2.textAlign = "right"; g2.fillText(PLAN.genre === "fiction" ? "قصة خيالية — أي تشابه هو محض صدفة" : "رسم توضيحي — إعادة تمثيل", W - 36, 64); g2.globalAlpha = 1;
   return ov.toDataURL("image/jpeg", 0.92).split(",")[1];
 }
@@ -336,7 +337,7 @@ window.renderAt = (t) => {
     f.o.position.set(zx - 9 + xr() * 18, z === "sea" ? 0.57 : 0, -3.5 - xr() * 5); f.o.rotation.y = (xr() - 0.5) * 1.2; f.pose = (sh.cast ?? []).some((c) => c.act === "cheer") ? "cheer" : null; f.gesture = null; f.anim(t, 0, 0); }
   for (const k in pools) pools[k].o.visible = used.has(k);
   // camera
-  const cm = camFor(sh, si, t, lay); camera.position.copy(cm.pos); camera.lookAt(cm.look); camera.fov = cm.fov; camera.updateProjectionMatrix();
+  const cm = camFor(sh, si, t, lay); camera.position.copy(cm.pos); camera.lookAt(cm.look); camera.fov = cm.fov * (VERT ? 1.5 : 1); camera.updateProjectionMatrix();
   const dir = cm.look.clone().sub(cm.pos).normalize(); faceFill.position.copy(cm.pos).addScaledVector(dir, 2.2).add(V(0.6, 0.3, 0));
   sun.position.copy(cm.look).add(V(-40, 30, 25)); sun.target.position.copy(cm.look); sun.target.updateMatrixWorld();
   // scene fade at scene changes and video ends
