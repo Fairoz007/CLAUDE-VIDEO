@@ -38,3 +38,4 @@ scripts/released-by-fervent-newton/ for whoever makes them; nothing of them was 
 Made-up stories (a husband or a wife who cheats; suspicion, emotion, consequences), YouTube-safe, no explicit scenes, every video says it is fiction.
 Titles claimed below as they are drafted.
 - الرسالة التي وصلت في منتصف الليل — claimed by fervent-newton
+- الزوجة التي كانت تعود متأخرة — claimed by fervent-newton
