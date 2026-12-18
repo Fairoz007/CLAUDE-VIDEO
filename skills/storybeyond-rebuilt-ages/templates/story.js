@@ -176,12 +176,17 @@ const ZONES = {};
   const wm = new THREE.ShaderMaterial({ uniforms: { uT: { value: 0 }, uC: { value: new THREE.Color(0x1f6f8b) } }, fog: false,
     vertexShader: "uniform float uT; varying vec3 vP; void main(){ vec3 p=position; p.z+=sin(p.x*.3+uT*1.2)*.25+cos(p.y*.25+uT)*.25; vP=p; gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.); }",
     fragmentShader: "uniform vec3 uC; uniform float uT; varying vec3 vP; void main(){ float s=.5+.5*sin(vP.x*1.7+vP.y*1.3+uT*2.); vec3 c=uC*(.75+.35*s); c+=vec3(.9,.8,.6)*pow(s,24.)*.4; gl_FragColor=vec4(c,1.); }" });
-  const water = new THREE.Mesh(new THREE.PlaneGeometry(800, 800, 200, 200), wm); water.rotation.x = -Math.PI / 2; g.add(water); g.userData.water = wm;
+  const water = new THREE.Mesh(new THREE.PlaneGeometry(800, 800, 200, 200), wm); water.rotation.x = -Math.PI / 2; water.position.y = -0.6; g.add(water); g.userData.water = wm;
+  // wooden jetty where the cast stands (without it they walked on the water); water sits 0.6 m lower so waves never break through
+  { const wood = M(0x8a5a32, 0.85), dark = M(0x5a3a1e, 0.9); box(20, 0.3, 16, wood, 0, -0.15, 2, g);
+    for (let i = -10; i <= 10; i += 1.25) box(0.08, 0.02, 16, dark, i, 0.005, 2, g); // plank lines
+    for (const x of [-9.8, -4.9, 0, 4.9, 9.8]) for (const z of [-5.8, 9.8]) box(0.35, 2.2, 0.35, dark, x, -1, z, g); // piles
+    for (const x of [-9.8, 0, 9.8]) box(0.15, 1, 0.15, dark, x, 0.5, -5.8, g); box(19.6, 0.12, 0.12, dark, 0, 1, -5.8, g); } // low rail on the sea side
   const dhow = () => { const d = new THREE.Group(); const hull = new THREE.Mesh(new THREE.CylinderGeometry(1.3, 0.6, 9, 12, 1, false, 0, Math.PI), M(0x7a4a26, 0.8)); hull.rotation.set(0, 0, Math.PI / 2); hull.rotation.x = Math.PI; hull.position.y = 0.9; d.add(hull);
     box(8.6, 0.12, 2.4, M(0x9a6a3a), 0, 0.95, 0, d); const mast = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.1, 9, 8), M(0x5a3e22)); mast.position.y = 5.4; d.add(mast);
     const sail = new THREE.Mesh(new THREE.BufferGeometry().setFromPoints([V(-4, 3, 0), V(3.5, 9, 0), V(2.6, 1.6, 0)]), M(0xf2e6cc, 0.9, { side: THREE.DoubleSide })); sail.geometry.computeVertexNormals(); d.add(sail); return d; };
   const dhows = []; for (let i = 0; i < 4; i++) { const d = dhow(); d.position.set(-14 + i * 10, 0, -6 - i * 7); d.rotation.y = 0.3 * i; g.add(d); dhows.push(d); } g.userData.dhows = dhows;
-  const ships = new THREE.Group(); g.add(ships); g.userData.ships = ships; for (let i = 0; i < 2; i++) { const s = new THREE.Group(); box(22, 3, 4, M(0x6a7078, 0.5), 0, 1.4, 0, s); box(6, 4, 3, M(0x7a8088, 0.5), -2, 4.5, 0, s); s.position.set(-30 + i * 40, 0, -60 - i * 20); ships.add(s); }
+  const ships = new THREE.Group(); ships.position.y = -0.6; g.add(ships); g.userData.ships = ships; for (let i = 0; i < 2; i++) { const s = new THREE.Group(); box(22, 3, 4, M(0x6a7078, 0.5), 0, 1.4, 0, s); box(6, 4, 3, M(0x7a8088, 0.5), -2, 4.5, 0, s); s.position.set(-30 + i * 40, 0, -60 - i * 20); ships.add(s); }
 }
 // MAP (x=-4000): Natural Earth countries, Arabic labels, arrows, pins
 const MAPZ = new THREE.Group(); MAPZ.position.set(-4000, 0, 0); scene.add(MAPZ); ZONES.map = MAPZ;
@@ -330,7 +335,7 @@ window.renderAt = (t) => {
   if (z === "desert") { const d = ZONES.desert.userData; d.tent.visible = has("tent") || has("majlis") || (sh.cast ?? []).some((c) => c.act === "sit") || (sh.seed ?? si) % 3 === 0;
     d.wells.visible = has("wells"); d.sign.visible = has("sign_border"); d.road.visible = !has("noroad"); }
   if (z === "interior") { const d = ZONES.interior.userData; d.table.visible = sh.set !== "palace"; d.chairs.visible = sh.set === "council"; d.throne.visible = sh.set === "palace"; d.mapWall.visible = has("map_wall"); }
-  if (z === "sea") { ZONES.sea.userData.water.uniforms.uT.value = t; ZONES.sea.userData.ships.visible = has("ships"); ZONES.sea.userData.dhows.forEach((d, i) => { d.position.y = Math.sin(t * 1.3 + i) * 0.15; d.rotation.z = Math.sin(t * 0.9 + i * 2) * 0.04; }); }
+  if (z === "sea") { ZONES.sea.userData.water.uniforms.uT.value = t; ZONES.sea.userData.ships.visible = has("ships"); ZONES.sea.userData.dhows.forEach((d, i) => { d.position.y = -0.6 + Math.sin(t * 1.3 + i) * 0.15; d.rotation.z = Math.sin(t * 0.9 + i * 2) * 0.04; }); }
   if (z === "map" && lastMap !== si) { lastMap = si; const m = sh.map ?? {};
     for (const k in countryMats) countryMats[k].color.set((m.red ?? []).includes(k) ? 0xc0392b : (m.highlight ?? []).includes(k) ? 0xe8b54a : (m.dim ?? []).includes(k) ? 0xa89a86 : 0xe4d2a4);
     mapLabels.clear(); const f = m.focus ?? [47, 29], span = Math.max(8, m.span ?? 14);
