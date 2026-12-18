@@ -66,7 +66,10 @@ def main():
                "Claude-Session: https://claude.ai/code/session_0157dnCwMPffNMmw5dqpwAGt")
             sh("git", "push", "-q", "origin", BR)
         day = START + dt.timedelta(days=i // 3); slot = i % 3 + 1
-        nxt = title_of(q[i + 1], S).split("|")[0].strip() if i + 1 < len(q) else None
+        nxt = None
+        if i + 1 < len(q):
+            parts = [x.strip() for x in title_of(q[i + 1], S).split("|")]
+            nxt = parts[0] + (f" (premise: {parts[2]} — tease it without revealing the twist)" if len(parts) > 2 else "")
         prow = [day.strftime("%d %b %Y"), day.strftime("%a"), ["3:00 PM", "7:30 PM", "10:00 PM"][slot - 1]]
         if it.startswith("sheet:"):
             path, words, problems = ws.write_one(int(it[6:]), prow, nxt, slot)
