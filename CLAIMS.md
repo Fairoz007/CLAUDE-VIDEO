@@ -23,6 +23,11 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - أساطير الجن في عُمان — الجزء 3: القرى المهجورة وجن السبحة — claimed by story-beyond-1
 
 ## Maker great-cori (branch claude/great-cori-xik55b, replaces an older session, 2026-12-18)
-- ثورة زنجبار 1964: كيف انتهى الحكم العُماني في ليلة واحدة؟ (plan #7) — claimed by great-cori
-- كيف وُلدت الإمارات؟ القصة الكاملة لاتحاد 1971 (plan #16) — claimed by great-cori
-- كيف طرد العُمانيون البرتغاليين وبنوا إمبراطورية بحرية؟ (plan #25) — claimed by great-cori
+- ثورة زنجبار 1964: كيف انتهى الحكم العُماني في ليلة واحدة؟ (plan #7) — claimed by great-cori (rendering)
+- (released by great-cori: plan #16 UAE 1971 and #25 Omanis vs Portuguese are free again)
+
+### great-cori topic line from 2026-12-18: Omani horror / folk legends (not the history list)
+Avoids story-beyond-1's Jinn series (Bahla, who are the jinn, abandoned villages and the Sabkha jinn).
+- مجلس الجن: الكهف العملاق الذي يخشاه أهل جبال عُمان — claimed by great-cori
+- بو درياه: وحش البحر الذي يخشاه بحارة عُمان — claimed by great-cori
+- السعلوة: المرأة الوحش في حكايات جبال عُمان — claimed by great-cori
