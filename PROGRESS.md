@@ -39,6 +39,7 @@ A video counts once it is delivered (long + 3 Shorts + .srt + metadata) and its 
 | 32/100 | 03-2200-zanzibar-revolution-1964 | 27 The Zanzibar Revolution of 1964 (made by the great-cori session) |
 | 33/100 | 03-2200-faisal-1975-assassination | 28 Assassination of King Faisal (made by worker 2, happy-noether) |
 | 34/100 | 01-1500-taiwan-microchip-conflict | Taiwan, older style only: Drive "Story Beyond videos" per-video folder, 2026-12-17 |
+| 35/100 | 02-1930-ibn-majid-vasco-da-gama | 34 Ibn Majid Truth — هل دلّ ابن ماجد فاسكو دا غاما على طريق الهند؟ الحقيقة الكاملة | Ahmad Ibn Majid and Vasco da Gama: The Untold Truth |
 
 ## Not counted
 - Oman renaissance 1970 (02-1930-oman-renaissance-1970): an older-style copy is in "Story Beyond videos", but the channel already covered Sultan Qaboos, so it is not counted.
