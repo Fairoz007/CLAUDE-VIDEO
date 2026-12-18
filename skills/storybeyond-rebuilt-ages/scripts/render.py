@@ -65,6 +65,8 @@ def parallel(start, end, n, fps, out):
                 running.remove(r)
                 if r[0].returncode == 0: r[1].rename(r[2]); print(f"chunk done {r[2].name} ({len(parts)-len(todo)-len(running)}/{len(parts)})", flush=True)
                 else: sys.exit(f"chunk failed {r[2].name}")
+    miss = [p.name for p in parts if not (p.exists() and p.stat().st_size > 1000)]
+    if miss: sys.exit(f"missing chunks, not joined (re-run to render them): {miss}")
     lst = BUILD / f"_{tag}_parts.txt"; lst.write_text("".join(f"file '{p}'\n" for p in parts))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(BUILD / out)], check=True)
     for p in parts: p.unlink()
