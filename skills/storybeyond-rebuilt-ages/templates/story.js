@@ -161,6 +161,29 @@ const ZONES = {};
   const flags = new THREE.Group(); g.add(flags); g.userData.flags = flags;
   const ll = []; for (const x of [-12, -4, 4, 12]) { const l = prop(lanternG, 1.4); l.position.set(x, 0, -8.8); g.add(l); const pl = new THREE.PointLight(0xffb060, 18, 16, 2); pl.position.set(x, 3.2, -6); g.add(pl); ll.push(pl); }
   const win = new THREE.RectAreaLight(0xffd8a0, 2, 4, 6); g.add(win);
+  // HOME living room for fictional family dramas (PLAN.genre === "fiction", set "room"): sofas, coffee table, phone, TV, lamps
+  const home = new THREE.Group(); g.add(home); g.userData.home = home; home.visible = false;
+  const sofa = (w, x, z, ry) => { const o = new THREE.Group(); box(w, 0.45, 1.0, M(0xcbb79a, 0.9), 0, 0.42, 0, o); box(w, 0.9, 0.25, M(0xbfa985, 0.9), 0, 0.85, -0.45, o);
+    box(0.25, 0.65, 1.0, M(0xbfa985, 0.9), -w / 2, 0.55, 0, o); box(0.25, 0.65, 1.0, M(0xbfa985, 0.9), w / 2, 0.55, 0, o);
+    for (let i = 0; i < Math.floor(w / 1.2); i++) box(0.5, 0.45, 0.15, M([0x9a3b3b, 0x3b6a7a, 0xd8b45a][i % 3], 0.95), -w / 2 + 0.8 + i * 1.2, 0.85, -0.25, o);
+    o.position.set(x, 0, z); o.rotation.y = ry; home.add(o); };
+  sofa(5.2, 0, -6.2, 0); sofa(3.6, -5.2, -3.4, Math.PI / 2); sofa(3.6, 5.2, -3.4, -Math.PI / 2);
+  box(2.6, 0.08, 1.3, M(0x3a2a1e, 0.4), 0, 0.5, -3.6, home); for (const [a, b] of [[-1.2, -0.55], [1.2, -0.55], [-1.2, 0.55], [1.2, 0.55]]) box(0.08, 0.46, 0.08, M(0x2a1e14), a, 0.23, -3.6 + b, home);
+  box(0.36, 0.03, 0.18, M(0x111111, 0.3), 0.5, 0.56, -3.5, home); box(0.3, 0.005, 0.14, M(0x9fd8ff, 0.3, { emissive: 0x6fb8ff, emissiveIntensity: 1.6 }), 0.5, 0.578, -3.5, home); // the phone
+  box(0.5, 0.25, 0.5, M(0xc8a43c, 0.35, { metalness: 0.7 }), -0.6, 0.67, -3.7, home); // dallah-like coffee pot base
+  box(6, 0.7, 0.6, M(0x4a3426, 0.5), 0, 0.35, -9.4, home); box(4.2, 2.3, 0.1, M(0x0c0e12, 0.25, { emissive: 0x1a2a40, emissiveIntensity: 0.5 }), 0, 2.6, -9.6, home); // TV
+  for (const x of [-8.5, 8.5]) { box(0.08, 2.6, 0.08, M(0x2a2a2a), x, 1.3, -7.5, home); const sh_ = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.55, 0.6, 16, 1, true), M(0xf2e2c2, 0.9, { side: THREE.DoubleSide, emissive: 0xffd9a0, emissiveIntensity: 0.6 })); sh_.position.set(x, 2.7, -7.5); home.add(sh_);
+    const pl = new THREE.PointLight(0xffc98a, 10, 12, 2); pl.position.set(x, 2.5, -7.2); home.add(pl); }
+  const rug2 = new THREE.Mesh(new THREE.PlaneGeometry(9, 6), M(0x6a4a7a, 0.95)); rug2.rotation.x = -Math.PI / 2; rug2.position.set(0, 0.03, -3.6); home.add(rug2);
+  const pot = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.28, 0.7, 12), M(0xb86a3a)); pot.position.set(-8, 0.35, -9); home.add(pot); for (let i = 0; i < 6; i++) { const lf = new THREE.Mesh(new THREE.ConeGeometry(0.18, 1.6, 6), M(0x3f7a3a)); lf.position.set(-8 + Math.sin(i) * 0.25, 1.3, -9 + Math.cos(i) * 0.25); lf.rotation.z = Math.sin(i * 2) * 0.4; home.add(lf); }
+  // MAJLIS for fictional dramas (set "council"): floor cushions on three sides of the rug, coffee tray with dallah and cups
+  const majlis = new THREE.Group(); g.add(majlis); g.userData.majlis = majlis; majlis.visible = false;
+  const seat = (x, z, ry) => { const o = new THREE.Group(); box(1.7, 0.22, 0.9, M(0x7a1f2a, 0.95), 0, 0.11, 0, o); box(1.7, 0.6, 0.25, M(0x8a2a34, 0.95), 0, 0.42, -0.38, o);
+    box(0.25, 0.3, 0.7, M(0xd8b45a, 0.9), -0.85, 0.3, 0, o); o.position.set(x, 0.02, z); o.rotation.y = ry; majlis.add(o); };
+  for (let i = 0; i < 5; i++) seat(-7 + i * 3.5, -6.2, 0); for (let i = 0; i < 3; i++) { seat(-8.6, -3.2 + i * 2.6, Math.PI / 2); seat(8.6, -3.2 + i * 2.6, -Math.PI / 2); }
+  const tray = new THREE.Mesh(new THREE.CylinderGeometry(0.7, 0.7, 0.05, 24), M(0xc8a43c, 0.3, { metalness: 0.8 })); tray.position.set(0, 0.05, -2.8); majlis.add(tray);
+  const dallah = new THREE.Mesh(new THREE.LatheGeometry([V(0, 0), V(0.22, 0), V(0.26, 0.2), V(0.14, 0.45), V(0.1, 0.6), V(0.16, 0.7), V(0, 0.75)], 16), M(0xd8b45a, 0.25, { metalness: 0.9 }));
+  dallah.position.set(-0.2, 0.08, -2.8); majlis.add(dallah); for (let i = 0; i < 4; i++) { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.05, 0.1, 10), M(0xf4f0e6, 0.5)); c.position.set(0.25 + (i % 2) * 0.18, 0.13, -2.95 + Math.floor(i / 2) * 0.25); majlis.add(c); }
 }
 // SEA (x=1200): water, dhows, warships
 { const g = new THREE.Group(); g.position.x = 1200; scene.add(g); ZONES.sea = g;
@@ -291,7 +314,8 @@ window.renderAt = (t) => {
     c.lamps.forEach((l) => (l.intensity = sh.light === "night" ? 25 : 4)); }
   if (z === "desert") { const d = ZONES.desert.userData; d.tent.visible = has("tent") || has("majlis") || (sh.cast ?? []).some((c) => c.act === "sit") || (sh.seed ?? si) % 3 === 0;
     d.wells.visible = has("wells"); d.sign.visible = has("sign_border"); d.road.visible = !has("noroad"); }
-  if (z === "interior") { const d = ZONES.interior.userData; d.table.visible = sh.set !== "palace"; d.chairs.visible = sh.set === "council"; d.throne.visible = sh.set === "palace"; d.mapWall.visible = has("map_wall"); }
+  if (z === "interior") { const d = ZONES.interior.userData; const fic = PLAN.genre === "fiction"; d.home.visible = fic && sh.set === "room"; d.majlis.visible = fic && (sh.set === "council" || sh.set === "palace");
+    d.table.visible = sh.set !== "palace" && !fic; d.chairs.visible = sh.set === "council" && !fic; d.throne.visible = sh.set === "palace" && !fic; d.mapWall.visible = has("map_wall") && !fic; }
   if (z === "sea") { ZONES.sea.userData.water.uniforms.uT.value = t; ZONES.sea.userData.ships.visible = has("ships"); ZONES.sea.userData.dhows.forEach((d, i) => { d.position.y = Math.sin(t * 1.3 + i) * 0.15; d.rotation.z = Math.sin(t * 0.9 + i * 2) * 0.04; }); }
   if (z === "map" && lastMap !== si) { lastMap = si; const m = sh.map ?? {};
     for (const k in countryMats) countryMats[k].color.set((m.red ?? []).includes(k) ? 0xc0392b : (m.highlight ?? []).includes(k) ? 0xe8b54a : (m.dim ?? []).includes(k) ? 0xa89a86 : 0xe4d2a4);
