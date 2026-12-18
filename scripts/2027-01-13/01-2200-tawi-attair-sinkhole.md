@@ -69,7 +69,18 @@
 - **Visuals:** Desert/rock set in thick fog: a shepherd following a goat, the goat vanishing into white. He calls out, worried face; echo rings rising from below. Fog lifting to reveal him a step from the edge; he sits, frightened then relieved.
 - **Length:** ~70 s
 
-### Scene 6: The birds of the well (5:05-6:05)
+### Scene 6: Khareef nights
+```narration
+وفي ليالي الخريف، يتغير جبل سمحان كله.
+فالضباب ينزل على الهضبة حتى تختفي الطرق، والرذاذ لا يتوقف، والبرد يدخل البيوت الحجرية الصغيرة.
+وكانت العائلات تجتمع حول النار، تشرب القهوة وتأكل التمر، ويروي الكبار حكايات الجبل.
+وكانت حكاية الحفرة التي تتكلم في الصباح من أكثر الحكايات التي ينتظرها الأطفال، فيرتجفون ثم يضحكون، ثم يطلبون سماعها مرة أخرى.
+وفي الخارج، كان الضباب يلف الحفرة، وكأن الجبل يحرس سرّه.
+```
+- **Visuals:** Monsoon night on the plateau: fog over a road, drizzle on stone houses. Room interior: family around a fire with coffee and dates, an elder telling a story, children scared then laughing (happy faces). Outside: fog covering the rim of the sinkhole.
+- **Length:** ~60 s
+
+### Scene 7: The birds of the well (5:05-6:05)
 ```narration
 فمن أين تأتي تلك الأصوات؟
 الجواب في اسم الحفرة نفسه: الطيور.
@@ -80,7 +91,7 @@
 - **Visuals:** Close on cliff ledges with nests and small birds; a bird of prey gliding across the void. Sound-wave rings multiplying along the walls. Night: birds asleep on ledges, silence.
 - **Length:** ~60 s
 
-### Scene 7: Explorers on ropes (6:05-7:05)
+### Scene 8: Explorers on ropes (6:05-7:05)
 ```narration
 وفي العقود الأخيرة، نزل مستكشفو الكهوف بالحبال إلى قاع طوي أعتير، ودرسوا جدرانها ونباتاتها وطيورها.
 وكان النزول تجربة لا تُنسى: دقائق طويلة معلقاً في الهواء، والجدران تبتعد كلما نزلت، والأصوات تحيط بك من كل اتجاه.
@@ -90,7 +101,19 @@
 - **Visuals:** A climber on a single rope descending the vast wall, tiny against it. Dawn light beam reaching the floor. Floor scene: boulders, trees, wet mud. Dark passage entrance at the bottom, card "لم تُستكشف كلها".
 - **Length:** ~60 s
 
-### Scene 8: A place to respect (7:05-8:00)
+### Scene 9: The sister sinkhole of the falling star
+```narration
+وطوي أعتير ليست الحفرة الوحيدة التي حكى عنها العُمانيون.
+فعلى ساحل محافظة جنوب الشرقية، قرب قرية بمة، توجد حفرة أخرى يعرفها الجميع، يسمونها هوية نجم.
+وفي قاعها بركة ماء صافية بلون الزمرد، يختلط فيها الماء العذب بماء البحر القادم من تحت الأرض.
+وتقول الحكاية الشعبية إن نجماً سقط من السماء في ليلة بعيدة، فضرب الأرض، وحفر هذه الحفرة بقوته.
+أما العلماء فيقولون إنها ولدت بالطريقة نفسها التي ولدت بها طوي أعتير: ماء يذيب الصخر الجيري ببطء، ثم سقف ينهار.
+لكن اسم النجم بقي، لأن الحكاية أجمل من التفسير.
+```
+- **Visuals:** 3D map pin near Bimmah on the coast south of Muscat. Day: a round sinkhole with an emerald pool at the bottom, people swimming (happy faces). Night: a shooting star streaking down toward the ground (stylised), card "هوية نجم". Diagram card: same collapse process.
+- **Length:** ~70 s
+
+### Scene 10: A place to respect (7:05-8:00)
 ```narration
 اليوم يزور طوي أعتير كثير من السياح في موسم الخريف، ويقفون على منصات آمنة ينظرون إلى الأعماق ويستمعون إلى أصوات الطيور.
 لكن الحفرة ما زالت خطرة لمن يتجاهل التحذيرات، فحافتها صخرية زلقة في الضباب والمطر، والسقوط منها لا ينجو منه أحد.
@@ -100,7 +123,7 @@
 - **Visuals:** Day in the monsoon: tourists on a fenced viewing platform at the rim (happy faces), a guide pointing. Slippery wet rock at the edge in fog. A parent holding a child's hand back from the edge. Card "لا تقترب في الضباب".
 - **Length:** ~55 s
 
-### Scene 9: The last word, and next episode (8:00-8:45)
+### Scene 11: The last word, and next episode (8:00-8:45)
 ```narration
 لم يكن في قاع طوي أعتير قوم يتحدثون تحت الأرض، بل طيور تغني، وجدران صخرية تحوّل أغنيتها إلى لغز.
 لكن الحكاية بقيت، لأن الإنسان حين يقف على حافة هاوية لا يرى قاعها، ويسمع منها أصواتاً لا يعرف مصدرها، لا بد أن يتخيل شيئاً.
@@ -151,7 +174,7 @@
 - **Visuals:** Fog, goat vanishing, echo rings, fog lifting at the edge.
 
 ### Short C: سر الأصوات في بئر الطيور
-- **From:** Scene 6
+- **From:** Scene 7
 - **Length:** ~45 s
 ```narration short-C
 لماذا تخرج من حفرة في جبال ظفار أصوات تشبه الضحك والنداء؟
