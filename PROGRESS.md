@@ -19,6 +19,7 @@ Each worker session appends here after a video passes QA (0 glitch frames) and i
 | 13/100 | 02-1930-fall-of-the-shah | من شاه إيران إلى الخميني: كيف سقط عرش عمره 2500 عام في أشهر؟ | 2026-12-17 (worker 2) |
 | 14/100 | 03-2200-fall-of-gaddafi | 42 عاماً في الحكم… كيف انتهت قصة القذافي؟ (first video in the approved 3D style) | 2026-12-18 (worker 2) |
 | 15/100 | 03-2200-king-faisal-assassination | 25 مارس 1975: اغتيال الملك فيصل (3D style) | 2026-12-18 (worker 2) |
+| 16/100 | 02-1930-gulf-oil-plan-1973 | خطة سرية لاحتلال حقول النفط في الخليج عام 1973 (3D style) | 2026-12-18 (worker 2) |
 
 ## Being made by worker 2 (do not start these)
 
