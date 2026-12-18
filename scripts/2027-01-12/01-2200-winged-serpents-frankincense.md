@@ -35,7 +35,18 @@
 - **Visuals:** Desert/rock set at golden hour: twisted small trees on a stony slope; close on white resin drops on bark. 3D map: caravan route from Dhofar north through Arabia, sea route to the Red Sea and India. Card "دموع بيضاء".
 - **Length:** ~60 s
 
-### Scene 3: The writer of wonders (1:45-2:50)
+### Scene 3: Harvest season in Dhofar
+```narration
+وفي ظفار، لم يكن جمع اللبان عملاً سهلاً حتى من دون ثعابين طائرة.
+فالحاصد يجرح لحاء الشجرة بسكين صغيرة تسمى المنقف، ثم ينتظر أياماً حتى تسيل الدموع البيضاء وتتجمد.
+ثم يعود ليكشطها، ويجرح الشجرة من جديد، مرة بعد مرة خلال أشهر الحر قبل موسم الخريف.
+وكان الرجال يقضون أسابيع في الجبال والأودية البعيدة، ينامون تحت الأشجار، ويحملون الماء معهم.
+وكانت العائلات تعرف أشجارها بأسمائها، وتتوارثها جيلاً بعد جيل، كأنها جزء من البيت.
+```
+- **Visuals:** Desert/rock set at golden hour: a harvester cutting bark with a small blade, resin beads forming; days passing (sun arc). Men sleeping under trees at night by a small fire. A father showing a tree to his son (warm faces). Card "المنقف".
+- **Length:** ~60 s
+
+### Scene 4: The writer of wonders (1:45-2:50)
 ```narration
 كان ذلك الرجل الإغريقي هو هيرودوت، الذي يسميه كثيرون أبا التاريخ.
 عاش في القرن الخامس قبل الميلاد، وسافر إلى مصر وبلاد كثيرة، وكتب كل ما سمعه من الناس عن الشعوب البعيدة.
@@ -46,7 +57,7 @@
 - **Visuals:** Harbour set (ancient feel) at day: traders unloading jars, a man listening and taking notes. 3D map: Greece, Egypt and Arabia with arrows of "news" travelling. Card "القرن الخامس قبل الميلاد". Card "سمع ولم يرَ".
 - **Length:** ~60 s
 
-### Scene 4: How the legend goes (2:50-4:00)
+### Scene 5: How the legend goes (2:50-4:00)
 ```narration
 تقول رواية هيرودوت إن كل شجرة لبان تحرسها ثعابين صغيرة بأجنحة، ألوانها مختلفة، تسكن بين أغصانها.
 وإن هذه الثعابين لا تترك الأشجار إلا لسبب واحد: دخان صمغ يسمى الميعة.
@@ -57,7 +68,7 @@
 - **Visuals:** Night slope: winged serpent silhouettes coiled in tree branches, eyes glinting. Men in old robes burning resin in clay pots, thick smoke, serpents fleeing (stylised). 3D map: an arrow of flying shapes from Arabia toward Egypt, birds meeting them. Card "دخان الميعة".
 - **Length:** ~70 s
 
-### Scene 5: A night in the grove (4:00-5:10)
+### Scene 6: A night in the grove (4:00-5:10)
 ```narration
 تخيّل حاصد لبان في تلك الأزمنة، يصعد الجبل في الظلام قبل الفجر، يحمل سكيناً صغيرة وقدراً من الفخار.
 الضباب يغطي السفح، والأشجار تبدو كأشخاص منحنين في العتمة.
@@ -68,7 +79,7 @@
 - **Visuals:** Dawn mist on a stony slope with bent frankincense trees like crouching figures. A harvester in a simple wizar with a small knife and clay pot, worried face. Smoke rising around him. A real snake on a rock, a scorpion under a stone (no attack). Souq scene: a harvester talking to a foreign trader, gestures growing bigger.
 - **Length:** ~70 s
 
-### Scene 6: The business of fear (5:10-6:20)
+### Scene 7: The business of fear (5:10-6:20)
 ```narration
 ويرى كثير من المؤرخين أن حكاية الثعابين الطائرة كانت أذكى خطة تجارية في العالم القديم.
 فاللبان كان سلعة غالية، وكان تجار جنوب الجزيرة العربية يحتكرون مصدره.
@@ -79,7 +90,18 @@
 - **Visuals:** Council/room set: traders around scales weighing frankincense, coins stacked (stern, clever faces). Card "كلما زاد الخوف ارتفع السعر". A cliff with a giant bird nest of cinnamon sticks (stylised). 3D map: Rome and Egypt with question marks pointing to a hidden Arabia.
 - **Length:** ~70 s
 
-### Scene 7: What might have been real (6:20-7:20)
+### Scene 8: Other guardians of treasure
+```narration
+وحكاية الكنز الذي تحرسه مخلوقات مخيفة ليست جديدة على البشر.
+ففي حكايات كثيرة من العالم القديم، تحرس التنانين الذهب، وتحرس الثعابين العظيمة الآبار والكهوف، وتحرس الطيور العملاقة الجبال البعيدة.
+وفي حكايات العرب أيضاً، كانت الكنوز المدفونة في الخرائب محروسة بالجن والثعابين، ولا يقترب منها إلا من عرف السر.
+كأن الإنسان في كل مكان شعر أن الشيء الثمين لا يمكن أن يُترك بلا حارس.
+وكان اللبان في زمن هيرودوت من أثمن ما عرفه العالم، فكان لا بد له من حارس يليق به.
+```
+- **Visuals:** 3D world map with treasure icons and guardian silhouettes (dragon over Europe, serpent over a well, giant bird over mountains). Night ruins in the desert with a glowing pot of coins and a coiled shadow. Card "كل كنز له حارس".
+- **Length:** ~60 s
+
+### Scene 9: What might have been real (6:20-7:20)
 ```narration
 لكن بعض الباحثين يقولون إن الحكاية ربما بدأت بشيء حقيقي.
 ففي الجزيرة العربية تعيش ثعابين تتسلق الأشجار، وتعيش أنواع من الجراد تطير في أسراب ضخمة وتنتقل بين البلدان.
@@ -90,7 +112,7 @@
 - **Visuals:** Desert set by day: a snake climbing a thorny tree (no threat). A dark locust swarm cloud moving over hills, villagers watching worried. Card "حقيقة + خيال". Smoke drifting through trees with small insects leaving.
 - **Length:** ~60 s
 
-### Scene 8: The real sites today (7:20-8:20)
+### Scene 10: The real sites today (7:20-8:20)
 ```narration
 واليوم يمكنك أن تمشي بين أشجار اللبان في وادي دوكة في ظفار، دون أن ترى ثعباناً طائراً واحداً.
 فقد صارت أرض اللبان في ظفار موقعاً للتراث العالمي، يضم وادي دوكة، وموانئ قديمة مثل سمهرم والبليد، وموقع شصر في الصحراء.
@@ -101,7 +123,7 @@
 - **Visuals:** Desert/rock set by day: rows of frankincense trees in a wadi, a visitor walking among them (happy). 3D map pins: Wadi Dawkah, Sumhuram, Al-Baleed, Shisr. A harvester scraping resin. City souq with incense smoke and burners (warm faces).
 - **Length:** ~60 s
 
-### Scene 9: The last word, and next episode (8:20-9:05)
+### Scene 11: The last word, and next episode (8:20-9:05)
 ```narration
 لم تحرس الثعابين الطائرة أشجار اللبان يوماً، لكن حكايتها حرست سرّ ظفار قروناً طويلة، وجعلت من دموع شجرة صغيرة كنزاً يطلبه الملوك.
 فأحياناً يكون الخوف أقوى حارس، وأقوى من أي جدار أو جيش.
@@ -129,7 +151,7 @@
 ## 5. Shorts cut from this video
 
 ### Short A: ثعابين بأجنحة تحرس أشجار عُمان
-- **From:** Scene 4
+- **From:** Scene 5
 - **Length:** ~50 s
 ```narration short-A
 هل تصدق أن مؤرخاً إغريقياً كتب أن أشجار عُمان تحرسها ثعابين طائرة؟
@@ -141,7 +163,7 @@
 - **Visuals:** Serpent silhouettes in a tree, smoke pots, map arrow to Egypt, title.
 
 ### Short B: أذكى خطة تجارية في العالم القديم
-- **From:** Scene 6
+- **From:** Scene 7
 - **Length:** ~45 s
 ```narration short-B
 كيف تجعل سلعتك أغلى شيء في العالم؟ اجعل الناس يخافون من مصدرها.
