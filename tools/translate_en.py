@@ -5,7 +5,7 @@ import json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from gemini_tts import call  # noqa: E402
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-MODELS = ["gemini-3.8-flash", "gemini-2.5-flash", "gemini-flash-latest"]
+MODELS = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-flash-latest"]
 stem = pathlib.Path(sys.argv[1]).stem
 src = ROOT / "voice" / stem / "timeline.json"; dst = ROOT / "voice" / stem / "timeline_en.json"
 if dst.exists(): print("exists", dst); sys.exit(0)
