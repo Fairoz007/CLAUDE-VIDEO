@@ -16,11 +16,11 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEXT_MODELS = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-flash-latest", "gemini-3.5-flash-lite"]
 
 MENU = {
-    "set": ["map", "city", "desert", "room", "council", "sea", "palace", "title"],
+    "set": ["map", "city", "desert", "room", "council", "sea", "palace", "title", "cave"],
     "light": ["day", "golden", "dawn", "night", "smoke"],
     "cam": ["push", "pull", "orbit", "pan", "crane", "track", "aerial"],
     "fx": ["tanks", "convoy", "helis", "jets", "fires", "smoke", "flags", "ships", "oilslick", "firefighters", "wells", "flashes", "barbed", "shutters"],
-    "props": ["towers", "mosque", "palms", "sign_border", "documents", "radio", "map_wall", "noroad"],
+    "props": ["towers", "mosque", "palms", "sign_border", "documents", "radio", "map_wall", "noroad", "pit", "tent", "skylight", "nolake"],
     "role": ["man", "man_red", "woman", "kid", "elder", "soldier", "officer", "diplomat", "worker", "nurse"],
     "act": ["stand", "talk", "walk", "run", "cheer", "point", "worried", "wave", "sit"],
     "face": ["neutral", "happy", "worried", "surprised", "stern", "sad"],
@@ -37,6 +37,7 @@ Plan shots for the narration below. Output JSON only: {"shots":[...]}. Each shot
 Rules:
 - Every scene starts with a shot at start=1. Add a new shot every 1-2 sentences (about every 5-9 seconds); never leave >2 sentences without a new shot.
 - Only use values from MENU. "map" shots need "map" with accurate real coordinates; others need no "map".
+- "cave" = inside a huge cavern (rock dome, stalactites, an underground pool, light beams from holes in the roof); use it for any shot inside a cave, sinkhole or underground place. Desert prop "pit" = a dark sinkhole/cave opening in the ground (for shots at the edge of a hole). "tent" = a Bedouin tent in the desert.
 - Use maps for geography, borders, routes, numbers on territory; use sets with characters for people and events.
 - Faces must match the moment: worried/sad/stern/surprised during war, crisis, siege, death or loss; happy only for celebrations, liberation, achievements.
 - Characters: ordinary Gulf people (man, man_red, woman, kid, elder), soldiers/officers as generic uniforms, diplomats in suits.

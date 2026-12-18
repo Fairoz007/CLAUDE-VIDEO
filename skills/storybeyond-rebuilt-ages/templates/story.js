@@ -175,6 +175,34 @@ const ZONES = {};
   const ships = new THREE.Group(); g.add(ships); g.userData.ships = ships; for (let i = 0; i < 2; i++) { const s = new THREE.Group(); box(22, 3, 4, M(0x6a7078, 0.5), 0, 1.4, 0, s); box(6, 4, 3, M(0x7a8088, 0.5), -2, 4.5, 0, s); s.position.set(-30 + i * 40, 0, -60 - i * 20); ships.add(s); }
 }
 // MAP (x=-4000): Natural Earth countries, Arabic labels, arrows, pins
+// CAVE (x=1600): rock dome, stalactites, still underground pool, skylight beams (great-cori, horror line)
+{ const g = new THREE.Group(); g.position.x = 1600; scene.add(g); ZONES.cave = g; const r = rng(91);
+  const rockM = M(0x5a4a3c, 0.95, { flatShading: true }); const darkRock = M(0x3a2f27, 0.95, { flatShading: true });
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(80, 80, 60, 60), pbr("damaged_plaster", 8, 8, 0x6a5848)); const fp = floor.geometry.attributes.position;
+  for (let i = 0; i < fp.count; i++) { const x = fp.getX(i), y = fp.getY(i), d = Math.hypot(x, y + 8); fp.setZ(i, (vnoise(x * 0.3 + 3) * 0.5 + vnoise(y * 0.27 + 9) * 0.5) * 0.6 * Math.min(1, d / 6)); }
+  floor.geometry.computeVertexNormals(); floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; g.add(floor);
+  const dome = new THREE.Mesh(new THREE.SphereGeometry(30, 72, 36, 0, Math.PI * 2, 0, Math.PI * 0.52), rockM); const dp = dome.geometry.attributes.position;
+  for (let i = 0; i < dp.count; i++) { const v = V(dp.getX(i), dp.getY(i), dp.getZ(i)); const n = 1 + (vnoise(v.x * 0.21 + v.y * 0.13) - 0.5) * 0.22 + (vnoise(v.z * 0.37 - v.y * 0.29 + 40) - 0.5) * 0.12; v.multiplyScalar(n); v.y *= 0.62; dp.setXYZ(i, v.x, v.y, v.z); }
+  dome.geometry.computeVertexNormals(); dome.material.side = THREE.BackSide; dome.receiveShadow = true; g.add(dome);
+  for (let i = 0; i < 90; i++) { const a = r() * Math.PI * 2, rad = 3 + r() * 22, h = 0.8 + r() * 3.6; const st = new THREE.Mesh(new THREE.ConeGeometry(0.15 + r() * 0.35, h, 7), i % 3 ? rockM : darkRock);
+    st.position.set(Math.cos(a) * rad, 18.4 * Math.sqrt(Math.max(0.05, 1 - (rad / 30) ** 2)) - h / 2 + 0.3, Math.sin(a) * rad - 4); st.rotation.x = Math.PI; g.add(st); }
+  for (let i = 0; i < 40; i++) { const a = r() * Math.PI * 2, rad = 12 + r() * 14, h = 0.5 + r() * 2.4; const sm = new THREE.Mesh(new THREE.ConeGeometry(0.2 + r() * 0.45, h, 7), rockM);
+    sm.position.set(Math.cos(a) * rad, h / 2, Math.sin(a) * rad - 4); sm.castShadow = sm.receiveShadow = true; g.add(sm); }
+  for (let i = 0; i < 14; i++) { const b = new THREE.Mesh(new THREE.DodecahedronGeometry(0.6 + r() * 1.6, 0), darkRock); b.position.set((r() - 0.5) * 36, 0.3, -6 - r() * 18); b.rotation.set(r() * 3, r() * 3, r() * 3); b.castShadow = b.receiveShadow = true; g.add(b); }
+  const pool = new THREE.Mesh(new THREE.CircleGeometry(7, 48), M(0x0b2530, 0.08, { metalness: 0.6 })); pool.rotation.x = -Math.PI / 2; pool.scale.set(1.6, 1, 1); pool.position.set(-3, 0.06, -11); g.add(pool); g.userData.pool = pool;
+  const beamM = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+    vertexShader: "varying vec2 vUv; void main(){vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}",
+    fragmentShader: "varying vec2 vUv; void main(){ float a=0.07*smoothstep(0.0,0.55,vUv.y)*(0.55+0.45*sin(vUv.x*6.2832*3.0)*0.5+0.5*0.45); gl_FragColor=vec4(0.72,0.82,1.0,a); }" });
+  const beams = new THREE.Group(); g.add(beams); g.userData.beams = beams;
+  for (const [x, z] of [[-6, -6], [4, -9], [9, -2]]) { const b = new THREE.Mesh(new THREE.CylinderGeometry(0.7, 1.7, 19, 24, 1, true), beamM); b.position.set(x, 9.3, z); b.rotation.z = 0.08; beams.add(b);
+    const sp = new THREE.SpotLight(0xbfd4ff, 60, 40, 0.28, 0.6, 1.6); sp.position.set(x, 19, z); sp.target.position.set(x + 1.2, 0, z); beams.add(sp, sp.target); }
+  const warm = []; for (const [x, z] of [[-2.5, 2], [2.5, 1]]) { const pl = new THREE.PointLight(0xffa860, 10, 14, 2); pl.position.set(x, 1.4, z); g.add(pl); warm.push(pl); } g.userData.warm = warm;
+}
+// desert pit (props "pit"): a dark sinkhole opening with a rocky rim, for cave-mouth shots
+{ const pit = new THREE.Group(); ZONES.desert.add(pit); ZONES.desert.userData.pit = pit; pit.position.set(0, 0, -7); const r = rng(5);
+  const hole = new THREE.Mesh(new THREE.CircleGeometry(3.2, 40), new THREE.MeshBasicMaterial({ color: 0x050403 })); hole.rotation.x = -Math.PI / 2; hole.position.y = 0.05; hole.scale.set(1.3, 1, 1); pit.add(hole);
+  for (let i = 0; i < 28; i++) { const a = (i / 28) * Math.PI * 2; const b = new THREE.Mesh(new THREE.DodecahedronGeometry(0.35 + r() * 0.55, 0), M(0x7a6650, 0.95, { flatShading: true })); b.position.set(Math.cos(a) * 4.3, 0.15, Math.sin(a) * 3.3); b.rotation.set(r() * 3, r() * 3, 0); b.castShadow = b.receiveShadow = true; pit.add(b); }
+}
 const MAPZ = new THREE.Group(); MAPZ.position.set(-4000, 0, 0); scene.add(MAPZ); ZONES.map = MAPZ;
 const geoJ = await (await fetch("/assets/geo/countries.json")).json(); const UNIT = 4, LAT0 = 25, CL = Math.cos((LAT0 * Math.PI) / 180);
 const P = (ll) => [ll[0] * CL * UNIT, -ll[1] * UNIT];
@@ -199,7 +227,7 @@ function person(role, idx) { const key = role + idx; if (!pools[key]) { const f 
 
 /* ================= shots ================= */
 const SHOTS = PLAN.shots;
-const zoneOf = (s) => (s.set === "map" ? "map" : ["room", "council", "palace"].includes(s.set) ? "interior" : s.set === "sea" ? "sea" : s.set === "desert" || s.set === "title" ? "desert" : "city");
+const zoneOf = (s) => (s.set === "map" ? "map" : s.set === "cave" ? "cave" : ["room", "council", "palace"].includes(s.set) ? "interior" : s.set === "sea" ? "sea" : s.set === "desert" || s.set === "title" ? "desert" : "city");
 const WALK = 1.15;
 function castLayout(sh, si) {
   const cast = sh.cast ?? []; const n = cast.length; const r = rng((sh.seed ?? si) * 13 + 7);
@@ -276,16 +304,17 @@ window.renderAt = (t) => {
   for (const k in ZONES) ZONES[k].visible = k === z;
   // light and sky
   const sk = SKY[sh.light ?? "golden"] ?? SKY.golden; skyMat.uniforms.uLo.value.setRGB(...sk[0]); skyMat.uniforms.uHi.value.setRGB(...sk[1]); skyMat.uniforms.uStars.value = L.stars;
-  sky.visible = z !== "interior" && z !== "map"; scene.background = z === "map" ? new THREE.Color(0x4f86a8) : z === "interior" ? new THREE.Color(0x1a120c) : null;
-  sun.color.set(L.sun); sun.intensity = z === "interior" ? 0.4 : L.si; hemi.intensity = z === "map" ? 1.3 : L.hemi; renderer.toneMappingExposure = L.exp;
-  scene.fog.color.set(L.fog); scene.fog.density = z === "map" ? 0 : z === "interior" ? 0.004 : has("smoke") || has("sandstorm") ? 0.03 : 0.012;
+  sky.visible = z !== "interior" && z !== "map" && z !== "cave"; scene.background = z === "map" ? new THREE.Color(0x4f86a8) : z === "interior" ? new THREE.Color(0x1a120c) : z === "cave" ? new THREE.Color(0x07060a) : null;
+  sun.color.set(L.sun); sun.intensity = z === "interior" ? 0.4 : z === "cave" ? 0.05 : L.si; hemi.intensity = z === "map" ? 1.3 : z === "cave" ? 0.35 : L.hemi; renderer.toneMappingExposure = L.exp;
+  scene.fog.color.set(L.fog); scene.fog.density = z === "map" ? 0 : z === "interior" ? 0.004 : z === "cave" ? 0.018 : has("smoke") || has("sandstorm") ? 0.03 : 0.012;
   fireMat.uniforms.uT.value = t;
   // set dressing per shot
   if (z === "city") { const c = ZONES.city.userData; c.palms.visible = has("palms") || !has("noroad"); c.mosque.visible = has("mosque"); c.towers.visible = has("towers");
     c.war.visible = has("fires") || has("smoke") || has("barbed") || has("tanks"); c.fires.forEach((f, i) => (f.userData.light.intensity = 40 + 14 * vnoise(t * 7 + i * 13)));
     c.lamps.forEach((l) => (l.intensity = sh.light === "night" ? 25 : 4)); }
   if (z === "desert") { const d = ZONES.desert.userData; d.tent.visible = has("tent") || has("majlis") || (sh.cast ?? []).some((c) => c.act === "sit") || (sh.seed ?? si) % 3 === 0;
-    d.wells.visible = has("wells"); d.sign.visible = has("sign_border"); d.road.visible = !has("noroad") && (has("convoy") || has("tanks") || has("road")); /* a dark strip across every desert shot read as a black band */ }
+    d.pit.visible = has("pit"); d.wells.visible = has("wells"); d.sign.visible = has("sign_border"); d.road.visible = !has("noroad") && (has("convoy") || has("tanks") || has("road")); /* a dark strip across every desert shot read as a black band */ }
+  if (z === "cave") { const d = ZONES.cave.userData; d.pool.visible = !has("nolake"); d.beams.visible = sh.light !== "night" || has("skylight"); d.warm.forEach((l, i) => (l.intensity = 9 + 2 * vnoise(t * 5 + i * 7))); scene.fog.color.set(0x14110f); }
   if (z === "interior") { const d = ZONES.interior.userData; d.table.visible = sh.set !== "palace"; d.chairs.visible = sh.set === "council"; d.throne.visible = sh.set === "palace"; d.mapWall.visible = has("map_wall"); }
   if (z === "sea") { ZONES.sea.userData.water.uniforms.uT.value = t; ZONES.sea.userData.ships.visible = has("ships"); ZONES.sea.userData.dhows.forEach((d, i) => { d.position.y = Math.sin(t * 1.3 + i) * 0.15; d.rotation.z = Math.sin(t * 0.9 + i * 2) * 0.04; }); }
   if (z === "map" && lastMap !== si) { lastMap = si; const m = sh.map ?? {};
