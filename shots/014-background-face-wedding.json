@@ -1,0 +1,136 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 4
+   }
+  ],
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "أكاذيب خفية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "map": {
+   "focus": [
+    50.12,
+    26.43
+   ],
+   "span": 10,
+   "red": [
+    "SAU"
+   ],
+   "pins": [
+    {
+     "at": [
+      50.12,
+      26.43
+     ],
+     "label": "الدمام"
+    }
+   ]
+  },
+  "set": "map",
+  "light": "golden",
+  "cam": "aerial",
+  "card": {
+   "title": "مدينة الدمام",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "surprised",
+    "x": -1,
+    "z": 3
+   }
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 4
+   }
+  ],
+  "card": {
+   "title": "خيانة الأمانة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": -2,
+    "z": 3
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": 2,
+    "z": 2
+   }
+  ],
+  "card": {
+   "title": "لحظة الصدق",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "title",
+  "light": "night",
+  "cam": "pull",
+  "card": {
+   "title": "النهاية",
+   "sub": "تابعونا للمزيد",
+   "pos": "center"
+  }
+ }
+]
