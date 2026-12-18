@@ -1,0 +1,267 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "surprised",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "اليوم الأول",
+   "title": "بداية القصة",
+   "sub": "قصة درامية خيالية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "date": "",
+   "title": "الماضي والحاضر",
+   "sub": "",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "map_wall"
+  ],
+  "card": {
+   "date": "",
+   "title": "دراما عائلية",
+   "sub": "",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ],
+  "card": {
+   "date": "بعد أسبوع",
+   "title": "رسائل خفية",
+   "sub": "",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 4,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "surprised",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "date": "",
+   "title": "مواجهة المرآة",
+   "sub": "",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "council",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "اليوم الأخير",
+   "title": "لحظة الحقيقة",
+   "sub": "",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "city",
+  "light": "golden",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "palms",
+   "towers"
+  ],
+  "card": {
+   "date": "",
+   "title": "إلى اللقاء",
+   "sub": "تابعونا غداً",
+   "pos": "center"
+  }
+ }
+]
