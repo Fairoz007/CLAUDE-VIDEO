@@ -10,3 +10,4 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - الدولة الأموية: من دمشق إلى حدود الصين… لماذا سقطت فجأة؟ — claimed by session story-beyond-1 (2026-12-20)
 - المماليك: العبيد الذين هزموا المغول وحكموا مصر — claimed by session worker-3 (2027-01-09)
 - القسطنطينية 1453: كيف سقطت المدينة التي لا تسقط؟ — claimed by session worker-3 (2027-01-09)
+- الحيرة: مملكة المناذرة العربية قبل الإسلام — claimed by session worker-3 (2026-12-18)
