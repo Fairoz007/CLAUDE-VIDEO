@@ -1,0 +1,161 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "surprised",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "ليلاً",
+   "title": "الخاتم الغامض",
+   "sub": "بداية الشك",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "sad",
+    "x": 1,
+    "z": 4
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "worried",
+    "x": -2,
+    "z": 2
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "date": "",
+   "title": "شكوك وحيرة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 3
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "sad",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "room",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "surprised",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "date": "",
+   "title": "المفاجأة الحقيقية",
+   "sub": "ذكرى الزواج",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "city",
+  "light": "night",
+  "cam": "aerial",
+  "crowd": 0,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "",
+   "title": "نهاية القصة",
+   "pos": "bottom"
+  }
+ }
+]
