@@ -14,3 +14,4 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - 13 يوماً: أزمة الصواريخ الكوبية 1962 (plan #24, 2027-01-03/02-1930-cuban-missile-crisis-nuclear) — claimed by worker 2
 - 25 مارس 1975: اغتيال الملك فيصل (plan #5) — claimed by worker 2 (2026-12-17)
 - 42 عاماً في الحكم… كيف انتهت قصة القذافي؟ (plan #23) — claimed by worker 2 (2026-12-17)
+- خطة سرية لاحتلال حقول النفط في الخليج عام 1973 (plan #15, 2026-12-30/02-1930-gulf-oil-plan-1973) — claimed by worker 2 (2026-12-18)
