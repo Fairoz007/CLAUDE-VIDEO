@@ -2,7 +2,21 @@
 import * as THREE from 'three';
 import {UNIT} from './map';
 import {rng, smooth} from './world';
-import type {Shot} from './types';
+import type {CastMember, Shot} from './types';
+
+export const WALK = 1.25;
+// Where a cast member stands at shot-local time t (walk paths at WALK m/s). Returns x, z, distance walked, moving, heading sign.
+export function castPos(c: CastMember, i: number, n: number, t: number) {
+  const base: [number, number] = [c.x ?? (i - (n - 1) / 2) * 1.6, c.z ?? 0];
+  const path = c.path && c.path.length ? c.path : [base];
+  let total = 0; const seg: number[] = [];
+  for (let k = 1; k < path.length; k++) { const L = Math.hypot(path[k][0] - path[k - 1][0], path[k][1] - path[k - 1][1]); seg.push(L); total += L; }
+  const dist = Math.min(total, Math.max(0, (t - (c.t0 ?? 0)) * WALK));
+  let acc = 0, x = path[0][0], z = path[0][1], dir = 1;
+  for (let k = 0; k < seg.length; k++) { const a = path[k], b = path[k + 1]; dir = b[0] >= a[0] ? 1 : -1;
+    if (dist <= acc + seg[k] || k === seg.length - 1) { const u = seg[k] ? Math.min(1, (dist - acc) / seg[k]) : 0; x = a[0] + (b[0] - a[0]) * u; z = a[1] + (b[1] - a[1]) * u; break; } acc += seg[k]; }
+  return {x, z, dist, moving: path.length > 1 && t >= (c.t0 ?? 0) && dist < total, dir};
+}
 
 type V = [number, number, number];
 const VANTAGE: Record<string, {pos: V; look: V}[]> = {
@@ -16,6 +30,15 @@ const VANTAGE: Record<string, {pos: V; look: V}[]> = {
 };
 
 export function cameraAt(shot: Shot, t: number, dur: number): {pos: THREE.Vector3; look: THREE.Vector3; fov: number; roll: number} {
+  if (shot.camKeys && shot.camKeys.length > 1) {
+    const K = shot.camKeys; let i = 0; while (i < K.length - 2 && t > K[i + 1].t) i++;
+    const a = K[i], b = K[i + 1]; const u = smooth(Math.min(1, Math.max(0, (t - a.t) / Math.max(0.01, b.t - a.t))));
+    const pos = new THREE.Vector3(...a.pos).lerp(new THREE.Vector3(...b.pos), u);
+    let look = new THREE.Vector3(...a.look).lerp(new THREE.Vector3(...b.look), u);
+    const cast = shot.cast ?? [];
+    if (shot.aim !== undefined && cast[shot.aim]) { const p = castPos(cast[shot.aim], shot.aim, cast.length, t); look = look.lerp(new THREE.Vector3(p.x, look.y, p.z), 0.85); }
+    return {pos, look, fov: (a.fov ?? 38) + ((b.fov ?? 38) - (a.fov ?? 38)) * u, roll: 0};
+  }
   const r = rng((shot.seed ?? 1) * 17 + 5);
   const u = t / Math.max(0.1, dur);
   const e = smooth(u * 0.85 + 0.15 * u * u); // eased but never fully static

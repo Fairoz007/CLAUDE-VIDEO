@@ -1,0 +1,2060 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "date": "أكتوبر 1971",
+   "title": "احتفالات برسبوليس",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "palace",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "fx": [
+   "jets"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "desert",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "city",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "walk",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "card": {
+   "date": "يناير 1979",
+   "title": "مطار طهران",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "map",
+  "light": "smoke",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    51.4,
+    35.7
+   ],
+   "span": 18,
+   "highlight": [
+    "IRN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      51.4,
+      35.7
+     ],
+     "label": "طهران"
+    }
+   ]
+  },
+  "fx": [
+   "jets",
+   "tanks"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "sea",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 7,
+  "set": "title",
+  "light": "golden",
+  "cam": "push",
+  "card": {
+   "title": "عرش الطاووس",
+   "sub": "سقوط الشاه",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "palace",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "card": {
+   "date": "1941",
+   "title": "اعتلاء العرش",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "map",
+  "light": "golden",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    52.0,
+    32.0
+   ],
+   "span": 20,
+   "highlight": [
+    "IRN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      48.3,
+      30.4
+     ],
+     "label": "حقول النفط"
+    }
+   ]
+  },
+  "fx": [
+   "wells"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "fx": [
+   "jets"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 6,
+  "set": "map",
+  "light": "day",
+  "cam": "crane",
+  "map": {
+   "focus": [
+    54.0,
+    26.5
+   ],
+   "span": 15,
+   "highlight": [
+    "IRN",
+    "OMN",
+    "ARE",
+    "SAU",
+    "KWT",
+    "QAT",
+    "BHR"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      51.4,
+      35.7
+     ],
+     "to": [
+      56.3,
+      26.2
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      56.3,
+      26.2
+     ],
+     "label": "مضيق هرمز"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "helis"
+  ],
+  "card": {
+   "date": "أواخر 1973",
+   "title": "مساندة إقليم ظفار",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 9,
+  "set": "city",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "map",
+  "light": "golden",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    52.89,
+    29.93
+   ],
+   "span": 11,
+   "highlight": [
+    "IRN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      52.89,
+      29.93
+     ],
+     "label": "برسبوليس"
+    },
+    {
+     "at": [
+      52.54,
+      29.61
+     ],
+     "label": "شيراز"
+    }
+   ]
+  },
+  "card": {
+   "date": "خريف 1971",
+   "title": "موقع برسبوليس",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "palace",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "desert",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "fx": [
+   "flags"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "تكلفة الحفل",
+   "sub": "22 إلى 100 مليون دولار",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 7,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "sad",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "stand",
+    "face": "sad",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "city",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "walk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "fx": [
+   "flashes"
+  ],
+  "card": {
+   "title": "جهاز السافاك",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "room",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 6,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "worried",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "city",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "fx": [
+   "shutters"
+  ],
+  "card": {
+   "title": "تجار البازار",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 8,
+  "set": "city",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "map": {
+   "focus": [
+    48.0,
+    33.0
+   ],
+   "span": 18,
+   "highlight": [
+    "IRN",
+    "IRQ"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      50.88,
+      34.64
+     ],
+     "to": [
+      44.35,
+      32.03
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      50.88,
+      34.64
+     ],
+     "label": "قم"
+    },
+    {
+     "at": [
+      44.35,
+      32.03
+     ],
+     "label": "النجف"
+    }
+   ]
+  },
+  "card": {
+   "date": "1964",
+   "title": "مسار النفي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "room",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "props": [
+   "radio"
+  ],
+  "card": {
+   "title": "أشرطة الكاسيت",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "desert",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 6,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "city",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 8,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    20.0,
+    42.0
+   ],
+   "span": 35,
+   "highlight": [
+    "FRA",
+    "IRN",
+    "IRQ"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      44.35,
+      32.03
+     ],
+     "to": [
+      2.35,
+      48.85
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      2.35,
+      48.85
+     ],
+     "label": "باريس"
+    }
+   ]
+  },
+  "card": {
+   "date": "خريف 1978",
+   "title": "نوفل لوشاتو",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 9,
+  "set": "room",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "city",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "يناير 1978",
+   "title": "مقال صحيفة اطلاعات",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "city",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 14,
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "map",
+  "light": "smoke",
+  "cam": "pan",
+  "map": {
+   "focus": [
+    51.0,
+    34.5
+   ],
+   "span": 14,
+   "highlight": [
+    "IRN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      50.88,
+      34.64
+     ],
+     "to": [
+      46.29,
+      38.08
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      46.29,
+      38.08
+     ],
+     "to": [
+      51.4,
+      35.7
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      50.88,
+      34.64
+     ],
+     "label": "قم"
+    },
+    {
+     "at": [
+      46.29,
+      38.08
+     ],
+     "label": "تبريز"
+    },
+    {
+     "at": [
+      51.4,
+      35.7
+     ],
+     "label": "طهران"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "city",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 16
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "fx": [
+   "fires",
+   "smoke"
+  ],
+  "card": {
+   "date": "أغسطس 1978",
+   "title": "كارثة سينما ريكس",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 8,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 9,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 18,
+  "fx": [
+   "flags"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "city",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "fx": [
+   "tanks",
+   "smoke"
+  ],
+  "card": {
+   "date": "8 سبتمبر 1978",
+   "title": "الجمعة السوداء",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 2,
+  "set": "city",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 15
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "map",
+  "light": "smoke",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    51.42,
+    35.69
+   ],
+   "span": 10,
+   "highlight": [
+    "IRN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      51.42,
+      35.69
+     ],
+     "label": "ميدان جالة"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 7,
+  "start": 6,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "fx": [
+   "wells"
+  ],
+  "card": {
+   "title": "إضراب قطاع النفط",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "map",
+  "light": "smoke",
+  "cam": "crane",
+  "map": {
+   "focus": [
+    49.0,
+    30.0
+   ],
+   "span": 12,
+   "highlight": [
+    "IRN"
+   ],
+   "red": [
+    "IRN"
+   ],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      48.3,
+      30.34
+     ],
+     "label": "مصفاة عبادان"
+    },
+    {
+     "at": [
+      50.31,
+      29.23
+     ],
+     "label": "جزيرة خرج"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 7,
+  "start": 8,
+  "set": "desert",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "props": []
+ },
+ {
+  "scene": 7,
+  "start": 10,
+  "set": "city",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "fx": [
+   "convoy"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 11,
+  "set": "palace",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "props": [
+   "radio"
+  ],
+  "card": {
+   "title": "خطاب الشاه الأخير",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "card": {
+   "date": "يناير 1979",
+   "title": "حكومة بختيار",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "city",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "walk",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "16 يناير 1979",
+   "title": "مطار مهرآباد",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "city",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "walk",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    42.0,
+    31.0
+   ],
+   "span": 25,
+   "highlight": [
+    "IRN",
+    "EGY"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      51.3,
+      35.7
+     ],
+     "to": [
+      31.2,
+      30.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      51.3,
+      35.7
+     ],
+     "label": "طهران"
+    },
+    {
+     "at": [
+      31.2,
+      30.0
+     ],
+     "label": "القاهرة"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "start": 8,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 18,
+  "card": {
+   "title": "غادر الشاه",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 9,
+  "set": "city",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "wave",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 20,
+  "fx": [
+   "flags"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 10,
+  "set": "palace",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "wave",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "fx": [
+   "jets"
+  ],
+  "card": {
+   "date": "1 فبراير 1979",
+   "title": "عودة الخميني",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 20
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "city",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "fx": [
+   "smoke",
+   "barbed"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "11 فبراير 1979",
+   "title": "حياد الجيش وسقوط النظام",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 8,
+  "set": "city",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 16,
+  "card": {
+   "date": "أبريل 1979",
+   "title": "الجمهورية الإسلامية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "map",
+  "light": "golden",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    52.0,
+    27.0
+   ],
+   "span": 22,
+   "highlight": [
+    "IRN",
+    "SAU",
+    "KWT",
+    "BHR",
+    "QAT",
+    "ARE",
+    "OMN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      51.4,
+      35.7
+     ],
+     "to": [
+      46.7,
+      24.7
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      51.4,
+      35.7
+     ],
+     "to": [
+      54.4,
+      24.5
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      51.4,
+      35.7
+     ],
+     "label": "طهران"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "uae"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 6,
+  "card": {
+   "date": "مايو 1981",
+   "title": "مجلس التعاون الخليجي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "sea",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "مضيق هرمز",
+   "sub": "الملاحة الدولية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "map",
+  "light": "smoke",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    48.0,
+    32.0
+   ],
+   "span": 18,
+   "highlight": [
+    "IRN",
+    "IRQ"
+   ],
+   "red": [
+    "IRN",
+    "IRQ"
+   ],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      44.4,
+      33.3
+     ],
+     "to": [
+      51.4,
+      35.7
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      51.4,
+      35.7
+     ],
+     "to": [
+      44.4,
+      33.3
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      44.4,
+      33.3
+     ],
+     "label": "بغداد"
+    },
+    {
+     "at": [
+      51.4,
+      35.7
+     ],
+     "label": "طهران"
+    }
+   ]
+  },
+  "fx": [
+   "tanks"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 6,
+  "set": "sea",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "point",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 7,
+  "set": "map",
+  "light": "dawn",
+  "cam": "crane",
+  "map": {
+   "focus": [
+    56.45,
+    27.05
+   ],
+   "span": 9,
+   "highlight": [
+    "OMN",
+    "IRN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      56.45,
+      27.05
+     ],
+     "label": "جزيرة هرمز"
+    }
+   ]
+  },
+  "card": {
+   "title": "مملكة هرمز",
+   "sub": "الحلقة القادمة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 9,
+  "set": "title",
+  "light": "golden",
+  "cam": "push",
+  "card": {
+   "title": "ما وراء الحكاية",
+   "pos": "center"
+  }
+ }
+]

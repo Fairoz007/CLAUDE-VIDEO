@@ -1,0 +1,1967 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "radio",
+   "map_wall"
+  ],
+  "card": {
+   "date": "أكتوبر 1962",
+   "title": "حافة الهاوية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "map",
+  "light": "night",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    -75.0,
+    21.5
+   ],
+   "span": 28,
+   "highlight": [
+    "CUB"
+   ],
+   "red": [
+    "USA",
+    "RUS"
+   ],
+   "dim": [
+    "CAN",
+    "MEX"
+   ],
+   "arrows": [
+    {
+     "from": [
+      -37.0,
+      55.0
+     ],
+     "to": [
+      -75.0,
+      21.5
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -77.0,
+      38.9
+     ],
+     "label": "واشنطن"
+    },
+    {
+     "at": [
+      37.6,
+      55.7
+     ],
+     "label": "موسكو"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "smoke",
+   "fires"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "sea",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "council",
+  "light": "dawn",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 7,
+  "set": "title",
+  "light": "night",
+  "cam": "pull",
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "card": {
+   "title": "سر الرعب الأكبر",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "city",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "6 أغسطس 1945",
+   "title": "هيروشيما",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "surprised",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "jets"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "city",
+  "light": "smoke",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "flashes",
+   "fires"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "city",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "smoke",
+   "fires"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    132.45,
+    34.38
+   ],
+   "span": 12,
+   "highlight": [
+    "JPN"
+   ],
+   "red": [
+    "JPN"
+   ],
+   "dim": [
+    "KOR",
+    "CHN"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      132.45,
+      34.38
+     ],
+     "label": "هيروشيما"
+    }
+   ]
+  },
+  "card": {
+   "title": "70 ألف ضحية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    129.87,
+    32.75
+   ],
+   "span": 14,
+   "highlight": [
+    "JPN"
+   ],
+   "red": [
+    "JPN"
+   ],
+   "dim": [
+    "KOR",
+    "CHN"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      129.87,
+      32.75
+     ],
+     "label": "ناغازاكي"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 9,
+  "set": "room",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    40.0,
+    50.0
+   ],
+   "span": 35,
+   "highlight": [
+    "RUS"
+   ],
+   "red": [
+    "RUS"
+   ],
+   "dim": [
+    "FIN",
+    "POL"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      37.6,
+      55.7
+     ],
+     "label": "موسكو 1949"
+    }
+   ]
+  },
+  "card": {
+   "date": "أغسطس 1949",
+   "title": "سباق التسلح",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "flashes",
+   "smoke",
+   "fires"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "radio",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 7,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 8,
+  "set": "map",
+  "light": "night",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    -20.0,
+    55.0
+   ],
+   "span": 40,
+   "highlight": [
+    "USA",
+    "RUS"
+   ],
+   "red": [
+    "USA",
+    "RUS"
+   ],
+   "dim": [
+    "GBR",
+    "FRA"
+   ],
+   "arrows": [
+    {
+     "from": [
+      37.6,
+      55.7
+     ],
+     "to": [
+      -77.0,
+      38.9
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -20.0,
+      70.0
+     ],
+     "label": "صاروخ باليستي"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 3,
+  "start": 9,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 10,
+  "set": "map",
+  "light": "smoke",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    0.0,
+    45.0
+   ],
+   "span": 38,
+   "highlight": [
+    "USA",
+    "RUS"
+   ],
+   "red": [
+    "USA",
+    "RUS"
+   ],
+   "dim": [
+    "DEU",
+    "FRA"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      0.0,
+      45.0
+     ],
+     "label": "دمار متبادل مؤكد"
+    }
+   ]
+  },
+  "card": {
+   "title": "التدمير المتبادل",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    35.0,
+    39.0
+   ],
+   "span": 24,
+   "highlight": [
+    "TUR",
+    "ITA"
+   ],
+   "red": [
+    "TUR"
+   ],
+   "dim": [
+    "GRC",
+    "SYR"
+   ],
+   "arrows": [
+    {
+     "from": [
+      32.8,
+      39.9
+     ],
+     "to": [
+      37.6,
+      55.7
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      32.8,
+      39.9
+     ],
+     "label": "صواريخ جوبيتر"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "council",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "map_wall",
+   "documents"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    -80.0,
+    23.5
+   ],
+   "span": 14,
+   "highlight": [
+    "CUB"
+   ],
+   "red": [
+    "CUB"
+   ],
+   "dim": [
+    "BHS",
+    "JAM"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      -80.2,
+      25.7
+     ],
+     "label": "فلوريدا"
+    },
+    {
+     "at": [
+      -82.3,
+      23.1
+     ],
+     "label": "كوبا"
+    }
+   ]
+  },
+  "card": {
+   "title": "160 كيلومتراً",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 6,
+  "set": "sea",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 8,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "fx": [
+   "jets"
+  ],
+  "map": {
+   "focus": [
+    -82.5,
+    22.8
+   ],
+   "span": 10,
+   "highlight": [
+    "CUB"
+   ],
+   "red": [
+    "CUB"
+   ],
+   "dim": [
+    "USA"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      -83.0,
+      22.5
+     ],
+     "label": "منصات إطلاق"
+    }
+   ]
+  },
+  "card": {
+   "date": "14 أكتوبر 1962",
+   "title": "صور الاستطلاع",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 10,
+  "set": "council",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "surprised",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "room",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "city",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 7,
+  "props": [
+   "towers",
+   "radio"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "council",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "map_wall"
+  ],
+  "card": {
+   "title": "ديفكون 2",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 8,
+  "set": "sea",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "barbed"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 9,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents",
+   "map_wall"
+  ],
+  "card": {
+   "date": "27 أكتوبر 1962",
+   "title": "السبت الأسود",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "map",
+  "light": "smoke",
+  "cam": "orbit",
+  "crowd": 0,
+  "fx": [
+   "jets",
+   "smoke"
+  ],
+  "map": {
+   "focus": [
+    -79.5,
+    22.0
+   ],
+   "span": 12,
+   "highlight": [
+    "CUB"
+   ],
+   "red": [
+    "CUB"
+   ],
+   "dim": [
+    "USA"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      -79.5,
+      22.0
+     ],
+     "label": "إسقاط طائرة يو تو"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "sea",
+  "light": "night",
+  "cam": "crane",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "flashes"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "room",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 7,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 8,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -2,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "stern",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 10,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "title": "فاسيلي أركيبوف",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 12,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 13,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "wave",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "council",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ],
+  "map": {
+   "focus": [
+    -78.0,
+    22.0
+   ],
+   "span": 14,
+   "highlight": [
+    "CUB"
+   ],
+   "red": [],
+   "dim": [
+    "USA"
+   ],
+   "arrows": [
+    {
+     "from": [
+      -80.0,
+      23.0
+     ],
+     "to": [
+      -40.0,
+      40.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -82.3,
+      23.1
+     ],
+     "label": "سحب الصواريخ"
+    }
+   ]
+  },
+  "card": {
+   "date": "28 أكتوبر 1962",
+   "title": "نزع فتيل الأزمة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    35.0,
+    39.0
+   ],
+   "span": 20,
+   "highlight": [
+    "TUR"
+   ],
+   "red": [],
+   "dim": [
+    "GRC",
+    "RUS"
+   ],
+   "arrows": [
+    {
+     "from": [
+      32.8,
+      39.9
+     ],
+     "to": [
+      15.0,
+      40.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      32.8,
+      39.9
+     ],
+     "label": "تفكيك جوبيتر"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 7,
+  "start": 6,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio",
+   "documents"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    30.0,
+    40.0
+   ],
+   "span": 40,
+   "highlight": [
+    "USA",
+    "RUS"
+   ],
+   "red": [
+    "USA",
+    "RUS"
+   ],
+   "dim": [
+    "CAN",
+    "CHN"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      37.6,
+      55.7
+     ],
+     "label": "روسيا"
+    },
+    {
+     "at": [
+      -77.0,
+      38.9
+     ],
+     "label": "أمريكا"
+    }
+   ]
+  },
+  "card": {
+   "title": "12,500 رأس نووي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    40.0,
+    45.0
+   ],
+   "span": 36,
+   "highlight": [
+    "USA",
+    "RUS",
+    "CHN",
+    "GBR",
+    "FRA"
+   ],
+   "red": [
+    "USA",
+    "RUS",
+    "CHN"
+   ],
+   "dim": [
+    "DEU",
+    "JPN"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      116.4,
+      39.9
+     ],
+     "label": "الصين"
+    },
+    {
+     "at": [
+      -0.1,
+      51.5
+     ],
+     "label": "بريطانيا"
+    },
+    {
+     "at": [
+      2.3,
+      48.8
+     ],
+     "label": "فرنسا"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    65.0,
+    28.0
+   ],
+   "span": 32,
+   "highlight": [
+    "IND",
+    "PAK",
+    "PRK",
+    "ISR"
+   ],
+   "red": [
+    "IND",
+    "PAK"
+   ],
+   "dim": [
+    "AFG",
+    "IRN"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      77.2,
+      28.6
+     ],
+     "label": "الهند"
+    },
+    {
+     "at": [
+      73.0,
+      33.7
+     ],
+     "label": "باكستان"
+    },
+    {
+     "at": [
+      125.7,
+      39.0
+     ],
+     "label": "كوريا الشمالية"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "start": 6,
+  "set": "map",
+  "light": "golden",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    54.0,
+    24.0
+   ],
+   "span": 22,
+   "highlight": [
+    "OMN",
+    "SAU",
+    "ARE",
+    "KWT",
+    "QAT",
+    "BHR"
+   ],
+   "red": [],
+   "dim": [
+    "IRN",
+    "IRQ"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      58.5,
+      23.6
+     ],
+     "label": "سلطنة عُمان"
+    },
+    {
+     "at": [
+      46.7,
+      24.7
+     ],
+     "label": "الرياض"
+    }
+   ]
+  },
+  "card": {
+   "title": "منطقة خالية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 8,
+  "set": "sea",
+  "light": "day",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "palace",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "jets"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "الثالوث النووي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "sea",
+  "light": "night",
+  "cam": "orbit",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 8,
+  "set": "map",
+  "light": "day",
+  "cam": "pull",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    10.0,
+    30.0
+   ],
+   "span": 38,
+   "highlight": [
+    "USA",
+    "RUS"
+   ],
+   "red": [],
+   "dim": [
+    "EGY",
+    "DZA"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      10.0,
+      30.0
+     ],
+     "label": "توازن الردع"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "city",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "mosque",
+   "palms"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "sea",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "sea",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "palace",
+  "light": "dawn",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 6,
+  "set": "title",
+  "light": "day",
+  "cam": "pull",
+  "crowd": 0,
+  "card": {
+   "title": "ما وراء الحكاية",
+   "pos": "center"
+  }
+ }
+]

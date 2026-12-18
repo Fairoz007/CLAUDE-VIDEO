@@ -6,7 +6,8 @@
 # Start:  setsid nohup tools/factory.sh > output/factory.log 2>&1 &      Stop: pkill -f factory.sh
 ROOT=$(cd "$(dirname "$0")/.." && pwd); cd "$ROOT"; mkdir -p output
 # dates owned by another machine/session, one per line in output/EXCLUDE_DATES (e.g. 2026-12-25)
-scripts() { ls scripts/20*/0[1-9]-*.md 2>/dev/null | sort | grep -v -F -f <(cat output/EXCLUDE_DATES 2>/dev/null; echo "@@none@@"); }
+# SB_DATES="2026-12-25 ..." instead limits this machine to its own date folders (one folder per worker, no video made twice).
+scripts() { if [ -n "${SB_DATES:-}" ]; then for d in $SB_DATES; do ls scripts/$d/0[1-9]-*.md 2>/dev/null; done | sort; else ls scripts/20*/0[1-9]-*.md 2>/dev/null | sort | grep -v -F -f <(cat output/EXCLUDE_DATES 2>/dev/null; echo "@@none@@"); fi; }
 prep_worker() {
   while true; do
     did=0

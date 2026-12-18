@@ -10,6 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
 def pieces(text, n=7):
+    if re.search(r"[A-Za-z]", text): n = 10  # English lines carry more, shorter words
     w = text.split()
     k = max(1, round(len(w) / n + 0.49))
     size = -(-len(w) // k)
@@ -50,9 +51,12 @@ def write(stem, tl, offset=0.0, end=None, w=1920, h=1080, size=60, margin=70, ou
 
 def main():
     sp = pathlib.Path(sys.argv[1]); stem = sp.stem
-    tl = json.loads((ROOT / "voice" / stem / "timeline.json").read_text(encoding="utf-8"))
+    import os
+    en = os.environ.get("SB_SUB_LANG", "en") == "en" and (ROOT / "voice" / stem / "timeline_en.json").exists()
+    tl = json.loads((ROOT / "voice" / stem / ("timeline_en.json" if en else "timeline.json")).read_text(encoding="utf-8"))
     srt, ass = write(stem, tl)
     out = ROOT / "output" / stem
+    (out / "captions.json").write_text(json.dumps([{"s": round(a, 3), "e": round(b, 3), "text": t} for a, b, t in cues(tl)], ensure_ascii=False), encoding="utf-8")
     (out / f"{stem}.srt").write_text(srt, encoding="utf-8")
     (out / f"{stem}.ass").write_text(ass, encoding="utf-8")
     print(f"subtitles: {out / (stem + '.srt')} ({srt.count('-->')} cues)")
