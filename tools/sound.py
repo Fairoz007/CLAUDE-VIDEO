@@ -18,9 +18,9 @@ rng = np.random.default_rng(11)
 
 
 def db(x): return 10 ** (x / 20)
-def lp(x, f, o=2): return sosfilt(butter(o, f, 'low', fs=SR, output='sos'), x)
-def hp(x, f, o=2): return sosfilt(butter(o, f, 'high', fs=SR, output='sos'), x)
-def bp(x, a, b, o=2): return sosfilt(butter(o, [a, b], 'band', fs=SR, output='sos'), x)
+def lp(x, f, o=2): return sosfilt(butter(o, f, 'low', fs=SR, output='sos'), x).astype(np.float32)
+def hp(x, f, o=2): return sosfilt(butter(o, f, 'high', fs=SR, output='sos'), x).astype(np.float32)
+def bp(x, a, b, o=2): return sosfilt(butter(o, [a, b], 'band', fs=SR, output='sos'), x).astype(np.float32)
 def noise(n): return rng.standard_normal(n).astype(np.float32)
 
 
@@ -160,7 +160,7 @@ def main():
             if k > 0: sfx[p:p + k] += w[:k]
     # ducking: music and ambience drop under the voice
     e = np.abs(v); e = lp(e, 6, 1); e = e / (e.max() + 1e-9)
-    duck = 1 - 0.62 * np.clip(e * 4, 0, 1)
+    duck = (1 - 0.62 * np.clip(e * 4, 0, 1)).astype(np.float32); del e
     rms = lambda x: np.sqrt(np.mean(x ** 2) + 1e-12)
     vr = rms(v[v != 0]) if np.any(v) else 0.05
     mus *= (vr * db(-17) / (rms(mus) + 1e-9)) * db(+3)

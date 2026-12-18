@@ -1,25 +1,39 @@
 # STORY BEYOND – progress to 100 unique long videos
 
-Each worker session appends here after a video passes QA (0 glitch frames) and its title is unique.
+Source of truth: Drive "Story Beyond/Pending upload" (+ "Pending upload 1 (uploaded)"). Merged from all worker branches on 2026-12-18.
+A video counts once it is delivered (long + 3 Shorts + .srt + metadata) and its topic is not already in this list.
 
-| # | Video (stem) | Title | Finished |
-|---|---|---|---|
-| 1/100 | 01-1500-kuwait-1990 | 2 أغسطس 1990: كيف اختفت دولة خليجية من الخريطة في ساعات؟ | 2026-12-16 |
-| 2/100 | 01-1500-saddam-rise-to-power | من قرية العوجة إلى قصر بغداد: كيف وصل صدام حسين إلى الحكم؟ | 2026-12-16 |
-| 3/100 | 02-1930-kurdistan | أكثر من 30 مليون إنسان بلا دولة… لماذا يرفض الجميع قيام كردستان؟ | 2026-12-16 |
-| 4/100 | 02-1930-pearl-japan-collapse | اختراع ياباني واحد أنهى زمن اللؤلؤ في الخليج | 2026-12-16 |
-| 5/100 | 03-2200-frankincense-dhofar | اللبان: الذهب الأبيض الذي صنع ثروة ظفار | 2026-12-16 |
-| 6/100 | 03-2200-putin-rise-kremlin | من ضابط مجهول إلى سيد الكرملين في أقل من 5 أشهر | 2026-12-16 |
-| 7/100 | 01-1500-strait-of-hormuz-chokepoint | مضيق هرمز: لماذا يخاف العالم كله من هذه المسافة الصغيرة؟ | 2026-12-17 |
-| 8/100 | 01-1500-dhofar-war-oman | حرب ظفار: القصة الكاملة للحرب التي غيّرت عُمان (1965-1975) | 2026-12-16 (worker 2) |
-| 9/100 | 02-1930-iran-iraq-war | 8 سنوات بلا منتصر: لماذا لم تتوقف حرب العراق وإيران؟ | 2026-12-16 (worker 2) |
-| 10/100 | 03-2200-october-war-1973 | حرب أكتوبر 1973: لماذا يحتفل الطرفان بالنصر؟ | 2026-12-17 (worker 2) |
-| 11/100 | 01-1500-jebel-akhdar-war | حرب الجبل الأخضر 1957-1959: المعركة على قمة عُمان | 2026-12-17 (worker 2) |
-| 12/100 | 02-1930-cuban-missile-crisis-nuclear | 13 يوماً كاد العالم ينتهي فيها: لماذا يخاف الجميع من النووي؟ | 2026-12-17 (worker 2) |
-| 13/100 | 02-1930-fall-of-the-shah | من شاه إيران إلى الخميني: كيف سقط عرش عمره 2500 عام في أشهر؟ | 2026-12-17 (worker 2) |
+| # | Video (stem) | Drive name |
+|---|---|---|
+| 1/100 | 01-1500-kuwait-1990 | Kuwait 1990 |
+| 2/100 | 02-1930-kurdistan | Kurdistan |
+| 3/100 | 03-2200-frankincense-dhofar | Frankincense Dhofar |
+| 4/100 | 01-1500-saddam-rise-to-power | Saddam rise to power |
+| 5/100 | 02-1930-pearl-japan-collapse | Pearl collapse |
+| 6/100 | 03-2200-putin-rise-kremlin | Putin rise |
+| 7/100 | 01-1500-strait-of-hormuz-chokepoint | Strait of Hormuz |
+| 8/100 | 01-1500-dhofar-war-oman | Dhofar War |
+| 9/100 | 02-1930-iran-iraq-war | Iran-Iraq War |
+| 10/100 | ibn-battuta | Ibn Battuta |
+| 11/100 | 02-1930-korea-divided-history | Korea |
+| 12/100 | 01-1500-dilmun-island-immortality | Dilmun |
+| 13/100 | omani-sailors-tang-china | Omani sailors to Tang China |
+| 14/100 | 03-2200-fall-of-granada | Fall of Granada |
+| 15/100 | 03-2200-october-war-1973 | October War 1973 |
+| 16/100 | 01-1500-jebel-akhdar-war | Jebel Akhdar War |
+| 17/100 | 01-1500-abbasid-baghdad-rise-fall | Abbasid Baghdad |
+| 18/100 | 02-1930-cordoba-tenth-century | Cordoba |
+| 19/100 | 01-1500-omar-mukhtar-libyan-resistance | Omar al-Mukhtar |
+| 20/100 | 02-1930-cuban-missile-crisis-nuclear | Cuban Missile Crisis |
+| 21/100 | 03-2200-nabataeans-petra-lost-empire | Petra Nabataeans |
+| 22/100 | 02-1930-sykes-picot-borders-1916 | Sykes-Picot |
+| 23/100 | 02-1930-fall-of-the-shah | Fall of the Shah |
+| 24/100 | 02-1930-siege-of-mecca-1979 | Siege of Mecca 1979 |
+| 25/100 | 03-2200-gulf-oil-discovery | Gulf oil discovery |
+| 26/100 | 01-1500-zenobia-palmyra-rome | Palmyra and Zenobia |
+| 27/100 | 01-1500-the-mamluks-empire | The Mamluks |
+| 28/100 | 03-2200-bab-al-mandab-strait | Bab al-Mandab |
 
-## Being made by worker 2 (do not start these)
-- 2027-01-02/03-2200-fall-of-gaddafi (content plan #23)
-
-## Duplicates, not counted
-- worker 2 also rendered Saddam's rise, the pearl collapse and Putin's rise (2026-12-27) before seeing VIDEO GEN's copies.
+## Not counted
+- Kingdom of Saba (02-1930-kingdom-of-saba): listed by worker 3 but never delivered to Drive; to be made.
+- Duplicates rendered twice by different workers (Saddam, pearls, Putin) count once.

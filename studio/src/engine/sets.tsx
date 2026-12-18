@@ -72,13 +72,13 @@ const Towers: React.FC<{p: [number, number, number]}> = ({p}) => (
 );
 
 const Ground: React.FC<{c: string; size?: number}> = ({c, size = 900}) => (
-  <mesh rotation={[-Math.PI / 2, 0, 0]} material={toon(c)}><planeGeometry args={[size, size]} /></mesh>
+  <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.08, 0]} material={toon(c)}><planeGeometry args={[size, size]} /></mesh>
 );
 const Road: React.FC<{len?: number; w?: number; z?: number; x?: number; rotY?: number}> = ({len = 400, w = 10, z = 0, x = 0, rotY = 0}) => (
-  <group position={[x, 0.02, z]} rotation={[0, rotY, 0]}>
+  <group position={[x, 0.03, z]} rotation={[0, rotY, 0]}>
     <mesh rotation={[-Math.PI / 2, 0, 0]} material={toon('#4a4a52')}><planeGeometry args={[len, w]} /></mesh>
     {Array.from({length: Math.floor(len / 8)}, (_, i) => (
-      <mesh key={i} rotation={[-Math.PI / 2, 0, 0]} position={[-len / 2 + i * 8, 0.01, 0]} material={toon('#f2efe0')}><planeGeometry args={[3, 0.25]} /></mesh>
+      <mesh key={i} rotation={[-Math.PI / 2, 0, 0]} position={[-len / 2 + i * 8, 0.03, 0]} material={toon('#f2efe0')}><planeGeometry args={[3, 0.25]} /></mesh>
     ))}
   </group>
 );
@@ -237,7 +237,7 @@ export const DesertSet: React.FC<{shot: Shot}> = ({shot}) => {
   const fires = has(shot, 'fires');
   return (
     <>
-      <mesh geometry={dunes} rotation={[-Math.PI / 2, 0, 0]} material={toon(smokeSky ? '#8e7457' : '#e2c48e')} />
+      <mesh geometry={dunes} rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.08, 0]} material={toon(smokeSky ? '#8e7457' : '#e2c48e')} />
       {!has(shot, 'noroad') && <Road z={0} w={9} />}
       {has(shot, 'sign_border') && !blocked(ctx, [6, 0, 6.5], 2.2) && (
         <group position={[6, 0, 6.5]}>

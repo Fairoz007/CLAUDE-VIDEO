@@ -1,0 +1,2473 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "city",
+  "light": "dawn",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 15,
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "date": "1 محرم 1400 هـ – 20 نوفمبر 1979 م",
+   "title": "فجر القرن الجديد",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "city",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 20,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "city",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "city",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "run",
+    "face": "stern",
+    "x": -2,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 14,
+  "fx": [
+   "smoke",
+   "flashes"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "city",
+  "light": "dawn",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 1,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "shutters",
+   "barbed"
+  ],
+  "props": [
+   "mosque",
+   "towers"
+  ],
+  "card": {
+   "title": "إغلاق أبواب الحرم",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 7,
+  "set": "city",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 8,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 9,
+  "set": "desert",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 10,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 10,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 11,
+  "set": "title",
+  "light": "golden",
+  "cam": "pull",
+  "crowd": 0,
+  "card": {
+   "title": "ما وراء الحكاية",
+   "sub": "حادثة الحرم 1979",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    45.0,
+    24.0
+   ],
+   "span": 25,
+   "highlight": [
+    "SAU"
+   ],
+   "red": [],
+   "dim": [
+    "YEM",
+    "OMN",
+    "IRQ"
+   ],
+   "arrows": [
+    {
+     "from": [
+      46.71,
+      24.69
+     ],
+     "to": [
+      39.82,
+      21.42
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      39.82,
+      21.42
+     ],
+     "label": "مكة المكرمة"
+    },
+    {
+     "at": [
+      46.71,
+      24.69
+     ],
+     "label": "الرياض"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "city",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "طفرة السبعينيات النفطية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "kid",
+    "act": "cheer",
+    "face": "happy",
+    "x": 2,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "sit",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "pull",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    39.61,
+    24.47
+   ],
+   "span": 12,
+   "highlight": [
+    "SAU"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      39.61,
+      24.47
+     ],
+     "label": "المدينة المنورة"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 6,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "council",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "map_wall"
+  ],
+  "card": {
+   "title": "جهيمان العتيبي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "desert",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 9,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "desert",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "أفكار نهاية الزمان",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "room",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "council",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "desert",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "محمد بن عبدالله القحطاني",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "room",
+  "light": "dawn",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "desert",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 7,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 8,
+  "set": "council",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 9,
+  "set": "city",
+  "light": "dawn",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "date": "1 محرم 1400 هـ",
+   "title": "موعد الإعلان المزعوم",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "map",
+  "light": "night",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    39.826,
+    21.422
+   ],
+   "span": 10,
+   "highlight": [
+    "SAU"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      39.826,
+      21.422
+     ],
+     "label": "الحرم المكي"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "mosque",
+   "towers"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "city",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "convoy"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "تخزين السلاح في الخفاء",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "room",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 6,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "city",
+  "light": "dawn",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "التوابيت الجنائزية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 8,
+  "set": "city",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 12,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 9,
+  "set": "city",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "city",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 16,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 2,
+  "set": "city",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "run",
+    "face": "stern",
+    "x": -2,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "run",
+    "face": "stern",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "city",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "worried",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "المسلحون في الصحن",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "shutters",
+   "barbed"
+  ],
+  "props": [
+   "mosque",
+   "towers"
+  ],
+  "card": {
+   "title": "إغلاق 49 باباً",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 6,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "run",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "run",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 16,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 8,
+  "set": "city",
+  "light": "dawn",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 9,
+  "set": "city",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 1,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "mosque",
+   "towers"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 10,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "radio",
+   "map_wall"
+  ],
+  "card": {
+   "title": "إعلان حالة الاستنفار",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "palace",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "القيادة في الرياض",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "palace",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "room",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "palace",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "council",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "هيئة كبار العلماء",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "council",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "فتوى تحرير الحرم",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 7,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "tanks",
+   "convoy"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 8,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    39.826,
+    21.422
+   ],
+   "span": 9,
+   "highlight": [
+    "SAU"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      40.0,
+      21.5
+     ],
+     "to": [
+      39.826,
+      21.422
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      39.826,
+      21.422
+     ],
+     "label": "منطقة الحرم"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "map_wall",
+   "radio"
+  ],
+  "card": {
+   "title": "غرفة العمليات المشتركة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 2,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 1,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "mosque",
+   "towers"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "city",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "smoke",
+   "flashes"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "city",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "helis",
+   "smoke"
+  ],
+  "props": [
+   "mosque",
+   "towers"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "tanks",
+   "smoke"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "اقتحام الصحن",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 6,
+  "set": "city",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "man_red",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "مقتل محمد القحطاني",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 8,
+  "set": "room",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5
+ },
+ {
+  "scene": 7,
+  "start": 9,
+  "set": "room",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "shutters"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "المعركة تحت الأرض",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 2,
+  "set": "room",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 8,
+  "start": 4,
+  "set": "room",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "barbed"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "room",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "flashes"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 6,
+  "set": "palace",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    40.415,
+    21.285
+   ],
+   "span": 12,
+   "highlight": [
+    "SAU"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      40.415,
+      21.285
+     ],
+     "to": [
+      39.826,
+      21.422
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      40.415,
+      21.285
+     ],
+     "label": "الطائف"
+    },
+    {
+     "at": [
+      39.826,
+      21.422
+     ],
+     "label": "مكة المكرمة"
+    }
+   ]
+  },
+  "card": {
+   "title": "فريق الدعم الفني",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 8,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 9,
+  "set": "room",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "smoke"
+  ],
+  "card": {
+   "title": "تحييد الممرات والمخابئ",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "city",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "date": "4 ديسمبر 1979 م",
+   "title": "انتهاء الحصار",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "card": {
+   "title": "استسلام جهيمان",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "palace",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "council",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "المحاكمات الشرعية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    45.0,
+    24.0
+   ],
+   "span": 24,
+   "highlight": [
+    "SAU"
+   ],
+   "red": [],
+   "dim": [
+    "YEM",
+    "OMN"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      39.82,
+      21.42
+     ],
+     "label": "مكة"
+    },
+    {
+     "at": [
+      46.71,
+      24.69
+     ],
+     "label": "الرياض"
+    },
+    {
+     "at": [
+      39.61,
+      24.47
+     ],
+     "label": "المدينة"
+    },
+    {
+     "at": [
+      50.1,
+      26.43
+     ],
+     "label": "الدمام"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 9,
+  "start": 7,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 16,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "صلاة الشكر وتطهير الحرم",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "council",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 2,
+  "set": "map",
+  "light": "night",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    50.0,
+    28.0
+   ],
+   "span": 35,
+   "highlight": [
+    "SAU"
+   ],
+   "red": [
+    "IRN"
+   ],
+   "dim": [
+    "AFG",
+    "IRQ"
+   ],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      51.4,
+      35.7
+     ],
+     "label": "طهران"
+    },
+    {
+     "at": [
+      39.82,
+      21.42
+     ],
+     "label": "مكة المكرمة"
+    }
+   ]
+  },
+  "card": {
+   "date": "1979 م",
+   "title": "عام التحولات الكبرى",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "palace",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "حقبة الصحوة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "city",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "towers",
+   "mosque"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 6,
+  "set": "city",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 12,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 7,
+  "set": "desert",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "wells"
+  ],
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "قصة الذهب الأسود",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 8,
+  "set": "sea",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "ships"
+  ],
+  "props": []
+ },
+ {
+  "scene": 10,
+  "start": 9,
+  "set": "title",
+  "light": "golden",
+  "cam": "pull",
+  "crowd": 0,
+  "card": {
+   "title": "ما وراء الحكاية",
+   "sub": "الحلقة القادمة: اكتشاف النفط",
+   "pos": "center"
+  }
+ }
+]

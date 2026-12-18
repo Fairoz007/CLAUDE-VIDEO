@@ -89,8 +89,22 @@ def ask(prompt):
     return "".join(p.get("text", "") for p in parts).strip()
 
 
-def write_one(num, prow, nxt, slot_idx):
-    S = sheet(); row = S[num]
+def write_topic(title_line, folder_date, slot_idx, nxt):
+    """Free topic (not in the plan sheet), Genius History format: rise / fall / why it still exists."""
+    ar, _, en = [x.strip() for x in title_line.partition("|")]
+    row = {"Story Beyond title": f"{ar} | {en}", "Hook (first 3 sec)": "(write a strong hook)",
+           "Outline": "Tell the story of this empire/country/city: origins, why it rose, its golden age, the turning point, why it fell (or why it still exists), what remains today. Gulf/Arab angle where it fits.",
+           "Shorts to cut (A | B | C)": "three hook-style Shorts from the strongest scenes",
+           "Why it beats the original": "Arabic, Gulf-friendly, original, accurate, sharper hook and pacing", "Risk": "Low",
+           "Risk note": "Neutral and respectful to every people and faith."}
+    hours = ["1500", "1930", "2200"]
+    prow = [dt.date.fromisoformat(folder_date).strftime("%d %b %Y"), dt.date.fromisoformat(folder_date).strftime("%a"),
+            ["3:00 PM", "7:30 PM", "10:00 PM"][(slot_idx - 1) % 3]]
+    return write_one(None, prow, nxt, slot_idx, row=row)
+
+
+def write_one(num, prow, nxt, slot_idx, row=None):
+    S = sheet(); row = row or S[num]
     date = slot_date(prow); t = prow[2]
     teaser = f"Next story to tease at the end: {nxt}" if nxt else "Tease the channel's next story in general terms."
     brief = (f"WRITE THE SCRIPT FOR THIS VIDEO\nTitle: {row['Story Beyond title']}\nHook idea: {row['Hook (first 3 sec)']}\n"
@@ -99,6 +113,12 @@ def write_one(num, prow, nxt, slot_idx):
              f"Date / slot line to use: {prow[1]} {date.day} {date.strftime('%b %Y')}, {t} (Oman)\nContent sheet #: {num}\n{teaser}\n"
              f"Shorts slots: take them from the upload plan; if unsure write the Short letter only.")
     ex = EXAMPLE.read_text(encoding="utf-8")
+    style = (ROOT / "reference" / "CHANNEL_STYLE.md").read_text(encoding="utf-8") if (ROOT / "reference" / "CHANNEL_STYLE.md").exists() else ""
+    covered = (ROOT / "reference" / "covered_topics.txt").read_text(encoding="utf-8") if (ROOT / "reference" / "covered_topics.txt").exists() else ""
+    brief += ("\n\nCHANNEL HOUSE STYLE (follow it):\n" + style + "\nTopics the channel ALREADY covered - do not retell them; "
+              "if this video touches one, focus on a clearly different angle:\n" + covered +
+              "\nAlso: write the Final title as 'Arabic title | English subtitle'. Write Short titles in the hook pattern "
+              "(surprising fact… second hook + emoji | Topic #shorts).")
     text = ask(RULES + "\n\nEXAMPLE (format and quality bar):\n" + ex + "\n\n" + brief)
     m = re.match(r"SLUG:\s*([a-z0-9-]+)\s*\n", text)
     slug = (m.group(1) if m else f"video-{num}")[:40]
@@ -130,7 +150,35 @@ def index_add(path, date, t, kind, title, status):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--row", type=int); ap.add_argument("--all", action="store_true"); ap.add_argument("--limit", type=int, default=99)
+    ap.add_argument("--topics", action="store_true", help="draft reference/next_topics.txt first (dated 2026-12-19..23 so they render before the plan)")
     a = ap.parse_args()
+    if a.topics:
+        lines = [l.strip() for l in (ROOT / "reference/next_topics.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
+        claims_p = ROOT / "CLAIMS.md"
+        claims = claims_p.read_text(encoding="utf-8") if claims_p.exists() else "# Claimed topics (in progress)\n\nAdd a line before drafting a topic; every worker checks this and PROGRESS.md first.\n\n"
+        done = 0
+        for k, line in enumerate(lines):
+            ar = line.split("|")[0].strip()
+            key = re.sub(r"[^\w]", "", ar)[:20]
+            if key in re.sub(r"[^\w\n]", "", claims):
+                continue
+            day = dt.date(2026, 12, 19) + dt.timedelta(days=k // 3)
+            slot = k % 3 + 1
+            nxt = lines[k + 1] if k + 1 < len(lines) else None
+            claims += f"- {ar} — claimed by session story-beyond-1 ({day})\n"
+            claims_p.write_text(claims, encoding="utf-8")
+            try:
+                path, words, problems = write_topic(line, day.isoformat(), slot, nxt)
+            except BaseException:
+                claims_p.write_text(claims.replace(f"- {ar} — claimed by session story-beyond-1 ({day})\n", ""), encoding="utf-8")
+                raise  # e.g. quota used up: release the claim and retry later
+            status = "Draft (Gemini, topic list), awaiting review" if not problems else "DRAFT-CHECK: " + "; ".join(problems)
+            index_add(path, day.isoformat(), ["3:00 PM", "7:30 PM", "10:00 PM"][slot - 1], "Long (topic list)", line, status)
+            print(f"{path.relative_to(ROOT)}: {words} words {'OK' if not problems else problems}", flush=True)
+            done += 1
+            if done >= a.limit:
+                return
+        return
     P = [r for r in plan_rows() if r[3].startswith("Long")]
     S = sheet()
     done = 0

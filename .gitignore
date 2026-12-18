@@ -7,3 +7,7 @@ voice/**/*.mp3
 studio/public/*/mix.wav
 *.log
 voice/
+studio/public/*/mix_raw.wav
+studio/public/*/*.wav
+__pycache__/
+__pycache__/

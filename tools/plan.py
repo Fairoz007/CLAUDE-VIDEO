@@ -38,8 +38,10 @@ Rules:
 - Every scene starts with a shot at start=1. Add a new shot every 1-2 sentences (about every 5-9 seconds); never leave >2 sentences without a new shot.
 - Only use values from MENU. "map" shots need "map" with accurate real coordinates; others need no "map".
 - Use maps for geography, borders, routes, numbers on territory; use sets with characters for people and events.
+- Faces must match the moment: worried/sad/stern/surprised during war, crisis, siege, death or loss; happy only for celebrations, liberation, achievements.
 - Characters: ordinary Gulf people (man, man_red, woman, kid, elder), soldiers/officers as generic uniforms, diplomats in suits.
   NEVER depict real leaders' faces: show them as a 'diplomat'/'officer'/'man' seen briefly, or use a map/room without them.
+- Holy places (the Kaaba, the Grand Mosque, the Prophet's Mosque, Al-Aqsa): never depict their interior or people inside; use maps, date cards, a generic city skyline at dawn/night, or a council/room set for official reactions.
 - No gore, no weapons firing at people, no bodies. War = tanks driving, smoke, maps, worried faces.
 - Cards NEVER quote anyone and never show text marked uncertain; use neutral labels (names, places, numbers).
 - Cards: date chips when a date is spoken; short Arabic titles for key numbers or names. At most one card every 2-3 shots. No subtitles.
