@@ -15,7 +15,7 @@
 Output: voice/<stem>/  scene_NN.wav, voice.wav (48 kHz mono), timeline.json, report.json
 Key: ~/.config/story-beyond/gemini_key or env GEMINI_API_KEY (never stored in the project).
 """
-import argparse, base64, difflib, json, os, pathlib, re, statistics, subprocess, sys, time
+import os, argparse, base64, difflib, json, os, pathlib, re, statistics, subprocess, sys, time
 import requests
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -124,7 +124,14 @@ def tts(text, voice, wav):
     body = {"contents": [{"role": "user", "parts": [{"text": text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
-    m, parts = call(TTS_MODELS, body, "tts")
+    # one model per video if at all possible: wait out per-minute limits on a model before falling back to the next
+    # (mixing TTS models inside one video changes the narrator's pitch). SB_TTS_MODEL forces a model.
+    models = [os.environ["SB_TTS_MODEL"]] if os.environ.get("SB_TTS_MODEL") else TTS_MODELS
+    for i, mm in enumerate(models):
+        try:
+            m, parts = call([mm], body, "tts"); break
+        except SystemExit:
+            if i == len(models) - 1: raise
     data = base64.b64decode(parts[0]["inlineData"]["data"]); riff = data[:4] == b"RIFF"
     raw = wav.with_suffix(".in.wav" if riff else ".pcm"); raw.write_bytes(data)
     fmt = [] if riff else ["-f", "s16le", "-ar", "24000", "-ac", "1"]

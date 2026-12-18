@@ -8,8 +8,12 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 MODELS = ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.5-flash", "gemini-flash-latest", "gemini-3.5-flash-lite"]
 stem = pathlib.Path(sys.argv[1]).stem
 src = ROOT / "voice" / stem / "timeline.json"; dst = ROOT / "voice" / stem / "timeline_en.json"
-if dst.exists(): print("exists", dst); sys.exit(0)
 tl = json.loads(src.read_text(encoding="utf-8")); sents = [s["text"] for s in tl["sentences"]]
+if dst.exists():  # keep the English text, take the (possibly re-recorded) voice timing
+    old = json.loads(dst.read_text(encoding="utf-8"))
+    if len(old["sentences"]) == len(sents):
+        out = dict(tl); out["sentences"] = [{**s, "text": o["text"]} for s, o in zip(tl["sentences"], old["sentences"])]
+        dst.write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding="utf-8"); print("re-timed", dst); sys.exit(0)
 prompt = ("Translate each Arabic narration line of a history documentary into natural, concise English subtitles. "
           "Keep names, dates and numbers accurate (write numbers as digits). One English line per input line, same order, same count. "
           "Answer with a JSON array of strings only.\n\n" + json.dumps(sents, ensure_ascii=False))
