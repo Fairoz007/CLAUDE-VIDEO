@@ -1,0 +1,1215 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "surprised",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "card": {
+   "date": "",
+   "title": "السفر الكثير",
+   "sub": "قصة خيالية",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "council",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "point",
+    "face": "stern",
+    "x": -2,
+    "z": 4
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": 2,
+    "z": 3
+   }
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "council",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": 3,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "council",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 5
+   }
+  ],
+  "card": {
+   "date": "",
+   "title": "السبب الحقيقي",
+   "sub": "",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "room",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": -2,
+    "z": 3
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": 2,
+    "z": 2
+   }
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 8,
+  "set": "title",
+  "light": "dawn",
+  "cam": "push",
+  "card": {
+   "date": "",
+   "title": "من البداية",
+   "sub": "",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "aerial",
+  "props": [
+   "palms",
+   "towers"
+  ],
+  "card": {
+   "date": "",
+   "title": "العائلة المستقرة",
+   "sub": "",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "happy",
+    "x": -1,
+    "z": 4
+   },
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 4
+   },
+   {
+    "role": "kid",
+    "act": "cheer",
+    "face": "happy",
+    "x": 0,
+    "z": 5
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 6,
+  "set": "palace",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "card": {
+   "date": "",
+   "title": "ترقية جديدة",
+   "sub": "",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "neutral",
+    "x": 0,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 4
+   },
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "happy",
+    "x": 1,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 4
+   }
+  ],
+  "card": {
+   "date": "",
+   "title": "بداية الغياب",
+   "sub": "",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 5
+   }
+  ],
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 7,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "worried",
+    "face": "sad",
+    "x": -2,
+    "z": 4
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 8,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 4
+   }
+  ],
+  "card": {
+   "date": "",
+   "title": "مكالمة هاتفية",
+   "sub": "",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "worried",
+    "x": 0,
+    "z": 2
+   }
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "point",
+    "face": "surprised",
+    "x": 0,
+    "z": 5
+   }
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "",
+   "title": "الفاتورة السرية",
+   "sub": "",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "map": {
+   "focus": [
+    46.7,
+    24.7
+   ],
+   "span": 15,
+   "highlight": [
+    "SAU"
+   ],
+   "red": [
+    "ARE"
+   ],
+   "arrows": [
+    {
+     "from": [
+      46.7,
+      24.7
+     ],
+     "to": [
+      55.2,
+      25.2
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 6,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 4
+   },
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": 2,
+    "z": 2
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "point",
+    "face": "surprised",
+    "x": 0,
+    "z": 5
+   }
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "",
+   "title": "كشف المستور",
+   "sub": "",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "map": {
+   "focus": [
+    55.2,
+    25.2
+   ],
+   "span": 10,
+   "pins": [
+    {
+     "at": [
+      55.2,
+      25.2
+     ],
+     "label": "الشقة المستأجرة"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 5,
+  "start": 6,
+  "set": "room",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 4
+   }
+  ],
+  "card": {
+   "date": "",
+   "title": "تذاكر السفر",
+   "sub": "",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 8,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 4
+   }
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 4
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 4
+   }
+  ],
+  "card": {
+   "date": "",
+   "title": "التحقق القانوني",
+   "sub": "",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "city",
+  "light": "night",
+  "cam": "aerial",
+  "props": [
+   "towers",
+   "mosque"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "stern",
+    "x": 0,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 7,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "card": {
+   "date": "",
+   "title": "المواجهة الحاسمة",
+   "sub": "",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "council",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "neutral",
+    "x": -2,
+    "z": 4
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": 2,
+    "z": 4
+   }
+  ],
+  "card": {
+   "date": "يوم الجمعة",
+   "title": "الاجتماع العائلي",
+   "sub": "",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "council",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 5
+   }
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 6,
+  "set": "council",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "card": {
+   "date": "",
+   "title": "عقد الزواج",
+   "sub": "",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "council",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "point",
+    "face": "sad",
+    "x": 0,
+    "z": 4
+   }
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 8,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 5
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 10,
+  "set": "council",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "worried",
+    "x": -1,
+    "z": 4
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 11,
+  "set": "council",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 4
+   }
+  ],
+  "card": {
+   "date": "",
+   "title": "كلمة الحق",
+   "sub": "",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 2,
+  "set": "council",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 4
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "council",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "council",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 5
+   }
+  ],
+  "card": {
+   "date": "",
+   "title": "قرار الانفصال",
+   "sub": "",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "council",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 8,
+  "set": "city",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "sad",
+    "x": 0,
+    "z": 2
+   }
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "aerial",
+  "props": [
+   "palms",
+   "towers"
+  ],
+  "card": {
+   "date": "بعد عام",
+   "title": "حياة جديدة",
+   "sub": "",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "face": "happy",
+    "x": -1,
+    "z": 4
+   },
+   {
+    "role": "kid",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "card": {
+   "date": "",
+   "title": "عواقب الخيارات",
+   "sub": "",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 7,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 5
+   }
+  ],
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "council",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 4
+   }
+  ],
+  "card": {
+   "date": "",
+   "title": "الصدق والأمانة",
+   "sub": "",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "title",
+  "light": "day",
+  "cam": "orbit",
+  "card": {
+   "date": "",
+   "title": "العبرة من القصة",
+   "sub": "",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 7,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "surprised",
+    "x": -1,
+    "z": 4
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 8,
+  "set": "title",
+  "light": "night",
+  "cam": "push",
+  "card": {
+   "date": "",
+   "title": "صديقة العمر",
+   "sub": "الحلقة القادمة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 9,
+  "set": "city",
+  "light": "night",
+  "cam": "aerial",
+  "props": [
+   "towers",
+   "mosque"
+  ]
+ }
+]
