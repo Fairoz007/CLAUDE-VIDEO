@@ -35,7 +35,8 @@ Status: **sample stage**. Fairoz reviews a 30 s sample first. Until they say go,
    walk paths, overlay canvas for captions/cards/watermark). Read `references/scenes.md`.
 5. Check: `scripts/render.py stills ...` → contact sheet; full-size crops of every hand and figure; fix, re-check.
 6. Render: `PAGE=src/index.html OUT=video.mp4 python3 scripts/render.py video` (SwiftShader on CPU: ~3-4 s per 1080p frame).
-7. Mux voice (+ mix), frame/brightness checks, deliver.
+7. Mux voice (+ mix), frame/brightness checks, motion gate `python3 scripts/motioncheck.py video.mp4` (must pass: no still frames,
+   no camera holds, no character stopping mid-shot; see references/scenes.md "continuous motion"), deliver.
 
 ## Rules that never bend
 - Free CC0 / CC BY / CC BY-SA (and Mixamo) only; log every licence. No copyrighted characters, footage or music; no real faces.
@@ -43,6 +44,7 @@ Status: **sample stage**. Fairoz reviews a 30 s sample first. Until they say go,
 - Narration clearly over everything else; captions readable at phone size.
 - Check every on-screen hand as stills and motion before rendering; if a hand pose can't be verified, don't show it.
 - Name the three weakest things after each render and fix the worst before delivery.
+- Continuous cinematic motion: walkers keep walking until the cut, cameras never ease to a stop, no still runs >= 0.5 s (motioncheck.py).
 
 ## Speed (measured 2026-12-17, 4-core cloud box, SwiftShader, full 1920x1080, no quality change)
 - One headless page uses about one CPU core: 0.47 frames/s.

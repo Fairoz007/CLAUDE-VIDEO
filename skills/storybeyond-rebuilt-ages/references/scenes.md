@@ -21,8 +21,19 @@
 - One model for everyone reads as twins at close range: keep extras at distance or in silhouette until varied Gulf-dress rigged figures are sourced (wanted: dishdasha/ghutra, bisht, abaya, officer uniform; CC0/CC BY or Mixamo).
 - Hand poses by bone rotation were not verifiable in the sample, so phones were dropped; build arm IK (reach + aim + finger curl) before any held prop.
 
-## Camera
-- Every shot moves, slowly; no static hold over ~4 s; frame heads in; vary sizes (street wide, low-angle leader, side dolly at the tent, crane-up pull-back at the end).
+## Camera and continuous motion (fixed 2026-12-18 after the freezes in videos 25 and 26)
+- Nothing on screen may stall: no still frame, no camera that slows to a stop, no character that stops mid-shot.
+- Walkers/runners walk for the WHOLE shot: path length = speed x shot length, centred on their planned spot at mid-shot.
+  Solo/all-walker shots in the city or desert walk along the road toward the camera (70%) or away, with the camera leading or
+  following at their speed; mixed shots (walker + standing cast) pass by sideways, slowed (never below 0.45 m/s) to fit the set.
+  The old rule (a fixed 4.4 m path, then idle) froze every walk shot longer than ~3.8 s (run: ~1.9 s).
+- Camera moves use `glide()` (85% linear + 15% smoothstep): speed never drops below 85% of the mean, so no ease-out hold
+  before a cut. Move size grows with shot length (x dur/8, 0.8-1.6) so long shots don't crawl. A few cm of slow seeded drift on top.
+- Map shots move too: a visible push/pull (about 25% of the height) and a slight lateral slide.
+- Background extras in open sets: about half walk along the street all shot long.
+- Frame heads in; vary sizes (street wide, low-angle leader, side dolly at the tent, crane-up pull-back at the end).
+- Gate: `python3 scripts/motioncheck.py video.mp4` must pass (no freezedetect hit, no mpdecimate run, no still run >= 0.5 s)
+  before delivery; look at frames around anything it lists.
 
 ## Friendly cartoon Gulf characters (v2, owner's request)
 - `templates/gulf.js` builds them in code: big head and eyes with catchlights and blinks, dishdasha with ghutra (white or red-check) and double agal, abaya with shayla, olive officer uniform with peaked cap and epaulettes. Skin tones vary; beards optional.

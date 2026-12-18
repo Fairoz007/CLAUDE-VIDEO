@@ -201,28 +201,51 @@ function person(role, idx) { const key = role + idx; if (!pools[key]) { const f 
 const SHOTS = PLAN.shots;
 const zoneOf = (s) => (s.set === "map" ? "map" : ["room", "council", "palace"].includes(s.set) ? "interior" : s.set === "sea" ? "sea" : s.set === "desert" || s.set === "title" ? "desert" : "city");
 const WALK = 1.15;
+// Continuous motion (owner's request 2026-12-18): walkers walk for the WHOLE shot (never stop and stand mid-shot), the camera
+// follows them, and every camera move keeps a non-zero speed from the first frame to the last (no ease-to-zero holds).
+const glide = (x) => { const k = Math.max(0, Math.min(1, x)); return 0.85 * k + 0.15 * ease(k); }; // speed never below 85% of mean
 function castLayout(sh, si) {
-  const cast = sh.cast ?? []; const n = cast.length; const r = rng((sh.seed ?? si) * 13 + 7);
+  const cast = sh.cast ?? []; const n = cast.length; const r = rng((sh.seed ?? si) * 13 + 7); const dur = Math.max(0.5, sh.to - sh.from);
+  const zone = zoneOf(sh); const allWalk = n > 0 && cast.every((c) => c.act === "walk" || c.act === "run");
+  // solo/all-walker shots in open sets walk along the road toward (or away from) the camera; mixed shots pass by sideways
+  const along = allWalk && (zone === "city" || zone === "desert"); const toward = r() < 0.7; const side = r() < 0.5 ? -1 : 1;
+  const halfW = zone === "interior" ? 16 : zone === "city" ? 8.5 : zone === "sea" ? 3 : 14; // room to walk sideways in this set
   return cast.map((c, i) => { const x = c.x ?? (i - (n - 1) / 2) * 1.6, z = c.z ?? 0; const walks = c.act === "walk" || c.act === "run";
-    const dir = r() < 0.5 ? -1 : 1; return { c, i, x0: walks ? x - dir * 2.2 : x, z0: z, x1: walks ? x + dir * 2.2 : x, walks }; });
+    if (!walks) return { c, i, x0: x, z0: z, dx: 0, dz: 0, v: 0, walks };
+    let v = WALK * (c.act === "run" ? 2 : 1);
+    if (along) { const L = v * dur, dir = toward ? 1 : -1; // centred on the planned spot at mid-shot
+      return { c, i, x0: x, z0: z - dir * L / 2, dx: 0, dz: dir, v, walks }; }
+    v = Math.min(v, (2 * halfW) / dur); v = Math.max(v, 0.45); const L = v * dur; // slower cadence in small sets; feet still planted
+    const x0 = Math.max(-halfW, Math.min(halfW - L, x - L / 2)); const fwd = side > 0;
+    return { c, i, x0: fwd ? x0 : x0 + L, z0: z, dx: fwd ? 1 : -1, dz: 0, v, walks }; });
 }
+const posAt = (l, lt) => [l.x0 + l.dx * l.v * lt, l.z0 + l.dz * l.v * lt];
 function camFor(sh, si, t, lay) {
-  const dur = sh.to - sh.from, u = ease((t - sh.from) / dur), r = rng((sh.seed ?? si) * 17 + 5); const side = r() < 0.5 ? -1 : 1;
+  const dur = sh.to - sh.from, lt = t - sh.from, u = glide(lt / dur), r = rng((sh.seed ?? si) * 17 + 5); const side = r() < 0.5 ? -1 : 1;
+  const amt = Math.max(0.8, Math.min(1.6, dur / 8)); // longer shots travel further, so the speed stays visible
   if (sh.set === "map") { const f = sh.map?.focus ?? [47, 29]; const [fx, fz] = P(f); const span = Math.max(8, sh.map?.span ?? 14); const d = span * UNIT * 1.2;
-    const c = V(fx - 4000, 0, fz); const mv = sh.cam === "pull" ? 1 - u : u; return { pos: c.clone().add(V(side * d * 0.05, d * (0.95 - 0.12 * mv), d * (0.6 - 0.1 * mv))), look: c.clone().add(V(0, 0, -span * 0.12)), fov: 40 }; }
+    const c = V(fx - 4000, 0, fz); const mv = sh.cam === "pull" ? 1 - u : u; // map: real push/pull + slide + slow orbit (a flat map needs a big move to read as moving)
+    const off = V(side * d * 0.22 * (u - 0.5), d * (1.05 - 0.38 * amt * mv), d * (0.66 - 0.26 * amt * mv)).applyAxisAngle(V(0, 1, 0), side * 0.22 * (u - 0.5));
+    return { pos: c.clone().add(off), look: c.clone().add(V(side * d * 0.08 * (u - 0.5), 0, -span * 0.12)), fov: 40 }; }
   const zx = ZONES[zoneOf(sh)].position.x;
-  let cx = 0, cz = 0; if (lay.length) { lay.forEach((l) => { cx += (l.x0 + l.x1) / 2; cz += l.z0; }); cx /= lay.length; cz /= lay.length; }
-  const n = lay.length; const dist = n ? 4.8 + n * 0.9 + r() * 1.6 : 14 + r() * 6; const ang = (r() - 0.5) * 1.0;
+  // framing centre: planned spots of the standing cast, CURRENT spots of walkers (camera travels with them)
+  let cx = 0, cz = 0, wx = 0, wz = 0, nw = 0; const n = lay.length;
+  lay.forEach((l) => { const [x, z] = posAt(l, lt); if (l.walks) { wx += x; wz += z; nw++; } else { cx += x; cz += z; } });
+  if (n) { const ns = n - nw; if (nw && ns) { cx = (cx / ns) * 0.55 + (wx / nw) * 0.45; cz = (cz / ns) * 0.55 + (wz / nw) * 0.45; } else if (nw) { cx = wx / nw; cz = wz / nw; } else { cx /= n; cz /= n; } }
+  const dist = n ? 4.8 + n * 0.9 + r() * 1.6 : 14 + r() * 6; let ang = (r() - 0.5) * 1.0;
+  const lead = lay.find((l) => l.walks && l.dz); if (lead && n === nw) ang *= 0.5; // walking toward/away: camera leads (or follows) down the road
   const tgt = V(zx + cx, n ? 1.35 : 2.4, cz); let pos = tgt.clone().add(V(Math.sin(ang) * dist, n ? 1.5 + r() * 0.8 : 3.5 + r() * 2, Math.cos(ang) * dist)); let look = tgt.clone();
   const toT = look.clone().sub(pos);
   switch (sh.cam ?? ["push", "orbit", "pan", "crane"][Math.floor(r() * 4)]) {
-    case "push": pos.addScaledVector(toT, 0.22 * u); break;
-    case "pull": pos.addScaledVector(toT, 0.22 * (1 - u)); break;
-    case "orbit": { const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * 0.45 * (u - 0.5)); pos = look.clone().add(off); break; }
-    case "pan": case "track": { const d = side * (sh.cam === "track" ? 7 : 4) * (u - 0.5); pos.x += d; look.x += d * 0.8; break; }
+    case "push": pos.addScaledVector(toT, 0.24 * amt * u); break;
+    case "pull": pos.addScaledVector(toT, 0.24 * amt * (1 - u)); break;
+    case "orbit": { const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * 0.5 * amt * (u - 0.5)); pos = look.clone().add(off); break; }
+    case "pan": case "track": { const d = side * (sh.cam === "track" ? 7 : 4) * amt * (u - 0.5); pos.x += d; look.x += d * (n ? 0.3 : 0.8); break; } // with cast: parallax track, subject stays in frame
     case "crane": pos.y += 4.5 * u - 1.2; pos.addScaledVector(toT, 0.08 * u); break;
-    case "aerial": { pos.y += 14; pos.addScaledVector(toT, -0.6); const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * 0.25 * u); pos = look.clone().add(off); break; }
+    case "aerial": { pos.y += 14; pos.addScaledVector(toT, -0.6); const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * 0.3 * amt * u); pos = look.clone().add(off); break; }
   }
+  // slow seeded drift (a few cm) so even a gentle move never reads as a locked-off still
+  const sd = (sh.seed ?? si) * 7.3; pos.x += (vnoise(t * 0.35 + sd) - 0.5) * 0.12; pos.y += (vnoise(t * 0.3 + sd + 40) - 0.5) * 0.08;
   return { pos, look, fov: n === 1 ? 32 : 36 };
 }
 
@@ -298,13 +321,20 @@ window.renderAt = (t) => {
   if (z === "map") { const u = (t - sh.from) / (sh.to - sh.from); mapLabels.children.forEach((c) => { const a = c.userData.arrow; if (a) { const k = ease((u - (a.t0 ?? 0.15)) / ((a.t1 ?? 0.75) - (a.t0 ?? 0.15))); c.geometry.setDrawRange(0, Math.floor(c.geometry.index.count * k)); } }); }
   // people
   used.clear(); const lay = z === "map" ? [] : castLayout(sh, si); const zx = ZONES[z].position.x; const lt = t - sh.from;
-  lay.forEach((l, i) => { const f = person(l.c.role, i); const dist = l.walks ? Math.min(Math.abs(l.x1 - l.x0), lt * WALK * (l.c.act === "run" ? 2 : 1)) : 0;
-    const x = l.walks ? l.x0 + Math.sign(l.x1 - l.x0) * dist : l.x0; f.o.position.set(zx + x, 0, l.z0); f.o.rotation.y = l.walks ? (l.x1 > l.x0 ? Math.PI / 2 : -Math.PI / 2) : Math.atan2(camera.position.x - f.o.position.x, camera.position.z - f.o.position.z) * 0.6;
+  lay.forEach((l, i) => { const f = person(l.c.role, i); const [x, zz] = posAt(l, lt); const dist = l.walks ? l.v * lt : 0;
+    f.o.position.set(zx + x, 0, zz); f.o.rotation.y = l.walks ? Math.atan2(l.dx, l.dz) : Math.atan2(camera.position.x - f.o.position.x, camera.position.z - f.o.position.z) * 0.6;
     f.pose = ["cheer", "worried", "talk", "point"].includes(l.c.act) ? l.c.act : null; f.gesture = l.c.act === "wave" ? { t0: sh.from + 0.4, t1: sh.to } : null;
-    const moving = l.walks && dist < Math.abs(l.x1 - l.x0); f.anim(t, moving ? 1 : 0, dist); });
+    f.anim(t, l.walks ? 1 : 0, dist); }); // walkers keep walking until the cut
   const extras = z === "map" ? 0 : Math.min(14, sh.crowd ?? 0); const xr = rng((sh.seed ?? si) * 31 + 2); const xroles = ["man", "man_red", "woman", "man", "elder", "man_red", "kid", "man"];
+  const cheering = (sh.cast ?? []).some((c) => c.act === "cheer"); const open = z === "city" || z === "desert";
   for (let i = 0; i < extras; i++) { const role = sh.cast?.some((c) => c.role === "soldier") && i % 2 ? "soldier" : xroles[Math.floor(xr() * xroles.length)]; const f = person(role, 6 + i);
-    f.o.position.set(zx - 9 + xr() * 18, 0, -3.5 - xr() * 5); f.o.rotation.y = (xr() - 0.5) * 1.2; f.pose = (sh.cast ?? []).some((c) => c.act === "cheer") ? "cheer" : null; f.gesture = null; f.anim(t, 0, 0); }
+    const ex = -9 + xr() * 18, ez = -3.5 - xr() * 5, er = (xr() - 0.5) * 1.2, ew = xr(), edir = xr() < 0.5 ? 1 : -1;
+    const lead = lay.find((l) => l.walks && l.dz);
+    if (lead && open) { // walk-down-the-road shot: the crowd walks with the leader (same speed), a few metres further from the camera
+      const [, lz] = posAt(lead, lt), d = lead.v * lt + ew * 0.55; f.o.position.set(zx + Math.max(-6.5, Math.min(6.5, ex)), 0, lz + (ez + 1.5)); f.o.rotation.y = Math.atan2(0, lead.dz); f.pose = null; f.gesture = null; f.anim(t, 1, d); continue; }
+    if (open && !cheering && ew < 0.45) { // background passers-by cross the street all shot long, staying in the background band
+      const v = Math.min(WALK * (0.8 + ew * 0.5), 17 / Math.max(1, sh.to - sh.from)), d = v * lt; f.o.position.set(zx - edir * 8.5 + edir * d, 0, ez); f.o.rotation.y = edir > 0 ? Math.PI / 2 : -Math.PI / 2; f.pose = null; f.gesture = null; f.anim(t, 1, d); continue; }
+    f.o.position.set(zx + ex, 0, ez); f.o.rotation.y = er; f.pose = cheering ? "cheer" : null; f.gesture = null; f.anim(t, 0, 0); }
   for (const k in pools) pools[k].o.visible = used.has(k);
   // camera
   const cm = camFor(sh, si, t, lay); camera.position.copy(cm.pos); camera.lookAt(cm.look); camera.fov = cm.fov; camera.updateProjectionMatrix();

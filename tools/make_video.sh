@@ -23,6 +23,7 @@ if [ "${SB_STYLE:-}" = 3d ] && [ ! -s "$OUT/${STEM}_clean.mp4" ]; then
 # English captions drawn in the frame, 4 parallel render pages (~1.6 frames/s at 1080p on 4 cores).
 echo "== 4/5 render 3D (1920x1080, parallel)"
 RA="$ROOT/output/ra"; python3 tools/subs.py "$SCRIPT" >/dev/null
+cp skills/storybeyond-rebuilt-ages/templates/{story.js,story.html,gulf.js} "$RA/src/"  # always the current skill (motion fix 2026-12-18)
 mkdir -p "$RA/videos/$STEM"; cp "studio/public/$STEM/plan.json" "$RA/videos/$STEM/plan.json"; cp "$OUT/captions.json" "$RA/videos/$STEM/captions.json"
 DUR=$(python3 -c "import json;print(json.load(open('studio/public/$STEM/plan.json'))['plan']['duration'])")
 (cd "$RA" && PAGE="src/story.html?v=$STEM" OUT="$STEM.mp4" WORKERS=${SB_WORKERS:-4} python3 tools/render.py pvideo 0 "$DUR")
@@ -55,6 +56,7 @@ cd "$ROOT"
 echo "== QA: repair 1-2 frame canvas glitches, then check"
 python3 tools/fixframes.py "$OUT/${STEM}_clean.mp4"
 python3 tools/fixframes.py "$OUT/${STEM}_clean.mp4" --check
+if [ "${SB_STYLE:-}" = 3d ]; then python3 skills/storybeyond-rebuilt-ages/scripts/motioncheck.py "$OUT/${STEM}_clean.mp4" || { echo "!! motion gate failed (still frames / camera holds): not delivered"; exit 1; }; fi
 python3 tools/qa.py "$OUT/${STEM}_clean.mp4" --shots "studio/public/$STEM/plan.json" || echo "   (qa.py spikes above are fast camera moves; glitches were checked by fixframes)"
 echo "== subtitles + metadata"
 python3 tools/subs.py "$SCRIPT"; python3 tools/metadata.py "$SCRIPT"
