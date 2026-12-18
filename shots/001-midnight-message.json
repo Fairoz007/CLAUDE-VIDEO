@@ -1,0 +1,227 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 4
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "date": "منتصف الليل",
+   "title": "خيبة أمل",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "point",
+    "face": "surprised",
+    "x": -1,
+    "z": 2
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "city",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "crowd": 2
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "worried",
+    "x": 1,
+    "z": 4
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "title": "شكوك متزايدة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "sad",
+    "x": -1,
+    "z": 3
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": -1,
+    "z": 2
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": 2,
+    "z": 4
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "room",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "title": "لحظة الحقيقة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "stern",
+    "x": -2,
+    "z": 4
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "city",
+  "light": "dawn",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "crowd": 3,
+  "card": {
+   "title": "بداية جديدة",
+   "pos": "bottom"
+  }
+ }
+]
