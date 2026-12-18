@@ -171,7 +171,10 @@ const ZONES = {};
   const dhow = () => { const d = new THREE.Group(); const hull = new THREE.Mesh(new THREE.CylinderGeometry(1.3, 0.6, 9, 12, 1, false, 0, Math.PI), M(0x7a4a26, 0.8)); hull.rotation.set(0, 0, Math.PI / 2); hull.rotation.x = Math.PI; hull.position.y = 0.9; d.add(hull);
     box(8.6, 0.12, 2.4, M(0x9a6a3a), 0, 0.95, 0, d); const mast = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.1, 9, 8), M(0x5a3e22)); mast.position.y = 5.4; d.add(mast);
     const sail = new THREE.Mesh(new THREE.BufferGeometry().setFromPoints([V(-4, 3, 0), V(3.5, 9, 0), V(2.6, 1.6, 0)]), M(0xf2e6cc, 0.9, { side: THREE.DoubleSide })); sail.geometry.computeVertexNormals(); d.add(sail); return d; };
-  const dhows = []; for (let i = 0; i < 4; i++) { const d = dhow(); d.position.set(-14 + i * 10, 0, -6 - i * 7); d.rotation.y = 0.3 * i; g.add(d); dhows.push(d); } g.userData.dhows = dhows;
+  const jetty = new THREE.Group(); g.add(jetty); box(26, 0.3, 17, M(0x8a6038, 0.85), 0, 0.42, -1.5, jetty);
+  for (let i = -12; i <= 12; i += 2.4) box(0.12, 0.04, 17, M(0x5e3f22, 0.9), i, 0.585, -1.5, jetty);
+  for (const px of [-12.6, -6, 0, 6, 12.6]) for (const pz of [-9.6, -1.5, 6.6]) { const pile = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.25, 2.4, 8), M(0x4a3220, 0.9)); pile.position.set(px, -0.4, pz); jetty.add(pile); }
+  const dhows = []; for (let i = 0; i < 4; i++) { const d = dhow(); d.position.set(-14 + i * 10, 0, -15 - i * 7); d.rotation.y = 0.3 * i; g.add(d); dhows.push(d); } g.userData.dhows = dhows;
   const ships = new THREE.Group(); g.add(ships); g.userData.ships = ships; for (let i = 0; i < 2; i++) { const s = new THREE.Group(); box(22, 3, 4, M(0x6a7078, 0.5), 0, 1.4, 0, s); box(6, 4, 3, M(0x7a8088, 0.5), -2, 4.5, 0, s); s.position.set(-30 + i * 40, 0, -60 - i * 20); ships.add(s); }
 }
 // MAP (x=-4000): Natural Earth countries, Arabic labels, arrows, pins
@@ -194,6 +197,8 @@ const mapLabels = new THREE.Group(); MAPZ.add(mapLabels);
 /* ================= characters (pools per role) ================= */
 const ROLE = { man: { kind: "man", ghutra: "white" }, man_red: { kind: "man", ghutra: "red" }, woman: { kind: "woman" }, kid: { kind: "kid" }, elder: { kind: "elder" },
   soldier: { kind: "soldier", beard: false }, officer: { kind: "officer", beard: false }, diplomat: { kind: "diplomat", beard: false }, worker: { kind: "worker", beard: false }, nurse: { kind: "nurse", beard: false } };
+// pre-modern stories (plan.era === "old", set by tools/fn_era.py): no overalls, suits or nurses; robed townsfolk instead
+if (PLAN.era === "old") { ROLE.worker = { kind: "man", ghutra: "red" }; ROLE.diplomat = { kind: "elder" }; ROLE.nurse = { kind: "woman" }; }
 const pools = {}; const used = new Set();
 function person(role, idx) { const key = role + idx; if (!pools[key]) { const f = makeGulf({ ...(ROLE[role] ?? ROLE.man), skin: idx % 4, seed: idx * 3 + role.length, robe: [0xf3efe6, 0xe9e1cf, 0xdedad2, 0xf6f2ea][idx % 4] }); scene.add(f.o); pools[key] = f; } used.add(key); return pools[key]; }
 
@@ -299,12 +304,12 @@ window.renderAt = (t) => {
   // people
   used.clear(); const lay = z === "map" ? [] : castLayout(sh, si); const zx = ZONES[z].position.x; const lt = t - sh.from;
   lay.forEach((l, i) => { const f = person(l.c.role, i); const dist = l.walks ? Math.min(Math.abs(l.x1 - l.x0), lt * WALK * (l.c.act === "run" ? 2 : 1)) : 0;
-    const x = l.walks ? l.x0 + Math.sign(l.x1 - l.x0) * dist : l.x0; f.o.position.set(zx + x, 0, l.z0); f.o.rotation.y = l.walks ? (l.x1 > l.x0 ? Math.PI / 2 : -Math.PI / 2) : Math.atan2(camera.position.x - f.o.position.x, camera.position.z - f.o.position.z) * 0.6;
+    const x = l.walks ? l.x0 + Math.sign(l.x1 - l.x0) * dist : l.x0; f.o.position.set(zx + x, z === "sea" ? 0.57 : 0, l.z0); f.o.rotation.y = l.walks ? (l.x1 > l.x0 ? Math.PI / 2 : -Math.PI / 2) : Math.atan2(camera.position.x - f.o.position.x, camera.position.z - f.o.position.z) * 0.6;
     f.pose = ["cheer", "worried", "talk", "point"].includes(l.c.act) ? l.c.act : null; f.gesture = l.c.act === "wave" ? { t0: sh.from + 0.4, t1: sh.to } : null;
     const moving = l.walks && dist < Math.abs(l.x1 - l.x0); f.anim(t, moving ? 1 : 0, dist); });
   const extras = z === "map" ? 0 : Math.min(14, sh.crowd ?? 0); const xr = rng((sh.seed ?? si) * 31 + 2); const xroles = ["man", "man_red", "woman", "man", "elder", "man_red", "kid", "man"];
   for (let i = 0; i < extras; i++) { const role = sh.cast?.some((c) => c.role === "soldier") && i % 2 ? "soldier" : xroles[Math.floor(xr() * xroles.length)]; const f = person(role, 6 + i);
-    f.o.position.set(zx - 9 + xr() * 18, 0, -3.5 - xr() * 5); f.o.rotation.y = (xr() - 0.5) * 1.2; f.pose = (sh.cast ?? []).some((c) => c.act === "cheer") ? "cheer" : null; f.gesture = null; f.anim(t, 0, 0); }
+    f.o.position.set(zx - 9 + xr() * 18, z === "sea" ? 0.57 : 0, -3.5 - xr() * 5); f.o.rotation.y = (xr() - 0.5) * 1.2; f.pose = (sh.cast ?? []).some((c) => c.act === "cheer") ? "cheer" : null; f.gesture = null; f.anim(t, 0, 0); }
   for (const k in pools) pools[k].o.visible = used.has(k);
   // camera
   const cm = camFor(sh, si, t, lay); camera.position.copy(cm.pos); camera.lookAt(cm.look); camera.fov = cm.fov; camera.updateProjectionMatrix();

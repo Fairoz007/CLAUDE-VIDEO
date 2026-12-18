@@ -24,6 +24,7 @@ if [ "${SB_STYLE:-}" = 3d ] && [ ! -s "$OUT/${STEM}_clean.mp4" ]; then
 echo "== 4/5 render 3D (1920x1080, parallel)"
 RA="$ROOT/output/ra"; python3 tools/subs.py "$SCRIPT" >/dev/null
 mkdir -p "$RA/videos/$STEM"; cp "studio/public/$STEM/plan.json" "$RA/videos/$STEM/plan.json"; cp "$OUT/captions.json" "$RA/videos/$STEM/captions.json"
+python3 tools/fn_era.py "$SCRIPT" "$RA/videos/$STEM/plan.json"; cp skills/storybeyond-rebuilt-ages/templates/story.js "$RA/src/story.js"
 DUR=$(python3 -c "import json;print(json.load(open('studio/public/$STEM/plan.json'))['plan']['duration'])")
 (cd "$RA" && PAGE="src/story.html?v=$STEM" OUT="$STEM.mp4" WORKERS=${SB_WORKERS:-4} python3 tools/render.py pvideo 0 "$DUR")
 ffmpeg -y -v error -i "$RA/build/$STEM.mp4" -i "studio/public/$STEM/mix.wav" -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest "$OUT/${STEM}_clean.mp4"
