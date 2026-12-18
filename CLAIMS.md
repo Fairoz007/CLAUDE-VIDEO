@@ -36,3 +36,4 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 
 ### fervent-newton topic line from 2026-12-18 (owner's request): Omani FICTIONAL stories — original made-up tales set in Oman
 Not history, not horror/jinn (great-cori, story-beyond-1). Titles claimed below as they are drafted.
+- صانع السفن الأخير في صور — claimed by fervent-newton
