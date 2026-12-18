@@ -91,9 +91,11 @@ def ask(prompt):
 
 def write_topic(title_line, folder_date, slot_idx, nxt):
     """Free topic (not in the plan sheet), Genius History format: rise / fall / why it still exists."""
-    ar, _, en = [x.strip() for x in title_line.partition("|")]
+    parts = [x.strip() for x in title_line.split("|")]
+    ar, en = parts[0], (parts[1] if len(parts) > 1 else "")
+    extra = parts[2] if len(parts) > 2 else ""
     row = {"Story Beyond title": f"{ar} | {en}", "Hook (first 3 sec)": "(write a strong hook)",
-           "Outline": "Tell the story of this empire/country/city: origins, why it rose, its golden age, the turning point, why it fell (or why it still exists), what remains today. Gulf/Arab angle where it fits.",
+           "Outline": extra or "Tell the story of this empire/country/city: origins, why it rose, its golden age, the turning point, why it fell (or why it still exists), what remains today. Gulf/Arab angle where it fits.",
            "Shorts to cut (A | B | C)": "three hook-style Shorts from the strongest scenes",
            "Why it beats the original": "Arabic, Gulf-friendly, original, accurate, sharper hook and pacing", "Risk": "Low",
            "Risk note": "Neutral and respectful to every people and faith."}
@@ -160,12 +162,17 @@ def main():
         for k, line in enumerate(lines):
             ar = line.split("|")[0].strip()
             key = re.sub(r"[^\w]", "", ar)[:20]
-            if key in re.sub(r"[^\w\n]", "", claims):
-                continue
+            idx = (ROOT / "scripts" / "INDEX.md").read_text(encoding="utf-8")
+            if ar in idx:
+                continue  # already drafted
+            others = "\n".join(l for l in claims.split("\n") if "story-beyond-1" not in l)
+            if key in re.sub(r"[^\w\n]", "", others):
+                continue  # claimed by another worker
             day = dt.date(2026, 12, 19) + dt.timedelta(days=k // 3)
             slot = k % 3 + 1
             nxt = lines[k + 1] if k + 1 < len(lines) else None
-            claims += f"- {ar} — claimed by session story-beyond-1 ({day})\n"
+            if ar not in claims:
+                claims += f"- {ar} — claimed by session story-beyond-1 ({day})\n"
             claims_p.write_text(claims, encoding="utf-8")
             try:
                 path, words, problems = write_topic(line, day.isoformat(), slot, nxt)

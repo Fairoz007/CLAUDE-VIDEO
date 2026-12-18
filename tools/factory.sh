@@ -25,6 +25,7 @@ prep_worker() {
 render_worker() {
   while true; do
     did=0
+    if [ -f output/PAUSE_RENDER ]; then sleep 300; continue; fi  # waiting for the new 3D style to be set up
     for s in $(scripts); do
       stem=$(basename "$s" .md)
       [ -f "output/$stem/.prepared" ] || continue

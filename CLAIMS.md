@@ -8,3 +8,16 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - تدمر وزنوبيا: الملكة العربية التي تحدّت روما — claimed by session story-beyond-1 (2026-12-20)
 - مملكة سبأ: لماذا ما زال العالم يبحث عن بلقيس؟ — claimed by session story-beyond-1 (2026-12-20)
 - الدولة الأموية: من دمشق إلى حدود الصين… لماذا سقطت فجأة؟ — claimed by session story-beyond-1 (2026-12-20)
+
+## Worker 2 (branch claude/happy-noether-elcda2) — copied here at its request
+- حرب ظفار (Dhofar War, #3) — made, in Drive
+- حرب العراق وإيران (Iran-Iraq War, #4) — made, in Drive
+- حرب أكتوبر 1973 (#14) — made by worker 2 AND by story-beyond-1 (duplicate; counts once)
+- حرب الجبل الأخضر (Jebel Akhdar War, #19) — made, in Drive
+- أزمة الصواريخ الكوبية (Cuban missile crisis, #24) — claimed by worker 2
+- سقوط الشاه (Fall of the Shah, #20) — claimed by worker 2
+
+## Priority series (requested by Fairoz) — Oman jinn legends, 3 parts
+- أساطير الجن في عُمان — الجزء 1: بهلاء — claimed by story-beyond-1
+- أساطير الجن في عُمان — الجزء 2: من هم الجن؟ — claimed by story-beyond-1
+- أساطير الجن في عُمان — الجزء 3: القرى المهجورة وجن السبحة — claimed by story-beyond-1
