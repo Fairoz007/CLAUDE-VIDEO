@@ -125,7 +125,7 @@ const ZONES = {};
   const sg = new THREE.PlaneGeometry(400, 400, 160, 160); const p = sg.attributes.position;
   for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), d = Math.hypot(x, y); p.setZ(i, (Math.sin(x * 0.07 + y * 0.03) * 1.6 + Math.sin(x * 0.021 - y * 0.05) * 2.4) * Math.min(1, Math.max(0, (d - 16) / 30))); }
   sg.computeVertexNormals(); const sand = new THREE.Mesh(sg, pbr("aerial_sand", 60, 60, 0xd2ae7e)); sand.rotation.x = -Math.PI / 2; sand.receiveShadow = true; g.add(sand);
-  const track = new THREE.Mesh(new THREE.PlaneGeometry(6, 300), pbr("road_damaged", 1.5, 60, 0x8a7a62)); track.rotation.x = -Math.PI / 2; track.position.set(0, 0.02, 0); track.rotation.z = Math.PI / 2; g.add(track); g.userData.road = track;
+  const track = new THREE.Mesh(new THREE.PlaneGeometry(6, 300), pbr("road_damaged", 1.5, 60, 0xb8986c)); track.rotation.x = -Math.PI / 2; track.position.set(0, 0.02, 0); track.rotation.z = Math.PI / 2; g.add(track); g.userData.road = track;
   // tent (only with props tent / majlis) at z=-10
   const tent = new THREE.Group(); g.add(tent); g.userData.tent = tent; tent.position.set(0, 0, -12);
   const weave = canvasTex(512, 512, (c) => { const r = rng(3); for (let y = 0; y < 512; y += 4) { const b = 34 + r() * 22; c.fillStyle = `rgb(${b + 26},${b + 14},${b + 2})`; c.fillRect(0, y, 512, 4); } for (let y = 0; y < 512; y += 64) { c.fillStyle = "rgba(150,110,60,.55)"; c.fillRect(0, y, 512, 6); } });
@@ -285,7 +285,7 @@ window.renderAt = (t) => {
     c.war.visible = has("fires") || has("smoke") || has("barbed") || has("tanks"); c.fires.forEach((f, i) => (f.userData.light.intensity = 40 + 14 * vnoise(t * 7 + i * 13)));
     c.lamps.forEach((l) => (l.intensity = sh.light === "night" ? 25 : 4)); }
   if (z === "desert") { const d = ZONES.desert.userData; d.tent.visible = has("tent") || has("majlis") || (sh.cast ?? []).some((c) => c.act === "sit") || (sh.seed ?? si) % 3 === 0;
-    d.wells.visible = has("wells"); d.sign.visible = has("sign_border"); d.road.visible = !has("noroad"); }
+    d.wells.visible = has("wells"); d.sign.visible = has("sign_border"); d.road.visible = !has("noroad") && (has("convoy") || has("tanks") || has("road")); /* a dark strip across every desert shot read as a black band */ }
   if (z === "interior") { const d = ZONES.interior.userData; d.table.visible = sh.set !== "palace"; d.chairs.visible = sh.set === "council"; d.throne.visible = sh.set === "palace"; d.mapWall.visible = has("map_wall"); }
   if (z === "sea") { ZONES.sea.userData.water.uniforms.uT.value = t; ZONES.sea.userData.ships.visible = has("ships"); ZONES.sea.userData.dhows.forEach((d, i) => { d.position.y = Math.sin(t * 1.3 + i) * 0.15; d.rotation.z = Math.sin(t * 0.9 + i * 2) * 0.04; }); }
   if (z === "map" && lastMap !== si) { lastMap = si; const m = sh.map ?? {};

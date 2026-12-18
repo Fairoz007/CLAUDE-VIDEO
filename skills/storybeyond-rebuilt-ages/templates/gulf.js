@@ -14,7 +14,7 @@ const SKIN = [0xc68e5e, 0xb27a4c, 0xd29d6e, 0x9c6a42];
 const shadowy = (o) => { o.traverse((m) => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } }); return o; };
 
 export function makeGulf(opts = {}) {
-  let { kind = "man", robe = 0xf3efe6, ghutra = "white", beard = true, skin = 0, scale = 1, beardColor = 0x1c140f } = opts;
+  let { kind = "man", robe = 0xf3efe6, ghutra = "white", beard = true, skin = 0, scale = 1, beardColor = 0x3b2a1f } = opts;
   // roles from the shot planner map onto these looks
   if (kind === "elder") { kind = "man"; beardColor = 0xdcdcd8; robe = 0xeeeae0; }
   if (kind === "kid") { kind = "man"; beard = false; scale *= 0.68; }
@@ -68,13 +68,14 @@ export function makeGulf(opts = {}) {
     const brow = new THREE.Mesh(new THREE.CapsuleGeometry(0.012, 0.06, 4, 8), M(0x20150e)); brow.rotation.z = Math.PI / 2 + s * 0.12; brow.position.set(0, 0.085, 0.02); eye.add(brow);
     head.add(eye); eyes.push({ eye, lid, pupil });
   }
-  const nose = new THREE.Mesh(new THREE.SphereGeometry(0.035, 12, 10), skinM); nose.position.set(0, -0.03, 0.24); nose.scale.set(0.9, 1, 1.1); head.add(nose);
-  const mouth = new THREE.Mesh(new THREE.TorusGeometry(0.045, 0.011, 8, 16, Math.PI), M(0x5a2a1c, 0.5)); mouth.rotation.z = Math.PI; mouth.position.set(0, -0.1, 0.225); head.add(mouth);
+  const nose = new THREE.Mesh(new THREE.SphereGeometry(0.035, 12, 10), skinM); nose.position.set(0, -0.03, 0.245); nose.scale.set(0.9, 1, 1.1); head.add(nose);
+  const mouth = new THREE.Mesh(new THREE.TorusGeometry(0.045, 0.011, 8, 16, Math.PI), M(0x5a2a1c, 0.5)); mouth.rotation.z = Math.PI; mouth.position.set(0, -0.11, 0.232); head.add(mouth);
   if (!beard && isOfficer) { const m2 = new THREE.Mesh(new THREE.CapsuleGeometry(0.016, 0.08, 4, 8), M(0x1c140f)); m2.rotation.z = Math.PI / 2; m2.position.set(0, -0.065, 0.24); head.add(m2); }
   if (beard && !isWoman) {
-    const b = new THREE.Mesh(new THREE.SphereGeometry(0.255, 24, 16, Math.PI * 0.15, Math.PI * 0.7, Math.PI * 0.55, Math.PI * 0.4), M(beardColor, 0.9));
+    // short jaw-line beard: lower jaw only, so nose, mouth and cheeks stay visible (a full-face beard read as a black face)
+    const b = new THREE.Mesh(new THREE.SphereGeometry(0.252, 24, 16, Math.PI * 0.22, Math.PI * 0.56, Math.PI * 0.72, Math.PI * 0.2), M(beardColor, 0.9));
     b.rotation.y = Math.PI * 0.5 - Math.PI * 0.5; b.scale.set(1.02, 1.08, 1.0); head.add(b);
-    const mous = new THREE.Mesh(new THREE.CapsuleGeometry(0.014, 0.07, 4, 8), M(beardColor)); mous.rotation.z = Math.PI / 2; mous.position.set(0, -0.07, 0.235); head.add(mous);
+    const mous = new THREE.Mesh(new THREE.CapsuleGeometry(0.012, 0.06, 4, 8), M(beardColor)); mous.rotation.z = Math.PI / 2; mous.position.set(0, -0.068, 0.243); head.add(mous);
   }
   // headwear
   if (kind === "soldier") {

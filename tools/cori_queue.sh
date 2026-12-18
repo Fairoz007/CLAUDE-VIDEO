@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # great-cori maker queue: renders scripts listed in output/cori_queue.txt one after another (steps are cached).
 # Add a line (script path) to the queue file to schedule it. Done ones are logged in output/cori_done.txt.
-cd "$(dirname "$0")/.."; export SB_STYLE=3d CHUNK=${CHUNK:-240}
+cd "$(dirname "$0")/.."; export SB_STYLE=3d CHUNK=${CHUNK:-240} SB_NO_FALLBACK=1
 touch output/cori_queue.txt output/cori_done.txt
 while true; do
   while pgrep -f "make_video.sh .*--prep" >/dev/null || pgrep -f "make_video.sh scripts" -a | grep -v -- --prep | grep -q .; do sleep 60; done
