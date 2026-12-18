@@ -1,0 +1,269 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "city",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 2
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "سبتمبر ٢٠٢٤",
+   "title": "العودة بعد غياب",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    46.6,
+    24.7
+   ],
+   "span": 40,
+   "highlight": [
+    "SAU",
+    "KWT",
+    "ARE"
+   ],
+   "red": [
+    "GBR"
+   ],
+   "arrows": [
+    {
+     "from": [
+      -0.1,
+      51.5
+     ],
+     "to": [
+      46.6,
+      24.7
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "worried",
+    "x": 0,
+    "z": 4
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "surprised",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "رسالة غامضة",
+   "sub": "من شخص يدعى مشعل",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2
+   },
+   {
+    "role": "man_red",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 2
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "stern",
+    "x": -4,
+    "z": 5
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "city",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "surprised",
+    "x": 1,
+    "z": 3
+   },
+   {
+    "role": "man_red",
+    "act": "worried",
+    "face": "worried",
+    "x": 2,
+    "z": 3
+   }
+  ],
+  "crowd": 3
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "sad",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "smoke"
+  ],
+  "card": {
+   "title": "المواجهة الصعبة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "city",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "sad",
+    "x": 0,
+    "z": 4
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "palace",
+  "light": "night",
+  "cam": "pull",
+  "crowd": 0,
+  "card": {
+   "title": "بيت بلا روح",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "title",
+  "light": "night",
+  "cam": "orbit",
+  "crowd": 0,
+  "card": {
+   "title": "تابعونا للمزيد",
+   "pos": "center"
+  }
+ }
+]
