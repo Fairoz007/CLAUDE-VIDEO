@@ -1,0 +1,2210 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "palace",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "date": "25 مارس 1975",
+   "title": "قصر المعذر",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "title",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "card": {
+   "date": "10:30 صباحاً",
+   "title": "لحظة الصدمة",
+   "sub": "الرياض 1975",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "walk",
+    "face": "neutral",
+    "x": -2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "palace",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 4,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "council",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "surprised",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "worried",
+    "x": 2,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "flashes"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "room",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "sad",
+    "x": -2,
+    "z": 2,
+    "flag": "kuwait"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    46.7,
+    24.7
+   ],
+   "span": 18,
+   "highlight": [
+    "SAU"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      46.7,
+      24.7
+     ],
+     "label": "الرياض"
+    }
+   ]
+  },
+  "card": {
+   "title": "فيصل بن عبدالعزيز",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 8,
+  "set": "city",
+  "light": "dawn",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 10,
+  "set": "title",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "card": {
+   "title": "اغتيال الملك فيصل",
+   "sub": "بداية الحكاية",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "desert",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "kid",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "city",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "date": "1906م",
+   "title": "نشأة فيصل",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    20.0,
+    45.0
+   ],
+   "span": 38,
+   "highlight": [
+    "SAU",
+    "GBR",
+    "FRA"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      46.7,
+      24.7
+     ],
+     "to": [
+      -0.1,
+      51.5
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -0.1,
+      51.5
+     ],
+     "label": "أوروبا 1919"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ],
+  "card": {
+   "date": "1930م",
+   "title": "وزارة الخارجية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 6,
+  "set": "palace",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": -2,
+    "z": 4,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "card": {
+   "date": "1964م",
+   "title": "تولي الحكم",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "happy",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5
+ },
+ {
+  "scene": 2,
+  "start": 9,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "wells"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 10,
+  "set": "council",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    38.0,
+    26.0
+   ],
+   "span": 26,
+   "highlight": [
+    "SAU",
+    "EGY",
+    "SYR"
+   ],
+   "red": [
+    "ISR"
+   ],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      46.7,
+      24.7
+     ],
+     "label": "الرياض"
+    }
+   ]
+  },
+  "card": {
+   "date": "أكتوبر 1973",
+   "title": "حرب أكتوبر",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "tanks",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "kuwait"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "حظر تصدير النفط",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "city",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 7,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 8,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "man_red",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "flags"
+  ],
+  "card": {
+   "date": "1974م",
+   "title": "شخصية العام",
+   "sub": "مجلة تايم",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 9,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    46.7,
+    24.7
+   ],
+   "span": 20,
+   "highlight": [
+    "SAU",
+    "KWT",
+    "OMN",
+    "ARE"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      46.7,
+      24.7
+     ],
+     "label": "مركز القرار"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "city",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "التضامن الإسلامي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 2,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    10.0,
+    30.0
+   ],
+   "span": 38,
+   "highlight": [
+    "SAU",
+    "MAR"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      -6.8,
+      34.0
+     ],
+     "label": "الرباط 1969"
+    }
+   ]
+  },
+  "card": {
+   "date": "1969م",
+   "title": "منظمة المؤتمر الإسلامي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    54.0,
+    22.0
+   ],
+   "span": 16,
+   "highlight": [
+    "SAU",
+    "OMN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      46.7,
+      24.7
+     ],
+     "to": [
+      58.5,
+      23.6
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      54.0,
+      17.0
+     ],
+     "label": "دعم استقرار عُمان"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 6,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    54.0,
+    24.0
+   ],
+   "span": 12,
+   "highlight": [
+    "SAU",
+    "ARE"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      54.3,
+      24.4
+     ],
+     "label": "قيام دولة الإمارات"
+    }
+   ]
+  },
+  "card": {
+   "date": "1971م",
+   "title": "أمن واستقرار الخليج",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "council",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "palace",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": -2,
+    "z": 4,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 5,
+  "card": {
+   "date": "25 مارس 1975",
+   "title": "قصر المعذر",
+   "sub": "صباح الثلاثاء",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 2,
+  "set": "palace",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 3,
+  "card": {
+   "date": "12 ربيع الأول 1395هـ",
+   "title": "المولد النبوي الشريف",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 6
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "palace",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": -2,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 5
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "council",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "kuwait"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "الوفد الكويتي",
+   "sub": "وزير النفط الكاظمي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 6,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 8,
+  "set": "room",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 4,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2
+ },
+ {
+  "scene": 5,
+  "start": 9,
+  "set": "palace",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "walk",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "kuwait"
+   },
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "palace",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "walk",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "kuwait"
+   }
+  ],
+  "crowd": 3
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "palace",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 4,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "palace",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "palace",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "surprised",
+    "x": -2,
+    "z": 3,
+    "flag": "kuwait"
+   },
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "surprised",
+    "x": 2,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "room",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "council",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "surprised",
+    "x": -1,
+    "z": 2,
+    "flag": "kuwait"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "flashes"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 7,
+  "set": "council",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "surprised",
+    "x": 0,
+    "z": 3,
+    "flag": "kuwait"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 8,
+  "set": "palace",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "run",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "officer",
+    "act": "run",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 5
+ },
+ {
+  "scene": 6,
+  "start": 9,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "nurse",
+    "act": "run",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "convoy"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 10,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "nurse",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "sad",
+    "x": -2,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 6,
+  "start": 11,
+  "set": "city",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "radio"
+  ],
+  "card": {
+   "date": "الساعة 2:00 ظهراً",
+   "title": "بيان الديوان الملكي",
+   "sub": "إعلان الوفاة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "city",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 8
+ },
+ {
+  "scene": 7,
+  "start": 2,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    38.0,
+    24.0
+   ],
+   "span": 30,
+   "highlight": [
+    "SAU",
+    "EGY",
+    "OMN",
+    "KWT"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      46.7,
+      24.7
+     ],
+     "label": "الرياض"
+    },
+    {
+     "at": [
+      31.2,
+      30.0
+     ],
+     "label": "القاهرة"
+    },
+    {
+     "at": [
+      58.5,
+      23.6
+     ],
+     "label": "مسقط"
+    }
+   ]
+  },
+  "card": {
+   "title": "إعلان الحداد العام",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "palace",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "card": {
+   "title": "مبايعة الملك خالد",
+   "sub": "والأمير فهد ولياً للعهد",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 7,
+  "start": 6,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "sad",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "date": "26 مارس 1975",
+   "title": "صلاة الجنازة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "desert",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "sad",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8
+ },
+ {
+  "scene": 7,
+  "start": 8,
+  "set": "city",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "ملف التحقيقات",
+   "sub": "1975",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 2,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    -105.0,
+    39.0
+   ],
+   "span": 35,
+   "highlight": [
+    "USA",
+    "SAU"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      -105.2,
+      40.0
+     ],
+     "label": "كولورادو"
+    },
+    {
+     "at": [
+      -122.2,
+      37.8
+     ],
+     "label": "بيركلي"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio",
+   "documents"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 4,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "تقرير اللجان الطبية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "room",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 8,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 9,
+  "set": "city",
+  "light": "golden",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 6,
+  "card": {
+   "date": "18 يونيو 1975",
+   "title": "تنفيذ القصاص الشرعي",
+   "sub": "ميدان الصفا بالرياض",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "man",
+    "act": "point",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "wells"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "النهضة الصناعية",
+   "sub": "الجبيل وينبع",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "council",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    58.5,
+    23.6
+   ],
+   "span": 14,
+   "highlight": [
+    "OMN",
+    "SAU"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      58.5,
+      23.6
+     ],
+     "label": "مسقط - تكريم وتخليد"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "title",
+  "light": "day",
+  "cam": "crane",
+  "crowd": 0,
+  "card": {
+   "title": "إرث الملك فيصل",
+   "sub": "سيادة ونهضة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "city",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "city",
+  "light": "dawn",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "محطة فارقة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 2,
+  "set": "palace",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 4,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 3
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "desert",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    55.0,
+    22.0
+   ],
+   "span": 24,
+   "highlight": [
+    "OMN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      58.5,
+      23.6
+     ],
+     "to": [
+      54.0,
+      17.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      58.5,
+      23.6
+     ],
+     "label": "مسقط"
+    },
+    {
+     "at": [
+      54.0,
+      17.0
+     ],
+     "label": "ظفار"
+    }
+   ]
+  },
+  "card": {
+   "title": "ابن بطوطة في عُمان",
+   "sub": "قريباً في الحلقة القادمة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 7,
+  "set": "title",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "card": {
+   "title": "ما وراء الحكاية",
+   "sub": "اشترك لمتابعة القصة القادمة",
+   "pos": "center"
+  }
+ }
+]
