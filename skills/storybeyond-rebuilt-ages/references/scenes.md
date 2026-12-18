@@ -21,8 +21,26 @@
 - One model for everyone reads as twins at close range: keep extras at distance or in silhouette until varied Gulf-dress rigged figures are sourced (wanted: dishdasha/ghutra, bisht, abaya, officer uniform; CC0/CC BY or Mixamo).
 - Hand poses by bone rotation were not verifiable in the sample, so phones were dropped; build arm IK (reach + aim + finger curl) before any held prop.
 
-## Camera
-- Every shot moves, slowly; no static hold over ~4 s; frame heads in; vary sizes (street wide, low-angle leader, side dolly at the tent, crane-up pull-back at the end).
+## Camera and continuous motion (fixed 2026-12-18 after the freezes in videos 25 and 26)
+- Nothing on screen may stall: no still frame, no camera that slows to a stop, no character that stops mid-shot.
+- FULL MOTION for characters (owner: "characters need to be in full motion"; nobody may stand in one place ~2 s or more):
+  every cast member travels for the whole shot. The cast moves as a group (formation kept) at the group pace: run 2.3 m/s if
+  anyone runs, walk 1.15 m/s if anyone walks, otherwise a 0.7 m/s stroll while they talk/point/look worried (walk-and-talk).
+  City/desert: along the road toward (70%) or away from the camera, which travels with them; rooms/sea: sideways across,
+  slowed to fit (never below 0.45 m/s). Poses keep moving too (talk gestures, sweeping point, rocking worried, hopping cheer),
+  heads look around. Every extra walks (with the cast down the road, or across the background). "sit" is not drawn seated.
+  The old rule (a fixed 4.4 m path, then idle; standing/talking cast never moved) froze every walk shot after ~3.8 s.
+- Camera moves use `glide()` (85% linear + 15% smoothstep): speed never drops below 85% of the mean, so no ease-out hold
+  before a cut. Move size grows with shot length (x dur/8, 0.8-1.6) so long shots don't crawl. A few cm of slow seeded drift on top.
+- Push/pull/crane also arc gently round the subject (parallax); the camera follows only part of the cast's travel, so they
+  visibly approach, recede or cross the frame (up to ~3.5 m). An empty or title set gets a lone figure walking away into the
+  distance, framed low behind them (lower third, under the centre card) with a slow orbit.
+- The desert has scattered rocks and dry shrubs (landmarks): plain night sand gave a moving camera nothing to show.
+- Map shots move too: a visible push/pull (about 25% of the height) and a slight lateral slide.
+- Frame heads in; vary sizes (street wide, low-angle leader, side dolly at the tent, crane-up pull-back at the end).
+- Gates: before rendering, `scripts/charcheck.py` (page probe, no drawing: no on-screen character moves < 0.3 m in any 2 s);
+  after, `python3 scripts/motioncheck.py video.mp4` must pass (no freezedetect hit, no mpdecimate run, no still run >= 0.5 s)
+  before delivery; look at frames around anything it lists.
 
 ## Friendly cartoon Gulf characters (v2, owner's request)
 - `templates/gulf.js` builds them in code: big head and eyes with catchlights and blinks, dishdasha with ghutra (white or red-check) and double agal, abaya with shayla, olive officer uniform with peaked cap and epaulettes. Skin tones vary; beards optional.
