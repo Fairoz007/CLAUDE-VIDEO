@@ -1,0 +1,1880 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "يناير 2004",
+   "title": "الأرشيف السري البريطاني",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "point",
+    "face": "surprised",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "city",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "sad",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "shutters"
+  ],
+  "props": [
+   "sign_border",
+   "noroad"
+  ],
+  "card": {
+   "date": "شتاء 1973",
+   "title": "أزمة إمدادات الطاقة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "map",
+  "light": "night",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    48.5,
+    26.0
+   ],
+   "span": 18,
+   "highlight": [
+    "SAU",
+    "KWT",
+    "ARE"
+   ],
+   "red": [
+    "USA"
+   ],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      45.0,
+      30.0
+     ],
+     "to": [
+      49.0,
+      26.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      50.1,
+      26.3
+     ],
+     "label": "المنطقة الشرقية"
+    },
+    {
+     "at": [
+      47.9,
+      29.3
+     ],
+     "label": "الكويت"
+    },
+    {
+     "at": [
+      54.3,
+      24.4
+     ],
+     "label": "أبوظبي"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 2,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents",
+   "radio"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "wells"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 8,
+  "set": "title",
+  "light": "golden",
+  "cam": "pull",
+  "crowd": 0,
+  "props": [
+   "map_wall"
+  ],
+  "card": {
+   "title": "حرب النفط 1973",
+   "sub": "المواجهة الاقتصادية الكبرى",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "dawn",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    34.0,
+    30.5
+   ],
+   "span": 14,
+   "highlight": [
+    "EGY",
+    "SYR"
+   ],
+   "red": [
+    "ISR"
+   ],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      31.2,
+      30.0
+     ],
+     "to": [
+      33.0,
+      30.5
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      36.2,
+      33.5
+     ],
+     "to": [
+      35.8,
+      33.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      32.5,
+      30.5
+     ],
+     "label": "جبهة سيناء"
+    },
+    {
+     "at": [
+      35.8,
+      33.0
+     ],
+     "label": "جبهة الجولان"
+    }
+   ]
+  },
+  "card": {
+   "date": "6 أكتوبر 1973",
+   "title": "اندلاع حرب أكتوبر",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "tanks",
+   "jets",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "kuwait"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "17 أكتوبر 1973",
+   "title": "اجتماع وزراء أوابك",
+   "sub": "الكويت العاصمة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "palace",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 4,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "desert",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "wells"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "خفض الإنتاج 5% شهرياً",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    30.0,
+    25.0
+   ],
+   "span": 38,
+   "highlight": [
+    "SAU",
+    "KWT",
+    "ARE",
+    "QAT",
+    "BHR",
+    "OMN"
+   ],
+   "red": [
+    "USA",
+    "NLD"
+   ],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      50.0,
+      25.0
+     ],
+     "to": [
+      -75.0,
+      38.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      50.0,
+      25.0
+     ],
+     "label": "الخليج العربي"
+    },
+    {
+     "at": [
+      -77.0,
+      38.9
+     ],
+     "label": "واشنطن"
+    }
+   ]
+  },
+  "card": {
+   "title": "حظر النفط العربي",
+   "sub": "أكتوبر 1973",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "room",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "surprised",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "surprised",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ],
+  "card": {
+   "title": "قفزة الأسعار: 12 دولاراً",
+   "sub": "أربعة أضعاف السعر السابق",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "shutters"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 7,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "sad",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "fx": [
+   "convoy"
+  ],
+  "props": [
+   "sign_border",
+   "noroad"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "sign_border"
+  ],
+  "card": {
+   "title": "تنظيم التزود بالوقود",
+   "sub": "الأرقام الفردية والزوجية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "sad",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "worried",
+    "x": 1,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 6,
+  "set": "city",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "noroad"
+  ],
+  "card": {
+   "title": "أيام الآحاد بلا سيارات",
+   "sub": "شوارع أوروبا خالية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 8,
+  "set": "council",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "palace",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ],
+  "card": {
+   "date": "ديسمبر 1973",
+   "title": "محادثات واشنطن السرية",
+   "sub": "كيسنجر والسفير البريطاني",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ],
+  "card": {
+   "title": "تحرك عسكري محتمل",
+   "sub": "تقرير لجنة الاستخبارات البريطانية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 6,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "wells",
+   "helis"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    50.5,
+    26.0
+   ],
+   "span": 11,
+   "highlight": [
+    "SAU",
+    "KWT",
+    "ARE"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      50.0,
+      27.5
+     ],
+     "to": [
+      50.1,
+      26.7
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      48.5,
+      29.5
+     ],
+     "to": [
+      48.0,
+      29.2
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      50.1,
+      26.7
+     ],
+     "label": "ميناء رأس تنورة"
+    },
+    {
+     "at": [
+      49.5,
+      25.4
+     ],
+     "label": "حقل الغوار"
+    },
+    {
+     "at": [
+      48.0,
+      29.2
+     ],
+     "label": "حقول الكويت"
+    },
+    {
+     "at": [
+      54.3,
+      24.3
+     ],
+     "label": "حقول أبوظبي"
+    }
+   ]
+  },
+  "card": {
+   "title": "بنك الأهداف المقترح",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "wells"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "helis",
+   "jets"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "room",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "تهديد الخنق الاقتصادي",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 7,
+  "set": "desert",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 4,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ],
+  "card": {
+   "date": "ديسمبر 1973",
+   "title": "موقف حكومة إدوارد هيث",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "council",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "run",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "fires",
+   "smoke",
+   "wells"
+  ],
+  "props": [
+   "noroad"
+  ],
+  "card": {
+   "title": "استراتيجية الأرض المحروقة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 6,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "map",
+  "light": "night",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    45.0,
+    38.0
+   ],
+   "span": 28,
+   "highlight": [
+    "SAU",
+    "IRQ",
+    "SYR"
+   ],
+   "red": [
+    "SUN"
+   ],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      45.0,
+      48.0
+     ],
+     "to": [
+      45.0,
+      34.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      37.6,
+      55.7
+     ],
+     "label": "الاتحاد السوفيتي"
+    },
+    {
+     "at": [
+      44.3,
+      33.3
+     ],
+     "label": "بغداد"
+    }
+   ]
+  },
+  "card": {
+   "title": "خطر الصدام السوفيتي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 8,
+  "set": "desert",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "worried",
+    "x": 0,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "map_wall",
+   "documents"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "wells"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "wells"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 6,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "fx": [
+   "tanks",
+   "convoy"
+  ],
+  "card": {
+   "title": "100,000 جندي مطلوب للعملية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    56.5,
+    26.4
+   ],
+   "span": 9,
+   "highlight": [
+    "OMN",
+    "IRN",
+    "ARE"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      56.0,
+      26.0
+     ],
+     "to": [
+      57.0,
+      26.5
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      56.4,
+      26.2
+     ],
+     "label": "مضيق هرمز"
+    },
+    {
+     "at": [
+      56.3,
+      26.0
+     ],
+     "label": "شبه جزيرة مسندم"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "start": 8,
+  "set": "palace",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 4,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    48.0,
+    24.0
+   ],
+   "span": 22,
+   "highlight": [
+    "SAU",
+    "KWT",
+    "ARE",
+    "QAT",
+    "BHR",
+    "OMN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      46.7,
+      24.7
+     ],
+     "label": "الرياض"
+    },
+    {
+     "at": [
+      48.0,
+      29.3
+     ],
+     "label": "الكويت"
+    },
+    {
+     "at": [
+      54.3,
+      24.4
+     ],
+     "label": "أبوظبي"
+    }
+   ]
+  },
+  "card": {
+   "date": "مارس 1974",
+   "title": "رفع الحظر النفطي العربي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "palace",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "صيف 1974",
+   "title": "اللجنة المشتركة للتعاون الاقتصادي",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "معادلة البترودولار",
+   "sub": "البيع بالدولار والاستثمار الاستراتيجي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 7,
+  "set": "city",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "happy",
+    "x": -2,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "cheer",
+    "face": "happy",
+    "x": 2,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "wave",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "towers",
+   "mosque"
+  ],
+  "card": {
+   "title": "نضوج قوة الخليج العربي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "uae"
+   },
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "stern",
+    "x": 1,
+    "z": 4,
+    "flag": "uae"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "date": "ديسمبر 1971",
+   "title": "قبل عامين من الأزمة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "palace",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "uae"
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "uae"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 6,
+  "set": "map",
+  "light": "golden",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    54.5,
+    24.2
+   ],
+   "span": 9,
+   "highlight": [
+    "ARE"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      54.3,
+      24.4
+     ],
+     "label": "أبوظبي"
+    },
+    {
+     "at": [
+      55.3,
+      25.2
+     ],
+     "label": "دبي"
+    },
+    {
+     "at": [
+      55.6,
+      25.3
+     ],
+     "label": "الشارقة"
+    }
+   ]
+  },
+  "card": {
+   "title": "قيام اتحاد الإمارات 1971",
+   "sub": "الحلقة القادمة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 7,
+  "set": "title",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "wave",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "ما وراء الحكاية",
+   "pos": "center"
+  }
+ }
+]
