@@ -1,0 +1,183 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ],
+  "card": {
+   "date": "ليلاً",
+   "title": "كلمة السر",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "stern",
+    "x": -2,
+    "z": 4
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "worried",
+    "x": 2,
+    "z": 2
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "worried",
+    "x": 3,
+    "z": 4
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": -3,
+    "z": 2
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "ليلة هادئة",
+   "title": "رسالة غامضة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 4
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "city",
+  "light": "night",
+  "cam": "aerial",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "sad",
+    "x": 0,
+    "z": 5
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "towers",
+   "palms"
+  ],
+  "card": {
+   "date": "بعد شهرين",
+   "title": "الانفصال الهادئ",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "title",
+  "light": "dawn",
+  "cam": "pull",
+  "crowd": 0,
+  "card": {
+   "date": "نهاية القصة",
+   "title": "تابعونا غداً",
+   "pos": "center"
+  }
+ }
+]
