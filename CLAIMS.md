@@ -21,3 +21,8 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - أساطير الجن في عُمان — الجزء 1: بهلاء — claimed by story-beyond-1
 - أساطير الجن في عُمان — الجزء 2: من هم الجن؟ — claimed by story-beyond-1
 - أساطير الجن في عُمان — الجزء 3: القرى المهجورة وجن السبحة — claimed by story-beyond-1
+
+## Maker great-cori (branch claude/great-cori-xik55b, replaces an older session, 2026-12-18)
+- ثورة زنجبار 1964: كيف انتهى الحكم العُماني في ليلة واحدة؟ (plan #7) — claimed by great-cori
+- كيف وُلدت الإمارات؟ القصة الكاملة لاتحاد 1971 (plan #16) — claimed by great-cori
+- كيف طرد العُمانيون البرتغاليين وبنوا إمبراطورية بحرية؟ (plan #25) — claimed by great-cori
