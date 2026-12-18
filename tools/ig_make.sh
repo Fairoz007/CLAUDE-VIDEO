@@ -21,7 +21,8 @@ python3 tools/subs.py "$SCRIPT" >/dev/null
 mkdir -p "$RA/videos/$STEM"; cp "studio/public/$STEM/plan.json" "$RA/videos/$STEM/plan.json"; cp "$OUT/captions.json" "$RA/videos/$STEM/captions.json"
 python3 tools/fn_era.py "$SCRIPT" "$RA/videos/$STEM/plan.json"; cp skills/storybeyond-rebuilt-ages/templates/story.js "$RA/src/story.js"
 DUR=$(python3 -c "import json;print(json.load(open('studio/public/$STEM/plan.json'))['plan']['duration'])")
-(cd "$RA" && SIZE=1080x1920 CHUNK=${SB_CHUNK:-600} PAGE="src/story.html?v=$STEM&size=1080x1920" OUT="ig_$STEM.mp4" WORKERS=${SB_WORKERS:-4} \
+CH=$(python3 -c "import math;print(math.ceil($DUR*30/${SB_WORKERS:-4})+1)")
+(cd "$RA" && SIZE=1080x1920 CHUNK=${SB_CHUNK:-$CH} PAGE="src/story.html?v=$STEM&size=1080x1920" OUT="ig_$STEM.mp4" WORKERS=${SB_WORKERS:-4} \
   python3 tools/render.py pvideo 0 "$DUR")
 ffmpeg -y -v error -i "$RA/build/ig_$STEM.mp4" -i "studio/public/$STEM/mix.wav" -map 0:v:0 -map 1:a:0 -c:v libx264 -crf 20 -preset medium \
   -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest "$OUT/${STEM}_ig.mp4"
