@@ -90,7 +90,8 @@ export function makeGulf(opts = {}) {
     const visor = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, 0.015, 24, 1, false, -Math.PI / 2.4, Math.PI / 1.2), M(0x111111, 0.3)); visor.position.set(0, 0.15, 0.08); head.add(visor);
     const badge = new THREE.Mesh(new THREE.CircleGeometry(0.035, 16), M(0xc8a43c, 0.3, { metalness: 0.8 })); badge.position.set(0, 0.21, 0.245); head.add(badge);
   } else if (isWoman) {
-    const sh = new THREE.Mesh(new THREE.SphereGeometry(0.29, 28, 20, 0, Math.PI * 2, 0, Math.PI * 0.62), clothM); sh.position.y = 0.02; head.add(sh);
+    const sh = new THREE.Mesh(new THREE.SphereGeometry(0.29, 28, 20, Math.PI / 2 + 0.95, Math.PI * 2 - 1.9, 0, Math.PI * 0.62), clothM); /* open at the front so the face shows (a closed sphere read as a black ball) */ sh.material = clothM.clone(); sh.material.side = THREE.DoubleSide;
+    const brow = new THREE.Mesh(new THREE.TorusGeometry(0.255, 0.03, 8, 24, Math.PI * 0.62), clothM); brow.rotation.set(-0.35, 0, Math.PI * 0.19); brow.position.set(0, 0.07, 0.04); head.add(brow); sh.position.y = 0.02; head.add(sh);
     const back = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.3, 0.38, 24, 1, true, Math.PI * 0.35, Math.PI * 1.3), clothM); back.position.y = -0.2; head.add(back);
     // face frame
     skull.scale.set(0.95, 1.0, 0.92);
