@@ -24,7 +24,7 @@ DUR=$(python3 -c "import json;print(json.load(open('studio/public/$STEM/plan.jso
 CH=$(python3 -c "import math;print(math.ceil($DUR*30/${SB_WORKERS:-4})+1)")
 (cd "$RA" && SIZE=1080x1920 CHUNK=${SB_CHUNK:-$CH} PAGE="src/story.html?v=$STEM&size=1080x1920" OUT="ig_$STEM.mp4" WORKERS=${SB_WORKERS:-4} \
   python3 tools/render.py pvideo 0 "$DUR")
-ffmpeg -y -v error -i "$RA/build/ig_$STEM.mp4" -i "studio/public/$STEM/mix.wav" -map 0:v:0 -map 1:a:0 -c:v libx264 -crf 20 -preset medium \
+ffmpeg -y -v error -i "$RA/build/ig_$STEM.mp4" -i "studio/public/$STEM/mix.wav" -map 0:v:0 -map 1:a:0 -c:v libx264 -crf 23 -preset medium \
   -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest "$OUT/${STEM}_ig.mp4"
 rm -f "$RA/build/ig_$STEM.mp4"
 python3 tools/fixframes.py "$OUT/${STEM}_ig.mp4" || true
