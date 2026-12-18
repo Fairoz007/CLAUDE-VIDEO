@@ -1,39 +1,40 @@
-# fervent-newton topic queue, in order. "sheet:N" = Content_sheet row N; otherwise "Arabic title | English subtitle" (free topic).
-# Claim each in CLAIMS.md before drafting (tools/fn_draft.py does it and skips anything already claimed/made elsewhere).
-sheet:39
-sheet:37
-sheet:22
-sheet:42
-sheet:41
-sheet:15
-sheet:18
-sheet:28
-البصرة: المدينة التي صنعت علوم العرب | Basra, city of Arab learning
-الحيرة: مملكة المناذرة العربية قبل الإسلام | Al-Hira, the Lakhmid kingdom
-سمرقند: جوهرة طريق الحرير | Samarkand on the Silk Road
-الإمبراطورية العثمانية: 600 عام… كيف انهارت؟ | Why the Ottoman Empire fell
-قناة السويس 1956: الأزمة التي أنهت زمن الإمبراطوريات | The Suez Crisis 1956
-القاهرة الفاطمية: كيف بُنيت مدينة الألف مئذنة؟ | Fatimid Cairo
-صلاح الدين وحطين 1187: كيف عادت القدس؟ | Saladin and Hattin 1187
-الثورة العربية الكبرى 1916: الوعود التي لم تتحقق | The Arab Revolt 1916
-عين جالوت 1260: المعركة التي أوقفت المغول | Ain Jalut 1260
-مملكة كندة: أول مملكة عربية وحّدت القبائل | The Kingdom of Kinda
-جلفار ورأس الخيمة: ميناء الملاحين القدماء | Julfar, the old sailors' port
-قلعة البحرين: 4000 عام من التاريخ في تل واحد | Qal'at al-Bahrain through 4,000 years
-طريق البخور: القوافل التي ربطت اليمن بروما | The Incense Road caravans
-الحجاز وسكة حديد الحجاز: القطار الذي لم يكمل رحلته | The Hejaz Railway
-الكويت والغوص قبل النفط: حياة على البحر | Kuwait before oil: life on the sea
-الأندلس: طليطلة 1085… بداية النهاية | Toledo 1085, the beginning of the end of al-Andalus
-الإسكندرية ومكتبتها: أين ذهبت أعظم مكتبة في العالم؟ | The Library of Alexandria
-تمبكتو: مدينة الذهب والكتب في الصحراء | Timbuktu, city of gold and books
-مانسا موسى: أغنى رجل في التاريخ؟ | Mansa Musa
-بابل: لماذا سقطت أعظم مدن العالم القديم؟ | Babylon, why it fell
-قرطاج: المدينة التي تحدّت روما ثم مُسحت | Carthage against Rome
-الصومال وزيلع: موانئ العرب في القرن الأفريقي | Zeila and the Horn of Africa ports
-إمبراطورية المغول في الهند: من بابر إلى تاج محل | The Mughal Empire
-الصفويون: كيف صنعوا إيران الحديثة؟ | The Safavids and modern Iran
-الموريسكيون: ماذا حدث لمسلمي الأندلس بعد 1492؟ | The Moriscos after 1492
-حصار فيينا 1683: اليوم الذي توقف فيه العثمانيون | The Siege of Vienna 1683
-محمد علي باشا: الرجل الذي أراد إمبراطورية من مصر | Muhammad Ali of Egypt
-الدولة السعودية الأولى: الدرعية 1744-1818 | The First Saudi State, Diriyah
-اليمن القديم: حضرموت ومدينة شبام ناطحات الطين | Shibam, the mud skyscrapers of Hadramawt
+# fervent-newton queue — Omani FICTIONAL stories (original made-up tales set in Oman; no horror/jinn, no real people).
+# One per line: Arabic title | English subtitle | setting and premise (for the writer). Claimed in CLAIMS.md when drafted.
+صانع السفن الأخير في صور | The Last Dhow Builder of Sur | Sur; an old dhow builder with failing eyes and his granddaughter race to finish one final ocean dhow before the monsoon
+مفتاح البيت القديم في حارة العقر | The Old Key of Harat al-Aqr | Nizwa; a boy finds a brass key in his grandfather's chest and follows clues through the old quarter to a forgotten family promise
+الفلج الذي توقف عن الجريان | The Falaj That Stopped Flowing | a mountain village in Jebel Akhdar; a young engineer and the village's old water warden must find why the falaj dried up before the pomegranate harvest
+راعية الإبل في رمال الشرقية | The Camel Girl of the Sharqiya Sands | Wahiba Sands; a Bedouin girl trains an unwanted camel calf for the big race
+ساعي البريد على الحمار | The Donkey Postman of Wadi Bani Khalid | 1960s wadi village; a postman on a donkey carries letters between emigrants in Zanzibar and their families
+عازف الهبان والمهرجان | The Bagpiper and the Festival | Muscat festival; a shy boy from Sohar must play his late father's habban in front of thousands
+لؤلؤة الجدة | Grandmother's Pearl | Sohar coast; a girl tries to win back her grandmother's lost pearl necklace sold in hard times
+بائع الحلوى العمانية في سوق مطرح | The Halwa Seller of Muttrah Souq | Muttrah; a young halwa maker's secret recipe is copied and he must outwit a rival with honesty
+خريف صلالة: الضيف الذي لم يغادر | The Khareef Guest Who Never Left | Salalah in the monsoon; a stranger arrives each khareef and the town slowly learns his kind secret
+الصياد والسلحفاة في رأس الجنز | The Fisherman and the Turtle of Ras al-Jinz | Ras al-Jinz; a fisherman's son protects a turtle nest from poachers
+المنارة في مسندم | The Lighthouse of Musandam | Khasab fjords; a lighthouse keeper's daughter guides a lost boat through a storm
+قافلة اللبان الأخيرة | The Last Frankincense Caravan | old Dhofar (fiction); a young cameleer leads his first caravan across the desert to the sea
+الحصان الأبيض في الرستاق | The White Horse of Rustaq | Rustaq; a stable boy and a proud Arabian horse learn to trust each other before a horse show
+مدرسة تحت شجرة الغاف | The School Under the Ghaf Tree | a desert village in the 1970s; a young teacher opens the first class under a ghaf tree
+السفينة التي حملت رسالة | The Dhow That Carried a Letter | a sailor from Sur carries a sealed letter to India and finds out what it really says
+جرة العسل الجبلي | The Jar of Mountain Honey | Jebel Shams; a beekeeper's son climbs to save the hives after a storm
+النخلة التي زرعها جدي | The Palm My Grandfather Planted | Bahla oasis; three generations and one date palm
+الطائرة الورقية فوق مسقط | The Kite Over Muscat | Old Muscat; two rival boys build kites for the Eid competition and become friends
+البحار الذي فقد البوصلة | The Sailor Who Lost His Compass | Indian Ocean; a young navigator must read the stars like his grandfather taught him
+حارس القلعة الصغير | The Little Guardian of the Fort | Nakhal Fort; a boy volunteer guide solves the mystery of missing museum keys
+عرس في القرية الجبلية | A Wedding in the Mountain Village | Misfat al-Abriyeen; a whole village works together when a flood blocks the road on wedding day
+صندوق المندوس | The Mandoos Chest | Ibra; a girl restores her great-grandmother's wooden mandoos and finds old letters
+الخنجر الذي عاد إلى صاحبه | The Khanjar That Came Home | Nizwa; a lost silver khanjar passes through many hands before returning to its owner
+بائع السمك والقط الذكي | The Fish Seller and the Clever Cat | Muttrah fish market; a comic tale of a cat who keeps stealing from one stall
+مطر بعد سبع سنين | Rain After Seven Years | a dry interior village; hope, patience and the day the rain returned
+طاهي الشواء في ليلة العيد | The Shuwa Cook of Eid Night | Sinaw; a young cook must save the whole village's Eid shuwa when the sand oven floods; the secret is his mother's method
+سباق القوارب في البحر | The Boat Race | Sur and Quriyat; young rowers train for a traditional boat race
+الدليل في صحراء الربع الخالي | The Guide of the Empty Quarter | a Bedouin guide leads lost travellers home using the dunes and stars
+ورشة الفضة في نزوى | The Silver Workshop of Nizwa | an apprentice silversmith makes his first piece for his mother
+نجمة سهيل | The Star Suhail | a fishing family waits for Suhail's rise to signal the end of summer and a father's return
+الولد الذي أنقذ الوعل | The Boy Who Saved the Arabian Tahr | Hajar mountains; a boy rescues an injured tahr and learns about wildlife
+السوق العائم في مسقط القديمة | The Floating Market of Old Muscat | fictional tale of traders on boats and a girl who becomes the best bargainer
+الجدة والحكاية الألف | Grandmother's Thousandth Story | Sur; a girl records her grandmother's tales before she moves to the city
+المعلم والطالب الكسول | The Teacher and the Lazy Student | Sohar; a patient teacher turns a lazy boy into the village's first doctor
+رحلة إلى جزيرة مصيرة | Journey to Masirah Island | two cousins on a ferry, a broken engine and a lesson in courage
+بيت الطين والمطر | The Mud House and the Rain | Al Hamra; a family saves their old mud house before the rainy season
+الصقار الصغير | The Young Falconer | Dhofar plains; a boy and his first falcon
+قارب الجد في بندر الخيران | Grandfather's Boat at Bandar Khayran | a granddaughter learns to sail her late grandfather's boat

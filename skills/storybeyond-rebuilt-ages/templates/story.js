@@ -269,7 +269,7 @@ function overlay(t, sh) {
   g2.direction = "rtl"; g2.globalAlpha = 0.74; g2.fillStyle = "rgba(15,10,8,.55)"; g2.beginPath(); g2.roundRect(34, 30, 300, 64, 14); g2.fill();
   g2.fillStyle = "#f2c27a"; g2.font = "800 34px Cairo"; g2.textAlign = "center"; g2.fillText("ما وراء الحكاية", 184, 74);
   g2.globalAlpha = 0.28; g2.font = "700 24px Cairo"; g2.fillStyle = "#ffffff"; g2.fillText("STORY BEYOND · ما وراء الحكاية", W - 260, H * 0.62);
-  g2.globalAlpha = 0.55; g2.font = "600 22px Cairo"; g2.textAlign = "right"; g2.fillText("رسم توضيحي — إعادة تمثيل", W - 36, 64); g2.globalAlpha = 1;
+  g2.globalAlpha = 0.55; g2.font = "600 22px Cairo"; g2.textAlign = "right"; g2.fillText(PLAN.genre === "fiction" ? "حكاية من الخيال — حكايات من عُمان" : "رسم توضيحي — إعادة تمثيل", W - 36, 64); g2.globalAlpha = 1;
   return ov.toDataURL("image/jpeg", 0.92).split(",")[1];
 }
 

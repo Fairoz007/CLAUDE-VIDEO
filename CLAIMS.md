@@ -30,8 +30,9 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - كيف طرد العُمانيون البرتغاليين وبنوا إمبراطورية بحرية؟ (plan #25) — claimed by great-cori
 
 ## Maker fervent-newton (branch claude/fervent-newton-n3hiqj, v2 3D style, replaces upbeat-mendel, 2026-12-18)
-- مملكة هرمز: الجزيرة الجرداء التي كانت أغنى سوق في العالم (plan #39) — claimed by fervent-newton
-- سفينة سلطانة: أول سفينة عربية تصل نيويورك عام 1840 (plan #37) — claimed by fervent-newton
-- هل دلّ ابن ماجد فاسكو دا غاما على طريق الهند؟ (plan #22) — claimed by fervent-newton
-- إعصار جونو 2007 (plan #42) — claimed by fervent-newton
-- الأفلاج: نظام عُماني عمره قرون (plan #41) — claimed by fervent-newton
+- مملكة هرمز: الجزيرة الجرداء التي كانت أغنى سوق في العالم (plan #39) — claimed by fervent-newton (rendering)
+- سفينة سلطانة: أول سفينة عربية تصل نيويورك عام 1840 (plan #37) — claimed by fervent-newton (prepared, rendering next)
+- (released by fervent-newton 2026-12-18: plan #22 Ibn Majid, #41 Aflaj, #42 Cyclone Gonu are free again)
+
+### fervent-newton topic line from 2026-12-18 (owner's request): Omani FICTIONAL stories — original made-up tales set in Oman
+Not history, not horror/jinn (great-cori, story-beyond-1). Titles claimed below as they are drafted.

@@ -10,10 +10,11 @@ claims the topic in CLAIMS.md, commits and pushes the claim BEFORE spending the 
 import datetime as dt, pathlib, re, subprocess, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import write_script as ws  # noqa: E402
+import fn_fiction  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BR = "claude/fervent-newton-n3hiqj"
-START = dt.date(2027, 2, 1)
+START = dt.date(2027, 2, 2)  # 2027-02-01 holds the two history videos made before the fiction line
 
 
 def sh(*a, check=False):
@@ -69,10 +70,12 @@ def main():
         prow = [day.strftime("%d %b %Y"), day.strftime("%a"), ["3:00 PM", "7:30 PM", "10:00 PM"][slot - 1]]
         if it.startswith("sheet:"):
             path, words, problems = ws.write_one(int(it[6:]), prow, nxt, slot)
+        elif it.count("|") >= 2:  # Omani fiction line: Arabic | English | premise
+            path, words, problems, _ = fn_fiction.write_fiction(it, day.isoformat(), slot, nxt)
         else:
             path, words, problems = ws.write_topic(it, day.isoformat(), slot, nxt)
         status = "Draft (Gemini), fervent-newton" if not problems else "Draft with notes: " + "; ".join(problems)
-        ws.index_add(path, day.isoformat(), prow[2], "Long", ar, status)
+        ws.index_add(path, day.isoformat(), prow[2], "Long" if it.count("|") < 2 else "Long (fiction)", ar, status)
         with mine.open("a") as f: f.write(it + "\n")
         print(path.relative_to(ROOT))
         print(f"{words} words; problems: {problems or 'none'}", file=sys.stderr)
