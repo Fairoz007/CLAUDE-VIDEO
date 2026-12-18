@@ -2,7 +2,7 @@
 # Upload finished Reels from output/ig/ to Drive "Story Beyond/Instagram cheating stories" (owner's OAuth sign-in), each once:
 #   NNN <English title> - reel.mp4 / - caption.txt / - cover.jpg     (marker output/ig/<stem>.delivered)
 # With --loop it checks every 5 minutes (run beside tools/ig_factory.sh).
-cd "$(dirname "$0")/.."; export DRIVE_FOLDER=1zXVh0b3ZAUv7MYyok260-koVb1dy9tLn
+cd "$(dirname "$0")/.."; exec 9>/tmp/ig_deliver.lock; flock -n 9 || { echo "another ig_deliver is running"; exit 0; }; export DRIVE_FOLDER=1zXVh0b3ZAUv7MYyok260-koVb1dy9tLn
 once() {
   for mp4 in output/ig/[0-9]*.mp4; do [ -e "$mp4" ] || continue; st=$(basename "$mp4" .mp4)
     [ -f "output/ig/$st.delivered" ] && continue
