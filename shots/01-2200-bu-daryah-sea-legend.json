@@ -1,0 +1,1250 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "sea",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "fx": [
+   "ships"
+  ],
+  "card": {
+   "title": "بو درياه",
+   "sub": "أسطورة البحر المظلم",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "sea",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "sit",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "sea",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "sea",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "card": {
+   "title": "نداء الأعماق",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 8,
+  "set": "sea",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    57.0,
+    22.0
+   ],
+   "span": 12,
+   "highlight": [
+    "OMN",
+    "ARE"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      59.0,
+      22.5
+     ],
+     "to": [
+      73.0,
+      19.0
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      59.0,
+      22.5
+     ],
+     "to": [
+      45.0,
+      -3.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      59.5,
+      22.5
+     ],
+     "label": "Sur"
+    },
+    {
+     "at": [
+      58.5,
+      23.6
+     ],
+     "label": "Muttrah"
+    },
+    {
+     "at": [
+      56.7,
+      24.3
+     ],
+     "label": "Sohar"
+    },
+    {
+     "at": [
+      56.3,
+      26.2
+     ],
+     "label": "Musandam"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "city",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "sea",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "sea",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "card": {
+   "title": "موسم الغوص الكبير",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 6,
+  "set": "sea",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 4,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "sea",
+  "light": "night",
+  "cam": "push",
+  "fx": [
+   "smoke"
+  ],
+  "card": {
+   "title": "لا يظهر في النهار",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "sea",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "sea",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "surprised",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "sea",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "sea",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 2,
+  "set": "sea",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "card": {
+   "title": "قواعد السلامة",
+   "sub": "لا تُجب · لا تنم وحيداً",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "sea",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "sea",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "sea",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "card": {
+   "title": "حكاية بحّار",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "sea",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "surprised",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "sea",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "worried",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 6,
+  "set": "sea",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "card": {
+   "title": "اختفاء مفاجئ",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "worried",
+    "x": 0,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "sad",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    50.0,
+    25.0
+   ],
+   "span": 15,
+   "highlight": [
+    "OMN",
+    "ARE",
+    "KWT",
+    "QAT",
+    "SAU",
+    "BHR"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      53.0,
+      24.0
+     ],
+     "label": "الخليج العربي"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "map": {
+   "focus": [
+    15.0,
+    40.0
+   ],
+   "span": 25,
+   "highlight": [],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      20.0,
+      38.0
+     ],
+     "label": "البحر المتوسط"
+    },
+    {
+     "at": [
+      10.0,
+      55.0
+     ],
+     "label": "شمال أوروبا"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "sea",
+  "light": "night",
+  "cam": "orbit",
+  "fx": [
+   "smoke"
+  ],
+  "card": {
+   "title": "أساطير البحار العالمية",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "sea",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "surprised",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "worried",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "card": {
+   "title": "تناقل الحكايات",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "map",
+  "light": "night",
+  "cam": "pan",
+  "map": {
+   "focus": [
+    55.0,
+    24.0
+   ],
+   "span": 10,
+   "highlight": [
+    "OMN",
+    "ARE"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [],
+   "pins": [
+    {
+     "at": [
+      56.5,
+      24.5
+     ],
+     "label": "ساحل عُمان"
+    },
+    {
+     "at": [
+      54.0,
+      24.5
+     ],
+     "label": "ساحل الإمارات"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "start": 4,
+  "set": "sea",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "sea",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "card": {
+   "title": "مشقة الغوص",
+   "sub": "عشرات المرات في اليوم",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "sea",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "sit",
+    "face": "sad",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "sea",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "sea",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "sea",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "card": {
+   "title": "أصوات الليل",
+   "sub": "بين النوم واليقظة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "sea",
+  "light": "night",
+  "cam": "track",
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "sea",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "sea",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ]
+ },
+ {
+  "scene": 11,
+  "start": 1,
+  "set": "city",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "wave",
+    "face": "happy",
+    "x": -2,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "يوم القفال",
+   "sub": "عودة سفن الغوص",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 11,
+  "start": 3,
+  "set": "city",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 11,
+  "start": 4,
+  "set": "city",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 11,
+  "start": 5,
+  "set": "sea",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ]
+ },
+ {
+  "scene": 12,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "ثلاثينيات القرن العشرين",
+   "title": "نهاية عصر اللؤلؤ",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 12,
+  "start": 3,
+  "set": "sea",
+  "light": "night",
+  "cam": "pan",
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 12,
+  "start": 5,
+  "set": "city",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 12,
+  "start": 6,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "surprised",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "happy",
+    "x": 2,
+    "z": 3,
+    "flag": "oman"
+   }
+  ]
+ },
+ {
+  "scene": 13,
+  "start": 1,
+  "set": "sea",
+  "light": "night",
+  "cam": "push",
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 13,
+  "start": 3,
+  "set": "sea",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "card": {
+   "title": "وصية النوخذة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 13,
+  "start": 4,
+  "set": "desert",
+  "light": "night",
+  "cam": "pull",
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "الحلقة القادمة",
+   "sub": "أسطورة السعلوة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 13,
+  "start": 5,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ]
+ }
+]
