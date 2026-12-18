@@ -1,17 +1,29 @@
 #!/usr/bin/env bash
-# After the render: QA, subtitles, metadata, burned-in subtitles, Shorts.  tools/finish.sh SCRIPT.md
-set -euo pipefail
-SCRIPT=$1; ROOT=$(cd "$(dirname "$0")/.." && pwd); STEM=$(basename "$SCRIPT" .md); OUT="$ROOT/output/$STEM"; cd "$ROOT"
-echo "== QA (flash/glitch check)"
-if ! python3 tools/qa.py "$OUT/${STEM}_clean.mp4" --shots "studio/public/$STEM/plan.json"; then
-  echo "== repairing isolated glitch frames"
-  python3 tools/qa.py "$OUT/${STEM}_clean.mp4" --shots "studio/public/$STEM/plan.json" --repair "$OUT/${STEM}_fixed.mp4"
-  mv "$OUT/${STEM}_fixed.mp4" "$OUT/${STEM}_clean.mp4"
-  python3 tools/qa.py "$OUT/${STEM}_clean.mp4" --shots "studio/public/$STEM/plan.json"
-fi
-echo "== subtitles + metadata"; python3 tools/subs.py "$SCRIPT"; python3 tools/metadata.py "$SCRIPT"
-ffmpeg -y -v error -i "$OUT/${STEM}_clean.mp4" -vf "ass=$OUT/$STEM.ass:fontsdir=$ROOT/studio/public/fonts:shaping=complex" -c:v libx264 -crf 18 -preset medium -c:a copy "$OUT/$STEM.mp4"
-echo "== shorts"; python3 tools/shorts.py "$SCRIPT"
-python3 tools/thumbnail.py "$STEM" || true
-echo "== drive"; tools/deliver_pending.sh "$STEM" || echo "drive upload failed (video is still in output/)"
-python3 tools/progress.py || true
+# After a long video passes the render step: deliver to Drive "Pending upload", add it to PROGRESS.md, commit and push.
+# Retries earlier undelivered videos (output/UNDELIVERED.txt) first. Usage: tools/finish.sh scripts/<date>/<stem>.md
+cd "$(dirname "$0")/.."; S=$1; touch output/UNDELIVERED.txt
+grep -qxF "$S" output/UNDELIVERED.txt || echo "$S" >> output/UNDELIVERED.txt
+for s in $(cat output/UNDELIVERED.txt); do
+  stem=$(basename "$s" .md)
+  name=$(python3 -c "import json,sys;e=json.load(open('output/$stem/enrich.json'));print((e.get('topic_en') or e.get('title_en') or '$stem').strip())" 2>/dev/null || echo "$stem")
+  echo "[finish] $(date -u +%FT%TZ) delivering $stem as '$name'"
+  python3 tools/drive_auth.py token >/dev/null 2>&1 || { echo "[finish] no Drive sign-in yet; kept for later"; exit 1; }
+  python3 tools/deliver.py "$s" "$name" > "output/$stem.deliver.log" 2>&1 || { echo "[finish] upload failed:"; tail -3 "output/$stem.deliver.log"; exit 1; }
+  dn=$(grep -o 'delivered as .*' "output/$stem.deliver.log" | sed 's/delivered as //')
+  n=$(($(grep -c '^| [0-9]*/100' PROGRESS.md) + 1))
+  title=$(python3 -c "import json;print(json.load(open('output/$stem/$stem.metadata.json'))['title'])")
+  python3 - "$n" "$stem" "$dn" "$title" <<'PY'
+import sys; n,stem,dn,title=sys.argv[1:]
+p='PROGRESS.md'; L=open(p,encoding='utf-8').read().split('\n')
+i=max(k for k,l in enumerate(L) if l.startswith('| ') and '/100 |' in l)
+L.insert(i+1,f"| {n}/100 | {stem} | {dn} — {title} |"); open(p,'w',encoding='utf-8').write('\n'.join(L))
+PY
+  sed -i "\|^$s\$|d" output/UNDELIVERED.txt
+  git add PROGRESS.md "shots/$stem.json" "studio/public/$stem/plan.json" "$s" scripts/INDEX.md CLAIMS.md 2>/dev/null
+  git commit -qm "Progress: $n/100 ($stem)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_0157dnCummKbAY6cz97vnD92"
+  for i in 1 2 3 4; do git push -q origin HEAD:claude/sharp-fermi-6tuiiv && break; sleep $((2**i)); done
+  rm -rf "output/ra/videos/$stem"; echo "[finish] $n/100 $stem delivered as $dn"
+done
