@@ -69,7 +69,19 @@
 - **Visuals:** Coastal village at dusk: a young fisherman with a net leaving the beach. Night palm grove: incense smoke, a veiled woman sitting under a palm (face hidden). Moonlight on the hem showing a hoof. He runs through the palms, worried face. Morning: odd tracks in the sand.
 - **Length:** ~80 s
 
-### Scene 6: Sisters in the dark (5:15-6:15)
+### Scene 6: The uninvited wedding guest
+```narration
+وتُروى حكاية أخرى عن عرس في أحد الأحياء القديمة، امتد فيه الفرح حتى ساعة متأخرة من الليل.
+كانت النساء يغنين ويضربن الدفوف، والبخور يملأ البيت، والأطفال نائمين في الزوايا.
+وفي وسط الزحام، لاحظت امرأة عجوز ضيفة لم يعرفها أحد، طويلة، جميلة، لا تأكل ولا تشرب، ولا تتكلم مع أحد، وعطرها أقوى من كل عطور العرس.
+راقبتها العجوز طويلاً، ثم اقتربت منها وقالت بهدوء: بسم الله الرحمن الرحيم.
+فقامت الضيفة فجأة، وخرجت من الباب، ولم يرها أحد بعد ذلك.
+وقالت العجوز للنساء وهي ترتجف: رأيت تحت ثوبها شيئاً… لا يشبه القدم.
+```
+- **Visuals:** Room/courtyard at night: a wedding with women clapping, incense, lanterns, children asleep in corners (happy). A tall veiled guest standing apart. An elder woman approaching her, calm and stern. The guest leaving through the door; the elder trembling, worried faces around her.
+- **Length:** ~75 s
+
+### Scene 7: Sisters in the dark (5:15-6:15)
 ```narration
 وأم الدويس ليست الوحيدة في حكايات الخليج.
 فهناك السعلوة التي تسكن الوديان، وحمارة القايلة التي تخطف الأطفال الذين يخرجون في حر الظهيرة، وبو درياه الذي ينادي البحارة من الماء.
@@ -80,7 +92,18 @@
 - **Visuals:** 3D map with story icons: valley (السعلوة), noon street (حمارة القايلة), sea (بو درياه), night lane (أم الدويس). Grandmother in a room with children, choosing a story (warm faces). Card "حراس غير مرئيين".
 - **Length:** ~60 s
 
-### Scene 7: A story that changed with the times (6:15-7:15)
+### Scene 8: The noon cousin
+```narration
+وإذا كانت أم الدويس تخيف الرجال في الليل، فإن أختها في الحكايات، حمارة القايلة، كانت تخيف الأطفال في النهار.
+فالقايلة هي ساعة الظهيرة، حين تشتد الحرارة وينام الكبار بعد الغداء.
+وكانت الأمهات يقلن للأطفال: لا تخرجوا الآن، فحمارة القايلة تمشي في السكك، ومن تجده وحده تخطفه.
+والحقيقة أن شمس الظهيرة في الخليج قد تكون قاتلة، وضربة الشمس تصيب الطفل في دقائق.
+فكانت الحكاية طريقة بسيطة لإبقاء الأطفال في الظل حتى تبرد الشمس.
+```
+- **Visuals:** City set at harsh noon light: empty lanes, heat shimmer, adults asleep inside. A mother pulling a child back from the door (stern, caring). A strange donkey-like shadow passing at the end of the lane (stylised). Card "القايلة = الظهيرة".
+- **Length:** ~60 s
+
+### Scene 9: A story that changed with the times (6:15-7:15)
 ```narration
 ومع تغيّر الخليج بسرعة كبيرة بعد النفط، تغيّرت حكاية أم الدويس أيضاً.
 فقد خرجت من السكك الطينية إلى الشاشة، وصارت شخصية في المسلسلات والأفلام والرسوم المتحركة في الإمارات والخليج.
@@ -91,7 +114,7 @@
 - **Visuals:** Modern Gulf city skyline at night (towers). A family watching TV, kids hiding behind a cushion (happy-scared). Heritage festival stage with a storyteller and an audience. Card "من السكة إلى الشاشة".
 - **Length:** ~60 s
 
-### Scene 8: Why our ancestors told it (7:15-8:15)
+### Scene 10: Why our ancestors told it (7:15-8:15)
 ```narration
 فلماذا اخترع الأجداد امرأة جميلة بمنجل وحوافر؟
 يقول دارسو التراث إن الحكاية كانت تحمي المجتمع الصغير المتماسك.
@@ -102,7 +125,7 @@
 - **Visuals:** Night: an open old well in a dark yard, a scorpion on a mud wall, a shadowy alley. Elders in a majlis talking calmly. A man walking home quickly toward a lit door, family greeting him (happy).
 - **Length:** ~60 s
 
-### Scene 9: The last word, and next episode (8:15-9:00)
+### Scene 11: The last word, and next episode (8:15-9:00)
 ```narration
 اليوم أضاءت المصابيح كل سكة في مدن الخليج، ولم يعد هناك زقاق مظلم يكفي لتختبئ فيه أم الدويس.
 لكن الحكاية ما زالت تعيش في الذاكرة، وما زال بعض الآباء يقولونها لأبنائهم مازحين حين يتأخرون في الليل.
