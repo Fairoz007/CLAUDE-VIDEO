@@ -189,7 +189,7 @@ def chunks_of(scenes, max_words=760):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("script"); ap.add_argument("--voice"); ap.add_argument("--redo", default="", help="chunk numbers to regenerate")
-    ap.add_argument("--max-words", type=int, default=760)
+    ap.add_argument("--max-words", type=int, default=int(os.environ.get("SB_TTS_WORDS", "900")))
     ap.add_argument("--estimate", action="store_true", help="no API calls: silent voice.wav + timeline at 2.0 words/s, for previews")
     a = ap.parse_args()
     sp = pathlib.Path(a.script)
