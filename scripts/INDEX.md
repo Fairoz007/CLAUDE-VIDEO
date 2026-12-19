@@ -36,3 +36,4 @@ All times Oman (Asia/Muscat). Shorts live inside their long video's file (sectio
 | 2027-01-04 | 7:30 PM | **Long (#41)** | [02-1930-aflaj-ancient-water-system.md](2027-01-04/02-1930-aflaj-ancient-water-system.md) | الأفلاج: نظام عُماني عمره قرون ما زال يسقي القرى | Draft (Gemini), awaiting review |
 | 2027-01-05 | 3:00 PM | **Long (#28)** | [01-1500-buraimi-dispute-crisis.md](2027-01-05/01-1500-buraimi-dispute-crisis.md) | نزاع البريمي: الأزمة التي كادت تشعل حرباً في الخمسينات | Draft (Gemini), awaiting review |
 | 2027-01-05 | 7:30 PM | **Long (#42)** | [02-1930-cyclone-gonu-oman-2007.md](2027-01-05/02-1930-cyclone-gonu-oman-2007.md) | إعصار جونو 2007: الليلة التي واجهت فيها عُمان أقوى عاصفة | Draft (Gemini), awaiting review |
+| 2026-12-31 | 10:00 PM | **Long (#18)** | [03-2200-arab-unity-failed-unions.md](2026-12-31/03-2200-arab-unity-failed-unions.md) | حاولوا 5 مرات… لماذا فشلت كل محاولات الوحدة العربية؟ | Draft (Gemini), awaiting review |
