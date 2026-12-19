@@ -21,3 +21,4 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - plan #41 — claimed by sharp-fermi (2026-12-18)
 - plan #42 — claimed by sharp-fermi (2026-12-18)
 - plan #28 — claimed by sharp-fermi (2026-12-18)
+- plan #18 — claimed by sharp-fermi (2026-12-19)
