@@ -30,6 +30,7 @@ p='PROGRESS.md'; L=open(p,encoding='utf-8').read().split('\n')
 i=max(k for k,l in enumerate(L) if l.startswith('| ') and '/100 |' in l)
 L.insert(i+1,f"| {n}/100 | {stem} | {dn} — {title} |"); open(p,'w',encoding='utf-8').write('\n'.join(L))
 PY
+  r=$(python3 tools/reconcile.py 2>/dev/null | tail -1) && [ -n "$r" ] && n=${r%%/100}  # add other sessions' deliveries, renumber
   sed -i "\|^$s\$|d" output/UNDELIVERED.txt
   git add PROGRESS.md "shots/$stem.json" "studio/public/$stem/plan.json" "$s" scripts/INDEX.md CLAIMS.md 2>/dev/null
   git commit -qm "Progress: $n/100 ($stem)
