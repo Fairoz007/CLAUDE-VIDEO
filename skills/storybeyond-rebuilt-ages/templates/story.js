@@ -258,8 +258,9 @@ function camFor(sh, si, t, lay) {
   const toT = look.clone().sub(pos);
   let cam = sh.cam ?? ["push", "orbit", "pan", "crane"][Math.floor(r() * 4)]; if (cam === "push" && lay[0]?.dz > 0 && !lone) cam = "pull"; // cast coming toward us: back away, don't push into them
   switch (cam) {
-    case "push": pos.addScaledVector(toT, 0.24 * amt * u); break;
-    case "pull": pos.addScaledVector(toT, 0.24 * amt * (1 - u)); break;
+    // push/pull travel at least ~0.4 m/s (a slow push on a plain wall, or a pull matching cast walking in, measured as a hold); never past half the distance
+    case "push": pos.addScaledVector(toT, Math.min(0.5, Math.max(0.24 * amt, (0.4 * dur) / Math.max(toT.length(), 0.1))) * u); break;
+    case "pull": pos.addScaledVector(toT, Math.min(0.5, Math.max(0.24 * amt, (0.4 * dur) / Math.max(toT.length(), 0.1))) * (1 - u)); break;
     case "orbit": { const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * 0.5 * amt * (u - 0.5)); pos = look.clone().add(off); break; }
     case "pan": case "track": { const d = side * (sh.cam === "track" ? 7 : 4) * amt * (u - 0.5); pos.x += d; look.x += d * (n ? 0.3 : 0.8); break; } // with cast: parallax track, subject stays in frame
     case "crane": pos.y += 4.5 * u - 1.2; pos.addScaledVector(toT, 0.08 * u); break;
@@ -267,7 +268,7 @@ function camFor(sh, si, t, lay) {
   }
   // parallax: push/pull/crane also arc gently round the subject so the background slides; the lone figure in an empty/title
   // set gets a slow orbit (a wide shot over plain ground otherwise reads as a still)
-  { const cm = sh.cam ?? "", arc = lone ? 0.6 : ["push", "pull", "crane", ""].includes(cm) ? 0.16 * amt : 0;
+  { const cm = sh.cam ?? "", arc = lone ? 0.6 : ["push", "pull", "crane", ""].includes(cm) ? 0.28 * amt : 0; // wider arc: the background must slide even when the cast keeps pace with the camera
     if (arc) { const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * arc * (u - 0.5)); pos = look.clone().add(off); } }
   // slow seeded drift (a few cm) so even a gentle move never reads as a locked-off still
   const sd = (sh.seed ?? si) * 7.3; pos.x += (vnoise(t * 0.35 + sd) - 0.5) * 0.12; pos.y += (vnoise(t * 0.3 + sd + 40) - 0.5) * 0.08;
