@@ -16,7 +16,7 @@ def ff(vf):
     return subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", vid, "-an", "-vf", vf, "-f", "null", "-"], capture_output=True, text=True).stderr
 
 
-fz = [float(x) for x in re.findall(r"freeze_start: ([\d.]+)", ff(f"freezedetect=n=-50dB:d={a.max}"))]
+fz = [float(x) for x in re.findall(r"freeze_start: ([\d.]+)", ff(f"scale=640:-2,histeq,freezedetect=n=-50dB:d={a.max}"))]  # histeq: a dark night shot with a walking figure read as frozen; truly repeated frames stay identical and are still caught
 kept = [float(x) for x in re.findall(r"pts_time:([\d.]+)", ff("mpdecimate=hi=64*12:lo=64*5:frac=0.33,showinfo"))]
 dup = [(k0, k1 - k0) for k0, k1 in zip(kept, kept[1:]) if k1 - k0 >= a.max]
 fps = float(eval(subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=r_frame_rate", "-of", "csv=p=0", vid], text=True).strip()))
