@@ -46,6 +46,7 @@ A video counts once it is delivered (long + 3 Shorts + .srt + metadata) and its 
 | 39/100 | 02-1930-ibn-majid-vasco-da-gama | 34 Ibn Majid Truth — هل دلّ ابن ماجد فاسكو دا غاما على طريق الهند؟ الحقيقة الكاملة | Ahmad Ibn Majid and Vasco da Gama: The Untold Truth |
 | 40/100 | bu-daryah-sea-creature | 35 Bu Daryah - The Sea Creature Oman's Sailors Feared (made by great-cori) |
 | 41/100 | 01-1500-kingdom-of-hormuz | 36 Kingdom of Hormuz — مملكة هرمز: الجزيرة الجرداء التي كانت أغنى سوق في العالم | Kingdom of Hormuz: The World's Richest Barren Island |
+| 42/100 | 02-1930-aflaj-ancient-water-system | 38 Aflaj — الأفلاج: نظام عُماني عمره قرون ما زال يسقي القرى | Aflaj: Oman's Ancient Irrigation System |
 
 ## Not counted
 - Oman renaissance 1970 (02-1930-oman-renaissance-1970): an older-style copy is in "Story Beyond videos", but the channel already covered Sultan Qaboos, so it is not counted.
