@@ -1,0 +1,2156 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "city",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "tanks",
+   "flashes"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "date": "10 يونيو 2014",
+   "title": "الموصل: لغز السقوط",
+   "sub": "سقوط ثاني كبرى مدن العراق",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "smoke",
+   "fires"
+  ],
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "map",
+  "light": "dawn",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    43.13,
+    36.34
+   ],
+   "span": 14,
+   "highlight": [
+    "IRQ"
+   ],
+   "red": [],
+   "dim": [],
+   "pins": [
+    {
+     "at": [
+      43.13,
+      36.34
+     ],
+     "label": "الموصل"
+    }
+   ],
+   "arrows": []
+  },
+  "card": {
+   "date": "10 يونيو 2014",
+   "title": "صدمة الموصل",
+   "sub": "سقوط مفاجئ لمركز الشمال",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "mosque",
+   "towers"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "surprised",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "barbed",
+   "smoke"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "council",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -2,
+    "z": 2,
+    "flag": "kuwait"
+   },
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "worried",
+    "x": 2,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "map_wall",
+   "documents"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 7,
+  "set": "title",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "ما وراء الانهيار",
+   "sub": "أسرار سقوط نينوى",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.36,
+    33.31
+   ],
+   "span": 18,
+   "highlight": [
+    "IRQ",
+    "KWT"
+   ],
+   "red": [],
+   "dim": [
+    "SAU",
+    "SYR",
+    "JOR"
+   ],
+   "pins": [
+    {
+     "at": [
+      44.36,
+      33.31
+     ],
+     "label": "بغداد"
+    },
+    {
+     "at": [
+      47.97,
+      29.37
+     ],
+     "label": "الكويت"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      44.36,
+      33.31
+     ],
+     "to": [
+      47.97,
+      29.37
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  },
+  "card": {
+   "date": "ديسمبر 2011",
+   "title": "الانسحاب الأمريكي",
+   "sub": "نهاية ثماني سنوات",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "desert",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "convoy",
+   "tanks"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    43.3,
+    34.0
+   ],
+   "span": 12,
+   "highlight": [
+    "IRQ"
+   ],
+   "red": [],
+   "dim": [],
+   "pins": [
+    {
+     "at": [
+      43.3,
+      33.42
+     ],
+     "label": "الأنبار"
+    },
+    {
+     "at": [
+      43.13,
+      36.34
+     ],
+     "label": "نينوى"
+    },
+    {
+     "at": [
+      44.36,
+      33.31
+     ],
+     "label": "بغداد"
+    }
+   ],
+   "arrows": []
+  }
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "city",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "stern",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "worried",
+    "face": "worried",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "اعتصامات المحافظات",
+   "sub": "مطالب سياسية وأمنية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "city",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -2,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "barbed"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 9,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "sad",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "sign_border",
+   "noroad"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 10,
+  "set": "desert",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "flashes"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "map_wall",
+   "documents"
+  ],
+  "card": {
+   "title": "القوة الورقية",
+   "sub": "فرقتان عسكريتان في نينوى",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "fx": [
+   "tanks"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "room",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "talk",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "radio"
+  ],
+  "card": {
+   "title": "الجنود الوهميون",
+   "sub": "ظاهرة الفضائيين في الكشوفات",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "city",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "تقرير برلماني 2015",
+   "title": "ثلث القوة فقط",
+   "sub": "غياب فعلي لعشرات الآلاف",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 8,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    41.5,
+    35.0
+   ],
+   "span": 14,
+   "highlight": [
+    "IRQ",
+    "SYR"
+   ],
+   "red": [],
+   "dim": [
+    "JOR",
+    "SAU"
+   ],
+   "pins": [
+    {
+     "at": [
+      41.02,
+      34.37
+     ],
+     "label": "الحدود السورية العراقية"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      40.0,
+      35.5
+     ],
+     "to": [
+      42.0,
+      35.0
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 2,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pan",
+  "crowd": 0,
+  "fx": [
+   "smoke",
+   "fires"
+  ],
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "desert",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "flashes",
+   "convoy"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "city",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "run",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "flashes",
+   "smoke"
+  ],
+  "props": [
+   "sign_border"
+  ],
+  "card": {
+   "title": "كسر السجون",
+   "sub": "تهريب قيادات من أبو غريب",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ],
+  "card": {
+   "title": "تقارير مهملة",
+   "sub": "تحذيرات استخبارية متجاهلة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 8,
+  "set": "palace",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "map",
+  "light": "night",
+  "cam": "aerial",
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "map": {
+   "focus": [
+    43.13,
+    36.34
+   ],
+   "span": 9,
+   "highlight": [
+    "IRQ"
+   ],
+   "red": [],
+   "dim": [],
+   "pins": [
+    {
+     "at": [
+      43.1,
+      36.34
+     ],
+     "label": "الجانب الأيمن"
+    },
+    {
+     "at": [
+      43.16,
+      36.34
+     ],
+     "label": "الجانب الأيسر"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      42.5,
+      36.3
+     ],
+     "to": [
+      43.1,
+      36.34
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  },
+  "card": {
+   "date": "6 يونيو 2014",
+   "title": "بداية العاصفة",
+   "sub": "هجوم الأحياء الغربية للموصل",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 2,
+  "set": "city",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "convoy",
+   "fires",
+   "smoke"
+  ],
+  "props": []
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "city",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "surprised",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "flashes",
+   "smoke"
+  ],
+  "props": [
+   "sign_border",
+   "noroad"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "city",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "shutters"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "map_wall",
+   "radio"
+  ],
+  "card": {
+   "date": "9 يونيو 2014",
+   "title": "ليلة الانسحاب",
+   "sub": "مغادرة قادة العمليات",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 8,
+  "set": "desert",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "convoy"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 10,
+  "set": "city",
+  "light": "dawn",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "run",
+    "face": "worried",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "sad",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 11,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents",
+   "radio"
+  ],
+  "card": {
+   "date": "10 يونيو 2014",
+   "title": "سقوط الموصل",
+   "sub": "إعلان حالة الاستنفار",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "cheer",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "tanks",
+   "smoke",
+   "fires"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "مخزون عسكري هائل",
+   "sub": "سقوط عتاد فرقتين بالكامل",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "tanks",
+   "convoy"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "room",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "ثروة غير مسبوقة",
+   "sub": "السيطرة على البنوك والأموال",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "city",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "date": "29 يونيو 2014",
+   "title": "إعلان الخلافة",
+   "sub": "إلغاء الحدود الدولية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "worried",
+    "x": -2,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "uae"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "worried",
+    "x": 2,
+    "z": 2,
+    "flag": "kuwait"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "map_wall",
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "shutters"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "desert",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "sad",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "sad",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 14,
+  "props": [
+   "sign_border"
+  ],
+  "card": {
+   "title": "موجات النزوح",
+   "sub": "تهجير مئات الآلاف من نينوى",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "fires",
+   "smoke"
+  ],
+  "props": [
+   "mosque",
+   "towers"
+  ],
+  "card": {
+   "title": "طمس التراث",
+   "sub": "تدمير المزارات والمكتبات",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "desert",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "nurse",
+    "act": "walk",
+    "face": "neutral",
+    "x": -2,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "man",
+    "act": "wave",
+    "face": "happy",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "sign_border"
+  ],
+  "card": {
+   "title": "إغاثة خليجية",
+   "sub": "مساعدات إنسانية للمخيمات",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.36,
+    33.31
+   ],
+   "span": 14,
+   "highlight": [
+    "IRQ"
+   ],
+   "red": [],
+   "dim": [],
+   "pins": [
+    {
+     "at": [
+      44.36,
+      33.31
+     ],
+     "label": "بغداد"
+    },
+    {
+     "at": [
+      43.87,
+      34.2
+     ],
+     "label": "سامراء"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      43.13,
+      36.34
+     ],
+     "to": [
+      43.87,
+      34.2
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "cheer",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "date": "يونيو 2014",
+   "title": "فتوى التطوع",
+   "sub": "إيقاف الزحف نحو العاصمة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 4,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -2,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "uae"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "qatar"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "kuwait"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "سبتمبر 2014",
+   "title": "التحالف الدولي",
+   "sub": "شراكة إقليمية ودولية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "tanks",
+   "convoy"
+  ],
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 6,
+  "set": "map",
+  "light": "golden",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    43.5,
+    34.5
+   ],
+   "span": 12,
+   "highlight": [
+    "IRQ"
+   ],
+   "red": [],
+   "dim": [],
+   "pins": [
+    {
+     "at": [
+      43.68,
+      34.6
+     ],
+     "label": "تكريت 2015"
+    },
+    {
+     "at": [
+      43.3,
+      33.42
+     ],
+     "label": "الرمادي 2015"
+    },
+    {
+     "at": [
+      43.76,
+      33.35
+     ],
+     "label": "الفلوجة 2016"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      43.68,
+      34.6
+     ],
+     "to": [
+      43.13,
+      36.34
+     ],
+     "color": "#27ae60"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "map",
+  "light": "dawn",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    43.13,
+    36.34
+   ],
+   "span": 10,
+   "highlight": [
+    "IRQ"
+   ],
+   "red": [],
+   "dim": [],
+   "pins": [
+    {
+     "at": [
+      43.13,
+      36.34
+     ],
+     "label": "الموصل القديمة"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      43.5,
+      36.0
+     ],
+     "to": [
+      43.13,
+      36.34
+     ],
+     "color": "#27ae60"
+    }
+   ]
+  },
+  "card": {
+   "date": "17 أكتوبر 2016",
+   "title": "قادمون يا نينوى",
+   "sub": "انطلاق معركة التحرير",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "tanks",
+   "smoke",
+   "fires",
+   "jets"
+  ],
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "city",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "fires",
+   "smoke"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "date": "21 يونيو 2017",
+   "title": "تفجير الحدباء",
+   "sub": "تدمير المئذنة التاريخية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "wave",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "date": "10 يوليو 2017",
+   "title": "إعلان التحرير",
+   "sub": "رفع العلم فوق الركام",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 7,
+  "set": "city",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "mosque",
+   "noroad"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ],
+  "card": {
+   "title": "دروس السقوط",
+   "sub": "أهمية تماسك الجيوش وثقة الشعوب",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "sign_border"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "kid",
+    "act": "wave",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "mosque",
+   "towers"
+  ],
+  "card": {
+   "title": "نينوى تنهض",
+   "sub": "إعادة إعمار الحدباء",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "map",
+  "light": "dawn",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    36.5,
+    33.5
+   ],
+   "span": 22,
+   "highlight": [
+    "IRQ",
+    "LBN",
+    "SYR"
+   ],
+   "red": [],
+   "dim": [
+    "SAU",
+    "EGY",
+    "JOR"
+   ],
+   "pins": [
+    {
+     "at": [
+      35.5,
+      33.89
+     ],
+     "label": "لبنان"
+    }
+   ],
+   "arrows": []
+  }
+ },
+ {
+  "scene": 10,
+  "start": 6,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "fires",
+   "smoke",
+   "tanks"
+  ],
+  "props": [],
+  "card": {
+   "date": "صيف 2006",
+   "title": "حرب 34 يوماً",
+   "sub": "مواجهة لبنان وإسرائيل",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 7,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio",
+   "documents"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 9,
+  "set": "title",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "wave",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "ما وراء الحكاية",
+   "sub": "انتظرونا في الحلقة القادمة",
+   "pos": "center"
+  }
+ }
+]
