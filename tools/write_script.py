@@ -15,18 +15,18 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from gemini_tts import call  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-MODELS = ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.5-flash", "gemini-flash-latest", "gemini-3.5-flash-lite"]
+MODELS = ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-flash-latest", "gemini-3.5-flash-lite"]
 EXAMPLE = ROOT / "scripts" / "2026-12-24" / "01-1500-kuwait-1990.md"
 
 RULES = """You are the head script writer of the Arabic YouTube history channel "STORY BEYOND - ما وراء الحكاية" for viewers in Oman and the GCC.
 The competitor is the channel "Tiny Historian | المؤرخ الصغير" (@zi3v): 9-22 minute Gulf-dialect stories with simple drawings.
-Beat it: a sharper hook in the first 10 seconds, a clearer story line (backstory -> turning point -> consequences), better pacing
+Beat it: a sharper hook in the first 3 seconds, a clearer story line (backstory -> turning point -> consequences), better pacing
 (every scene ends pulling into the next), the Gulf and Omani angle, and accuracy. Never reuse its wording.
 
 STYLE
 - Clear Gulf-friendly Arabic (fusha close to Gulf speech), warm and dramatic like a storyteller in a majlis, not a textbook.
 - Narration 1,500-1,900 words in about 10 scenes (each 110-220 words). Short sentences, one idea each. Write numbers as words.
-- Structure: strong hook (first 10 s) -> backstory -> turning point -> consequences -> closing line that teases the NEXT story given below.
+- Structure: hook in the FIRST 3 SECONDS (the very first sentence is the most surprising fact, number or question of the whole story, never a greeting or background) -> backstory -> turning point -> consequences -> closing line that teases the NEXT story given below.
 - Accuracy first: real dates, names, places. Put [CHECK: reason] right after anything uncertain (numbers that vary by source, exact dates).
   Never invent quotes; if you report what someone said, paraphrase and say who reported it, plus [CHECK].
 - Sensitive topics (wars, conflicts, ethnic or religious tensions, racism): neutral tone, facts only, present each side's stated view
@@ -35,8 +35,10 @@ STYLE
 
 FORMAT: copy the exact Markdown structure of the EXAMPLE (headings, bullet labels, ```narration blocks, ```narration short-A/B/C blocks,
 Visuals/Length lines, description with Chapters and Hashtags, Thumbnail, Shorts with **From:** Scene N, Sources). Visual notes in English,
-describing maps, cartoon scenes (Gulf characters, soldiers in generic uniforms, diplomats, maps with arrows), and Arabic date cards.
-No real leaders' faces. The three Shorts: 95-135 words each, hook in the first 2 seconds, taken from the named scene, ending with a pointer
+describing 2D puppet cartoon scenes in painted sets (Gulf characters, soldiers in generic uniforms, ships, forts, maps with arrows), one thing to show per sentence.
+STORYTELLING (skills/storybeyond-puppetcast/references/script.md): the first sentence is the hook, under 15 words, spoken by second 3,
+stacking a concrete strange fact, a stake and an open loop; no greeting; re-open a question every 60-90 s; the last line answers the first.
+No real leaders' faces. The three Shorts: 70-110 words each (30-45 s), hook in the first 2 seconds, taken from the named scene, ending with a pointer
 to the long video. First line of your answer must be: SLUG: <2-4 lowercase english words joined by hyphens>. Then the Markdown."""
 
 
@@ -91,9 +93,11 @@ def ask(prompt):
 
 def write_topic(title_line, folder_date, slot_idx, nxt):
     """Free topic (not in the plan sheet), Genius History format: rise / fall / why it still exists."""
-    ar, _, en = [x.strip() for x in title_line.partition("|")]
+    parts = [x.strip() for x in title_line.split("|")]
+    ar, en = parts[0], (parts[1] if len(parts) > 1 else "")
+    extra = parts[2] if len(parts) > 2 else ""
     row = {"Story Beyond title": f"{ar} | {en}", "Hook (first 3 sec)": "(write a strong hook)",
-           "Outline": "Tell the story of this empire/country/city: origins, why it rose, its golden age, the turning point, why it fell (or why it still exists), what remains today. Gulf/Arab angle where it fits.",
+           "Outline": extra or "Tell the story of this empire/country/city: origins, why it rose, its golden age, the turning point, why it fell (or why it still exists), what remains today. Gulf/Arab angle where it fits.",
            "Shorts to cut (A | B | C)": "three hook-style Shorts from the strongest scenes",
            "Why it beats the original": "Arabic, Gulf-friendly, original, accurate, sharper hook and pacing", "Risk": "Low",
            "Risk note": "Neutral and respectful to every people and faith."}
@@ -118,7 +122,9 @@ def write_one(num, prow, nxt, slot_idx, row=None):
     brief += ("\n\nCHANNEL HOUSE STYLE (follow it):\n" + style + "\nTopics the channel ALREADY covered - do not retell them; "
               "if this video touches one, focus on a clearly different angle:\n" + covered +
               "\nAlso: write the Final title as 'Arabic title | English subtitle'. Write Short titles in the hook pattern "
-              "(surprising fact… second hook + emoji | Topic #shorts).")
+              "(surprising fact… second hook + emoji | Topic #shorts), never with part numbers. Make the Final title "
+              "curiosity-driven (a surprising contrast or open question, under 60 Arabic characters before the |, no clickbait lies) and the "
+              "thumbnail text 2-4 bold Arabic words that make people ask why.")
     text = ask(RULES + "\n\nEXAMPLE (format and quality bar):\n" + ex + "\n\n" + brief)
     m = re.match(r"SLUG:\s*([a-z0-9-]+)\s*\n", text)
     slug = (m.group(1) if m else f"video-{num}")[:40]
@@ -160,12 +166,17 @@ def main():
         for k, line in enumerate(lines):
             ar = line.split("|")[0].strip()
             key = re.sub(r"[^\w]", "", ar)[:20]
-            if key in re.sub(r"[^\w\n]", "", claims):
-                continue
+            idx = (ROOT / "scripts" / "INDEX.md").read_text(encoding="utf-8")
+            if ar in idx:
+                continue  # already drafted
+            others = "\n".join(l for l in claims.split("\n") if "story-beyond-1" not in l)
+            if key in re.sub(r"[^\w\n]", "", others):
+                continue  # claimed by another worker
             day = dt.date(2026, 12, 19) + dt.timedelta(days=k // 3)
             slot = k % 3 + 1
             nxt = lines[k + 1] if k + 1 < len(lines) else None
-            claims += f"- {ar} — claimed by session story-beyond-1 ({day})\n"
+            if ar not in claims:
+                claims += f"- {ar} — claimed by session story-beyond-1 ({day})\n"
             claims_p.write_text(claims, encoding="utf-8")
             try:
                 path, words, problems = write_topic(line, day.isoformat(), slot, nxt)

@@ -9,4 +9,6 @@ studio/public/*/mix.wav
 voice/
 studio/public/*/mix_raw.wav
 studio/public/*/*.wav
+stick3d/
+output/pc/*/remotion/out/
 __pycache__/

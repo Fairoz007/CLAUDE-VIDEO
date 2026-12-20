@@ -8,8 +8,6 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - تدمر وزنوبيا: الملكة العربية التي تحدّت روما — claimed by session story-beyond-1 (2026-12-20)
 - مملكة سبأ: لماذا ما زال العالم يبحث عن بلقيس؟ — claimed by session story-beyond-1 (2026-12-20)
 - الدولة الأموية: من دمشق إلى حدود الصين… لماذا سقطت فجأة؟ — claimed by session story-beyond-1 (2026-12-20)
-- المماليك: العبيد الذين هزموا المغول وحكموا مصر — claimed by session worker-3 (2027-01-09)
-- القسطنطينية 1453: كيف سقطت المدينة التي لا تسقط؟ — claimed by session worker-3 (2027-01-09)
 
 ## Worker 2 (branch claude/happy-noether-elcda2) — copied here at its request
 - حرب ظفار (Dhofar War, #3) — made, in Drive
@@ -23,11 +21,15 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - أساطير الجن في عُمان — الجزء 1: بهلاء — claimed by story-beyond-1
 - أساطير الجن في عُمان — الجزء 2: من هم الجن؟ — claimed by story-beyond-1
 - أساطير الجن في عُمان — الجزء 3: القرى المهجورة وجن السبحة — claimed by story-beyond-1
-
-## Maker great-cori (branch claude/great-cori-xik55b, replaces an older session, 2026-12-18)
-- ثورة زنجبار 1964: كيف انتهى الحكم العُماني في ليلة واحدة؟ (plan #7) — claimed by great-cori
-- كيف وُلدت الإمارات؟ القصة الكاملة لاتحاد 1971 (plan #16) — claimed by great-cori
-- كيف طرد العُمانيون البرتغاليين وبنوا إمبراطورية بحرية؟ (plan #25) — claimed by great-cori
+- أساطير الجن في عُمان — الجزء 1: بهلاء، مدينة الجن والسحر — claimed by session story-beyond-1 (2026-12-19)
+- أساطير الجن في عُمان — الجزء 3: القرى المهجورة وسرّ جن السبحة — claimed by session story-beyond-1 (2026-12-19)
+- المماليك: العبيد الذين هزموا المغول وحكموا مصر — claimed by session story-beyond-1 (2026-12-22)
+- الإمبراطورية العثمانية: 600 عام… كيف انهارت؟ — claimed by session story-beyond-1 (2026-12-22)
+- البرتغاليون في الخليج: 150 عاماً من القلاع ثم الرحيل — claimed by session story-beyond-1 (2026-12-22)
+- البصرة: المدينة التي صنعت علوم العرب — claimed by session story-beyond-1 (2026-12-23)
+- سمرقند: جوهرة طريق الحرير — claimed by session story-beyond-1 (2026-12-23)
+- الحيرة: مملكة المناذرة العربية قبل الإسلام — claimed by session story-beyond-1 (2026-12-23)
+- القسطنطينية 1453: كيف سقطت المدينة التي لا تسقط؟ — claimed by session story-beyond-1 (2026-12-24)
 
 ## Maker fervent-newton (branch claude/fervent-newton-n3hiqj, v2 3D style, 2026-12-18)
 Released for the history session (owner's request 2026-12-18): plan #39 Kingdom of Hormuz, #37 Sultana 1840, #22 Ibn Majid,
@@ -41,3 +43,4 @@ Titles claimed below as they are drafted.
 - الزوجة التي كانت تعود متأخرة — claimed by fervent-newton
 - عطر لا يعرفه — claimed by fervent-newton
 - السفر الكثير — claimed by fervent-newton
+- 2026-12-18..20: 28 Instagram Reels (001-028) + "The Message at Midnight" long drama delivered to Drive "Story Beyond/Instagram cheating stories" (old 3D style). 2026-12-20: owner asked to rebuild ALL of them in PuppetCast style (storybeyond-puppetcast), old files kept.

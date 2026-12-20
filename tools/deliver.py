@@ -9,7 +9,7 @@
 NN = the next free number in Long videos (checked at upload time).
   python3 tools/deliver.py scripts/<date>/<stem>.md "English Name"
 """
-import json, pathlib, re, subprocess, sys, urllib.parse
+import json, os, pathlib, re, subprocess, sys, urllib.parse
 import requests
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -23,12 +23,10 @@ def token():
 
 
 def next_number(tok):
-    nums = []
-    for folder in (F["long"], F["short"], F["subs"]):  # other makers sometimes deliver Shorts/subs before the long file
-        q = urllib.parse.quote(f"'{folder}' in parents and trashed = false")
-        r = requests.get(f"https://www.googleapis.com/drive/v3/files?q={q}&fields=files(name)&pageSize=1000",
-                         headers={"Authorization": f"Bearer {tok}"}).json()
-        nums += [int(m.group(1)) for f in r.get("files", []) if (m := re.match(r"(\d+)\s", f["name"]))]
+    q = urllib.parse.quote(f"'{F['long']}' in parents and trashed = false")
+    r = requests.get(f"https://www.googleapis.com/drive/v3/files?q={q}&fields=files(name)&pageSize=1000",
+                     headers={"Authorization": f"Bearer {tok}"}).json()
+    nums = [int(m.group(1)) for f in r.get("files", []) if (m := re.match(r"(\d+)\s", f["name"]))]
     return max(nums, default=0) + 1
 
 
@@ -43,10 +41,10 @@ def main():
     stem = script.stem; o = ROOT / "output" / stem
     subprocess.run(["python3", str(ROOT / "tools/thumbnail.py"), stem], check=True, stdout=subprocess.DEVNULL)
     meta = json.loads((o / f"{stem}.metadata.json").read_text(encoding="utf-8"))
-    n = next_number(token()); base = f"{n:02d} {name}"
+    n = int(os.environ["NUM"]) if os.environ.get("NUM") else next_number(token()); base = f"{n:02d} {name}"
     tmp = o / "_deliver"; tmp.mkdir(exist_ok=True)
     (tmp / "prompt.txt").write_text(meta.get("thumbnail_prompt", "") + "\n\nText: " + meta.get("thumbnail_text", "") + "\n", encoding="utf-8")
-    upload(o / f"{stem}.mp4", F["long"], f"{base} - long.mp4")
+    if not os.environ.get("SKIP_LONG"): upload(o / f"{stem}.mp4", F["long"], f"{base} - long.mp4")
     for k in "ABC":
         mp4 = o / "shorts" / f"{stem}-short-{k}.mp4"
         if not mp4.exists(): continue
