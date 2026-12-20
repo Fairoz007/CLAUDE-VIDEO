@@ -12,7 +12,7 @@ scene N from its first sentence, up to ~58 s (ending on a sentence end), and mak
 import json, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-FONTS = ROOT / "studio" / "public" / "fonts"
+FONTS = ROOT / "assets" / "fonts"
 MAXLEN = 45.0  # channel data: viewers watch 15-25% of a Short, so keep them 30-45 s with the hook first
 MINLEN = 30.0
 
@@ -43,7 +43,7 @@ def main():
     tl = json.loads((ROOT / "voice" / stem / "timeline.json").read_text(encoding="utf-8"))
     if os.environ.get("SB_SUB_LANG", "en") == "en" and en_tl.exists():  # same timing, English caption text
         tl = json.loads(en_tl.read_text(encoding="utf-8"))
-    crop = "crop=1240:860:340:0," if os.environ.get("SB_STYLE") == "3d" else ""  # 3D frames: drop the baked caption band and crop to the centre so the picture fills more of the phone screen
+    crop = "crop=1240:860:340:0,"  # PuppetCast frames: drop the baked English caption band and crop to the centre so the picture fills more of the phone screen
     video = ROOT / "output" / stem / f"{stem}_clean.mp4"  # no burned captions
     out = ROOT / "output" / stem / "shorts"; out.mkdir(parents=True, exist_ok=True)
     shorts = re.findall(r"### Short ([A-Z])(?: \([^)]*\))?:\s*(.+?)\n(?:(?!###).*\n){0,6}?- \*\*From:\*\* Scenes? (\d+)", md)
@@ -84,7 +84,7 @@ def main():
             parts = chunks(s["text"]); L = sum(len(p) for p in parts); t0 = s["s"] - start
             for p in parts:
                 d = (s["e"] - s["s"]) * len(p) / L
-                if os.environ.get("SB_STYLE") == "3d":  # one-word pop captions
+                if True:  # one-word pop captions (channel rule: English one-word pop)
                     ws = p.split(); tw = sum(len(w) + 2 for w in ws); w0 = t0
                     for w in ws:
                         wd = d * (len(w) + 2) / tw

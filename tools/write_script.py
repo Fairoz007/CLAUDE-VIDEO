@@ -35,8 +35,10 @@ STYLE
 
 FORMAT: copy the exact Markdown structure of the EXAMPLE (headings, bullet labels, ```narration blocks, ```narration short-A/B/C blocks,
 Visuals/Length lines, description with Chapters and Hashtags, Thumbnail, Shorts with **From:** Scene N, Sources). Visual notes in English,
-describing maps, cartoon scenes (Gulf characters, soldiers in generic uniforms, diplomats, maps with arrows), and Arabic date cards.
-No real leaders' faces. The three Shorts: 95-135 words each, hook in the first 2 seconds, taken from the named scene, ending with a pointer
+describing 2D puppet cartoon scenes in painted sets (Gulf characters, soldiers in generic uniforms, ships, forts, maps with arrows), one thing to show per sentence.
+STORYTELLING (skills/storybeyond-puppetcast/references/script.md): the first sentence is the hook, under 15 words, spoken by second 3,
+stacking a concrete strange fact, a stake and an open loop; no greeting; re-open a question every 60-90 s; the last line answers the first.
+No real leaders' faces. The three Shorts: 70-110 words each (30-45 s), hook in the first 2 seconds, taken from the named scene, ending with a pointer
 to the long video. First line of your answer must be: SLUG: <2-4 lowercase english words joined by hyphens>. Then the Markdown."""
 
 
