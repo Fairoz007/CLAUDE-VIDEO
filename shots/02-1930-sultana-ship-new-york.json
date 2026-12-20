@@ -1,0 +1,1790 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "flags"
+  ],
+  "card": {
+   "date": "30 أبريل 1840",
+   "title": "السفينة سلطانة",
+   "sub": "أول سفير عربي إلى أمريكا",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "city",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "surprised",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "surprised",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "map",
+  "light": "day",
+  "cam": "track",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    -74.006,
+    40.712
+   ],
+   "span": 10,
+   "highlight": [
+    "USA"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      -73.95,
+      40.65
+     ],
+     "to": [
+      -74.0,
+      40.706
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -74.006,
+      40.706
+     ],
+     "label": "رصيف 9 نيويورك"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "sea",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 4,
+    "flag": "oman"
+   },
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "flags",
+   "ships"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "city",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "surprised",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "wave",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 15,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "surprised",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "صحف نيويورك",
+   "sub": "وصول أول سفينة عربية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 7,
+  "set": "sea",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "flags"
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 8,
+  "set": "sea",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    48.0,
+    10.0
+   ],
+   "span": 35,
+   "highlight": [
+    "OMN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      58.54,
+      23.61
+     ],
+     "to": [
+      39.2,
+      -6.16
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      58.54,
+      23.61
+     ],
+     "label": "مسقط"
+    },
+    {
+     "at": [
+      39.2,
+      -6.16
+     ],
+     "label": "زنجبار"
+    }
+   ]
+  },
+  "card": {
+   "title": "الإمبراطورية العُمانية",
+   "sub": "نفوذ بحري عبر المحيط",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "palace",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": -2,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "map_wall",
+   "palms"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "عام 1833",
+   "title": "معاهدة الصداقة",
+   "sub": "بين عُمان وأمريكا",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "track",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    -10.0,
+    25.0
+   ],
+   "span": 40,
+   "highlight": [
+    "OMN",
+    "USA"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      58.54,
+      23.61
+     ],
+     "to": [
+      -77.03,
+      38.9
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -77.03,
+      38.9
+     ],
+     "label": "واشنطن"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 6,
+  "set": "sea",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "council",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "map_wall"
+  ],
+  "card": {
+   "title": "قرار استثنائي",
+   "sub": "رحلة السفينة إلى أمريكا",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "sea",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "ships",
+   "flags"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "palace",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 4,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ],
+  "card": {
+   "title": "أحمد بن نعمان",
+   "sub": "المبعوث الدبلوماسي",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "council",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": -2,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "sea",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "palace",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "هدايا ملوكية",
+   "sub": "خيول وسيف مذهب وعطور",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "sea",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    39.2,
+    -6.16
+   ],
+   "span": 15,
+   "highlight": [
+    "OMN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      39.2,
+      -6.16
+     ],
+     "to": [
+      40.5,
+      -15.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      39.2,
+      -6.16
+     ],
+     "label": "زنجبار"
+    }
+   ]
+  },
+  "card": {
+   "date": "فبراير 1840",
+   "title": "بدء الإبحار",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    18.47,
+    -34.35
+   ],
+   "span": 25,
+   "highlight": [],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      35.0,
+      -25.0
+     ],
+     "to": [
+      18.47,
+      -34.35
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      18.47,
+      -34.35
+     ],
+     "to": [
+      5.0,
+      -20.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      18.47,
+      -34.35
+     ],
+     "label": "رأس الرجاء الصالح"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 6,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    -5.71,
+    -15.96
+   ],
+   "span": 12,
+   "highlight": [],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      5.0,
+      -25.0
+     ],
+     "to": [
+      -5.71,
+      -15.96
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -5.71,
+      -15.96
+     ],
+     "label": "سانت هيلانة"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "sea",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "run",
+    "face": "surprised",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 4,
+    "flag": "oman"
+   },
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "sea",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "ships"
+  ],
+  "card": {
+   "title": "87 يوماً في البحر",
+   "sub": "رؤية السواحل الأمريكية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 6,
+  "set": "city",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "wave",
+    "face": "happy",
+    "x": 0,
+    "z": 4,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "ships",
+   "flags"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "30 أبريل 1840",
+   "title": "الوصول إلى نيويورك",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "city",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "surprised",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "point",
+    "face": "surprised",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "run",
+    "face": "happy",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "wave",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 15,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "نيويورك هيرالد",
+   "sub": "إشادة بوقار البعثة العُمانية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "council",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "sea",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "sea",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "ships",
+   "flags"
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    -75.5,
+    39.8
+   ],
+   "span": 10,
+   "highlight": [
+    "USA"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      -74.006,
+      40.712
+     ],
+     "to": [
+      -77.036,
+      38.907
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -77.036,
+      38.907
+     ],
+     "label": "واشنطن"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 7,
+  "start": 2,
+  "set": "council",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "معضلة دستورية",
+   "sub": "قبول هدايا الحكام الأجانب",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "room",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "council",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "هدايا متبادلة",
+   "sub": "توثيق أواصر الصداقة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "sea",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "ترسانة بروكلين",
+   "sub": "صيانة شاملة للسفينة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "city",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "walk",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "wave",
+    "face": "happy",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "نجاح اقتصادي",
+   "sub": "وازدهار التبادل التجاري",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "room",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 4,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "title": "لوحة تاريخية",
+   "sub": "تخليد ملامح السفير",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 4,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "palace",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "point",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "sea",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "wave",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "ships",
+   "flags"
+  ],
+  "card": {
+   "date": "صيف 1840",
+   "title": "رحلة العودة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    -20.0,
+    -10.0
+   ],
+   "span": 40,
+   "highlight": [],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      -74.006,
+      40.712
+     ],
+     "to": [
+      39.2,
+      -6.16
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      39.2,
+      -6.16
+     ],
+     "label": "العودة إلى زنجبار"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "sea",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "flags"
+  ],
+  "card": {
+   "title": "ريادة بحرية",
+   "sub": "حضور دبلوماسي عالمي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 2,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "map",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    60.0,
+    10.0
+   ],
+   "span": 35,
+   "highlight": [
+    "OMN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      40.11,
+      -3.22
+     ],
+     "to": [
+      75.78,
+      11.25
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      75.78,
+      11.25
+     ],
+     "label": "طريق الهند"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "map",
+  "light": "golden",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    55.0,
+    5.0
+   ],
+   "span": 30,
+   "highlight": [
+    "OMN"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      40.0,
+      -3.0
+     ],
+     "to": [
+      70.0,
+      15.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      40.11,
+      -3.22
+     ],
+     "label": "ماليندي"
+    },
+    {
+     "at": [
+      75.78,
+      11.25
+     ],
+     "label": "كاليكوت"
+    }
+   ]
+  },
+  "card": {
+   "title": "ابن ماجد وفاسكو دا غاما",
+   "sub": "الحقيقة الكاملة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 7,
+  "set": "title",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "card": {
+   "title": "ما وراء الحكاية",
+   "sub": "اشترك لمتابعة القصة القادمة",
+   "pos": "center"
+  }
+ }
+]

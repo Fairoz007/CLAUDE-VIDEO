@@ -1,0 +1,2188 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "map",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "map": {
+   "focus": [
+    62.0,
+    20.0
+   ],
+   "span": 25,
+   "highlight": [
+    "OMN"
+   ],
+   "arrows": [
+    {
+     "from": [
+      65.0,
+      16.0
+     ],
+     "to": [
+      59.5,
+      22.5
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      58.54,
+      23.61
+     ],
+     "label": "مسقط"
+    }
+   ]
+  },
+  "card": {
+   "date": "1 يونيو 2007",
+   "title": "إعصار جونو",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "surprised",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "map_wall",
+   "documents"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "orbit",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    63.5,
+    18.5
+   ],
+   "span": 20,
+   "highlight": [
+    "OMN"
+   ],
+   "arrows": [
+    {
+     "from": [
+      64.0,
+      17.0
+     ],
+     "to": [
+      60.0,
+      21.5
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 1,
+  "start": 7,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "pull",
+  "crowd": 0,
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 8,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    59.0,
+    22.0
+   ],
+   "span": 14,
+   "highlight": [
+    "OMN"
+   ],
+   "arrows": [
+    {
+     "from": [
+      62.0,
+      19.5
+     ],
+     "to": [
+      59.8,
+      22.5
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      59.8,
+      22.5
+     ],
+     "label": "رأس الحد"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 1,
+  "start": 9,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "elder",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "palms",
+   "towers"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 11,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "stand",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 13,
+  "set": "title",
+  "light": "golden",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "flags"
+  ],
+  "card": {
+   "title": "العاصفة الاستثنائية",
+   "sub": "البداية في بحر العرب",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    64.0,
+    18.0
+   ],
+   "span": 24,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      65.0,
+      16.0
+     ],
+     "label": "بحر العرب"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "desert",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "sea",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "surprised",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "map_wall",
+   "documents"
+  ],
+  "card": {
+   "title": "حرارة المياه",
+   "sub": "أكثر من 30 درجة مئوية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "crane",
+  "crowd": 0,
+  "fx": [
+   "smoke",
+   "flashes"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    63.0,
+    19.0
+   ],
+   "span": 18,
+   "highlight": [
+    "OMN"
+   ],
+   "arrows": [
+    {
+     "from": [
+      65.0,
+      16.5
+     ],
+     "to": [
+      62.0,
+      19.5
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  },
+  "card": {
+   "date": "2 يونيو 2007",
+   "title": "إعصار مداري",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 10,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "map_wall"
+  ],
+  "card": {
+   "title": "الفئة الخامسة القصوى",
+   "sub": "رياح تبلغ 260 كم/س",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 11,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    73.5,
+    4.2
+   ],
+   "span": 20,
+   "pins": [
+    {
+     "at": [
+      73.5,
+      4.2
+     ],
+     "label": "المالديف"
+    }
+   ]
+  },
+  "card": {
+   "title": "تسمية جونو",
+   "sub": "حقيبة أوراق النخل",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 13,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "smoke",
+   "flashes"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "council",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "talk",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "map_wall"
+  ],
+  "card": {
+   "date": "4 يونيو 2007",
+   "title": "الاستنفار الأقصى",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "helis",
+   "ships"
+  ],
+  "map": {
+   "focus": [
+    58.8,
+    20.5
+   ],
+   "span": 12,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      58.8,
+      20.4
+     ],
+     "label": "جزيرة مصيرة"
+    }
+   ]
+  },
+  "card": {
+   "title": "إجلاء جزيرة مصيرة",
+   "sub": "أكثر من 12 ألف مواطن",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 7,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "nurse",
+    "act": "walk",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "convoy"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 8,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 9,
+  "set": "city",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "run",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 7,
+  "props": []
+ },
+ {
+  "scene": 3,
+  "start": 10,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "palms",
+   "towers"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    59.6,
+    22.5
+   ],
+   "span": 10,
+   "highlight": [
+    "OMN"
+   ],
+   "arrows": [
+    {
+     "from": [
+      60.5,
+      21.0
+     ],
+     "to": [
+      59.8,
+      22.5
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      59.52,
+      22.56
+     ],
+     "label": "صور"
+    },
+    {
+     "at": [
+      59.8,
+      22.5
+     ],
+     "label": "رأس الحد"
+    }
+   ]
+  },
+  "card": {
+   "date": "5 يونيو 2007",
+   "title": "وصول الإعصار",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 2,
+  "set": "city",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "smoke",
+   "flashes"
+  ],
+  "props": [
+   "noroad",
+   "palms"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "crane",
+  "crowd": 0,
+  "fx": [
+   "smoke"
+  ],
+  "card": {
+   "title": "أمواج عاتية",
+   "sub": "بارتفاع تجاوز 12 متراً",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "map",
+  "light": "smoke",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    58.8,
+    23.0
+   ],
+   "span": 12,
+   "highlight": [
+    "OMN"
+   ],
+   "arrows": [
+    {
+     "from": [
+      59.8,
+      22.5
+     ],
+     "to": [
+      58.54,
+      23.61
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "smoke",
+   "flashes"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "map",
+  "light": "smoke",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    58.5,
+    23.2
+   ],
+   "span": 9,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      58.6,
+      23.1
+     ],
+     "label": "جبال الحجر الشرقي"
+    }
+   ]
+  },
+  "card": {
+   "title": "أمطار قياسية",
+   "sub": "تعادل أمطار 4 سنوات",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 8,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "city",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "date": "ليلة 5-6 يونيو 2007",
+   "title": "ليلة الحصار",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 2,
+  "set": "map",
+  "light": "night",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    58.54,
+    23.58
+   ],
+   "span": 9,
+   "highlight": [
+    "OMN"
+   ],
+   "arrows": [
+    {
+     "from": [
+      58.5,
+      23.45
+     ],
+     "to": [
+      58.54,
+      23.6
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      58.54,
+      23.58
+     ],
+     "label": "وادي عدي"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "city",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "run",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "map",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    58.93,
+    23.26
+   ],
+   "span": 10,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      58.93,
+      23.26
+     ],
+     "label": "ولاية قريات"
+    }
+   ]
+  },
+  "card": {
+   "title": "عزلة تامة",
+   "sub": "محاصرة المياه للأحياء",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "sea",
+  "light": "night",
+  "cam": "orbit",
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "city",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "worried",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 8,
+  "set": "city",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "helis"
+  ],
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "map",
+  "light": "dawn",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    58.0,
+    25.0
+   ],
+   "span": 16,
+   "arrows": [
+    {
+     "from": [
+      58.54,
+      23.61
+     ],
+     "to": [
+      57.5,
+      26.5
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      57.0,
+      26.5
+     ],
+     "label": "سواحل إيران"
+    }
+   ]
+  },
+  "card": {
+   "date": "6 يونيو 2007",
+   "title": "انحسار العاصفة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "city",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "palms",
+   "noroad"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "convoy"
+  ],
+  "props": [
+   "noroad",
+   "towers"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "desert",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": []
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "nurse",
+    "act": "talk",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "مراكز الإيواء",
+   "sub": "أكثر من 20 ألف متضرر",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "city",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "title": "الخسائر البشرية",
+   "sub": "54 شهيداً و12 مفقوداً",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 7,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "حجم الأضرار",
+   "sub": "4 مليارات دولار خسائر",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 9,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers",
+   "palms"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "wave",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 12,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "convoy"
+  ],
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "فزعة عُمان",
+   "sub": "قوافل المتطوعين من كل الولايات",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 14,
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "elder",
+    "act": "wave",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 7,
+  "start": 6,
+  "set": "city",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "convoy",
+   "helis"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "convoy"
+  ],
+  "map": {
+   "focus": [
+    55.0,
+    24.0
+   ],
+   "span": 20,
+   "highlight": [
+    "OMN",
+    "SAU",
+    "ARE",
+    "KWT",
+    "QAT",
+    "BHR"
+   ],
+   "arrows": [
+    {
+     "from": [
+      54.0,
+      24.5
+     ],
+     "to": [
+      58.5,
+      23.6
+     ],
+     "color": "#27ae60"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      58.54,
+      23.61
+     ],
+     "label": "مسقط"
+    }
+   ]
+  },
+  "card": {
+   "title": "تضامن خليجي",
+   "sub": "قوافل الإغاثة والدعم",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 8,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "wave",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 12,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "convoy"
+  ],
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 4,
+  "set": "desert",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "convoy"
+  ],
+  "props": []
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "إعادة الإعمار",
+   "sub": "تعويض الأسر وبناء المساكن",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 6,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    58.54,
+    23.61
+   ],
+   "span": 10,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      58.54,
+      23.61
+     ],
+     "label": "مجاري الأودية"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "start": 8,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "towers",
+   "palms"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "map_wall"
+  ],
+  "card": {
+   "title": "إدارة الطوارئ",
+   "sub": "تحديث المنظومة الوطنية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "desert",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": []
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "city",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    57.5,
+    21.0
+   ],
+   "span": 18,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      59.0,
+      21.5
+     ],
+     "label": "فيت 2010"
+    },
+    {
+     "at": [
+      54.1,
+      17.0
+     ],
+     "label": "مكونو 2018"
+    },
+    {
+     "at": [
+      57.5,
+      24.0
+     ],
+     "label": "شاهين 2021"
+    }
+   ]
+  },
+  "card": {
+   "title": "جاهزية مستدامة",
+   "sub": "اختبارات الأعاصير التالية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 7,
+  "set": "council",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "city",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "wave",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "palms",
+   "mosque"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "sea",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "flags",
+   "ships"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "map",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    43.13,
+    36.34
+   ],
+   "span": 14,
+   "highlight": [
+    "IRQ"
+   ],
+   "pins": [
+    {
+     "at": [
+      43.13,
+      36.34
+     ],
+     "label": "الموصل"
+    }
+   ]
+  },
+  "card": {
+   "date": "يونيو 2014",
+   "title": "سقوط الموصل",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 6,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "smoke",
+   "tanks"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 8,
+  "set": "title",
+  "light": "night",
+  "cam": "crane",
+  "crowd": 0,
+  "card": {
+   "title": "الحلقة القادمة",
+   "sub": "ما وراء الحكاية",
+   "pos": "center"
+  }
+ }
+]
