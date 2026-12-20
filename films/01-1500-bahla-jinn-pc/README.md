@@ -1,0 +1,1 @@
+Unfinished PuppetCast film for scripts/2026-12-19/01-1500-bahla-jinn-pc.md (voice done; shot list not yet written; not rendered). Copy these into output/pc/01-1500-bahla-jinn-pc/remotion/src/film/ after make_video.sh --prep.

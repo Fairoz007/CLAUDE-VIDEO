@@ -18,6 +18,7 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - سقوط الشاه (Fall of the Shah, #20) — claimed by worker 2
 
 ## Priority series (requested by Fairoz) — Oman jinn legends, 3 parts
+- 2026-12-20: Fairoz chose PuppetCast and asked for the jinn videos to be rebuilt; part 1 rebuilt as scripts/2026-12-19/01-1500-bahla-jinn-pc.md by VIDEO GEN (session_0157dnCsfDNBdv9mwzPVEbYU).
 - أساطير الجن في عُمان — الجزء 1: بهلاء — claimed by story-beyond-1
 - أساطير الجن في عُمان — الجزء 2: من هم الجن؟ — claimed by story-beyond-1
 - أساطير الجن في عُمان — الجزء 3: القرى المهجورة وجن السبحة — claimed by story-beyond-1
