@@ -27,3 +27,8 @@ Each worker session appends here after a video passes QA (0 glitch frames) and i
 | 21/100 | 01-1500-bahla-jinn-legends | أساطير الجن في عُمان — الجزء 1: بهلاء، مدينة الجن والسحر — Oman's Jinn Legends, Part 1: Bahla | 2026-12-18 |
 | 22/100 | 02-1930-oman-jinn-legends-part-two | أساطير الجن في عُمان — الجزء 2: من هم الجن؟ — Oman's Jinn Legends, Part 2: Who Are the Jinn? | 2026-12-19 |
 | 23/100 | 03-2200-october-war-1973 | حرب أكتوبر 1973: لماذا يحتفل الطرفان بالنصر؟ | The 1973 October War: Why Both Sides Claim Victory |
+| 24/100 | w2-cuban-missile-crisis-nuclear | 13 يوماً كاد العالم ينتهي فيها: لماذا يخاف الجميع من النووي؟ | 2026-12-17 (worker 2, Drive 20) |
+| 25/100 | w2-fall-of-the-shah | من شاه إيران إلى الخميني: كيف سقط عرش عمره 2500 عام في أشهر؟ | 2026-12-17 (worker 2, Drive 23) |
+| 26/100 | w2-fall-of-gaddafi | 42 عاماً في الحكم… كيف انتهت قصة القذافي؟ (3D style) | 2026-12-18 (worker 2, Drive 25) |
+| 27/100 | w2-king-faisal-assassination | 25 مارس 1975: اغتيال الملك فيصل (3D style) | 2026-12-18 (worker 2, Drive 28) |
+| 28/100 | w2-gulf-oil-plan-1973 | خطة سرية لاحتلال حقول النفط في الخليج عام 1973 (3D style) | 2026-12-18 (worker 2, Drive 33) |
