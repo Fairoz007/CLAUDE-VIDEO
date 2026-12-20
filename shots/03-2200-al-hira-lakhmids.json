@@ -1,0 +1,2243 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "palace",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "date": "القرن السادس الميلادي",
+   "title": "مملكة الحيرة",
+   "sub": "ملوك المناذرة اللخميون",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "desert",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers",
+   "palms"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.36,
+    31.89
+   ],
+   "span": 18,
+   "highlight": [
+    "IRQ"
+   ],
+   "pins": [
+    {
+     "at": [
+      44.36,
+      31.89
+     ],
+     "label": "الحيرة"
+    }
+   ]
+  },
+  "card": {
+   "title": "الحيرة",
+   "sub": "عاصمة المناذرة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "council",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 7,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "worried",
+    "face": "worried",
+    "x": -2,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "smoke",
+   "flashes"
+  ],
+  "props": [
+   "sign_border"
+  ],
+  "card": {
+   "title": "يوم ذي قار",
+   "sub": "ملحمة العرب وفارس",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "dawn",
+  "cam": "pull",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.0,
+    22.0
+   ],
+   "span": 26,
+   "highlight": [
+    "YEM",
+    "SAU",
+    "IRQ"
+   ],
+   "arrows": [
+    {
+     "from": [
+      45.3,
+      15.4
+     ],
+     "to": [
+      44.3,
+      31.9
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      45.3,
+      15.4
+     ],
+     "label": "مأرب"
+    },
+    {
+     "at": [
+      44.3,
+      31.9
+     ],
+     "label": "الفرات"
+    }
+   ]
+  },
+  "card": {
+   "date": "القرن الثالث الميلادي",
+   "title": "هجرة القبائل",
+   "sub": "من اليمن إلى العراق",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "happy",
+    "x": 1,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.4,
+    32.0
+   ],
+   "span": 12,
+   "highlight": [
+    "IRQ"
+   ],
+   "pins": [
+    {
+     "at": [
+      44.36,
+      31.89
+     ],
+     "label": "الحيرة"
+    },
+    {
+     "at": [
+      44.39,
+      32.03
+     ],
+     "label": "الكوفة"
+    }
+   ]
+  },
+  "card": {
+   "title": "حلف تنوخ",
+   "sub": "الاستقرار في الفرات الأوسط",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "city",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "point",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "palms",
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "council",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "268 ميلادية",
+   "title": "عمرو بن عدي",
+   "sub": "مؤسس سلالة المناذرة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "room",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "palace",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "امرؤ القيس بن عمرو",
+   "sub": "طموح التوحيد العربي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "desert",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": 0,
+    "z": 4,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "convoy"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    46.0,
+    27.0
+   ],
+   "span": 20,
+   "highlight": [
+    "SAU",
+    "IRQ",
+    "SYR",
+    "BHR"
+   ],
+   "arrows": [
+    {
+     "from": [
+      44.3,
+      31.9
+     ],
+     "to": [
+      37.0,
+      32.5
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      44.3,
+      31.9
+     ],
+     "to": [
+      49.6,
+      25.4
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      37.0,
+      32.8
+     ],
+     "label": "النمارة"
+    },
+    {
+     "at": [
+      49.6,
+      25.4
+     ],
+     "label": "هجر"
+    }
+   ]
+  },
+  "card": {
+   "title": "امتداد النفوذ",
+   "sub": "من الشام إلى سواحل البحرين",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": -2,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "sign_border"
+  ],
+  "card": {
+   "date": "328 ميلادية",
+   "title": "نقش النمارة",
+   "sub": "شاهد التاريخ العربي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 7,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "ملك العرب كلهم",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 8,
+  "set": "council",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "palace",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "towers",
+   "palms"
+  ],
+  "card": {
+   "title": "العصر الذهبي",
+   "sub": "قصور الحيرة وديوانها",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "point",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers",
+   "palms"
+  ],
+  "card": {
+   "title": "قصر الخورنق والسدير",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "palace",
+  "light": "dawn",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "جزاء سنمار",
+   "sub": "أسطورة المعمار الخالدة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "sit",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 6,
+  "set": "room",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "point",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "شعراء المعلقات",
+   "sub": "بلاط التحكيم الأدبي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "الخط الحيري",
+   "sub": "أصل الخط الكوفي",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "neutral",
+    "x": 2,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 2,
+  "set": "city",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "أهل العباد",
+   "sub": "مسيحيو الحيرة وصناعها",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "sea",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "point",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    51.0,
+    26.0
+   ],
+   "span": 22,
+   "highlight": [
+    "OMN",
+    "ARE",
+    "BHR",
+    "SAU",
+    "IRQ"
+   ],
+   "arrows": [
+    {
+     "from": [
+      56.7,
+      24.3
+     ],
+     "to": [
+      44.3,
+      31.9
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      50.5,
+      26.5
+     ],
+     "to": [
+      44.3,
+      31.9
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      56.7,
+      24.3
+     ],
+     "label": "صحار"
+    },
+    {
+     "at": [
+      50.5,
+      26.5
+     ],
+     "label": "دارين"
+    },
+    {
+     "at": [
+      44.3,
+      31.9
+     ],
+     "label": "الحيرة"
+    }
+   ]
+  },
+  "card": {
+   "title": "طرق القوافل الخليجية",
+   "sub": "تجارة اللبان والحرير",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 6,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 4,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 7,
+  "fx": [
+   "convoy"
+  ],
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "قوافل اللطيمة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "council",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "map",
+  "light": "smoke",
+  "cam": "crane",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    40.0,
+    33.0
+   ],
+   "span": 26,
+   "highlight": [
+    "IRQ",
+    "SYR",
+    "JOR"
+   ],
+   "arrows": [
+    {
+     "from": [
+      35.0,
+      32.0
+     ],
+     "to": [
+      40.0,
+      32.0
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      45.0,
+      32.0
+     ],
+     "to": [
+      40.0,
+      32.0
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      36.5,
+      32.5
+     ],
+     "label": "الغساسنة"
+    },
+    {
+     "at": [
+      44.3,
+      31.9
+     ],
+     "label": "المناذرة"
+    }
+   ]
+  },
+  "card": {
+   "title": "صراع الإمبراطوريتين",
+   "sub": "بيزنطة وفارس عبر حلفاء العرب",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "worried",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "fx": [
+   "smoke",
+   "flashes"
+  ],
+  "card": {
+   "title": "يوم حليمة",
+   "sub": "معارك المناذرة والغساسنة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "palace",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 7,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "palace",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "النعمان بن المنذر",
+   "sub": "أبو قابوس ملك الحيرة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "council",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "map_wall"
+  ],
+  "card": {
+   "title": "كسرى الثاني",
+   "sub": "أبرويز ملك فارس",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "room",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "council",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "رفض الإذلال",
+   "sub": "موقف النعمان الحاسم",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "desert",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "convoy"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 8,
+  "set": "desert",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "card": {
+   "title": "أمانة هانئ بن مسعود",
+   "sub": "ودائع النعمان وسلاحه",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 9,
+  "set": "room",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "barbed"
+  ],
+  "props": [
+   "noroad"
+  ],
+  "card": {
+   "title": "نهاية النعمان",
+   "sub": "غدر كسرى في المدائن",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "palace",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "إياس بن قبيصة",
+   "sub": "حاكم الحيرة الجديد",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "العرب لا تخون الأمانة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 4,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 14,
+  "fx": [
+   "smoke",
+   "convoy"
+  ],
+  "props": [
+   "sign_border"
+  ],
+  "card": {
+   "title": "جيش الأساورة",
+   "sub": "نخبة القوات الساسانية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "map",
+  "light": "golden",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.7,
+    31.4
+   ],
+   "span": 11,
+   "highlight": [
+    "IRQ"
+   ],
+   "pins": [
+    {
+     "at": [
+      44.65,
+      31.35
+     ],
+     "label": "بطحاء ذي قار"
+    }
+   ]
+  },
+  "card": {
+   "date": "حوالي 609 ميلادية",
+   "title": "معركة ذي قار",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "cheer",
+    "face": "happy",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "cheer",
+    "face": "happy",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 9,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "run",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "worried",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 16,
+  "fx": [
+   "smoke",
+   "flashes"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 10,
+  "set": "desert",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "cheer",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "wave",
+    "face": "happy",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 15,
+  "fx": [
+   "flags"
+  ],
+  "card": {
+   "title": "أول انتصار عربي",
+   "sub": "انكسار هيبة الساسانيين",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "crane",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    45.0,
+    32.0
+   ],
+   "span": 18,
+   "highlight": [
+    "IRQ",
+    "SAU"
+   ],
+   "arrows": [
+    {
+     "from": [
+      40.0,
+      28.0
+     ],
+     "to": [
+      44.3,
+      31.9
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      44.36,
+      31.89
+     ],
+     "label": "الحيرة"
+    }
+   ]
+  },
+  "card": {
+   "title": "سقوط الجدار العازل",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "council",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "point",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "فجر الإسلام",
+   "sub": "وحدة الجزيرة العربية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    42.0,
+    30.0
+   ],
+   "span": 18,
+   "highlight": [
+    "SAU",
+    "IRQ"
+   ],
+   "arrows": [
+    {
+     "from": [
+      39.6,
+      24.5
+     ],
+     "to": [
+      44.3,
+      31.9
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      39.6,
+      24.5
+     ],
+     "label": "المدينة المنورة"
+    },
+    {
+     "at": [
+      44.36,
+      31.89
+     ],
+     "label": "الحيرة"
+    }
+   ]
+  },
+  "card": {
+   "date": "633 ميلادية",
+   "title": "خالد بن الوليد",
+   "sub": "سيف الله المسلول نحو العراق",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "city",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "towers",
+   "documents"
+  ],
+  "card": {
+   "title": "صلح الحيرة",
+   "sub": "دخول التاريخ الإسلامي بسلام",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 8,
+  "set": "city",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "mosque",
+   "palms"
+  ],
+  "card": {
+   "title": "تأسيس الكوفة",
+   "sub": "انتقال الإرث الحضاري",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "desert",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "point",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "towers",
+   "palms"
+  ],
+  "card": {
+   "title": "آثار الحيرة",
+   "sub": "شواهد النجف الأشرف",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 2,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "معمل الضاد",
+   "sub": "أصالة اللغة والوحدة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "wave",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "map",
+  "light": "golden",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    15.0,
+    36.0
+   ],
+   "span": 38,
+   "highlight": [
+    "IRQ",
+    "ESP"
+   ],
+   "arrows": [
+    {
+     "from": [
+      44.3,
+      31.9
+     ],
+     "to": [
+      -3.6,
+      37.1
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      44.36,
+      31.89
+     ],
+     "label": "الحيرة"
+    },
+    {
+     "at": [
+      -3.59,
+      37.17
+     ],
+     "label": "غرناطة"
+    }
+   ]
+  },
+  "card": {
+   "title": "من الفرات إلى الأندلس",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "palace",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "title": "سقوط غرناطة",
+   "sub": "قريباً على ما وراء الحكاية",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 6,
+  "set": "title",
+  "light": "night",
+  "cam": "pull",
+  "crowd": 0,
+  "card": {
+   "title": "ما وراء الحكاية",
+   "sub": "اشترك للمزيد من القصص",
+   "pos": "center"
+  }
+ }
+]
