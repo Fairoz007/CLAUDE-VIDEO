@@ -1,0 +1,2545 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "map",
+  "light": "dawn",
+  "cam": "push",
+  "fx": [
+   "flags"
+  ],
+  "crowd": 0,
+  "map": {
+   "focus": [
+    31.2,
+    30.0
+   ],
+   "span": 25,
+   "highlight": [
+    "EGY",
+    "SYR"
+   ],
+   "red": [],
+   "dim": []
+  },
+  "card": {
+   "date": "فبراير 1958",
+   "title": "الوحدة العربية",
+   "sub": "حاولوا 5 مرات",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    36.2,
+    33.5
+   ],
+   "span": 15,
+   "highlight": [
+    "SYR",
+    "EGY"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      31.2,
+      30.0
+     ],
+     "to": [
+      36.2,
+      33.5
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "fx": [
+   "flags"
+  ],
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "wave",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "map",
+  "light": "golden",
+  "cam": "crane",
+  "fx": [
+   "flags"
+  ],
+  "crowd": 0,
+  "map": {
+   "focus": [
+    33.0,
+    31.0
+   ],
+   "span": 20,
+   "highlight": [
+    "EGY",
+    "SYR"
+   ],
+   "red": [],
+   "dim": []
+  },
+  "card": {
+   "date": "1 فبراير 1958",
+   "title": "الجمهورية المتحدة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "city",
+  "light": "golden",
+  "cam": "track",
+  "fx": [
+   "flags"
+  ],
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "run",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 15
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "council",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "map_wall",
+   "documents"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 7,
+  "set": "room",
+  "light": "smoke",
+  "cam": "push",
+  "fx": [
+   "smoke"
+  ],
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 8,
+  "set": "map",
+  "light": "dawn",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    36.2,
+    33.5
+   ],
+   "span": 12,
+   "highlight": [],
+   "red": [
+    "SYR"
+   ],
+   "dim": [
+    "EGY"
+   ]
+  },
+  "card": {
+   "date": "سبتمبر 1961",
+   "title": "سقوط التجربة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 9,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 11,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    38.0,
+    28.0
+   ],
+   "span": 25,
+   "highlight": [
+    "IRQ",
+    "JOR",
+    "LBY",
+    "SYR",
+    "YEM"
+   ],
+   "red": [],
+   "dim": []
+  }
+ },
+ {
+  "scene": 1,
+  "start": 13,
+  "set": "sea",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 15,
+  "set": "title",
+  "light": "day",
+  "cam": "pull",
+  "crowd": 0,
+  "card": {
+   "title": "لماذا فشلت المحاولات؟",
+   "sub": "قصة التكتلات العربية",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    35.0,
+    25.0
+   ],
+   "span": 35,
+   "highlight": [],
+   "red": [],
+   "dim": []
+  },
+  "card": {
+   "date": "منتصف القرن 20",
+   "title": "عهد الاستعمار",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "city",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 6,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "council",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 9,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "fx": [
+   "flags"
+  ],
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "mosque"
+  ],
+  "card": {
+   "date": "1956",
+   "title": "ثورة يوليو والسويس",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 11,
+  "set": "room",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 12,
+  "set": "city",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 13,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    35.0,
+    32.0
+   ],
+   "span": 15,
+   "highlight": [
+    "EGY",
+    "SYR"
+   ],
+   "red": [],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      36.2,
+      33.5
+     ],
+     "to": [
+      31.2,
+      30.0
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 14,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pull",
+  "fx": [
+   "smoke"
+  ],
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "map",
+  "light": "dawn",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    36.2,
+    33.5
+   ],
+   "span": 10,
+   "highlight": [
+    "SYR"
+   ],
+   "red": [],
+   "dim": []
+  },
+  "card": {
+   "date": "يناير 1958",
+   "title": "أزمة دمشق",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "council",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "palace",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "pull",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    34.0,
+    31.0
+   ],
+   "span": 16,
+   "highlight": [
+    "EGY",
+    "SYR"
+   ],
+   "red": [],
+   "dim": [],
+   "pins": [
+    {
+     "at": [
+      31.2,
+      30.0
+     ],
+     "label": "القاهرة"
+    },
+    {
+     "at": [
+      36.2,
+      33.5
+     ],
+     "label": "دمشق"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 3,
+  "start": 7,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 9,
+  "set": "palace",
+  "light": "golden",
+  "cam": "push",
+  "fx": [
+   "flags"
+  ],
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "1 فبراير 1958",
+   "title": "ميثاق الوحدة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 10,
+  "set": "city",
+  "light": "day",
+  "cam": "crane",
+  "fx": [
+   "flags"
+  ],
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 12,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    34.0,
+    32.0
+   ],
+   "span": 15,
+   "highlight": [
+    "EGY",
+    "SYR"
+   ],
+   "red": [],
+   "dim": []
+  }
+ },
+ {
+  "scene": 3,
+  "start": 14,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 15,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 16,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pull",
+  "fx": [
+   "shutters"
+  ],
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2
+ },
+ {
+  "scene": 3,
+  "start": 18,
+  "set": "city",
+  "light": "dawn",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "city",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "walk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "28 سبتمبر 1961",
+   "title": "انقلاب دمشق",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 2,
+  "set": "city",
+  "light": "dawn",
+  "cam": "track",
+  "fx": [
+   "tanks"
+  ],
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "room",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 1,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "council",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "sea",
+  "light": "day",
+  "cam": "aerial",
+  "fx": [
+   "ships"
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 4,
+  "start": 8,
+  "set": "map",
+  "light": "smoke",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    36.2,
+    33.5
+   ],
+   "span": 12,
+   "highlight": [],
+   "red": [
+    "SYR"
+   ],
+   "dim": [
+    "EGY"
+   ]
+  },
+  "card": {
+   "date": "28 سبتمبر 1961",
+   "title": "الانفصال الرسمي",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 10,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 11,
+  "set": "council",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 12,
+  "set": "map",
+  "light": "night",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    31.2,
+    30.0
+   ],
+   "span": 10,
+   "highlight": [
+    "EGY"
+   ],
+   "red": [],
+   "dim": []
+  }
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    40.0,
+    32.0
+   ],
+   "span": 18,
+   "highlight": [
+    "IRQ",
+    "JOR"
+   ],
+   "red": [],
+   "dim": []
+  },
+  "card": {
+   "date": "فبراير 1958",
+   "title": "الاتحاد الهاشمي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 2,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "palace",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "crane",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    40.0,
+    32.0
+   ],
+   "span": 15,
+   "highlight": [
+    "IRQ",
+    "JOR"
+   ],
+   "red": [],
+   "dim": [],
+   "pins": [
+    {
+     "at": [
+      44.3,
+      33.3
+     ],
+     "label": "بغداد"
+    },
+    {
+     "at": [
+      35.9,
+      31.9
+     ],
+     "label": "عمان"
+    }
+   ]
+  },
+  "card": {
+   "date": "14 فبراير 1958",
+   "title": "تأسيس الاتحاد",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "council",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 8,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 10,
+  "set": "city",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 11,
+  "set": "city",
+  "light": "smoke",
+  "cam": "track",
+  "fx": [
+   "tanks",
+   "smoke"
+  ],
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "card": {
+   "date": "14 يوليو 1958",
+   "title": "انقلاب بغداد",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 13,
+  "set": "map",
+  "light": "dawn",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.3,
+    33.3
+   ],
+   "span": 10,
+   "highlight": [],
+   "red": [
+    "IRQ"
+   ],
+   "dim": [
+    "JOR"
+   ]
+  }
+ },
+ {
+  "scene": 5,
+  "start": 14,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    25.0,
+    28.0
+   ],
+   "span": 35,
+   "highlight": [
+    "LBY",
+    "SYR",
+    "EGY"
+   ],
+   "red": [],
+   "dim": []
+  },
+  "card": {
+   "date": "1971",
+   "title": "اتحاد الجمهوريات",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "fx": [
+   "flags"
+  ],
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "map",
+  "light": "smoke",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    25.0,
+    28.0
+   ],
+   "span": 30,
+   "highlight": [],
+   "red": [
+    "LBY"
+   ],
+   "dim": [
+    "EGY",
+    "SYR"
+   ]
+  }
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    11.0,
+    33.0
+   ],
+   "span": 15,
+   "highlight": [
+    "LBY",
+    "TUN"
+   ],
+   "red": [],
+   "dim": []
+  }
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "palace",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "12 يناير 1974",
+   "title": "الجمهورية العربية الإسلامية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 7,
+  "set": "council",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 8,
+  "set": "room",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "radio"
+  ],
+  "card": {
+   "date": "بعد 84 ساعة",
+   "title": "تجميد الوثيقة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 9,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 10,
+  "set": "map",
+  "light": "smoke",
+  "cam": "orbit",
+  "fx": [
+   "smoke"
+  ],
+  "crowd": 0,
+  "map": {
+   "focus": [
+    44.0,
+    15.0
+   ],
+   "span": 12,
+   "highlight": [
+    "YEM"
+   ],
+   "red": [],
+   "dim": []
+  },
+  "card": {
+   "date": "22 مايو 1990",
+   "title": "الوحدة اليمنية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 11,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "aerial",
+  "fx": [
+   "ships"
+  ],
+  "crowd": 0,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "date": "1968",
+   "title": "الانسحاب البريطاني",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 2,
+  "set": "room",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "desert",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "uae"
+   },
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "uae"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "uae"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "uae"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "desert",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "uae"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "uae"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "date": "فبراير 1968",
+   "title": "اجتماع سميح",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 8,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "point",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "uae"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 10,
+  "set": "council",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "uae"
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "uae"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 11,
+  "set": "map",
+  "light": "golden",
+  "cam": "crane",
+  "fx": [
+   "flags"
+  ],
+  "crowd": 0,
+  "map": {
+   "focus": [
+    54.5,
+    24.0
+   ],
+   "span": 8,
+   "highlight": [
+    "ARE"
+   ],
+   "red": [],
+   "dim": []
+  },
+  "card": {
+   "date": "2 ديسمبر 1971",
+   "title": "قيام دولة الإمارات",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 12,
+  "set": "city",
+  "light": "day",
+  "cam": "orbit",
+  "fx": [
+   "flags"
+  ],
+  "cast": [
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "uae"
+   },
+   {
+    "role": "kid",
+    "act": "wave",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "uae"
+   }
+  ],
+  "crowd": 12,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    50.0,
+    24.0
+   ],
+   "span": 22,
+   "highlight": [
+    "ARE",
+    "BHR",
+    "SAU",
+    "OMN",
+    "QAT",
+    "KWT"
+   ],
+   "red": [],
+   "dim": []
+  },
+  "card": {
+   "date": "25 مايو 1981",
+   "title": "مجلس التعاون الخليجي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 2,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "pan",
+  "fx": [
+   "ships",
+   "flashes"
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "track",
+  "fx": [
+   "ships"
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 8,
+  "start": 4,
+  "set": "council",
+  "light": "golden",
+  "cam": "push",
+  "fx": [
+   "flags"
+  ],
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "uae"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "25 مايو 1981",
+   "title": "قيع الميثاق",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 6,
+  "set": "council",
+  "light": "day",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 7,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    57.0,
+    23.5
+   ],
+   "span": 10,
+   "highlight": [
+    "OMN"
+   ],
+   "red": [],
+   "dim": [],
+   "pins": [
+    {
+     "at": [
+      56.5,
+      26.2
+     ],
+     "label": "مضيق هرمز"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "start": 8,
+  "set": "sea",
+  "light": "golden",
+  "cam": "crane",
+  "fx": [
+   "ships"
+  ],
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 10,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "kuwait"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 12,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 13,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    48.0,
+    26.0
+   ],
+   "span": 18,
+   "highlight": [
+    "ARE",
+    "BHR",
+    "SAU",
+    "OMN",
+    "QAT",
+    "KWT"
+   ],
+   "red": [],
+   "dim": []
+  },
+  "card": {
+   "date": "1982",
+   "title": "درع الجزيرة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "title",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "card": {
+   "title": "مقارنة التجارب",
+   "sub": "القومية vs التدرج",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "room",
+  "light": "smoke",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "council",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "saudi"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 5,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    50.0,
+    24.0
+   ],
+   "span": 20,
+   "highlight": [
+    "ARE",
+    "BHR",
+    "SAU",
+    "OMN",
+    "QAT",
+    "KWT"
+   ],
+   "red": [],
+   "dim": []
+  }
+ },
+ {
+  "scene": 9,
+  "start": 7,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 8,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 9,
+  "set": "desert",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 11,
+  "set": "city",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "map",
+  "light": "golden",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    50.0,
+    24.0
+   ],
+   "span": 22,
+   "highlight": [
+    "ARE",
+    "BHR",
+    "SAU",
+    "OMN",
+    "QAT",
+    "KWT"
+   ],
+   "red": [],
+   "dim": []
+  },
+  "card": {
+   "title": "درس التاريخ",
+   "sub": "الواقعية والسيادة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "pan",
+  "fx": [
+   "smoke"
+  ],
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "sea",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 6,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "noroad"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 8,
+  "set": "map",
+  "light": "dawn",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    57.5,
+    23.0
+   ],
+   "span": 6,
+   "highlight": [
+    "OMN"
+   ],
+   "red": [],
+   "dim": [],
+   "pins": [
+    {
+     "at": [
+      57.3,
+      23.1
+     ],
+     "label": "الجبل الأخضر"
+    }
+   ]
+  },
+  "card": {
+   "date": "1957-1959",
+   "title": "حرب الجبل الأخضر",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 9,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "orbit",
+  "fx": [
+   "smoke"
+  ],
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 10,
+  "start": 10,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2
+ },
+ {
+  "scene": 10,
+  "start": 12,
+  "set": "title",
+  "light": "night",
+  "cam": "pull",
+  "crowd": 0,
+  "card": {
+   "title": "قريباً",
+   "sub": "ما وراء الحكاية",
+   "pos": "center"
+  }
+ }
+]
