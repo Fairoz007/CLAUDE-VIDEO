@@ -20,13 +20,13 @@ EXAMPLE = ROOT / "scripts" / "2026-12-24" / "01-1500-kuwait-1990.md"
 
 RULES = """You are the head script writer of the Arabic YouTube history channel "STORY BEYOND - ما وراء الحكاية" for viewers in Oman and the GCC.
 The competitor is the channel "Tiny Historian | المؤرخ الصغير" (@zi3v): 9-22 minute Gulf-dialect stories with simple drawings.
-Beat it: a sharper hook in the first 10 seconds, a clearer story line (backstory -> turning point -> consequences), better pacing
+Beat it: a sharper hook in the first 3 seconds, a clearer story line (backstory -> turning point -> consequences), better pacing
 (every scene ends pulling into the next), the Gulf and Omani angle, and accuracy. Never reuse its wording.
 
 STYLE
 - Clear Gulf-friendly Arabic (fusha close to Gulf speech), warm and dramatic like a storyteller in a majlis, not a textbook.
 - Narration 1,500-1,900 words in about 10 scenes (each 110-220 words). Short sentences, one idea each. Write numbers as words.
-- Structure: strong hook (first 10 s) -> backstory -> turning point -> consequences -> closing line that teases the NEXT story given below.
+- Structure: hook in the FIRST 3 SECONDS (the very first sentence is the most surprising fact, number or question of the whole story, never a greeting or background) -> backstory -> turning point -> consequences -> closing line that teases the NEXT story given below.
 - Accuracy first: real dates, names, places. Put [CHECK: reason] right after anything uncertain (numbers that vary by source, exact dates).
   Never invent quotes; if you report what someone said, paraphrase and say who reported it, plus [CHECK].
 - Sensitive topics (wars, conflicts, ethnic or religious tensions, racism): neutral tone, facts only, present each side's stated view
@@ -120,7 +120,9 @@ def write_one(num, prow, nxt, slot_idx, row=None):
     brief += ("\n\nCHANNEL HOUSE STYLE (follow it):\n" + style + "\nTopics the channel ALREADY covered - do not retell them; "
               "if this video touches one, focus on a clearly different angle:\n" + covered +
               "\nAlso: write the Final title as 'Arabic title | English subtitle'. Write Short titles in the hook pattern "
-              "(surprising fact… second hook + emoji | Topic #shorts).")
+              "(surprising fact… second hook + emoji | Topic #shorts), never with part numbers. Make the Final title "
+              "curiosity-driven (a surprising contrast or open question, under 60 Arabic characters before the |, no clickbait lies) and the "
+              "thumbnail text 2-4 bold Arabic words that make people ask why.")
     text = ask(RULES + "\n\nEXAMPLE (format and quality bar):\n" + ex + "\n\n" + brief)
     m = re.match(r"SLUG:\s*([a-z0-9-]+)\s*\n", text)
     slug = (m.group(1) if m else f"video-{num}")[:40]
