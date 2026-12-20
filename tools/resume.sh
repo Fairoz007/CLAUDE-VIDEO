@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Restart production if the machine restarted (idempotent). Prints a short status line.
 cd "$(dirname "$0")/.."; mkdir -p output
+[ -f output/PAUSED ] && { echo "paused (output/PAUSED)"; exit 0; }
 # A worker that owns only some date folders keeps them in output/SB_DATES (e.g. "2026-12-25"); it writes no scripts.
 [ -f output/SB_DATES ] && export SB_DATES=$(cat output/SB_DATES) SB_NO_FALLBACK=1
 [ -f output/SB_STYLE ] && export SB_STYLE=$(cat output/SB_STYLE)
