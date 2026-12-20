@@ -1,0 +1,267 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "palace",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "surprised",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "title": "صدمة غير متوقعة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "council",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "city",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "neutral",
+    "x": 2,
+    "z": 1,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "palace",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "sit",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "city",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "البحث عن الحقيقة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "room",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "sad",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "sit",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "room",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "worried",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "title": "حماية الأسرة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "city",
+  "light": "dawn",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "towers"
+  ]
+ }
+]
