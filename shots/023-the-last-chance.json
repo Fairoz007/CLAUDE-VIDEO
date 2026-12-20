@@ -1,0 +1,170 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "sad",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "title": "انكسار الثقة",
+   "sub": "قصة اجتماعية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "room",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "sad",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "خيوط الشك",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "council",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "sad",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "card": {
+   "title": "بعد عام كامل",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "sad",
+    "x": -2,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "towers",
+   "palms"
+  ]
+ }
+]
