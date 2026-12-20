@@ -15,7 +15,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from gemini_tts import call  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-MODELS = ["gemini-3.8-flash", "gemini-flash-latest", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"]
+MODELS = ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-flash-latest", "gemini-3.5-flash-lite"]
 EXAMPLE = ROOT / "scripts" / "2026-12-24" / "01-1500-kuwait-1990.md"
 
 RULES = """You are the head script writer of the Arabic YouTube history channel "STORY BEYOND - ما وراء الحكاية" for viewers in Oman and the GCC.
@@ -91,9 +91,11 @@ def ask(prompt):
 
 def write_topic(title_line, folder_date, slot_idx, nxt):
     """Free topic (not in the plan sheet), Genius History format: rise / fall / why it still exists."""
-    ar, _, en = [x.strip() for x in title_line.partition("|")]
+    parts = [x.strip() for x in title_line.split("|")]
+    ar, en = parts[0], (parts[1] if len(parts) > 1 else "")
+    extra = parts[2] if len(parts) > 2 else ""
     row = {"Story Beyond title": f"{ar} | {en}", "Hook (first 3 sec)": "(write a strong hook)",
-           "Outline": "Tell the story of this empire/country/city: origins, why it rose, its golden age, the turning point, why it fell (or why it still exists), what remains today. Gulf/Arab angle where it fits.",
+           "Outline": extra or "Tell the story of this empire/country/city: origins, why it rose, its golden age, the turning point, why it fell (or why it still exists), what remains today. Gulf/Arab angle where it fits.",
            "Shorts to cut (A | B | C)": "three hook-style Shorts from the strongest scenes",
            "Why it beats the original": "Arabic, Gulf-friendly, original, accurate, sharper hook and pacing", "Risk": "Low",
            "Risk note": "Neutral and respectful to every people and faith."}
@@ -160,6 +162,9 @@ def main():
         for k, line in enumerate(lines):
             ar = line.split("|")[0].strip()
             key = re.sub(r"[^\w]", "", ar)[:20]
+            idx = (ROOT / "scripts" / "INDEX.md").read_text(encoding="utf-8")
+            if ar in idx:
+                continue  # already drafted
             if key in re.sub(r"[^\w\n]", "", claims):
                 continue
             if subprocess.run(["python3", str(ROOT / "tools/claimed.py"), "text", ar]).returncode == 0:

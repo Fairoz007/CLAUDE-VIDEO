@@ -10,4 +10,4 @@ voice/
 studio/public/*/mix_raw.wav
 studio/public/*/*.wav
 __pycache__/
-__pycache__/
+stick3d/

@@ -24,7 +24,7 @@ for out in sorted((ROOT / "output").glob("*/")):
     qa = " ".join(p.read_text(errors="ignore") for p in (log, fin) if p.exists())
     if "glitch frames: 0 []" not in qa: continue
     meta = out / f"{stem}.metadata.json"
-    title = json.loads(meta.read_text())["title"] if meta.exists() else stem
+    title = (json.loads(meta.read_text())["title"] if meta.exists() else stem).replace(" | ", " — ").replace("|", "—")
     if norm(title) in {norm(t) for s, (t, _) in rows.items() if s != stem}: continue  # duplicate topic
     rows.setdefault(stem, (title, subprocess.run(["date", "-u", "+%F"], capture_output=True, text=True).stdout.strip()))
 lines = ["# STORY BEYOND – progress to 100 unique long videos", "",

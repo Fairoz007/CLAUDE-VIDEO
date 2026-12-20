@@ -37,7 +37,7 @@ def main():
     crop = "crop=1920:905:0:0," if os.environ.get("SB_STYLE") == "3d" else ""  # 3D frames carry their own caption band at the bottom
     video = ROOT / "output" / stem / f"{stem}_clean.mp4"  # no burned captions
     out = ROOT / "output" / stem / "shorts"; out.mkdir(parents=True, exist_ok=True)
-    shorts = re.findall(r"### Short ([A-Z])(?: \([^)]*\))?:\s*(.+?)\n- \*\*From:\*\* Scenes? (\d+)", md)
+    shorts = re.findall(r"### Short ([A-Z])(?: \([^)]*\))?:\s*(.+?)\n(?:(?!###).*\n){0,6}?- \*\*From:\*\* Scenes? (\d+)", md)
     sents = tl["sentences"]
     used = set(); nscenes = max(s["scene"] for s in sents)
     for key, title, scene in shorts:

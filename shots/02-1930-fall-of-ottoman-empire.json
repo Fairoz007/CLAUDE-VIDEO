@@ -1,0 +1,1302 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "map",
+  "light": "night",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    35.0,
+    30.0
+   ],
+   "span": 35,
+   "highlight": [
+    "TUR"
+   ],
+   "red": [
+    "GRC",
+    "SRB",
+    "ROU"
+   ]
+  },
+  "card": {
+   "title": "سقوط الإمبراطورية العثمانية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "council",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "sea",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "map",
+  "light": "smoke",
+  "cam": "pan",
+  "map": {
+   "focus": [
+    28.97,
+    41.0
+   ],
+   "span": 30,
+   "highlight": [
+    "TUR"
+   ],
+   "red": [
+    "GRC"
+   ]
+  },
+  "card": {
+   "title": "رجل أوروبا المريض",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "city",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 7,
+  "set": "title",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "dawn",
+  "cam": "track",
+  "map": {
+   "focus": [
+    32.8,
+    39.9
+   ],
+   "span": 20,
+   "pins": [
+    {
+     "at": [
+      32.8,
+      39.9
+     ],
+     "label": "الأناضول"
+    }
+   ]
+  },
+  "card": {
+   "date": "١٢٩٩ م",
+   "title": "تأسيس الإمارة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "desert",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "map": {
+   "focus": [
+    28.97,
+    41.0
+   ],
+   "span": 15,
+   "highlight": [
+    "TUR"
+   ],
+   "pins": [
+    {
+     "at": [
+      28.97,
+      41.0
+     ],
+     "label": "القسطنطينية"
+    }
+   ]
+  },
+  "card": {
+   "date": "١٤٥٣ م",
+   "title": "فتح القسطنطينية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "happy",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "props": [
+   "mosque"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "fx": [
+   "convoy"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 8,
+  "set": "sea",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    53.5,
+    25.5
+   ],
+   "span": 15,
+   "highlight": [
+    "SAU",
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      47.9,
+      30.5
+     ],
+     "label": "البصرة"
+    }
+   ]
+  },
+  "card": {
+   "title": "صراع الخليج العربي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   }
+  ],
+  "fx": [
+   "ships",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "sea",
+  "light": "day",
+  "cam": "orbit",
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "desert",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "man",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "wave",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "card": {
+   "date": "١٦٥٠ م",
+   "title": "تحرير مسقط",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 7,
+  "set": "council",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "worried",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "map",
+  "light": "smoke",
+  "cam": "push",
+  "map": {
+   "focus": [
+    16.37,
+    48.2
+   ],
+   "span": 12,
+   "pins": [
+    {
+     "at": [
+      16.37,
+      48.2
+     ],
+     "label": "فيينا"
+    }
+   ]
+  },
+  "card": {
+   "date": "١٦٨٣ م",
+   "title": "حصار فيينا",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "sad",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "١٦٩٩ م",
+   "title": "معاهدة كارلوفيتس",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 6,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "map": {
+   "focus": [
+    18.4,
+    -33.9
+   ],
+   "span": 35,
+   "arrows": [
+    {
+     "from": [
+      10.0,
+      50.0
+     ],
+     "to": [
+      60.0,
+      -10.0
+     ],
+     "color": "#c0392b"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "room",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "worried",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 8,
+  "set": "council",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "worried",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "worried",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "card": {
+   "title": "رجل أوروبا المريض",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 2,
+  "set": "map",
+  "light": "smoke",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    23.7,
+    37.9
+   ],
+   "span": 18,
+   "highlight": [
+    "GRC"
+   ],
+   "red": [
+    "BGR",
+    "ROU"
+   ]
+  }
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "room",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "١٨٣٩ م",
+   "title": "عهد التنزيمات",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "council",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "worried",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "room",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "١٨٨١ م",
+   "title": "إدارة الديون العمومية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 9,
+  "set": "palace",
+  "light": "night",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 4
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "card": {
+   "date": "١٨٧٦ م",
+   "title": "السلطان عبد الحميد الثاني",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "council",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "cheer",
+    "face": "happy",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "man",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 8,
+  "card": {
+   "date": "١٩٠٨ م",
+   "title": "إعادة الدستور",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "palace",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "council",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "worried",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 7,
+  "set": "city",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "sad",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "map",
+  "light": "smoke",
+  "cam": "push",
+  "map": {
+   "focus": [
+    28.97,
+    41.0
+   ],
+   "span": 25,
+   "red": [
+    "TUR",
+    "IRQ",
+    "EGY"
+   ]
+  },
+  "card": {
+   "date": "١٩١٤-١٩١٨ م",
+   "title": "الحرب العالمية الأولى",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "council",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "desert",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "worried",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "fx": [
+   "tanks",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 6,
+  "set": "city",
+  "light": "smoke",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "nurse",
+    "act": "stand",
+    "face": "worried",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "soldier",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "card": {
+   "title": "معركة كوت العمارة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "desert",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "saudi"
+   },
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "neutral",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "card": {
+   "date": "١٩١٦ م",
+   "title": "الثورة العربية الكبرى",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 8,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "room",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "card": {
+   "date": "١٩١٨ م",
+   "title": "هدنة مودروس",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "fx": [
+   "ships",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "map": {
+   "focus": [
+    38.0,
+    34.0
+   ],
+   "span": 18,
+   "highlight": [
+    "SYR",
+    "IRQ"
+   ],
+   "red": [
+    "TUR"
+   ]
+  },
+  "card": {
+   "date": "١٩١٦ م",
+   "title": "اتفاقية سايكس بيكو",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "map",
+  "light": "smoke",
+  "cam": "push",
+  "map": {
+   "focus": [
+    28.97,
+    41.0
+   ],
+   "span": 15,
+   "red": [
+    "TUR"
+   ]
+  },
+  "card": {
+   "date": "١٩٢٠ م",
+   "title": "معاهدة سيفر",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 6,
+  "set": "palace",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "card": {
+   "title": "حرب الاستقلال",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "council",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "card": {
+   "date": "١ نوفمبر ١٩٢٢ م",
+   "title": "إلغاء السلطنة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "room",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "١٩٢٣ م",
+   "title": "معاهدة لوزان",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 5,
+  "set": "council",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "card": {
+   "date": "٣ مارس ١٩٢٤ م",
+   "title": "إلغاء الخلافة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "orbit",
+  "map": {
+   "focus": [
+    35.0,
+    30.0
+   ],
+   "span": 30,
+   "highlight": [
+    "TUR",
+    "SAU",
+    "EGY",
+    "IRQ",
+    "SYR"
+   ]
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "city",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "stand",
+    "face": "happy",
+    "x": 1,
+    "z": 3
+   }
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "desert",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 6,
+  "set": "sea",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": 0,
+    "z": 3
+   }
+  ],
+  "fx": [
+   "ships"
+  ],
+  "card": {
+   "title": "البرتغاليون في الخليج",
+   "sub": "الحلقة المقبلة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 7,
+  "set": "desert",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 8,
+  "set": "title",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 3
+   }
+  ]
+ }
+]

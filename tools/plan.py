@@ -13,7 +13,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from gemini_tts import call, scenes_of  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-TEXT_MODELS = ["gemini-2.5-flash", "gemini-3.8-flash", "gemini-flash-latest", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash-lite"]
+TEXT_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-flash-latest", "gemini-3.5-flash-lite"]
 
 MENU = {
     "set": ["map", "city", "desert", "room", "council", "sea", "palace", "title"],

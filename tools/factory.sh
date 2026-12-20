@@ -30,7 +30,9 @@ prep_worker() {
 render_worker() {
   while true; do
     did=0
+    if [ -f output/PAUSE_RENDER ]; then sleep 300; continue; fi  # waiting for the new 3D style to be set up
     for s in $(scripts); do
+      [ -f output/PAUSE_RENDER ] && break  # hold takes effect between videos, not only at the end of a pass
       stem=$(basename "$s" .md)
       [ -f "output/$stem/.prepared" ] || continue
       [ -f "output/$stem/$stem.mp4" ] && continue

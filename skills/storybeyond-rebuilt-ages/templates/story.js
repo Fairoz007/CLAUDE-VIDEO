@@ -129,6 +129,15 @@ const ZONES = {};
   for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), d = Math.hypot(x, y); p.setZ(i, (Math.sin(x * 0.07 + y * 0.03) * 1.6 + Math.sin(x * 0.021 - y * 0.05) * 2.4) * Math.min(1, Math.max(0, (d - 16) / 30))); }
   sg.computeVertexNormals(); const sand = new THREE.Mesh(sg, pbr("aerial_sand", 60, 60, 0xd2ae7e)); sand.rotation.x = -Math.PI / 2; sand.receiveShadow = true; g.add(sand);
   const track = new THREE.Mesh(new THREE.PlaneGeometry(6, 300), pbr("road_damaged", 1.5, 60, 0xb8986c)); track.rotation.x = -Math.PI / 2; track.position.set(0, 0.02, 0); track.rotation.z = Math.PI / 2; g.add(track); g.userData.road = track;
+  // rocks and dry shrubs scattered over the dunes: landmarks, so camera moves read as motion (plain night sand looked still)
+  { const hgt = (x, z) => { const y = -z, d = Math.hypot(x, y); return (Math.sin(x * 0.07 + y * 0.03) * 1.6 + Math.sin(x * 0.021 - y * 0.05) * 2.4) * Math.min(1, Math.max(0, (d - 16) / 30)); };
+    const rr = rng(4242), m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler();
+    const rocks = new THREE.InstancedMesh(new THREE.DodecahedronGeometry(1, 0), M(0x7d6450, 0.95), 700), bush = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 0), M(0x5a5230, 1), 260);
+    for (const [im, N, s0, s1] of [[rocks, 700, 0.15, 0.9], [bush, 260, 0.25, 0.6]]) for (let i = 0; i < N; i++) { let x, z;
+      do { x = (rr() - 0.5) * 300; z = (rr() - 0.5) * 300; } while (Math.abs(z) < 4 || (Math.abs(x) < 5.5 && Math.abs(z) < 40) || (Math.abs(x) < 11 && z > -20 && z < -4));
+      const sc = s0 + rr() * (s1 - s0); e.set(rr() * 3, rr() * 6, rr() * 3); q.setFromEuler(e);
+      m4.compose(V(x, hgt(x, z) + sc * 0.25, z), q, V(sc * (0.8 + rr() * 0.6), sc * (im === bush ? 0.7 : 0.45), sc * (0.8 + rr() * 0.6))); im.setMatrixAt(i, m4); }
+    rocks.receiveShadow = bush.receiveShadow = true; g.add(rocks, bush); }
   // tent (only with props tent / majlis) at z=-10
   const tent = new THREE.Group(); g.add(tent); g.userData.tent = tent; tent.position.set(0, 0, -12);
   const weave = canvasTex(512, 512, (c) => { const r = rng(3); for (let y = 0; y < 512; y += 4) { const b = 34 + r() * 22; c.fillStyle = `rgb(${b + 26},${b + 14},${b + 2})`; c.fillRect(0, y, 512, 4); } for (let y = 0; y < 512; y += 64) { c.fillStyle = "rgba(150,110,60,.55)"; c.fillRect(0, y, 512, 6); } });
@@ -170,12 +179,17 @@ const ZONES = {};
   const wm = new THREE.ShaderMaterial({ uniforms: { uT: { value: 0 }, uC: { value: new THREE.Color(0x1f6f8b) } }, fog: false,
     vertexShader: "uniform float uT; varying vec3 vP; void main(){ vec3 p=position; p.z+=sin(p.x*.3+uT*1.2)*.25+cos(p.y*.25+uT)*.25; vP=p; gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.); }",
     fragmentShader: "uniform vec3 uC; uniform float uT; varying vec3 vP; void main(){ float s=.5+.5*sin(vP.x*1.7+vP.y*1.3+uT*2.); vec3 c=uC*(.75+.35*s); c+=vec3(.9,.8,.6)*pow(s,24.)*.4; gl_FragColor=vec4(c,1.); }" });
-  const water = new THREE.Mesh(new THREE.PlaneGeometry(800, 800, 200, 200), wm); water.rotation.x = -Math.PI / 2; g.add(water); g.userData.water = wm;
+  const water = new THREE.Mesh(new THREE.PlaneGeometry(800, 800, 200, 200), wm); water.rotation.x = -Math.PI / 2; water.position.y = -0.6; g.add(water); g.userData.water = wm;
+  // wooden jetty where the cast stands (without it they walked on the water); water sits 0.6 m lower so waves never break through
+  { const wood = M(0x8a5a32, 0.85), dark = M(0x5a3a1e, 0.9); box(20, 0.3, 16, wood, 0, -0.15, 2, g);
+    for (let i = -10; i <= 10; i += 1.25) box(0.08, 0.02, 16, dark, i, 0.005, 2, g); // plank lines
+    for (const x of [-9.8, -4.9, 0, 4.9, 9.8]) for (const z of [-5.8, 9.8]) box(0.35, 2.2, 0.35, dark, x, -1, z, g); // piles
+    for (const x of [-9.8, 0, 9.8]) box(0.15, 1, 0.15, dark, x, 0.5, -5.8, g); box(19.6, 0.12, 0.12, dark, 0, 1, -5.8, g); } // low rail on the sea side
   const dhow = () => { const d = new THREE.Group(); const hull = new THREE.Mesh(new THREE.CylinderGeometry(1.3, 0.6, 9, 12, 1, false, 0, Math.PI), M(0x7a4a26, 0.8)); hull.rotation.set(0, 0, Math.PI / 2); hull.rotation.x = Math.PI; hull.position.y = 0.9; d.add(hull);
     box(8.6, 0.12, 2.4, M(0x9a6a3a), 0, 0.95, 0, d); const mast = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.1, 9, 8), M(0x5a3e22)); mast.position.y = 5.4; d.add(mast);
     const sail = new THREE.Mesh(new THREE.BufferGeometry().setFromPoints([V(-4, 3, 0), V(3.5, 9, 0), V(2.6, 1.6, 0)]), M(0xf2e6cc, 0.9, { side: THREE.DoubleSide })); sail.geometry.computeVertexNormals(); d.add(sail); return d; };
   const dhows = []; for (let i = 0; i < 4; i++) { const d = dhow(); d.position.set(-14 + i * 10, 0, -6 - i * 7); d.rotation.y = 0.3 * i; g.add(d); dhows.push(d); } g.userData.dhows = dhows;
-  const ships = new THREE.Group(); g.add(ships); g.userData.ships = ships; for (let i = 0; i < 2; i++) { const s = new THREE.Group(); box(22, 3, 4, M(0x6a7078, 0.5), 0, 1.4, 0, s); box(6, 4, 3, M(0x7a8088, 0.5), -2, 4.5, 0, s); s.position.set(-30 + i * 40, 0, -60 - i * 20); ships.add(s); }
+  const ships = new THREE.Group(); ships.position.y = -0.6; g.add(ships); g.userData.ships = ships; for (let i = 0; i < 2; i++) { const s = new THREE.Group(); box(22, 3, 4, M(0x6a7078, 0.5), 0, 1.4, 0, s); box(6, 4, 3, M(0x7a8088, 0.5), -2, 4.5, 0, s); s.position.set(-30 + i * 40, 0, -60 - i * 20); ships.add(s); }
 }
 // MAP (x=-4000): Natural Earth countries, Arabic labels, arrows, pins
 const MAPZ = new THREE.Group(); MAPZ.position.set(-4000, 0, 0); scene.add(MAPZ); ZONES.map = MAPZ;
@@ -205,29 +219,64 @@ function person(role, idx) { if (OLD) role = OLD_ROLE[role] ?? role; const key =
 const SHOTS = PLAN.shots;
 const zoneOf = (s) => (s.set === "map" ? "map" : ["room", "council", "palace"].includes(s.set) ? "interior" : s.set === "sea" ? "sea" : s.set === "desert" || s.set === "title" ? "desert" : "city");
 const WALK = 1.15;
+// Continuous motion (owner's request 2026-12-18): walkers walk for the WHOLE shot (never stop and stand mid-shot), the camera
+// follows them, and every camera move keeps a non-zero speed from the first frame to the last (no ease-to-zero holds).
+const glide = (x) => { const k = Math.max(0, Math.min(1, x)); return 0.85 * k + 0.15 * ease(k); }; // speed never below 85% of mean
 function castLayout(sh, si) {
-  const cast = sh.cast ?? []; const n = cast.length; const r = rng((sh.seed ?? si) * 13 + 7);
-  return cast.map((c, i) => { const x = c.x ?? (i - (n - 1) / 2) * 1.6, z = c.z ?? 0; const walks = c.act === "walk" || c.act === "run";
-    const dir = r() < 0.5 ? -1 : 1; return { c, i, x0: walks ? x - dir * 2.2 : x, z0: z, x1: walks ? x + dir * 2.2 : x, walks }; });
+  // FULL MOTION (owner, 2026-12-18): every character travels for the whole shot; nobody stands in one place.
+  // The cast moves as a group (formation kept) at the group pace: run 2.3 m/s if anyone runs, walk 1.15 if anyone walks,
+  // otherwise a stroll (0.7 m/s) while they talk/point/look worried. Open sets: along the road toward (70%) or away from
+  // the camera; small sets: sideways across, slowed to fit (never below 0.45 m/s).
+  // a set with nobody in it reads as a still frame (title/empty shots): a lone figure walks the road instead
+  const lone = !sh.cast?.length; const cast = lone ? [{ role: "man", act: "walk", x: 0.6, z: -4 }] : sh.cast; const n = cast.length; const r = rng((sh.seed ?? si) * 13 + 7); const dur = Math.max(0.5, sh.to - sh.from);
+  const zone = zoneOf(sh); const along = zone === "city" || zone === "desert"; const toward = r() < 0.7 && !lone; const side = r() < 0.5 ? -1 : 1; // the lone figure walks away into the distance
+  const halfW = zone === "interior" ? 16 : zone === "sea" ? 3 : 14; // room to walk sideways in this set
+  let v = cast.some((c) => c.act === "run") ? WALK * 2 : cast.some((c) => c.act === "walk") ? WALK : 0.7;
+  const pts = cast.map((c, i) => [c.x ?? (i - (n - 1) / 2) * 1.6, c.z ?? 0]);
+  if (along) { const L = v * dur, dir = toward ? 1 : -1; // centred on the planned spots at mid-shot
+    return cast.map((c, i) => ({ c, i, x0: pts[i][0], z0: pts[i][1] - dir * L / 2, dx: 0, dz: dir, v, walks: true, lone })); }
+  v = Math.max(0.45, Math.min(v, (2 * halfW - 3) / dur)); const L = v * dur; const fwd = side > 0;
+  return cast.map((c, i) => { const x0 = Math.max(-halfW, Math.min(halfW - L, pts[i][0] - L / 2));
+    return { c, i, x0: fwd ? x0 : x0 + L, z0: pts[i][1], dx: fwd ? 1 : -1, dz: 0, v, walks: true, lone }; });
 }
+const posAt = (l, lt) => [l.x0 + l.dx * l.v * lt, l.z0 + l.dz * l.v * lt];
 function camFor(sh, si, t, lay) {
-  const dur = sh.to - sh.from, u = ease((t - sh.from) / dur), r = rng((sh.seed ?? si) * 17 + 5); const side = r() < 0.5 ? -1 : 1;
+  const dur = sh.to - sh.from, lt = t - sh.from, u = glide(lt / dur), r = rng((sh.seed ?? si) * 17 + 5); const side = r() < 0.5 ? -1 : 1;
+  const amt = Math.max(0.8, Math.min(1.6, dur / 8)); // longer shots travel further, so the speed stays visible
   if (sh.set === "map") { const f = sh.map?.focus ?? [47, 29]; const [fx, fz] = P(f); const span = Math.max(8, sh.map?.span ?? 14); const d = span * UNIT * 1.2;
-    const c = V(fx - 4000, 0, fz); const mv = sh.cam === "pull" ? 1 - u : u; return { pos: c.clone().add(V(side * d * 0.05, d * (0.95 - 0.12 * mv), d * (0.6 - 0.1 * mv))), look: c.clone().add(V(0, 0, -span * 0.12)), fov: 40 }; }
+    const c = V(fx - 4000, 0, fz); const mv = sh.cam === "pull" ? 1 - u : u; // map: real push/pull + slide + slow orbit (a flat map needs a big move to read as moving)
+    const off = V(side * d * 0.22 * (u - 0.5), d * (1.05 - 0.38 * amt * mv), d * (0.66 - 0.26 * amt * mv)).applyAxisAngle(V(0, 1, 0), side * 0.22 * (u - 0.5));
+    return { pos: c.clone().add(off), look: c.clone().add(V(side * d * 0.08 * (u - 0.5), 0, -span * 0.12)), fov: 40 }; }
   const zx = ZONES[zoneOf(sh)].position.x;
-  let cx = 0, cz = 0; if (lay.length) { lay.forEach((l) => { cx += (l.x0 + l.x1) / 2; cz += l.z0; }); cx /= lay.length; cz /= lay.length; }
-  const n = lay.length; const dist = n ? 4.8 + n * 0.9 + r() * 1.6 : 14 + r() * 6; const ang = (r() - 0.5) * 1.0;
-  const tgt = V(zx + cx, n ? 1.35 : 2.4, cz); let pos = tgt.clone().add(V(Math.sin(ang) * dist, n ? 1.5 + r() * 0.8 : 3.5 + r() * 2, Math.cos(ang) * dist)); let look = tgt.clone();
+  // (approach toward the lens is capped at 2.5 m)
+  // framing centre: the cast's mid-shot spot plus part of their travel, so they visibly move THROUGH the frame (approach,
+  // recede or cross by up to ~3.5 m) while the camera travels with them; a fully locked follow looks like a still
+  const lone = lay[0]?.lone; const n = lone ? 0 : lay.length; let cx = 0, cz = 0;
+  if (lay.length) { const L = lay[0].v * dur, k = 1 - Math.min(0.5, (lay[0].dz > 0 ? 2.5 : 3.5) / Math.max(L, 0.01)); const ltF = dur / 2 + k * (lt - dur / 2);
+    lay.forEach((l) => { const [x, z] = posAt(l, ltF); cx += x; cz += z; }); cx /= lay.length; cz /= lay.length; }
+  const dist = n ? 4.8 + n * 0.9 + r() * 1.6 : 14 + r() * 6; let ang = (r() - 0.5) * 1.0;
+  if (lay[0]?.dz) ang *= 0.5; // walking toward/away: camera leads (or follows) down the road
+  // lone figure (empty/title set): eye-level follow ~10 m behind, whole figure in the lower third under the centre card
+  const tgt = V(zx + cx, lone ? 2.6 : n ? 1.35 : 2.4, cz); const hgt = n ? 1.5 + r() * 0.8 : 3.5 + r() * 2;
+  let pos = tgt.clone().add(lone ? V(Math.sin(ang) * 10, 0, Math.cos(ang) * 10) : V(Math.sin(ang) * dist, hgt, Math.cos(ang) * dist)); let look = tgt.clone(); if (lone) look.y -= 0.75; // tilt down: whole figure below the card
   const toT = look.clone().sub(pos);
-  switch (sh.cam ?? ["push", "orbit", "pan", "crane"][Math.floor(r() * 4)]) {
-    case "push": pos.addScaledVector(toT, 0.22 * u); break;
-    case "pull": pos.addScaledVector(toT, 0.22 * (1 - u)); break;
-    case "orbit": { const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * 0.45 * (u - 0.5)); pos = look.clone().add(off); break; }
-    case "pan": case "track": { const d = side * (sh.cam === "track" ? 7 : 4) * (u - 0.5); pos.x += d; look.x += d * 0.8; break; }
+  let cam = sh.cam ?? ["push", "orbit", "pan", "crane"][Math.floor(r() * 4)]; if (cam === "push" && lay[0]?.dz > 0 && !lone) cam = "pull"; // cast coming toward us: back away, don't push into them
+  switch (cam) {
+    // push/pull travel at least ~0.4 m/s (a slow push on a plain wall, or a pull matching cast walking in, measured as a hold); never past half the distance
+    case "push": pos.addScaledVector(toT, Math.min(0.5, Math.max(0.24 * amt, (0.4 * dur) / Math.max(toT.length(), 0.1))) * u); break;
+    case "pull": pos.addScaledVector(toT, Math.min(0.5, Math.max(0.24 * amt, (0.4 * dur) / Math.max(toT.length(), 0.1))) * (1 - u)); break;
+    case "orbit": { const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * 0.5 * amt * (u - 0.5)); pos = look.clone().add(off); break; }
+    case "pan": case "track": { const d = side * (sh.cam === "track" ? 7 : 4) * amt * (u - 0.5); pos.x += d; look.x += d * (n ? 0.3 : 0.8); break; } // with cast: parallax track, subject stays in frame
     case "crane": pos.y += 4.5 * u - 1.2; pos.addScaledVector(toT, 0.08 * u); break;
-    case "aerial": { pos.y += 14; pos.addScaledVector(toT, -0.6); const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * 0.25 * u); pos = look.clone().add(off); break; }
+    case "aerial": { pos.y += 14; pos.addScaledVector(toT, -0.6); const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * 0.3 * amt * u); pos = look.clone().add(off); break; }
   }
-  return { pos, look, fov: n === 1 ? 32 : 36 };
+  // parallax: push/pull/crane also arc gently round the subject so the background slides; the lone figure in an empty/title
+  // set gets a slow orbit (a wide shot over plain ground otherwise reads as a still)
+  { const cm = sh.cam ?? "", arc = lone ? 0.6 : ["push", "pull", "crane", ""].includes(cm) ? 0.28 * amt : 0; // wider arc: the background must slide even when the cast keeps pace with the camera
+    if (arc) { const off = pos.clone().sub(look).applyAxisAngle(V(0, 1, 0), side * arc * (u - 0.5)); pos = look.clone().add(off); } }
+  // slow seeded drift (a few cm) so even a gentle move never reads as a locked-off still
+  const sd = (sh.seed ?? si) * 7.3; pos.x += (vnoise(t * 0.35 + sd) - 0.5) * 0.12; pos.y += (vnoise(t * 0.3 + sd + 40) - 0.5) * 0.08;
+  return { pos, look, fov: lone ? 34 : n === 1 ? 32 : 36 };
 }
 
 /* ================= post: bloom -> paint ================= */
@@ -291,7 +340,7 @@ window.renderAt = (t) => {
   if (z === "desert") { const d = ZONES.desert.userData; d.tent.visible = has("tent") || has("majlis") || (sh.cast ?? []).some((c) => c.act === "sit") || (sh.seed ?? si) % 3 === 0;
     d.wells.visible = has("wells"); d.sign.visible = has("sign_border"); d.road.visible = !has("noroad") && (has("convoy") || has("tanks") || has("road")); /* a dark strip across every desert shot read as a black band */ }
   if (z === "interior") { const d = ZONES.interior.userData; d.table.visible = sh.set !== "palace"; d.chairs.visible = sh.set === "council"; d.throne.visible = sh.set === "palace"; d.mapWall.visible = has("map_wall"); }
-  if (z === "sea") { ZONES.sea.userData.water.uniforms.uT.value = t; ZONES.sea.userData.ships.visible = has("ships"); ZONES.sea.userData.dhows.forEach((d, i) => { d.position.y = Math.sin(t * 1.3 + i) * 0.15; d.rotation.z = Math.sin(t * 0.9 + i * 2) * 0.04; }); }
+  if (z === "sea") { ZONES.sea.userData.water.uniforms.uT.value = t; ZONES.sea.userData.ships.visible = has("ships"); ZONES.sea.userData.dhows.forEach((d, i) => { d.position.y = -0.6 + Math.sin(t * 1.3 + i) * 0.15; d.rotation.z = Math.sin(t * 0.9 + i * 2) * 0.04; }); }
   if (z === "map" && lastMap !== si) { lastMap = si; const m = sh.map ?? {};
     for (const k in countryMats) countryMats[k].color.set((m.red ?? []).includes(k) ? 0xc0392b : (m.highlight ?? []).includes(k) ? 0xe8b54a : (m.dim ?? []).includes(k) ? 0xa89a86 : 0xe4d2a4);
     mapLabels.clear(); const f = m.focus ?? [47, 29], span = Math.max(8, m.span ?? 14);
@@ -302,19 +351,31 @@ window.renderAt = (t) => {
   if (z === "map") { const u = (t - sh.from) / (sh.to - sh.from); mapLabels.children.forEach((c) => { const a = c.userData.arrow; if (a) { const k = ease((u - (a.t0 ?? 0.15)) / ((a.t1 ?? 0.75) - (a.t0 ?? 0.15))); c.geometry.setDrawRange(0, Math.floor(c.geometry.index.count * k)); } }); }
   // people
   used.clear(); const lay = z === "map" ? [] : castLayout(sh, si); const zx = ZONES[z].position.x; const lt = t - sh.from;
-  lay.forEach((l, i) => { const f = person(l.c.role, i); const dist = l.walks ? Math.min(Math.abs(l.x1 - l.x0), lt * WALK * (l.c.act === "run" ? 2 : 1)) : 0;
-    const x = l.walks ? l.x0 + Math.sign(l.x1 - l.x0) * dist : l.x0; f.o.position.set(zx + x, 0, l.z0); f.o.rotation.y = l.walks ? (l.x1 > l.x0 ? Math.PI / 2 : -Math.PI / 2) : Math.atan2(camera.position.x - f.o.position.x, camera.position.z - f.o.position.z) * 0.6;
+  lay.forEach((l, i) => { const f = person(l.c.role, i); const [x, zz] = posAt(l, lt); const dist = l.walks ? l.v * lt : 0;
+    f.o.position.set(zx + x, 0, zz); f.o.rotation.y = l.walks ? Math.atan2(l.dx, l.dz) : Math.atan2(camera.position.x - f.o.position.x, camera.position.z - f.o.position.z) * 0.6;
     f.pose = ["cheer", "worried", "talk", "point"].includes(l.c.act) ? l.c.act : null; f.gesture = l.c.act === "wave" ? { t0: sh.from + 0.4, t1: sh.to } : null;
-    const moving = l.walks && dist < Math.abs(l.x1 - l.x0); f.anim(t, moving ? 1 : 0, dist); });
+    f.anim(t, l.walks ? 1 : 0, dist); }); // walkers keep walking until the cut
   const extras = z === "map" ? 0 : Math.min(14, sh.crowd ?? 0); const xr = rng((sh.seed ?? si) * 31 + 2); const xroles = ["man", "man_red", "woman", "man", "elder", "man_red", "kid", "man"];
+  const cheering = (sh.cast ?? []).some((c) => c.act === "cheer");
   for (let i = 0; i < extras; i++) { const role = sh.cast?.some((c) => c.role === "soldier") && i % 2 ? "soldier" : xroles[Math.floor(xr() * xroles.length)]; const f = person(role, 6 + i);
-    f.o.position.set(zx - 9 + xr() * 18, 0, -3.5 - xr() * 5); f.o.rotation.y = (xr() - 0.5) * 1.2; f.pose = (sh.cast ?? []).some((c) => c.act === "cheer") ? "cheer" : null; f.gesture = null; f.anim(t, 0, 0); }
+    const ex = -9 + xr() * 18, ez = -3.5 - xr() * 5, er = (xr() - 0.5) * 1.2, ew = xr(), edir = xr() < 0.5 ? 1 : -1;
+    const lead = lay.find((l) => l.dz);
+    if (lead) { // walk-down-the-road shot: the crowd walks with the cast (same pace), a few metres further from the camera
+      const [, lz] = posAt(lead, lt), d = lead.v * lt + ew * 0.55; f.o.position.set(zx + Math.max(-6.5, Math.min(6.5, ex)), 0, lz + (ez + 1.5)); f.o.rotation.y = Math.atan2(0, lead.dz); f.pose = cheering ? "cheer" : null; f.gesture = null; f.anim(t, 1, d); continue; }
+    // otherwise every extra crosses the background all shot long (none stands still)
+    const span = z === "sea" ? 6 : 17, bz = z === "interior" ? -5 - (-3.5 - ez) * 0.6 : ez;
+    const v = Math.min(WALK * (0.7 + ew * 0.6), span / Math.max(1, sh.to - sh.from)), d = v * lt; f.o.position.set(zx - edir * span / 2 + edir * d, 0, bz); f.o.rotation.y = edir > 0 ? Math.PI / 2 : -Math.PI / 2; f.pose = cheering ? "cheer" : null; f.gesture = null; f.anim(t, 1, d); }
   for (const k in pools) pools[k].o.visible = used.has(k);
   // camera
   const cm = camFor(sh, si, t, lay); camera.position.copy(cm.pos); camera.lookAt(cm.look); camera.fov = cm.fov; camera.updateProjectionMatrix();
   const dir = cm.look.clone().sub(cm.pos).normalize(); faceFill.position.copy(cm.pos).addScaledVector(dir, 2.2).add(V(0.6, 0.3, 0));
   sun.position.copy(cm.look).add(V(-40, 30, 25)); sun.target.position.copy(cm.look); sun.target.updateMatrixWorld();
   // scene fade at scene changes and video ends
+  if (window.PROBE) { // scripts/charcheck.py: where every on-screen character is (no drawing), to catch anyone standing still
+    camera.updateMatrixWorld(); const out = [];
+    for (const k of used) { const o = pools[k].o, p = new THREE.Vector3(); o.getWorldPosition(p); const q = p.clone().setY(1).project(camera);
+      if (Math.abs(q.x) < 1 && Math.abs(q.y) < 1 && q.z < 1) out.push({ k, x: p.x, z: p.z, sx: q.x, sy: q.y }); }
+    return JSON.stringify({ shot: si, figs: out, cam: camera.position.toArray().map((v) => +v.toFixed(2)), look: cm.look.toArray().map((v) => +v.toFixed(2)) }); }
   composer.render();
   return overlay(t, sh);
 };
