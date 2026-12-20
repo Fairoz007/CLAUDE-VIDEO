@@ -8,11 +8,25 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - تدمر وزنوبيا: الملكة العربية التي تحدّت روما — claimed by session story-beyond-1 (2026-12-20)
 - مملكة سبأ: لماذا ما زال العالم يبحث عن بلقيس؟ — claimed by session story-beyond-1 (2026-12-20)
 - الدولة الأموية: من دمشق إلى حدود الصين… لماذا سقطت فجأة؟ — claimed by session story-beyond-1 (2026-12-20)
-- حرب أكتوبر 1973: لماذا يحتفل الطرفان بالنصر؟ (plan #14, 2026-12-29/03-2200-october-war-1973) — claimed by worker 2 (rendering 2026-12-17)
-- حرب الجبل الأخضر 1957-1959 (plan #19, 2027-01-01/01-1500-jebel-akhdar-war) — claimed by worker 2
-- سقوط الشاه 1979 (plan #20, 2027-01-01/02-1930-fall-of-the-shah) — claimed by worker 2
-- 13 يوماً: أزمة الصواريخ الكوبية 1962 (plan #24, 2027-01-03/02-1930-cuban-missile-crisis-nuclear) — claimed by worker 2
-- 25 مارس 1975: اغتيال الملك فيصل (plan #5) — claimed by worker 2 (2026-12-17)
-- 42 عاماً في الحكم… كيف انتهت قصة القذافي؟ (plan #23) — claimed by worker 2 (2026-12-17)
-- خطة سرية لاحتلال حقول النفط في الخليج عام 1973 (plan #15, 2026-12-30/02-1930-gulf-oil-plan-1973) — claimed by worker 2 (2026-12-18)
-- كيف سقطت الموصل في أيام؟ 2014 (plan #29, 2027-01-05/03-2200-fall-of-mosul-2014) — claimed by worker 2 (2026-12-18)
+
+## Worker 2 (branch claude/happy-noether-elcda2) — copied here at its request
+- حرب ظفار (Dhofar War, #3) — made, in Drive
+- حرب العراق وإيران (Iran-Iraq War, #4) — made, in Drive
+- حرب أكتوبر 1973 (#14) — made by worker 2 AND by story-beyond-1 (duplicate; counts once)
+- حرب الجبل الأخضر (Jebel Akhdar War, #19) — made, in Drive
+- أزمة الصواريخ الكوبية (Cuban missile crisis, #24) — claimed by worker 2
+- سقوط الشاه (Fall of the Shah, #20) — claimed by worker 2
+
+## Priority series (requested by Fairoz) — Oman jinn legends, 3 parts
+- أساطير الجن في عُمان — الجزء 1: بهلاء — claimed by story-beyond-1
+- أساطير الجن في عُمان — الجزء 2: من هم الجن؟ — claimed by story-beyond-1
+- أساطير الجن في عُمان — الجزء 3: القرى المهجورة وجن السبحة — claimed by story-beyond-1
+- أساطير الجن في عُمان — الجزء 1: بهلاء، مدينة الجن والسحر — claimed by session story-beyond-1 (2026-12-19)
+- أساطير الجن في عُمان — الجزء 3: القرى المهجورة وسرّ جن السبحة — claimed by session story-beyond-1 (2026-12-19)
+- المماليك: العبيد الذين هزموا المغول وحكموا مصر — claimed by session story-beyond-1 (2026-12-22)
+- الإمبراطورية العثمانية: 600 عام… كيف انهارت؟ — claimed by session story-beyond-1 (2026-12-22)
+- البرتغاليون في الخليج: 150 عاماً من القلاع ثم الرحيل — claimed by session story-beyond-1 (2026-12-22)
+- البصرة: المدينة التي صنعت علوم العرب — claimed by session story-beyond-1 (2026-12-23)
+- سمرقند: جوهرة طريق الحرير — claimed by session story-beyond-1 (2026-12-23)
+- الحيرة: مملكة المناذرة العربية قبل الإسلام — claimed by session story-beyond-1 (2026-12-23)
+- القسطنطينية 1453: كيف سقطت المدينة التي لا تسقط؟ — claimed by session story-beyond-1 (2026-12-24)

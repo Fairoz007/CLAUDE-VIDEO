@@ -8,4 +8,4 @@ LOC=$(curl -s -D - -o /dev/null -X POST "https://www.googleapis.com/upload/drive
   -H "Authorization: Bearer $TOK" -H "Content-Type: application/json; charset=UTF-8" -H "X-Upload-Content-Type: $MIME" \
   -d "{\"name\":\"$NAME\",\"parents\":[\"$FOLDER\"]}" | tr -d '\r' | awk -F': ' 'tolower($1)=="location"{print $2}')
 [ -n "$LOC" ] || { echo "could not start upload" >&2; exit 1; }
-curl -s --retry 3 -X PUT -H "Content-Type: $MIME" -T "$F" "$LOC"
+curl -s --retry 3 -X PUT -H "Content-Type: $MIME" -T "$F" "$LOC"  # -T streams from disk (--data-binary loads the whole file into memory)

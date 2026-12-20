@@ -40,5 +40,5 @@ from now on; videos already rendered stay as they are.
 | Description | Arabic + English, then chapters with English names, then Sources with links | Arabic only, no sources |
 | Shorts | Part N of 9, or a hook Short with an emoji and `| Topic #shorts` | A/B/C cut from scenes, Arabic title only |
 
-The visual style (2D bean-head cartoon characters in a painted 3D world, ink outlines, gliding cameras) matches the
-earlier cartoon-3D videos. The `cartoon-3d-short` skill describes how those were made.
+Visual style from 2026-12-20: PuppetCast 2D puppets in painted layered sets (`skills/storybeyond-puppetcast`). The older
+cartoon-3D, 3D rebuilt-ages, Stick3D and 2D documentary styles are retired.
