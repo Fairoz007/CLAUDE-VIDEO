@@ -13,7 +13,7 @@ import json, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FONTS = ROOT / "studio" / "public" / "fonts"
-MAXLEN = 58.0
+MAXLEN = float(__import__("os").environ.get("SB_SHORT_MAX", "45"))  # views data: 30-45 s Shorts, hook first
 
 
 def ts(x):
