@@ -116,14 +116,16 @@ export function makeGulf(opts = {}) {
       const sw = Math.sin(ph + (i ? 0 : Math.PI)); sh.rotation.x = walkW * sw * 0.45 + (1 - walkW) * Math.sin(t * 0.9 + seed + i) * 0.04;
       sh.rotation.z = s * (0.12 + Math.sin(t * 1.3 + seed) * 0.01); el.rotation.x = -0.25 - walkW * 0.2;
     });
-    if (f.pose === "cheer") arms.forEach(({ sh, el, s }) => { sh.rotation.x = -2.6 - Math.sin(t * 6 + seed) * 0.15; sh.rotation.z = s * 0.4; el.rotation.x = -0.2; });
-    if (f.pose === "worried") arms.forEach(({ sh, el, s }) => { sh.rotation.x = -1.2; sh.rotation.z = -s * 0.25; el.rotation.x = -1.9; });
-    if (f.pose === "talk") { const a = arms[1]; a.sh.rotation.x = -0.7 + Math.sin(t * 2.2 + seed) * 0.15; a.el.rotation.x = -0.9; f.talk = 1; } else if (f.pose) f.talk = 0;
-    if (f.pose === "point") { const a = arms[1]; a.sh.rotation.x = -1.45; a.sh.rotation.z = a.s * 0.25; a.el.rotation.x = -0.05; }
+    // poses stay alive (owner: "characters need to be in full motion"): every pose keeps moving, also while walking
+    if (f.pose === "cheer") { arms.forEach(({ sh, el, s }, i) => { sh.rotation.x = -2.6 - Math.sin(t * 6 + seed + i * 1.3) * 0.25; sh.rotation.z = s * (0.4 + Math.sin(t * 4 + seed + i) * 0.12); el.rotation.x = -0.2; }); body.position.y += Math.abs(Math.sin(t * 4.2 + seed)) * 0.05; }
+    if (f.pose === "worried") arms.forEach(({ sh, el, s }, i) => { sh.rotation.x = -1.2 + Math.sin(t * 1.7 + seed + i) * 0.18; sh.rotation.z = -s * (0.25 + Math.sin(t * 1.1 + seed) * 0.06); el.rotation.x = -1.9 + Math.sin(t * 2.1 + seed + i * 2) * 0.15; });
+    if (f.pose === "talk") { const a = arms[1], b = arms[0]; a.sh.rotation.x = -0.7 + Math.sin(t * 2.2 + seed) * 0.35; a.sh.rotation.z = a.s * (0.15 + Math.sin(t * 1.4 + seed) * 0.1); a.el.rotation.x = -0.9 + Math.sin(t * 2.9 + seed) * 0.25;
+      b.sh.rotation.x = Math.min(b.sh.rotation.x, -0.25 + Math.sin(t * 1.6 + seed + 1) * 0.25); b.el.rotation.x = -0.6; f.talk = 1; } else if (f.pose) f.talk = 0;
+    if (f.pose === "point") { const a = arms[1]; a.sh.rotation.x = -1.45 + Math.sin(t * 0.8 + seed) * 0.2; a.sh.rotation.z = a.s * (0.25 + Math.sin(t * 0.6 + seed) * 0.25); a.el.rotation.x = -0.05; }
     const g = f.gesture; // raise right hand (greeting / authority), eased in and out
     if (g && t > g.t0 && t < g.t1) { const k = Math.min(1, (t - g.t0) / 0.6, (g.t1 - t) / 0.6); const k2 = k * k * (3 - 2 * k);
       const a = arms[1]; a.sh.rotation.x = -2.3 * k2; a.sh.rotation.z = a.s * (0.12 + 0.35 * k2); a.el.rotation.x = -0.25 - 0.5 * k2; }
-    head.rotation.y = Math.sin(t * 0.37 + seed) * 0.12; head.rotation.x = Math.sin(t * 0.53 + seed) * 0.04;
+    head.rotation.y = Math.sin(t * 0.55 + seed) * 0.3 + Math.sin(t * 1.3 + seed * 2) * 0.06; head.rotation.x = Math.sin(t * 0.7 + seed) * 0.07; // looks around
     // blinks: shut 2 frames, hold 1, open 3, every ~3.5 s
     const bt = ((t + seed) % 3.7) * 30; const shut = bt < 2 ? bt / 2 : bt < 3 ? 1 : bt < 6 ? 1 - (bt - 3) / 3 : 0;
     eyes.forEach(({ lid, pupil }) => { lid.rotation.x = -Math.PI / 2 + shut * 1.35; pupil.position.x = Math.sin(Math.floor((t + seed) / 1.1) * 7.3) * 0.008; });
