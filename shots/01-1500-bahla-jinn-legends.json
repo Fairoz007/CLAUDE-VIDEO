@@ -1,0 +1,1591 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "desert",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "surprised",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "fires"
+  ],
+  "props": [
+   "palms",
+   "towers"
+  ],
+  "card": {
+   "date": "سلطنة عُمان",
+   "title": "واحة بهلاء",
+   "sub": "عاصمة الأسرار والتاريخ",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "desert",
+  "light": "night",
+  "cam": "aerial",
+  "crowd": 0,
+  "props": [
+   "palms",
+   "towers"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "city",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "city",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "worried",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "towers",
+   "mosque"
+  ],
+  "card": {
+   "date": "الذاكرة الشعبية",
+   "title": "مدينة الأساطير",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 6,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 8,
+  "set": "title",
+  "light": "golden",
+  "cam": "push",
+  "crowd": 0,
+  "card": {
+   "date": "سلسلة وثائقية",
+   "title": "ما وراء الأسطورة",
+   "sub": "حقيقة بهلاء التاريخية",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    57.3,
+    22.96
+   ],
+   "span": 12,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      57.3,
+      22.96
+     ],
+     "label": "بهلاء"
+    },
+    {
+     "at": [
+      58.54,
+      23.59
+     ],
+     "label": "مسقط"
+    }
+   ]
+  },
+  "card": {
+   "date": "محافظة الداخلية",
+   "title": "جغرافية الواحة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "map",
+  "light": "golden",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    57.3,
+    23.05
+   ],
+   "span": 9,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      57.3,
+      22.96
+     ],
+     "label": "واحة بهلاء"
+    },
+    {
+     "at": [
+      57.53,
+      22.93
+     ],
+     "label": "نزوى"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "desert",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 7,
+  "set": "council",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "surprised",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "radio",
+   "documents"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 9,
+  "set": "city",
+  "light": "dawn",
+  "cam": "push",
+  "crowd": 0,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "city",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "point",
+    "face": "surprised",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "التحصينات التاريخية",
+   "title": "سور بهلاء العظيم",
+   "sub": "يمتد لأكثر من 12 كم",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": -2,
+    "z": 4,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 2,
+    "z": 4,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "desert",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "fires"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "الفولكلور الخليجي",
+   "title": "أسطورة الليلة الواحدة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "desert",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "smoke",
+   "flashes"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 6,
+  "set": "city",
+  "light": "dawn",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 8,
+  "set": "city",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "towers",
+   "palms"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "city",
+  "light": "golden",
+  "cam": "aerial",
+  "crowd": 0,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "1987",
+   "title": "تراث عالمي",
+   "sub": "قلعة بهلاء واليونسكو",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 2,
+  "set": "city",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "point",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "room",
+  "light": "dawn",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "soldier",
+    "act": "walk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "flashes"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 7,
+  "set": "palace",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ],
+  "card": {
+   "date": "الهندسة المعمارية",
+   "title": "عبقرية التهوية",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 8,
+  "set": "palace",
+  "light": "golden",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "الأصول الفقهية",
+   "title": "عالم الغيب والشرع",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 2,
+  "set": "room",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "mosque"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    57.4,
+    22.95
+   ],
+   "span": 9,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      57.3,
+      22.96
+     ],
+     "label": "بهلاء"
+    },
+    {
+     "at": [
+      57.53,
+      22.93
+     ],
+     "label": "نزوى"
+    }
+   ]
+  },
+  "card": {
+   "date": "منارات العلم",
+   "title": "نزوى وبهلاء",
+   "sub": "عواصم الفقه العُماني",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "room",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 7,
+  "set": "council",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "stand",
+    "face": "surprised",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "desert",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "walk",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "city",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "surprised",
+    "x": 1,
+    "z": 3,
+    "flag": "saudi"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "طرائف الموروث",
+   "title": "حكايات سوق بهلاء",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "desert",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "council",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "kuwait"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "surprised",
+    "x": 1,
+    "z": 2,
+    "flag": "uae"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "fires"
+  ],
+  "props": [
+   "radio"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 6,
+  "set": "room",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 8,
+  "set": "city",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "room",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "3000 ق.م",
+   "title": "عاصمة الفخار",
+   "sub": "حرفة الطين والنار",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 2,
+  "set": "map",
+  "light": "day",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    57.3,
+    22.96
+   ],
+   "span": 14,
+   "highlight": [
+    "OMN"
+   ],
+   "pins": [
+    {
+     "at": [
+      57.3,
+      22.96
+     ],
+     "label": "صناعة الفخار"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "desert",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 5,
+  "set": "desert",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "point",
+    "face": "surprised",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 2,
+  "fx": [
+   "fires",
+   "smoke"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "مشهد القوافل",
+   "title": "أفران الواحة المشتعلة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 6,
+  "set": "desert",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "fires",
+   "smoke"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "room",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "desert",
+  "light": "day",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "point",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "date": "نظام الأفلاج",
+   "title": "فلج الميثا",
+   "sub": "شريان الحياة القديم",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 2,
+  "set": "desert",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 2,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "desert",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "fires"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 5,
+  "set": "desert",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "elder",
+    "act": "point",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "date": "الهندسة المائية",
+   "title": "انحدار هندسي دقيق",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 6,
+  "set": "desert",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "point",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 8,
+  "set": "council",
+  "light": "day",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "talk",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 5,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "towers"
+  ],
+  "card": {
+   "date": "بهلاء المعاصرة",
+   "title": "نهضة وحضارة",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "city",
+  "light": "golden",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "man",
+    "act": "wave",
+    "face": "happy",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 4,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "room",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "oman"
+   },
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "date": "الضيافة العُمانية",
+   "title": "كرم الواحة الأصيل",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 9,
+  "start": 6,
+  "set": "city",
+  "light": "golden",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "happy",
+    "x": -1,
+    "z": 3,
+    "flag": "oman"
+   },
+   {
+    "role": "worker",
+    "act": "cheer",
+    "face": "happy",
+    "x": 1,
+    "z": 3,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "flags"
+  ],
+  "props": [
+   "towers",
+   "palms"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "desert",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 2,
+  "set": "map",
+  "light": "night",
+  "cam": "aerial",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    54,
+    23
+   ],
+   "span": 18,
+   "highlight": [
+    "OMN",
+    "SAU",
+    "UAE",
+    "KWT",
+    "QAT",
+    "BHR"
+   ],
+   "pins": [
+    {
+     "at": [
+      57.3,
+      22.96
+     ],
+     "label": "بهلاء"
+    },
+    {
+     "at": [
+      54,
+      20
+     ],
+     "label": "الربع الخالي"
+    }
+   ]
+  },
+  "card": {
+   "date": "التراث الخليجي",
+   "title": "مخيال الجزيرة العربية",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "sea",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 5,
+  "set": "desert",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "palms"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 7,
+  "set": "title",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "card": {
+   "date": "قريباً في الجزء الثاني",
+   "title": "أساطير الجن في عُمان",
+   "sub": "من هم الجن؟",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 8,
+  "set": "city",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "wave",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "towers"
+  ]
+ }
+]

@@ -21,6 +21,15 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - أساطير الجن في عُمان — الجزء 1: بهلاء — claimed by story-beyond-1
 - أساطير الجن في عُمان — الجزء 2: من هم الجن؟ — claimed by story-beyond-1
 - أساطير الجن في عُمان — الجزء 3: القرى المهجورة وجن السبحة — claimed by story-beyond-1
+- أساطير الجن في عُمان — الجزء 1: بهلاء، مدينة الجن والسحر — claimed by session story-beyond-1 (2026-12-19)
+- أساطير الجن في عُمان — الجزء 3: القرى المهجورة وسرّ جن السبحة — claimed by session story-beyond-1 (2026-12-19)
+- المماليك: العبيد الذين هزموا المغول وحكموا مصر — claimed by session story-beyond-1 (2026-12-22)
+- الإمبراطورية العثمانية: 600 عام… كيف انهارت؟ — claimed by session story-beyond-1 (2026-12-22)
+- البرتغاليون في الخليج: 150 عاماً من القلاع ثم الرحيل — claimed by session story-beyond-1 (2026-12-22)
+- البصرة: المدينة التي صنعت علوم العرب — claimed by session story-beyond-1 (2026-12-23)
+- سمرقند: جوهرة طريق الحرير — claimed by session story-beyond-1 (2026-12-23)
+- الحيرة: مملكة المناذرة العربية قبل الإسلام — claimed by session story-beyond-1 (2026-12-23)
+- القسطنطينية 1453: كيف سقطت المدينة التي لا تسقط؟ — claimed by session story-beyond-1 (2026-12-24)
 
 ## Maker great-cori (branch claude/great-cori-xik55b, replaces an older session, 2026-12-18)
 - ثورة زنجبار 1964: كيف انتهى الحكم العُماني في ليلة واحدة؟ (plan #7) — claimed by great-cori (rendering)
