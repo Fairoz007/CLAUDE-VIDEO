@@ -12,7 +12,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-FONT = ROOT / "studio/public/fonts/Tajawal-Bold.ttf"
+FONT = ROOT / "assets/fonts/Tajawal-Bold.ttf"
 W, H = 1280, 720
 
 
@@ -36,11 +36,11 @@ def main():
     stem = sys.argv[1]
     out = ROOT / "output" / stem
     video = out / f"{stem}_clean.mp4" if (out / f"{stem}_clean.mp4").exists() else out / f"{stem}.mp4"
-    plan = json.loads((ROOT / "studio/public" / stem / "plan.json").read_text(encoding="utf-8"))["plan"]
     meta = json.loads((out / f"{stem}.metadata.json").read_text(encoding="utf-8"))
     text = meta.get("thumbnail_text") or meta["title"].split("|")[0].split(":")[0]
     text = text.strip("* ")
-    cands = [(s["from"] + s["to"]) / 2 for s in plan["shots"][:24] if not s.get("card") and s["set"] != "map"][:10]
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)], capture_output=True, text=True).stdout or 60)
+    cands = [dur * k / 12 for k in range(1, 11)]  # candidate frames across the video; the most colourful, detailed one wins
     best = max((f for f in (frame_at(video, t) for t in cands) if f), key=score)
     im = best.filter(ImageFilter.UnsharpMask(2, 80, 2))
     # dark gradient on the right for the text

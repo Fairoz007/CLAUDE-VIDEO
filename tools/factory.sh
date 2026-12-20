@@ -1,17 +1,14 @@
 #!/usr/bin/env bash
 # Round-the-clock production. Two workers:
-#  prep   : voice (Gemini, 2 requests/video) + shot plan + sound for every script not yet prepared, oldest first.
-#           When the day's voice quota is used up it sleeps 1 h and tries again.
-#  render : renders prepared videos one after another (long video -> QA -> subtitles -> metadata -> Shorts).
+#  prep   : voice (Gemini, one shared key) + English subtitle text + PuppetCast project for every script not yet
+#           prepared, oldest first. When the day's voice quota is used up it sleeps 1 h and tries again.
+#  render : renders videos whose film a maker session has drawn (output/pc/<stem>/.film-ready), one after another
+#           (render + gates -> subtitles -> metadata -> Shorts -> Drive). Style: skills/storybeyond-puppetcast only.
 # Start:  setsid nohup tools/factory.sh > output/factory.log 2>&1 &      Stop: pkill -f factory.sh
 ROOT=$(cd "$(dirname "$0")/.." && pwd); cd "$ROOT"; mkdir -p output
 # dates owned by another machine/session, one per line in output/EXCLUDE_DATES (e.g. 2026-12-25)
-# Only dates listed in output/MY_DATES (one per line, e.g. 2026-12-27) belong to this worker; empty/missing = do nothing.
-scripts() {
-  [ -s output/MY_DATES ] || return 0
-  for d in $(grep -E '^20[0-9-]+$' output/MY_DATES); do ls scripts/$d/0[1-9]-*.md 2>/dev/null; done | sort \
-    | grep -v -F -f <(cat output/EXCLUDE_DATES 2>/dev/null; echo "@@none@@")
-}
+# SB_DATES="2026-12-25 ..." instead limits this machine to its own date folders (one folder per worker, no video made twice).
+scripts() { if [ -n "${SB_DATES:-}" ]; then for d in $SB_DATES; do ls scripts/$d/0[1-9]-*.md 2>/dev/null; done | sort; else ls scripts/20*/0[1-9]-*.md 2>/dev/null | sort | grep -v -F -f <(cat output/EXCLUDE_DATES 2>/dev/null; echo "@@none@@"); fi; }
 prep_worker() {
   while true; do
     did=0
@@ -30,12 +27,15 @@ prep_worker() {
 render_worker() {
   while true; do
     did=0
+    if [ -f output/PAUSE_RENDER ]; then sleep 300; continue; fi
     for s in $(scripts); do
+      [ -f output/PAUSE_RENDER ] && break  # hold takes effect between videos, not only at the end of a pass
       stem=$(basename "$s" .md)
       [ -f "output/$stem/.prepared" ] || continue
+      [ -f "output/pc/$stem/.film-ready" ] || continue   # the film is drawn by a maker session (skill step 5)
       [ -f "output/$stem/$stem.mp4" ] && continue
       [ -f "output/$stem/.failed" ] && continue
-      while pgrep -f "remotion render" >/dev/null; do sleep 60; done
+      while pgrep -f "render.mjs" >/dev/null; do sleep 60; done
       echo "[render] $(date -u +%FT%TZ) $stem"
       if tools/make_video.sh "$s" --render > "output/$stem.render.log" 2>&1; then
         echo "[render] DONE $(date -u +%FT%TZ) $stem"; echo "$stem" >> output/DONE.txt; did=1

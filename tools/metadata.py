@@ -50,7 +50,7 @@ def enrich(stem, md, tl, final, paras, shorts):
               "Chapter chunks (in order):\n" + "\n".join(f"{i+1}. {g['text']}" for i, g in enumerate(groups)))
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": 0.4}}
     try:
-        _, parts = call(["gemini-3.8-flash", "gemini-flash-latest"], body, "metadata")
+        _, parts = call(["gemini-3.8-flash", "gemini-3.5-flash", "gemini-flash-latest", "gemini-3.5-flash-lite"], body, "metadata")
         e = json.loads("".join(p.get("text", "") for p in parts))
     except (SystemExit, Exception) as ex:
         print(f"metadata enrichment skipped: {ex}"); return None
@@ -102,7 +102,7 @@ def main():
         description = ("\n\n".join(paras) + "\n\n" + "\n\n".join(e.get("desc_en", [])) + "\n\n⏱️ Chapters\n" + "\n".join(chapters)
                        + ("\n\n📚 Sources\n" + src if src else "") + "\n\n" + " ".join(hashtags))
         sources_note = "Check every source link opens before publishing."
-    prompt = (f"Cartoon 3D thumbnail, 16:9, 1280x720, bold flat colours with thick dark outlines, low-poly 3D world with 2D bean-head "
+    prompt = (f"Flat 2D cartoon thumbnail in the PuppetCast style, 16:9, 1280x720, bold flat colours with dark outlines, painted layered set with 2D puppet "
               f"cartoon characters, high contrast, dramatic lighting, large empty area on the right for Arabic text. Scene: {img.group(1) if img else final}. "
               f"No real people's faces, no logos, no text in the image (the Arabic text '{txt.group(1).strip() if txt else ''}' is added separately).")
     hook = {s["key"]: s["title"] for s in (e or {}).get("shorts", [])}
