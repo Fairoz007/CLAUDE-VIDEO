@@ -153,7 +153,7 @@ def timed(shots, tl, scenes):
             x = dict(base, **{"from": round(a + (b - a) * j / parts, 3), "to": round(a + (b - a) * (j + 1) / parts, 3)})
             if j:
                 x["seed"] = base["seed"] + j * 101
-                x["cam"] = ["orbit", "push", "pan", "crane"][(n + j) % 4] if x["set"] != "map" else "push"
+                x["cam"] = base.get("cam2") or (["orbit", "push", "pan", "crane"][(n + j) % 4] if x["set"] != "map" else "push")  # "cam2" in the shots file overrides the later parts (e.g. after a motion-gate hold)
                 x.pop("card", None)
                 if x["set"] == "map" and x.get("map"):
                     m = dict(x["map"]); m["span"] = max(4, m.get("span", 14) * 0.8); m["arrows"] = []; x["map"] = m

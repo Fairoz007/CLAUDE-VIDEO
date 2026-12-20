@@ -1,0 +1,1115 @@
+[
+ {
+  "scene": 1,
+  "start": 1,
+  "set": "sea",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ],
+  "card": {
+   "date": "8 أبريل 1961",
+   "title": "فجر الكارثة",
+   "sub": "مياه الخليج قبالة دبي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 1,
+  "start": 2,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "sit",
+    "face": "neutral",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "neutral",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6
+ },
+ {
+  "scene": 1,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "sit",
+    "face": "neutral",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "oman"
+   }
+  ],
+  "crowd": 8
+ },
+ {
+  "scene": 1,
+  "start": 4,
+  "set": "sea",
+  "light": "night",
+  "cam": "crane",
+  "crowd": 0,
+  "fx": [
+   "flashes",
+   "smoke",
+   "fires",
+   "ships"
+  ]
+ },
+ {
+  "scene": 1,
+  "start": 5,
+  "set": "title",
+  "light": "smoke",
+  "cam": "orbit",
+  "crowd": 0,
+  "fx": [
+   "smoke"
+  ],
+  "card": {
+   "title": "كارثة سفينة دارا",
+   "sub": "مأساة في عرض البحر",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 1,
+  "set": "map",
+  "light": "day",
+  "cam": "pan",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    65.0,
+    24.0
+   ],
+   "span": 22,
+   "highlight": [
+    "OMN",
+    "ARE"
+   ],
+   "dim": [
+    "SAU",
+    "IRN"
+   ],
+   "arrows": [
+    {
+     "from": [
+      72.87,
+      19.07
+     ],
+     "to": [
+      67.0,
+      24.86
+     ],
+     "color": "#c0392b"
+    },
+    {
+     "from": [
+      67.0,
+      24.86
+     ],
+     "to": [
+      58.59,
+      23.61
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      72.87,
+      19.07
+     ],
+     "label": "بومباي"
+    },
+    {
+     "at": [
+      67.0,
+      24.86
+     ],
+     "label": "كراتشي"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 2,
+  "start": 2,
+  "set": "map",
+  "light": "day",
+  "cam": "push",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    57.0,
+    24.5
+   ],
+   "span": 14,
+   "highlight": [
+    "OMN",
+    "ARE",
+    "QAT",
+    "BHR",
+    "KWT"
+   ],
+   "dim": [],
+   "arrows": [
+    {
+     "from": [
+      58.59,
+      23.61
+     ],
+     "to": [
+      55.3,
+      25.27
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      58.59,
+      23.61
+     ],
+     "label": "مسقط"
+    },
+    {
+     "at": [
+      55.3,
+      25.27
+     ],
+     "label": "دبي"
+    }
+   ]
+  },
+  "card": {
+   "title": "مسار الملاحة",
+   "sub": "بومباي إلى الخليج",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 2,
+  "start": 3,
+  "set": "city",
+  "light": "golden",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "happy",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 2,
+  "start": 4,
+  "set": "city",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "walk",
+    "face": "happy",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "happy",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4
+ },
+ {
+  "scene": 2,
+  "start": 5,
+  "set": "sea",
+  "light": "day",
+  "cam": "orbit",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 1,
+  "set": "sea",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ],
+  "card": {
+   "date": "7 أبريل 1961",
+   "title": "مرسى دبي",
+   "sub": "استعداد للإبحار",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 2,
+  "set": "sea",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 3,
+  "set": "room",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 3,
+  "start": 4,
+  "set": "room",
+  "light": "night",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -2,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "worried",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "worried",
+    "face": "worried",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 12,
+  "card": {
+   "title": "800 شخص",
+   "sub": "على متن السفينة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 3,
+  "start": 5,
+  "set": "sea",
+  "light": "night",
+  "cam": "aerial",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 1,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "pan",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 2,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "flashes",
+   "smoke",
+   "fires",
+   "ships"
+  ],
+  "card": {
+   "title": "لحظة الانفجار",
+   "sub": "قرب غرف المحركات",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 4,
+  "start": 3,
+  "set": "room",
+  "light": "smoke",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "run",
+    "face": "surprised",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man_red",
+    "act": "run",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "smoke",
+   "fires"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 4,
+  "set": "room",
+  "light": "smoke",
+  "cam": "crane",
+  "cast": [
+   {
+    "role": "woman",
+    "act": "worried",
+    "face": "worried",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "elder",
+    "act": "walk",
+    "face": "worried",
+    "x": 2,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 8,
+  "fx": [
+   "smoke"
+  ]
+ },
+ {
+  "scene": 4,
+  "start": 5,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "worried",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 6,
+  "fx": [
+   "ships",
+   "fires",
+   "smoke"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 1,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "aerial",
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "smoke",
+   "fires"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 3,
+  "set": "sea",
+  "light": "dawn",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "man",
+    "act": "wave",
+    "face": "stern",
+    "x": -2,
+    "z": 2,
+    "flag": "uae"
+   },
+   {
+    "role": "man_red",
+    "act": "point",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "uae"
+   }
+  ],
+  "crowd": 4,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 4,
+  "set": "sea",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "soldier",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships",
+   "smoke",
+   "firefighters"
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "sea",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "cheer",
+    "face": "happy",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "face": "happy",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "man",
+    "act": "wave",
+    "face": "happy",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 10,
+  "fx": [
+   "ships"
+  ],
+  "card": {
+   "title": "مئات الناجين",
+   "sub": "جهود إنقاذ شجاعة",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 1,
+  "set": "sea",
+  "light": "smoke",
+  "cam": "pull",
+  "crowd": 0,
+  "fx": [
+   "smoke",
+   "fires",
+   "ships"
+  ],
+  "card": {
+   "title": "238 ضحية",
+   "sub": "خسارة فادحة في الأرواح",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 3,
+  "set": "room",
+  "light": "dawn",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "worried",
+    "face": "sad",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "sad",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 6,
+  "start": 4,
+  "set": "map",
+  "light": "dawn",
+  "cam": "orbit",
+  "crowd": 0,
+  "map": {
+   "focus": [
+    55.58,
+    25.56
+   ],
+   "span": 9,
+   "highlight": [
+    "ARE"
+   ],
+   "dim": [
+    "OMN",
+    "SAU"
+   ],
+   "pins": [
+    {
+     "at": [
+      55.58,
+      25.56
+     ],
+     "label": "موقع الغرق"
+    }
+   ]
+  },
+  "card": {
+   "date": "10 أبريل 1961",
+   "title": "غرق السفينة",
+   "sub": "قبالة ساحل أم القيوين",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 6,
+  "start": 5,
+  "set": "room",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "sit",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 7,
+  "start": 1,
+  "set": "council",
+  "light": "day",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "talk",
+    "face": "stern",
+    "x": -2,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "officer",
+    "act": "sit",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "sit",
+    "face": "stern",
+    "x": 2,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents",
+   "map_wall"
+  ]
+ },
+ {
+  "scene": 7,
+  "start": 3,
+  "set": "council",
+  "light": "day",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "diplomat",
+    "act": "worried",
+    "face": "surprised",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ],
+  "card": {
+   "title": "عبوة ناسفة",
+   "sub": "نتائج التحقيق الرسمي",
+   "pos": "top"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 4,
+  "set": "title",
+  "light": "night",
+  "cam": "orbit",
+  "crowd": 0,
+  "card": {
+   "title": "من؟ ولماذا؟",
+   "sub": "لغز بلا إجابة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 7,
+  "start": 7,
+  "set": "council",
+  "light": "smoke",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "diplomat",
+    "act": "stand",
+    "face": "stern",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "smoke"
+  ],
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 8,
+  "start": 1,
+  "set": "sea",
+  "light": "night",
+  "cam": "push",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ],
+  "card": {
+   "title": "عمق 20 متراً",
+   "sub": "حطام دارا في القاع",
+   "pos": "bottom"
+  }
+ },
+ {
+  "scene": 8,
+  "start": 2,
+  "set": "sea",
+  "light": "night",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "walk",
+    "face": "stern",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 8,
+  "start": 3,
+  "set": "sea",
+  "light": "night",
+  "cam": "orbit",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 8,
+  "start": 4,
+  "set": "sea",
+  "light": "night",
+  "cam": "pull",
+  "cast": [
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "sad",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 1,
+  "set": "city",
+  "light": "day",
+  "cam": "track",
+  "cast": [
+   {
+    "role": "officer",
+    "act": "point",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "plain"
+   },
+   {
+    "role": "worker",
+    "act": "stand",
+    "face": "neutral",
+    "x": 1,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 3,
+  "fx": [
+   "ships"
+  ],
+  "props": [
+   "towers"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 2,
+  "set": "sea",
+  "light": "golden",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "man",
+    "act": "stand",
+    "face": "stern",
+    "x": -1,
+    "z": 2,
+    "flag": "uae"
+   },
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "stern",
+    "x": 1,
+    "z": 2,
+    "flag": "uae"
+   }
+  ],
+  "crowd": 2
+ },
+ {
+  "scene": 9,
+  "start": 3,
+  "set": "room",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "sad",
+    "x": -1,
+    "z": 3,
+    "flag": "plain"
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "neutral",
+    "x": 1,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "documents"
+  ]
+ },
+ {
+  "scene": 9,
+  "start": 4,
+  "set": "sea",
+  "light": "golden",
+  "cam": "orbit",
+  "crowd": 0
+ },
+ {
+  "scene": 10,
+  "start": 1,
+  "set": "sea",
+  "light": "golden",
+  "cam": "pull",
+  "crowd": 0,
+  "fx": [
+   "ships"
+  ]
+ },
+ {
+  "scene": 10,
+  "start": 2,
+  "set": "sea",
+  "cam": "pan",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "stand",
+    "face": "neutral",
+    "x": 0,
+    "z": 3,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "desert",
+  "light": "night",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 2,
+    "flag": "plain"
+   }
+  ],
+  "crowd": 0,
+  "props": [
+   "palms"
+  ],
+  "card": {
+   "title": "أم السعف والليف",
+   "sub": "الحلقة القادمة",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 4,
+  "set": "title",
+  "light": "night",
+  "cam": "orbit",
+  "crowd": 0,
+  "card": {
+   "title": "ما وراء الحكاية",
+   "sub": "شاركنا رأيك في التعليقات",
+   "pos": "bottom"
+  }
+ }
+]

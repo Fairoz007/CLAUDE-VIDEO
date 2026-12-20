@@ -625,7 +625,8 @@
   "card": {
    "title": "فقدان الصواب",
    "pos": "top"
-  }
+  },
+  "cam2": "orbit"
  },
  {
   "scene": 7,
