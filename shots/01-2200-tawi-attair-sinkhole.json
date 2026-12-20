@@ -5,117 +5,91 @@
   "set": "desert",
   "light": "dawn",
   "cam": "crane",
-  "cast": [
-   {
-    "role": "man",
-    "act": "stand",
-    "face": "surprised",
-    "x": 1,
-    "z": 3,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0,
   "props": [
-   "palms"
+   "pit"
   ],
   "card": {
-   "date": "ظفار، سلطنة عُمان",
+   "date": "جبال ظفار",
    "title": "طوي أعتير",
-   "sub": "بئر الطيور الغامضة",
    "pos": "top"
   }
  },
  {
   "scene": 1,
   "start": 2,
-  "set": "desert",
-  "light": "golden",
-  "cam": "push",
-  "cast": [
-   {
-    "role": "elder",
-    "act": "point",
-    "face": "neutral",
-    "x": -1,
-    "z": 4,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0
+  "set": "cave",
+  "light": "dawn",
+  "cam": "pull",
+  "props": [
+   "skylight"
+  ]
  },
  {
   "scene": 1,
   "start": 3,
   "set": "desert",
-  "light": "dawn",
-  "cam": "orbit",
+  "light": "golden",
+  "cam": "pan",
+  "props": [
+   "pit"
+  ],
   "cast": [
    {
     "role": "man",
-    "act": "worried",
-    "face": "surprised",
-    "x": 0,
-    "z": 3,
-    "flag": "oman"
-   },
-   {
-    "role": "kid",
     "act": "stand",
     "face": "surprised",
-    "x": 1,
-    "z": 3,
-    "flag": "oman"
+    "x": 0,
+    "z": 2
    }
-  ],
-  "crowd": 0
+  ]
  },
  {
   "scene": 1,
   "start": 5,
   "set": "desert",
-  "light": "golden",
-  "cam": "pull",
-  "cast": [
-   {
-    "role": "elder",
-    "act": "talk",
-    "face": "stern",
-    "x": -1,
-    "z": 3,
-    "flag": "oman"
-   }
+  "light": "day",
+  "cam": "push",
+  "props": [
+   "pit"
   ],
-  "crowd": 0,
   "card": {
-   "title": "أسرار الكهوف",
-   "sub": "حكايات الأجداد",
+   "date": "عُمان",
+   "title": "بئر الطيور",
    "pos": "bottom"
   }
+ },
+ {
+  "scene": 1,
+  "start": 7,
+  "set": "desert",
+  "light": "golden",
+  "cam": "orbit",
+  "props": [
+   "pit"
+  ]
  },
  {
   "scene": 2,
   "start": 1,
   "set": "map",
   "light": "day",
-  "cam": "pan",
-  "crowd": 0,
+  "cam": "aerial",
   "map": {
    "focus": [
-    54.1,
-    17.0
+    54.56,
+    17.11
    ],
-   "span": 14,
+   "span": 12,
    "highlight": [
     "OMN"
    ],
    "pins": [
     {
      "at": [
-      54.1,
-      17.0
+      54.56,
+      17.11
      ],
-     "label": "ظفار"
+     "label": "طوي أعتير"
     }
    ]
   }
@@ -123,119 +97,59 @@
  {
   "scene": 2,
   "start": 2,
-  "set": "sea",
-  "light": "day",
-  "cam": "track",
-  "cast": [
-   {
-    "role": "worker",
-    "act": "stand",
-    "face": "neutral",
-    "x": 0,
-    "z": 3,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0
- },
- {
-  "scene": 2,
-  "start": 3,
   "set": "desert",
-  "light": "golden",
-  "cam": "aerial",
-  "cast": [
-   {
-    "role": "man",
-    "act": "walk",
-    "face": "happy",
-    "x": -1,
-    "z": 2,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 2,
-  "fx": [
-   "smoke"
-  ],
+  "light": "dawn",
+  "cam": "track",
   "props": [
    "palms"
+  ],
+  "fx": [
+   "smoke"
   ]
  },
  {
   "scene": 2,
   "start": 4,
-  "set": "desert",
+  "set": "cave",
   "light": "day",
   "cam": "push",
-  "cast": [
-   {
-    "role": "elder",
-    "act": "point",
-    "face": "neutral",
-    "x": 1,
-    "z": 3,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0
+  "props": [
+   "skylight"
+  ]
  },
  {
   "scene": 3,
   "start": 1,
   "set": "desert",
-  "light": "golden",
+  "light": "day",
   "cam": "crane",
-  "cast": [
-   {
-    "role": "man",
-    "act": "stand",
-    "face": "surprised",
-    "x": 2,
-    "z": 3,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0,
   "props": [
-   "towers"
+   "pit"
   ],
   "card": {
-   "title": "عمق يتجاوز 200 م",
-   "sub": "أكبر الحفر الطبيعية",
-   "pos": "top"
+   "date": "عمق 200 متر",
+   "title": "أكثر من 200 م",
+   "pos": "center"
   }
  },
  {
   "scene": 3,
-  "start": 3,
-  "set": "desert",
-  "light": "day",
-  "cam": "aerial",
-  "crowd": 0
+  "start": 2,
+  "set": "cave",
+  "light": "golden",
+  "cam": "pull",
+  "props": [
+   "nolake"
+  ]
  },
  {
   "scene": 3,
   "start": 4,
-  "set": "desert",
+  "set": "cave",
   "light": "dawn",
-  "cam": "push",
-  "cast": [
-   {
-    "role": "worker",
-    "act": "point",
-    "face": "neutral",
-    "x": -1,
-    "z": 3,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0,
-  "fx": [
-   "smoke"
-  ],
+  "cam": "pan",
   "props": [
-   "palms"
+   "skylight"
   ]
  },
  {
@@ -243,44 +157,36 @@
   "start": 1,
   "set": "desert",
   "light": "dawn",
-  "cam": "orbit",
-  "cast": [
-   {
-    "role": "man",
-    "act": "stand",
-    "face": "surprised",
-    "x": 0,
-    "z": 3,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0
+  "cam": "push",
+  "props": [
+   "pit"
+  ]
  },
  {
   "scene": 4,
-  "start": 3,
+  "start": 2,
   "set": "desert",
   "light": "golden",
-  "cam": "track",
+  "cam": "orbit",
+  "props": [
+   "pit"
+  ],
   "cast": [
    {
-    "role": "kid",
-    "act": "worried",
-    "face": "worried",
+    "role": "elder",
+    "act": "point",
+    "face": "surprised",
     "x": -1,
-    "z": 3,
-    "flag": "oman"
+    "z": 3
    },
    {
-    "role": "elder",
-    "act": "talk",
-    "face": "stern",
+    "role": "kid",
+    "act": "stand",
+    "face": "surprised",
     "x": 1,
-    "z": 3,
-    "flag": "oman"
+    "z": 3
    }
-  ],
-  "crowd": 0
+  ]
  },
  {
   "scene": 4,
@@ -288,20 +194,12 @@
   "set": "desert",
   "light": "night",
   "cam": "pull",
-  "cast": [
-   {
-    "role": "elder",
-    "act": "stand",
-    "face": "stern",
-    "x": 0,
-    "z": 4,
-    "flag": "oman"
-   }
+  "props": [
+   "pit"
   ],
-  "crowd": 0,
   "card": {
-   "title": "صمت الليل",
-   "sub": "أساطير الأعماق",
+   "date": "ظلام الليل",
+   "title": "في الليل صمت",
    "pos": "bottom"
   }
  },
@@ -309,84 +207,71 @@
   "scene": 5,
   "start": 1,
   "set": "desert",
-  "light": "smoke",
+  "light": "dawn",
   "cam": "track",
+  "props": [
+   "pit"
+  ],
   "cast": [
    {
     "role": "man",
     "act": "walk",
     "face": "worried",
-    "x": -1,
-    "z": 3,
-    "flag": "oman"
+    "x": 0,
+    "z": 3
    }
   ],
-  "crowd": 0,
   "fx": [
    "smoke"
   ]
  },
  {
   "scene": 5,
-  "start": 3,
-  "set": "desert",
-  "light": "smoke",
+  "start": 2,
+  "set": "cave",
+  "light": "night",
   "cam": "push",
-  "cast": [
-   {
-    "role": "man",
-    "act": "worried",
-    "face": "worried",
-    "x": 0,
-    "z": 3,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0,
-  "fx": [
-   "smoke"
+  "props": [
+   "skylight"
   ]
  },
  {
   "scene": 5,
   "start": 4,
   "set": "desert",
-  "light": "day",
+  "light": "golden",
   "cam": "crane",
+  "props": [
+   "pit"
+  ],
+  "cast": [
+   {
+    "role": "man",
+    "act": "worried",
+    "face": "surprised",
+    "x": 0,
+    "z": 2
+   }
+  ]
+ },
+ {
+  "scene": 5,
+  "start": 5,
+  "set": "desert",
+  "light": "day",
+  "cam": "orbit",
+  "props": [
+   "pit"
+  ],
   "cast": [
    {
     "role": "man",
     "act": "sit",
     "face": "surprised",
-    "x": 1,
-    "z": 2,
-    "flag": "oman"
+    "x": 0,
+    "z": 3
    }
-  ],
-  "crowd": 0,
-  "card": {
-   "title": "خطوة نحو الهاوية",
-   "sub": "نجاة بأعجوبة",
-   "pos": "top"
-  }
- },
- {
-  "scene": 5,
-  "start": 6,
-  "set": "desert",
-  "light": "golden",
-  "cam": "pull",
-  "cast": [
-   {
-    "role": "man",
-    "act": "walk",
-    "face": "neutral",
-    "x": 2,
-    "z": 4,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0
+  ]
  },
  {
   "scene": 6,
@@ -394,22 +279,38 @@
   "set": "city",
   "light": "night",
   "cam": "pan",
-  "cast": [
-   {
-    "role": "man",
-    "act": "walk",
-    "face": "neutral",
-    "x": -1,
-    "z": 2,
-    "flag": "plain"
-   }
-  ],
-  "crowd": 0,
   "fx": [
    "smoke"
-  ],
-  "props": [
-   "noroad"
+  ]
+ },
+ {
+  "scene": 6,
+  "start": 2,
+  "set": "room",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": -1,
+    "z": 2
+   },
+   {
+    "role": "kid",
+    "act": "sit",
+    "face": "happy",
+    "x": 1,
+    "z": 2
+   },
+   {
+    "role": "woman",
+    "act": "sit",
+    "face": "happy",
+    "x": 2,
+    "z": 3
+   }
   ]
  },
  {
@@ -420,47 +321,23 @@
   "cam": "orbit",
   "cast": [
    {
-    "role": "elder",
+    "role": "kid",
     "act": "talk",
     "face": "happy",
-    "x": -1,
-    "z": 2,
-    "flag": "oman"
-   },
-   {
-    "role": "kid",
-    "act": "sit",
-    "face": "surprised",
-    "x": 1,
-    "z": 2,
-    "flag": "oman"
-   },
-   {
-    "role": "woman",
-    "act": "sit",
-    "face": "happy",
     "x": 0,
-    "z": 3,
-    "flag": "oman"
+    "z": 2
    }
-  ],
-  "crowd": 0,
-  "props": [
-   "radio"
-  ],
-  "card": {
-   "title": "حكايات الخريف",
-   "sub": "دفء البيوت الحجرية",
-   "pos": "bottom"
-  }
+  ]
  },
  {
   "scene": 6,
   "start": 5,
   "set": "desert",
   "light": "night",
-  "cam": "crane",
-  "crowd": 0,
+  "cam": "pull",
+  "props": [
+   "pit"
+  ],
   "fx": [
    "smoke"
   ]
@@ -468,147 +345,83 @@
  {
   "scene": 7,
   "start": 1,
-  "set": "desert",
+  "set": "cave",
   "light": "dawn",
   "cam": "push",
-  "cast": [
-   {
-    "role": "worker",
-    "act": "point",
-    "face": "neutral",
-    "x": -2,
-    "z": 3,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0,
-  "card": {
-   "title": "سر الأصوات",
-   "sub": "أعشاش الطيور",
-   "pos": "top"
-  }
+  "props": [
+   "skylight"
+  ]
  },
  {
   "scene": 7,
   "start": 3,
-  "set": "desert",
-  "light": "golden",
-  "cam": "orbit",
-  "cast": [
-   {
-    "role": "man",
-    "act": "stand",
-    "face": "happy",
-    "x": 0,
-    "z": 3,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0
+  "set": "cave",
+  "light": "day",
+  "cam": "pan"
  },
  {
   "scene": 7,
-  "start": 5,
-  "set": "desert",
+  "start": 4,
+  "set": "cave",
   "light": "night",
-  "cam": "pull",
-  "crowd": 0
+  "cam": "pull"
  },
  {
   "scene": 8,
   "start": 1,
-  "set": "desert",
-  "light": "day",
+  "set": "cave",
+  "light": "dawn",
   "cam": "crane",
   "cast": [
    {
     "role": "worker",
     "act": "walk",
-    "face": "stern",
-    "x": 1,
-    "z": 3,
-    "flag": "plain"
+    "face": "neutral",
+    "x": 0,
+    "z": 3
    }
   ],
-  "crowd": 0,
   "card": {
-   "title": "استكشاف الأعماق",
-   "sub": "بعثات الكهوف الحديثة",
+   "date": "استكشاف",
+   "title": "نزول المغامرين",
    "pos": "top"
   }
  },
  {
   "scene": 8,
   "start": 2,
-  "set": "desert",
-  "light": "golden",
-  "cam": "push",
-  "cast": [
-   {
-    "role": "worker",
-    "act": "stand",
-    "face": "surprised",
-    "x": 0,
-    "z": 2,
-    "flag": "plain"
-   }
-  ],
-  "crowd": 0
- },
- {
-  "scene": 8,
-  "start": 3,
-  "set": "desert",
+  "set": "cave",
   "light": "day",
   "cam": "track",
   "cast": [
    {
     "role": "worker",
-    "act": "walk",
-    "face": "neutral",
+    "act": "point",
+    "face": "surprised",
     "x": -1,
-    "z": 3,
-    "flag": "plain"
+    "z": 3
    }
-  ],
-  "crowd": 0,
-  "props": [
-   "palms"
   ]
  },
  {
   "scene": 8,
   "start": 4,
-  "set": "desert",
-  "light": "smoke",
-  "cam": "pan",
-  "cast": [
-   {
-    "role": "worker",
-    "act": "point",
-    "face": "surprised",
-    "x": 1,
-    "z": 3,
-    "flag": "plain"
-   }
-  ],
-  "crowd": 0,
-  "card": {
-   "title": "ممرات مجهولة",
-   "sub": "أنهار باطنية خفية",
-   "pos": "bottom"
-  }
+  "set": "cave",
+  "light": "golden",
+  "cam": "pull",
+  "props": [
+   "skylight"
+  ]
  },
  {
   "scene": 9,
   "start": 1,
   "set": "map",
   "light": "day",
-  "cam": "pan",
-  "crowd": 0,
+  "cam": "aerial",
   "map": {
    "focus": [
-    59.13,
+    59.08,
     23.03
    ],
    "span": 10,
@@ -618,90 +431,61 @@
    "pins": [
     {
      "at": [
-      59.13,
+      59.08,
       23.03
      ],
      "label": "هوية نجم"
-    },
-    {
-     "at": [
-      54.55,
-      17.11
-     ],
-     "label": "طوي أعتير"
     }
    ]
   }
  },
  {
   "scene": 9,
-  "start": 3,
+  "start": 2,
   "set": "sea",
   "light": "day",
-  "cam": "orbit",
+  "cam": "push",
   "cast": [
    {
     "role": "man",
-    "act": "cheer",
+    "act": "talk",
     "face": "happy",
     "x": -1,
-    "z": 2,
-    "flag": "oman"
+    "z": 3
    },
    {
     "role": "kid",
     "act": "cheer",
     "face": "happy",
     "x": 1,
-    "z": 2,
-    "flag": "plain"
+    "z": 3
    }
-  ],
-  "crowd": 3
+  ]
  },
  {
   "scene": 9,
   "start": 4,
   "set": "desert",
   "light": "night",
-  "cam": "crane",
-  "cast": [
-   {
-    "role": "elder",
-    "act": "point",
-    "face": "surprised",
-    "x": 0,
-    "z": 3,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0,
-  "fx": [
-   "flashes"
+  "cam": "orbit",
+  "props": [
+   "pit"
   ],
   "card": {
-   "title": "هوية نجم",
-   "sub": "أسطورة النيزك الساقط",
+   "date": "أسطورة شعبية",
+   "title": "سقوط النجم",
    "pos": "top"
   }
  },
  {
   "scene": 9,
   "start": 5,
-  "set": "desert",
+  "set": "cave",
   "light": "day",
-  "cam": "push",
-  "cast": [
-   {
-    "role": "worker",
-    "act": "talk",
-    "face": "neutral",
-    "x": -1,
-    "z": 3,
-    "flag": "plain"
-   }
-  ],
-  "crowd": 0
+  "cam": "pull",
+  "props": [
+   "nolake"
+  ]
  },
  {
   "scene": 10,
@@ -709,203 +493,137 @@
   "set": "desert",
   "light": "day",
   "cam": "track",
+  "props": [
+   "pit"
+  ],
   "cast": [
    {
     "role": "diplomat",
     "act": "point",
     "face": "happy",
     "x": -1,
-    "z": 2,
-    "flag": "plain"
+    "z": 3
+   },
+   {
+    "role": "woman",
+    "act": "walk",
+    "face": "happy",
+    "x": 1,
+    "z": 3
+   }
+  ],
+  "crowd": 6
+ },
+ {
+  "scene": 10,
+  "start": 2,
+  "set": "desert",
+  "light": "dawn",
+  "cam": "crane",
+  "props": [
+   "pit"
+  ],
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "talk",
+    "face": "stern",
+    "x": -1,
+    "z": 2
+   },
+   {
+    "role": "kid",
+    "act": "worried",
+    "face": "worried",
+    "x": 1,
+    "z": 2
+   }
+  ],
+  "card": {
+   "date": "تحذير الأجداد",
+   "title": "حافة الهاوية",
+   "pos": "center"
+  }
+ },
+ {
+  "scene": 10,
+  "start": 3,
+  "set": "room",
+  "light": "golden",
+  "cam": "push",
+  "cast": [
+   {
+    "role": "elder",
+    "act": "talk",
+    "face": "neutral",
+    "x": 0,
+    "z": 2
+   }
+  ]
+ },
+ {
+  "scene": 11,
+  "start": 1,
+  "set": "cave",
+  "light": "dawn",
+  "cam": "pull",
+  "props": [
+   "skylight"
+  ]
+ },
+ {
+  "scene": 11,
+  "start": 2,
+  "set": "desert",
+  "light": "golden",
+  "cam": "push",
+  "props": [
+   "pit"
+  ]
+ },
+ {
+  "scene": 11,
+  "start": 3,
+  "set": "desert",
+  "light": "day",
+  "cam": "orbit",
+  "props": [
+   "pit"
+  ],
+  "cast": [
+   {
+    "role": "man_red",
+    "act": "wave",
+    "face": "happy",
+    "x": -1,
+    "z": 3
    },
    {
     "role": "woman",
     "act": "wave",
     "face": "happy",
     "x": 1,
-    "z": 2,
-    "flag": "plain"
+    "z": 3
    }
-  ],
-  "crowd": 4,
-  "props": [
-   "sign_border"
   ]
  },
  {
-  "scene": 10,
-  "start": 2,
-  "set": "desert",
-  "light": "smoke",
-  "cam": "pan",
-  "cast": [
-   {
-    "role": "man",
-    "act": "worried",
-    "face": "worried",
-    "x": 0,
-    "z": 2,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0,
-  "fx": [
-   "smoke"
-  ],
-  "card": {
-   "title": "تحذير للمسافرين",
-   "sub": "لا تقترب في الضباب",
-   "pos": "top"
-  }
- },
- {
-  "scene": 10,
-  "start": 3,
-  "set": "desert",
+  "scene": 11,
+  "start": 4,
+  "set": "title",
   "light": "day",
-  "cam": "orbit",
-  "cast": [
-   {
-    "role": "man",
-    "act": "stand",
-    "face": "stern",
-    "x": -1,
-    "z": 3,
-    "flag": "oman"
-   },
-   {
-    "role": "kid",
-    "act": "stand",
-    "face": "neutral",
-    "x": 0,
-    "z": 3,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0
- },
- {
-  "scene": 10,
-  "start": 4,
-  "set": "desert",
-  "light": "golden",
-  "cam": "pull",
-  "cast": [
-   {
-    "role": "elder",
-    "act": "talk",
-    "face": "neutral",
-    "x": 0,
-    "z": 3,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0
- },
- {
-  "scene": 11,
-  "start": 1,
-  "set": "desert",
-  "light": "dawn",
   "cam": "push",
-  "cast": [
-   {
-    "role": "man",
-    "act": "stand",
-    "face": "happy",
-    "x": 1,
-    "z": 3,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0
- },
- {
-  "scene": 11,
-  "start": 2,
-  "set": "desert",
-  "light": "golden",
-  "cam": "crane",
-  "cast": [
-   {
-    "role": "elder",
-    "act": "stand",
-    "face": "neutral",
-    "x": -1,
-    "z": 4,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0
- },
- {
-  "scene": 11,
-  "start": 3,
-  "set": "desert",
-  "light": "golden",
-  "cam": "aerial",
-  "cast": [
-   {
-    "role": "man",
-    "act": "wave",
-    "face": "happy",
-    "x": 0,
-    "z": 2,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 2,
-  "props": [
-   "palms"
-  ],
   "card": {
-   "title": "خريف ظفار",
-   "sub": "أصغِ إلى أسرار الطبيعة",
-   "pos": "bottom"
+   "date": "اشترك الآن",
+   "title": "ما وراء الحكاية",
+   "pos": "center"
   }
- },
- {
-  "scene": 11,
-  "start": 4,
-  "set": "room",
-  "light": "night",
-  "cam": "push",
-  "cast": [
-   {
-    "role": "man_red",
-    "act": "talk",
-    "face": "surprised",
-    "x": 0,
-    "z": 2,
-    "flag": "plain"
-   }
-  ],
-  "crowd": 0,
-  "props": [
-   "documents"
-  ]
  },
  {
   "scene": 11,
   "start": 5,
   "set": "title",
   "light": "golden",
-  "cam": "pull",
-  "cast": [
-   {
-    "role": "man",
-    "act": "wave",
-    "face": "happy",
-    "x": 0,
-    "z": 2,
-    "flag": "oman"
-   }
-  ],
-  "crowd": 0,
-  "card": {
-   "title": "ما وراء الحكاية",
-   "sub": "اشترك للمزيد من الأسرار",
-   "pos": "center"
-  }
+  "cam": "pull"
  }
 ]
