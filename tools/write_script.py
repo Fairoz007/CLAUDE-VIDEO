@@ -26,7 +26,9 @@ Beat it: a sharper hook in the first 10 seconds, a clearer story line (backstory
 STYLE
 - Clear Gulf-friendly Arabic (fusha close to Gulf speech), warm and dramatic like a storyteller in a majlis, not a textbook.
 - Narration 1,500-1,900 words in about 10 scenes (each 110-220 words). Short sentences, one idea each. Write numbers as words.
-- Structure: strong hook (first 10 s) -> backstory -> turning point -> consequences -> closing line that teases the NEXT story given below.
+- The FIRST sentence of Scene 1 is the strongest hook line of the whole story, spoken in the first 3 seconds: at most 10 words,
+  the most surprising true fact or question (no date, no place-setting, no greeting before it). Then the story.
+- Structure: hook (first 3 s) -> backstory -> turning point -> consequences -> closing line that teases the NEXT story given below.
 - Accuracy first: real dates, names, places. Put [CHECK: reason] right after anything uncertain (numbers that vary by source, exact dates).
   Never invent quotes; if you report what someone said, paraphrase and say who reported it, plus [CHECK].
 - Sensitive topics (wars, conflicts, ethnic or religious tensions, racism): neutral tone, facts only, present each side's stated view
@@ -36,7 +38,7 @@ STYLE
 FORMAT: copy the exact Markdown structure of the EXAMPLE (headings, bullet labels, ```narration blocks, ```narration short-A/B/C blocks,
 Visuals/Length lines, description with Chapters and Hashtags, Thumbnail, Shorts with **From:** Scene N, Sources). Visual notes in English,
 describing maps, cartoon scenes (Gulf characters, soldiers in generic uniforms, diplomats, maps with arrows), and Arabic date cards.
-No real leaders' faces. The three Shorts: 95-135 words each, hook in the first 2 seconds, taken from the named scene, ending with a pointer
+No real leaders' faces. The three Shorts: 60-90 words each (30-45 seconds), the first sentence is a standalone hook, taken from the named scene, ending with a pointer
 to the long video. First line of your answer must be: SLUG: <2-4 lowercase english words joined by hyphens>. Then the Markdown."""
 
 
@@ -76,7 +78,10 @@ def check(md):
     if not 8 <= len(main) <= 13: problems.append(f"{len(main)} scenes (need about 10)")
     if sorted(shorts) != ["A", "B", "C"]: problems.append(f"Shorts blocks found: {sorted(shorts)} (need short-A, short-B, short-C)")
     for k, n in shorts.items():
-        if not 85 <= n <= 150: problems.append(f"Short {k} has {n} words (need 95-135)")
+        if not 50 <= n <= 150: problems.append(f"Short {k} has {n} words (need 60-90)")
+    if main:
+        first = re.split(r"[.؟?!…]", re.sub(r"\[CHECK[^\]]*\]", "", main[0]).strip(), maxsplit=1)[0]
+        if len(first.split()) > 14: problems.append(f"opening hook has {len(first.split())} words (need at most 10)")
     if len(froms) < 3: problems.append("each Short needs a '- **From:** Scene N' line")
     for h in ("## 1. Titles", "## 2. Narration script", "## 3. YouTube description", "## 4. Thumbnail", "## 5. Shorts"):
         if h not in md: problems.append(f"missing heading '{h}'")

@@ -13,7 +13,15 @@ import json, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FONTS = ROOT / "studio" / "public" / "fonts"
-MAXLEN = 58.0
+MAXLEN = 45.0  # views rule 2026-12-20: Shorts 30-45 s, hook first (viewers watch only 15-25 % of a Short)
+MINLEN = 30.0
+HOOK_WORDS = ("لماذا", "كيف", "سر", "أول", "الوحيد", "فقط", "أغرب", "أكبر", "أقوى", "لم يكن", "لكن", "فجأة", "اختفى", "why", "how", "secret", "first", "only", "never", "but")
+
+
+def hook_score(text, k):
+    t = text.lower()
+    return (3 * ("؟" in t or "?" in t) + 2 * any(c.isdigit() for c in t) + sum(w in t for w in HOOK_WORDS)
+            + (1 if len(t.split()) <= 14 else 0) - 0.4 * k)
 
 
 def ts(x):
@@ -34,31 +42,40 @@ def main():
     tl = json.loads((ROOT / "voice" / stem / "timeline.json").read_text(encoding="utf-8"))
     if os.environ.get("SB_SUB_LANG", "en") == "en" and en_tl.exists():  # same timing, English caption text
         tl = json.loads(en_tl.read_text(encoding="utf-8"))
-    crop = "crop=1920:905:0:0," if os.environ.get("SB_STYLE") == "3d" else ""  # 3D frames carry their own caption band at the bottom
+    crop = "crop=1920:850:0:0," if os.environ.get("SB_STYLE") == "3d" else ""  # 3D frames carry their own caption band at the bottom
     video = ROOT / "output" / stem / f"{stem}_clean.mp4"  # no burned captions
     out = ROOT / "output" / stem / "shorts"; out.mkdir(parents=True, exist_ok=True)
     shorts = re.findall(r"### Short ([A-Z])(?: \([^)]*\))?:\s*(.+?)\n(?:(?!###).*\n){0,6}?- \*\*From:\*\* Scenes? (\d+)", md)
     sents = tl["sentences"]
     used = set(); nscenes = max(s["scene"] for s in sents)
+    mp = ROOT / "output" / stem / f"{stem}.metadata.json"
+    mtitles = {s["file"].rsplit("-", 1)[-1][:-4]: s["title"] for s in json.loads(mp.read_text(encoding="utf-8")).get("shorts", [])} if mp.exists() else {}
     for key, title, scene in shorts:
         scene = int(scene)
+        title = re.sub(r"\s*\|.*$", "", mtitles.get(key, title)).strip()  # on-screen title: the hook part only
         while scene in used and scene < nscenes:  # two Shorts from one scene would be the same clip
             scene += 1
         used.add(scene)
         ss = [s for s in sents if s["scene"] >= scene]
+        # open on the strongest hook sentence among the scene's first five that still leaves 30 s of story
+        cands = [k for k in range(min(5, len(ss))) if ss[-1]["e"] - ss[k]["s"] >= MINLEN] or [0]
+        k0 = max(cands, key=lambda k: hook_score(ss[k]["text"], k))
+        ss = ss[k0:]
         start = ss[0]["s"] - 0.25
         picked = []
         for s in ss:
-            if s["e"] - start > MAXLEN:
+            if s["e"] - start > MAXLEN and picked and picked[-1]["e"] - start >= MINLEN:
                 break
             picked.append(s)
+            if s["e"] - start > MAXLEN:
+                break
         end = picked[-1]["e"] + 0.7
         # captions
         ass = [
             "[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "",
             "[V4+ Styles]",
             "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-            "Style: Cap,Cairo,66,&H00FFFFFF,&H00FFFFFF,&H00261724,&H64000000,-1,0,0,0,100,100,0,0,1,6,2,2,60,60,330,1",
+            f"Style: Cap,Cairo,{110 if os.environ.get('SB_STYLE') == '3d' else 66},&H00FFFFFF,&H00FFFFFF,&H00261724,&H64000000,-1,0,0,0,100,100,0,0,1,6,2,2,60,60,330,1",
             "Style: Title,Cairo,62,&H00261724,&H00261724,&H00EAF8FF,&H00EAF8FF,-1,0,0,0,100,100,0,0,3,18,0,8,70,70,230,1",
             "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
             f"Dialogue: 0,{ts(0)},{ts(end - start)},Title,,0,0,0,,{title.strip()}",
@@ -77,8 +94,8 @@ def main():
                 t0 += d
         ap = out / f"{stem}-short-{key}.ass"; ap.write_text("\n".join(ass), encoding="utf-8")
         mp4 = out / f"{stem}-short-{key}.mp4"
-        vf = (f"[0:v]split[a][b];[a]scale=-2:1920,crop=1080:1920,boxblur=24:2,eq=brightness=-0.12[bg];"
-              f"[b]{crop}scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2,ass={ap}:fontsdir={FONTS}:shaping=complex[v]")
+        vf = (f"[0:v]{crop}split[a][b];[a]scale=-2:1920,crop=1080:1920,boxblur=24:2,eq=brightness=-0.12[bg];"
+              f"[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2,ass={ap}:fontsdir={FONTS}:shaping=complex[v]")
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{start:.3f}", "-to", f"{end:.3f}", "-i", str(video),
                         "-filter_complex", vf, "-map", "[v]", "-map", "0:a:0", "-c:v", "libx264", "-crf", "20", "-preset", "medium",
                         "-c:a", "aac", "-b:a", "160k", "-af", f"afade=t=out:st={end - start - 0.6:.2f}:d=0.6", str(mp4)], check=True)

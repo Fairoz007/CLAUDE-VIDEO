@@ -44,7 +44,9 @@ def enrich(stem, md, tl, final, paras, shorts):
               '{"title_en": "short English subtitle for the title", "desc_en": ["English version of each Arabic paragraph"], '
               '"chapters": [{"ar": "2-4 Arabic words", "en": "2-5 English words"}] (exactly one per chunk below, first is المقدمة — Introduction, last is الخاتمة — Conclusion), '
               '"sources": [{"name": "...", "url": "..."}] (3-5 well-known reliable sources for this topic: Wikipedia articles, UNESCO, Britannica, official sites; only URLs you are confident exist), '
-              '"shorts": [{"key": "A", "title": "hook-style Arabic title: surprising fact… second hook + one emoji"}], "topic_en": "1-3 word English topic for Short titles"}\n\n'
+              '"shorts": [{"key": "A", "title": "standalone hook-style Arabic title that makes sense on its own: surprising fact… second hook + one emoji; never a part number, never الجزء/حلقة/part"}], "topic_en": "1-3 word English topic for Short titles", '
+              '"curiosity_title_ar": "Arabic long-video title, at most 60 characters, built on curiosity (a question or a surprising contrast) that the video really answers; true, no clickbait lies, no part numbers", '
+              '"thumb_text_ar": "2-4 Arabic words for the thumbnail that raise a question, different from the title"}\n\n'
               f"Title: {final}\nArabic description paragraphs: {json.dumps(paras, ensure_ascii=False)}\n"
               f"Shorts (key, current title): {json.dumps([(s['key'], s['title']) for s in shorts], ensure_ascii=False)}\n"
               "Chapter chunks (in order):\n" + "\n".join(f"{i+1}. {g['text']}" for i, g in enumerate(groups)))
@@ -95,7 +97,10 @@ def main():
     e = enrich(stem, md, tl, final, paras, [{"key": k, "title": t_.strip()} for k, _, t_, _ in re.findall(r"### Short ([A-Z]) \(([^)]+)\):\s*(.+?)\n(.*?)(?=\n### |\n## |\Z)", md, re.S)])
     sources_note = ""
     if e and e.get("chapters") and len(e["chapters"]) == len(e["chapter_times"]):
-        if " | " not in final and e.get("title_en"):
+        if e.get("curiosity_title_ar"):  # views rule 2026-12-20: curiosity-driven long title; the script's title becomes an alternative
+            alts = [final.split(" | ")[0]] + alts
+            final = f"{e['curiosity_title_ar'].strip()} | {e['title_en']}" if e.get("title_en") else e["curiosity_title_ar"].strip()
+        elif " | " not in final and e.get("title_en"):
             final = f"{final} | {e['title_en']}"
         chapters = [f"{mmss(t_)} {c['ar']} — {c['en']}" for t_, c in zip(e["chapter_times"], e["chapters"])]
         src = "\n".join(f"- {s['name']}: {s['url']}" for s in e.get("sources", []))
@@ -111,10 +116,11 @@ def main():
     for key, slot_s, title, body in re.findall(r"### Short ([A-Z]) \(([^)]+)\):\s*(.+?)\n(.*?)(?=\n### |\n## |\Z)", md, re.S):
         if key in hook:
             title = f"{hook[key]} | {topic_en} #shorts" if topic_en else hook[key]
+        title = re.sub(r"\s*[(\[]?(?:الجزء|جزء|حلقة|[Pp]art)\s*\d+(?:\s*(?:من|of|/)\s*\d+)?[)\]]?", "", title)  # standalone titles, no part numbers
         shorts.append({"key": key, "slot": slot_s, "title": title.strip(), "file": f"shorts/{stem}-short-{key}.mp4",
                        "description": f"{title.strip()}\nالقصة الكاملة على قناتنا: {final}\n#shorts " + " ".join(hashtags[:5])})
     meta = {"title": final, "alt_titles": alts, "slot": slot, "description": description, "tags": tags, "hashtags": hashtags,
-            "chapters": chapters, "thumbnail_text": txt.group(1).strip() if txt else "", "thumbnail_prompt": prompt,
+            "chapters": chapters, "thumbnail_text": ((e or {}).get("thumb_text_ar") or (txt.group(1).strip() if txt else "")).strip("* "), "thumbnail_prompt": prompt,
             "language": "ar", "captions_file": f"{stem}.srt", "category": "Education", "made_for_kids": False, "shorts": shorts,
             "note": "Set each Short's 'Related video' to this long video once it is live. " + sources_note}
     out = ROOT / "output" / stem; out.mkdir(parents=True, exist_ok=True)
