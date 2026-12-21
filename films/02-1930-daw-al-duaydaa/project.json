@@ -1,0 +1,461 @@
+{
+ "slug": "02-1930-daw-al-duaydaa",
+ "format": "long",
+ "script": "scripts/2027-01-14/02-1930-daw-al-duaydaa.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "wind",
+   "from": 0,
+   "to": "13:about",
+   "db": -36
+  },
+  {
+   "name": "wind",
+   "from": "13:about",
+   "to": "19:on",
+   "db": -40
+  },
+  {
+   "name": "room",
+   "from": "19:on",
+   "to": "31:on",
+   "db": -40
+  },
+  {
+   "name": "wind",
+   "from": "31:on",
+   "to": "68:the",
+   "db": -35
+  },
+  {
+   "name": "wind",
+   "from": "68:the",
+   "to": "79:at",
+   "db": -44
+  },
+  {
+   "name": "wind",
+   "from": "85:mubarak",
+   "to": "103:folklore",
+   "db": -37
+  },
+  {
+   "name": "room",
+   "from": "103:folklore",
+   "to": "109:seventy",
+   "db": -42
+  },
+  {
+   "name": "wind",
+   "from": "109:seventy",
+   "to": "120:it",
+   "db": -38
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "7:the",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "13:about",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "19:on",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "25:mubarak",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "31:on",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "37:bader",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "43:on",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "49:mubarak",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "55:bader",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "61:abu",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "67:mubarak",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "73:a",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "79:at",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "85:mubarak",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "91:mubarak",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "97:they",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "103:folklore",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "109:seventy",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "115:at",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "1:fire",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "chime",
+   "at": "2:embers",
+   "off": 0.0,
+   "db": -26
+  },
+  {
+   "name": "tick",
+   "at": "3:step",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "tick",
+   "at": "4:two",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "5:follow",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "rise",
+   "at": "6:night",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "9:daw",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "wood",
+   "at": "14:tent",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "chime",
+   "at": "16:stars",
+   "off": 0.0,
+   "db": -26
+  },
+  {
+   "name": "stamp",
+   "at": "23:walks",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "25:lie",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "creak",
+   "at": "35:crept",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "rise",
+   "at": "42:fire",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "chime",
+   "at": "47:breathing",
+   "off": 0.0,
+   "db": -26
+  },
+  {
+   "name": "tick",
+   "at": "50:hundred",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "51:slide",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "52:stopped",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "54:closer",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "57:called",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "60:fell",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "62:splits",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "63:firewood",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "bell",
+   "at": "64:strike",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "bell",
+   "at": "64:blow",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "bell",
+   "at": "80:dong",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "bell",
+   "at": "89:dong",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "chime",
+   "at": "66:lantern",
+   "off": 0.0,
+   "db": -26
+  },
+  {
+   "name": "rise",
+   "at": "72:sabkha",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "creak",
+   "at": "78:cracked",
+   "off": 0.0,
+   "db": -18
+  },
+  {
+   "name": "bell",
+   "at": "80:struck",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "rise",
+   "at": "82:two",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "84:turned",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "86:come",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "91:fell",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "96:alive",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "splash",
+   "at": "97:mud",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "108:stay",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "110:dead",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "rise",
+   "at": "111:fire",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "113:walking",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "119:jinn",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "120:follow",
+   "off": 0.0,
+   "db": -18
+  },
+  {
+   "name": "bell",
+   "at": "64:blow",
+   "off": 0.5,
+   "db": -22
+  },
+  {
+   "name": "bell",
+   "at": "64:blow",
+   "off": 1.0,
+   "db": -22
+  },
+  {
+   "name": "bell",
+   "at": "80:dong:1",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "bell",
+   "at": "80:dong:2",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "bell",
+   "at": "89:dong:1",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "bell",
+   "at": "89:dong:2",
+   "off": 0,
+   "db": -22
+  }
+ ]
+}
