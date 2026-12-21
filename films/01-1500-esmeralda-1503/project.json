@@ -1,0 +1,377 @@
+{
+ "slug": "01-1500-esmeralda-1503",
+ "format": "long",
+ "script": "scripts/2027-01-09/01-1500-esmeralda-1503.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "sea",
+   "from": 0,
+   "to": "7:in",
+   "db": -34
+  },
+  {
+   "name": "room",
+   "from": "9:he",
+   "to": "13:in",
+   "db": -38
+  },
+  {
+   "name": "sea",
+   "from": "13:in",
+   "to": "43:the",
+   "db": -34
+  },
+  {
+   "name": "wind",
+   "from": "43:the",
+   "to": "55:in",
+   "db": -36
+  },
+  {
+   "name": "sea",
+   "from": "43:the",
+   "to": "55:in",
+   "db": -33
+  },
+  {
+   "name": "rain",
+   "from": "55:in",
+   "to": "67:bras",
+   "db": -29
+  },
+  {
+   "name": "wind",
+   "from": "55:in",
+   "to": "67:bras",
+   "db": -30
+  },
+  {
+   "name": "sea",
+   "from": "55:in",
+   "to": "67:bras",
+   "db": -30
+  },
+  {
+   "name": "surf",
+   "from": "67:bras",
+   "to": "73:the",
+   "db": -34
+  },
+  {
+   "name": "water",
+   "from": "73:the",
+   "to": "79:in",
+   "db": -34
+  },
+  {
+   "name": "sea",
+   "from": "79:in",
+   "to": "83:then",
+   "db": -35
+  },
+  {
+   "name": "water",
+   "from": "83:then",
+   "to": "109:in",
+   "db": -35
+  },
+  {
+   "name": "sea",
+   "from": "109:in",
+   "to": "119:all",
+   "db": -35
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "7:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "13:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "19:early",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "25:but",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "31:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "37:that",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "43:the",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "49:four",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "55:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "61:sao",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "67:bras",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "73:the",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "79:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "85:but",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "91:the",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "97:then",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "103:the",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "109:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "115:the",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "hit",
+   "at": "7:in",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "13:in",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "20:but",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "32:they",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "49:four",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "55:in",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "79:in",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "86:from",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "89:from",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "95:meaning",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "97:then",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "100:the",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "103:the",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "106:eighteen",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "109:in",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "116:four",
+   "off": 0.6,
+   "db": -18
+  },
+  {
+   "name": "thunder",
+   "at": "55:in",
+   "off": 0.8,
+   "db": -14
+  },
+  {
+   "name": "thunder",
+   "at": "56:a",
+   "off": 0.8,
+   "db": -14
+  },
+  {
+   "name": "thunder",
+   "at": "59:the",
+   "off": 0.8,
+   "db": -14
+  },
+  {
+   "name": "thunder",
+   "at": "63:its",
+   "off": 0.8,
+   "db": -14
+  },
+  {
+   "name": "creak",
+   "at": "57:the",
+   "off": 0.5,
+   "db": -18
+  },
+  {
+   "name": "splash",
+   "at": "63:its",
+   "off": 1.2,
+   "db": -16
+  },
+  {
+   "name": "bell",
+   "at": "96:it",
+   "off": 0.4,
+   "db": -16
+  },
+  {
+   "name": "bell",
+   "at": "118:on",
+   "off": 0.4,
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "50:but",
+   "off": 0.8,
+   "db": -18
+  },
+  {
+   "name": "chime",
+   "at": "94:under",
+   "off": 1.0,
+   "db": -18
+  },
+  {
+   "name": "chime",
+   "at": "106:eighteen",
+   "off": 1.0,
+   "db": -18
+  },
+  {
+   "name": "gull",
+   "at": "40:a",
+   "off": 0.5,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "6:this",
+   "off": 0.2,
+   "db": -18
+  }
+ ]
+}
