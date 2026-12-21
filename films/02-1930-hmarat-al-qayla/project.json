@@ -1,0 +1,533 @@
+{
+ "slug": "02-1930-hmarat-al-qayla",
+ "format": "long",
+ "script": "scripts/2027-01-11/02-1930-hmarat-al-qayla.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "wind",
+   "from": 0,
+   "to": "13:about",
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "37:that",
+   "to": "55:the",
+   "db": -38
+  },
+  {
+   "name": "sea",
+   "from": "13:about",
+   "to": "19:that",
+   "db": -36
+  },
+  {
+   "name": "wind",
+   "from": "61:maryam",
+   "to": "73:at",
+   "db": -36
+  },
+  {
+   "name": "sea",
+   "from": "73:at",
+   "to": "91:maryam",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "91:maryam",
+   "to": "103:scholars",
+   "db": -38
+  },
+  {
+   "name": "wind",
+   "from": "115:and",
+   "to": 671.7,
+   "db": -38
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "7:hmarat",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "13:about",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "19:that",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "25:sheikha",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "31:as",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "37:that",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "43:a",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "49:suddenly",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "55:the",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "61:maryam",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "67:maryam",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "73:at",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "79:that",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "85:when",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "91:maryam",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "97:that",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "103:scholars",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "109:maryam",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "115:and",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "wood",
+   "at": "1:hooves",
+   "off": 0.1,
+   "db": -20
+  },
+  {
+   "name": "wood",
+   "at": "1:hooves",
+   "off": 0.44999999999999996,
+   "db": -21
+  },
+  {
+   "name": "wood",
+   "at": "1:hooves",
+   "off": 0.7999999999999999,
+   "db": -22
+  },
+  {
+   "name": "wood",
+   "at": "2:three",
+   "off": 0.0,
+   "db": -14
+  },
+  {
+   "name": "wood",
+   "at": "2:three",
+   "off": 0.28,
+   "db": -14
+  },
+  {
+   "name": "wood",
+   "at": "2:three",
+   "off": 0.56,
+   "db": -14
+  },
+  {
+   "name": "wood",
+   "at": "10:roams",
+   "off": 0.1,
+   "db": -20
+  },
+  {
+   "name": "wood",
+   "at": "10:roams",
+   "off": 0.44999999999999996,
+   "db": -21
+  },
+  {
+   "name": "wood",
+   "at": "10:roams",
+   "off": 0.7999999999999999,
+   "db": -22
+  },
+  {
+   "name": "wood",
+   "at": "11:knocks",
+   "off": 0.0,
+   "db": -14
+  },
+  {
+   "name": "wood",
+   "at": "11:knocks",
+   "off": 0.28,
+   "db": -14
+  },
+  {
+   "name": "wood",
+   "at": "11:knocks",
+   "off": 0.56,
+   "db": -14
+  },
+  {
+   "name": "wood",
+   "at": "39:tap",
+   "off": 0.1,
+   "db": -20
+  },
+  {
+   "name": "wood",
+   "at": "39:tap",
+   "off": 0.44999999999999996,
+   "db": -21
+  },
+  {
+   "name": "wood",
+   "at": "39:tap",
+   "off": 0.7999999999999999,
+   "db": -22
+  },
+  {
+   "name": "wood",
+   "at": "39:tap",
+   "off": 1.15,
+   "db": -23
+  },
+  {
+   "name": "wood",
+   "at": "40:stopped",
+   "off": 0.1,
+   "db": -18
+  },
+  {
+   "name": "wood",
+   "at": "40:stopped",
+   "off": 0.44999999999999996,
+   "db": -19
+  },
+  {
+   "name": "wood",
+   "at": "40:stopped",
+   "off": 0.7999999999999999,
+   "db": -20
+  },
+  {
+   "name": "wood",
+   "at": "42:three",
+   "off": 0.0,
+   "db": -12
+  },
+  {
+   "name": "wood",
+   "at": "42:three",
+   "off": 0.28,
+   "db": -12
+  },
+  {
+   "name": "wood",
+   "at": "42:three",
+   "off": 0.56,
+   "db": -12
+  },
+  {
+   "name": "hammer",
+   "at": "49:pounding",
+   "off": 0.0,
+   "db": -12
+  },
+  {
+   "name": "hammer",
+   "at": "49:pounding",
+   "off": 0.3,
+   "db": -12
+  },
+  {
+   "name": "hammer",
+   "at": "49:pounding",
+   "off": 0.6,
+   "db": -12
+  },
+  {
+   "name": "hammer",
+   "at": "49:pounding",
+   "off": 0.8999999999999999,
+   "db": -12
+  },
+  {
+   "name": "hammer",
+   "at": "49:pounding",
+   "off": 1.2,
+   "db": -12
+  },
+  {
+   "name": "hammer",
+   "at": "49:pounding",
+   "off": 1.5,
+   "db": -12
+  },
+  {
+   "name": "hammer",
+   "at": "49:pounding",
+   "off": 1.7999999999999998,
+   "db": -12
+  },
+  {
+   "name": "hammer",
+   "at": "49:pounding",
+   "off": 2.1,
+   "db": -12
+  },
+  {
+   "name": "creak",
+   "at": "51:window",
+   "off": 0,
+   "db": -20
+  },
+  {
+   "name": "tick",
+   "at": "52:fell",
+   "off": 0,
+   "db": -18
+  },
+  {
+   "name": "creak",
+   "at": "57:light",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "wood",
+   "at": "71:ahead",
+   "off": 0.1,
+   "db": -18
+  },
+  {
+   "name": "wood",
+   "at": "71:ahead",
+   "off": 0.44999999999999996,
+   "db": -19
+  },
+  {
+   "name": "wood",
+   "at": "71:ahead",
+   "off": 0.7999999999999999,
+   "db": -20
+  },
+  {
+   "name": "wood",
+   "at": "72:tap",
+   "off": 0.1,
+   "db": -18
+  },
+  {
+   "name": "wood",
+   "at": "72:tap",
+   "off": 0.44999999999999996,
+   "db": -19
+  },
+  {
+   "name": "wood",
+   "at": "72:tap",
+   "off": 0.7999999999999999,
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "82:struck",
+   "off": 0,
+   "db": -10
+  },
+  {
+   "name": "hit",
+   "at": "83:fell",
+   "off": 0,
+   "db": -16
+  },
+  {
+   "name": "wood",
+   "at": "88:tap",
+   "off": 0.1,
+   "db": -20
+  },
+  {
+   "name": "wood",
+   "at": "88:tap",
+   "off": 0.44999999999999996,
+   "db": -21
+  },
+  {
+   "name": "wood",
+   "at": "88:tap",
+   "off": 0.7999999999999999,
+   "db": -22
+  },
+  {
+   "name": "wood",
+   "at": "88:tap",
+   "off": 1.15,
+   "db": -23
+  },
+  {
+   "name": "creak",
+   "at": "91:pushed",
+   "off": 0,
+   "db": -18
+  },
+  {
+   "name": "splash",
+   "at": "94:wet",
+   "off": 0,
+   "db": -26
+  },
+  {
+   "name": "stamp",
+   "at": "101:struck",
+   "off": 0,
+   "db": -12
+  },
+  {
+   "name": "wood",
+   "at": "115:three",
+   "off": 0.0,
+   "db": -12
+  },
+  {
+   "name": "wood",
+   "at": "115:three",
+   "off": 0.28,
+   "db": -12
+  },
+  {
+   "name": "wood",
+   "at": "115:three",
+   "off": 0.56,
+   "db": -12
+  },
+  {
+   "name": "creak",
+   "at": "117:opened",
+   "off": 0,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "13:seventy",
+   "off": 0,
+   "db": -16
+  },
+  {
+   "name": "hit",
+   "at": "20:fifty",
+   "off": 0,
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "6:story",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "9:known",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "17:sheikha",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "109:grandchildren",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "113:jassim",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "119:monster",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "118:prints",
+   "off": -1.5,
+   "db": -20
+  }
+ ]
+}
