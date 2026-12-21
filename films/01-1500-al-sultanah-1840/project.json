@@ -1,0 +1,1163 @@
+{
+ "slug": "01-1500-al-sultanah-1840",
+ "format": "long",
+ "script": "scripts/2027-01-17/01-1500-al-sultanah-1840.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "surf",
+   "from": 0,
+   "to": "4:he",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "4:he",
+   "to": "5:and",
+   "db": -39
+  },
+  {
+   "name": "surf",
+   "from": "5:and",
+   "to": "6:this",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "6:this",
+   "to": "10:he",
+   "db": -39
+  },
+  {
+   "name": "surf",
+   "from": "10:he",
+   "to": "14:and",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "14:and",
+   "to": "15:to",
+   "db": -39
+  },
+  {
+   "name": "surf",
+   "from": "15:to",
+   "to": "18:that",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "18:that",
+   "to": "19:in",
+   "db": -39
+  },
+  {
+   "name": "surf",
+   "from": "19:in",
+   "to": "20:he",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "20:he",
+   "to": "22:american",
+   "db": -39
+  },
+  {
+   "name": "surf",
+   "from": "22:american",
+   "to": "23:it",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "23:it",
+   "to": "24:but",
+   "db": -39
+  },
+  {
+   "name": "sea",
+   "from": "24:but",
+   "to": "26:he",
+   "db": -33
+  },
+  {
+   "name": "room",
+   "from": "26:he",
+   "to": "27:at",
+   "db": -39
+  },
+  {
+   "name": "sea",
+   "from": "27:at",
+   "to": "31:sayyid",
+   "db": -33
+  },
+  {
+   "name": "room",
+   "from": "31:sayyid",
+   "to": "33:the",
+   "db": -39
+  },
+  {
+   "name": "sea",
+   "from": "33:the",
+   "to": "34:then",
+   "db": -33
+  },
+  {
+   "name": "room",
+   "from": "34:then",
+   "to": "35:he",
+   "db": -39
+  },
+  {
+   "name": "water",
+   "from": "35:he",
+   "to": "36:the",
+   "db": -32
+  },
+  {
+   "name": "surf",
+   "from": "36:the",
+   "to": "37:years",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "37:years",
+   "to": "42:and",
+   "db": -39
+  },
+  {
+   "name": "surf",
+   "from": "42:and",
+   "to": "43:the",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "43:the",
+   "to": "49:the",
+   "db": -39
+  },
+  {
+   "name": "surf",
+   "from": "49:the",
+   "to": "50:omani",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "50:omani",
+   "to": "54:the",
+   "db": -39
+  },
+  {
+   "name": "sea",
+   "from": "54:the",
+   "to": "55:on",
+   "db": -33
+  },
+  {
+   "name": "surf",
+   "from": "55:on",
+   "to": "57:more",
+   "db": -35
+  },
+  {
+   "name": "sea",
+   "from": "57:more",
+   "to": "59:the",
+   "db": -33
+  },
+  {
+   "name": "room",
+   "from": "59:the",
+   "to": "61:at",
+   "db": -39
+  },
+  {
+   "name": "sea",
+   "from": "61:at",
+   "to": "62:there",
+   "db": -33
+  },
+  {
+   "name": "room",
+   "from": "62:there",
+   "to": "63:the",
+   "db": -39
+  },
+  {
+   "name": "rain",
+   "from": "63:the",
+   "to": "64:then",
+   "db": -29
+  },
+  {
+   "name": "sea",
+   "from": "64:then",
+   "to": "66:the",
+   "db": -33
+  },
+  {
+   "name": "room",
+   "from": "66:the",
+   "to": "67:after",
+   "db": -39
+  },
+  {
+   "name": "sea",
+   "from": "67:after",
+   "to": "69:on",
+   "db": -33
+  },
+  {
+   "name": "room",
+   "from": "69:on",
+   "to": "72:until",
+   "db": -39
+  },
+  {
+   "name": "sea",
+   "from": "72:until",
+   "to": "73:on",
+   "db": -33
+  },
+  {
+   "name": "surf",
+   "from": "73:on",
+   "to": "77:the",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "77:the",
+   "to": "78:few",
+   "db": -39
+  },
+  {
+   "name": "surf",
+   "from": "78:few",
+   "to": "82:and",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "82:and",
+   "to": "85:new",
+   "db": -39
+  },
+  {
+   "name": "surf",
+   "from": "85:new",
+   "to": "86:the",
+   "db": -35
+  },
+  {
+   "name": "water",
+   "from": "86:the",
+   "to": "87:they",
+   "db": -36
+  },
+  {
+   "name": "wind",
+   "from": "87:they",
+   "to": "88:and",
+   "db": -36
+  },
+  {
+   "name": "room",
+   "from": "88:and",
+   "to": "89:then",
+   "db": -39
+  },
+  {
+   "name": "water",
+   "from": "89:then",
+   "to": "90:it",
+   "db": -36
+  },
+  {
+   "name": "sea",
+   "from": "90:it",
+   "to": "91:but",
+   "db": -33
+  },
+  {
+   "name": "surf",
+   "from": "91:but",
+   "to": "93:he",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "93:he",
+   "to": "100:the",
+   "db": -39
+  },
+  {
+   "name": "surf",
+   "from": "100:the",
+   "to": "101:the",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "101:the",
+   "to": "103:the",
+   "db": -39
+  },
+  {
+   "name": "surf",
+   "from": "103:the",
+   "to": "105:a",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "105:a",
+   "to": "106:on",
+   "db": -39
+  },
+  {
+   "name": "surf",
+   "from": "106:on",
+   "to": "107:and",
+   "db": -35
+  },
+  {
+   "name": "sea",
+   "from": "107:and",
+   "to": "108:the",
+   "db": -33
+  },
+  {
+   "name": "surf",
+   "from": "108:the",
+   "to": "111:a",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "111:a",
+   "to": "112:he",
+   "db": -39
+  },
+  {
+   "name": "surf",
+   "from": "112:he",
+   "to": "113:as",
+   "db": -35
+  },
+  {
+   "name": "room",
+   "from": "113:as",
+   "to": "114:but",
+   "db": -39
+  },
+  {
+   "name": "sea",
+   "from": "114:but",
+   "to": "116:and",
+   "db": -33
+  },
+  {
+   "name": "room",
+   "from": "116:and",
+   "to": "120:this",
+   "db": -39
+  },
+  {
+   "name": "sea",
+   "from": "120:this",
+   "to": 652.2,
+   "db": -33
+  }
+ ],
+ "sfx": [
+  {
+   "name": "hit",
+   "at": "1:april",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "rise",
+   "at": "1:crowds",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "2:flag",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "gull",
+   "at": "3:on",
+   "off": 0.4,
+   "db": -28
+  },
+  {
+   "name": "hit",
+   "at": "4:eightyseven",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "pop",
+   "at": "5:envoy",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "5:first",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "chime",
+   "at": "6:story",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "7:sayyid",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "7:years",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "8:fifty",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "hit",
+   "at": "8:inherited",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "tick",
+   "at": "11:trader",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "gull",
+   "at": "12:and",
+   "off": 0.4,
+   "db": -28
+  },
+  {
+   "name": "whoosh",
+   "at": "13:in",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "13:zanzibar",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "14:cloves",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "gull",
+   "at": "15:to",
+   "off": 0.4,
+   "db": -28
+  },
+  {
+   "name": "pop",
+   "at": "16:salem",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "17:taxes",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "19:1833",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "19:in",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "19:roberts",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "21:september",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "stamp",
+   "at": "21:signed",
+   "off": 0.08,
+   "db": -16
+  },
+  {
+   "name": "wood",
+   "at": "21:signed",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "tick",
+   "at": "22:lowest",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "23:first",
+   "off": 0.08,
+   "db": -16
+  },
+  {
+   "name": "hit",
+   "at": "24:two",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "pop",
+   "at": "25:peacock",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "25:roberts",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "creak",
+   "at": "25:roberts",
+   "off": 0.2,
+   "db": -24
+  },
+  {
+   "name": "tick",
+   "at": "26:ratified",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "creak",
+   "at": "27:at",
+   "off": 0.2,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "27:september",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "wood",
+   "at": "27:struck",
+   "off": 0.0,
+   "db": -14
+  },
+  {
+   "name": "creak",
+   "at": "28:stuck",
+   "off": 0.0,
+   "db": -16
+  },
+  {
+   "name": "splash",
+   "at": "29:cannons",
+   "off": 0.0,
+   "db": -15
+  },
+  {
+   "name": "splash",
+   "at": "29:sea",
+   "off": 0.0,
+   "db": -16
+  },
+  {
+   "name": "creak",
+   "at": "29:the",
+   "off": 0.2,
+   "db": -24
+  },
+  {
+   "name": "whoosh",
+   "at": "31:sayyid",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "33:hadd",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "creak",
+   "at": "33:the",
+   "off": 0.2,
+   "db": -24
+  },
+  {
+   "name": "tick",
+   "at": "35:divers",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "splash",
+   "at": "35:divers",
+   "off": 0.0,
+   "db": -18
+  },
+  {
+   "name": "gull",
+   "at": "36:the",
+   "off": 0.4,
+   "db": -28
+  },
+  {
+   "name": "hit",
+   "at": "37:1839",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "37:years",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "tick",
+   "at": "39:bold",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "40:america",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "gull",
+   "at": "42:and",
+   "off": 0.4,
+   "db": -28
+  },
+  {
+   "name": "pop",
+   "at": "42:sultanah",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "43:the",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "44:ahmad",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "45:1784",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "hit",
+   "at": "45:fiftyfive",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "tick",
+   "at": "46:trade",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "tick",
+   "at": "48:museum",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "whoosh",
+   "at": "49:the",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "tick",
+   "at": "53:president",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "55:december",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "55:on",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "57:fifty",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "creak",
+   "at": "57:more",
+   "off": 0.2,
+   "db": -24
+  },
+  {
+   "name": "creak",
+   "at": "58:at",
+   "off": 0.2,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "58:english",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "61:at",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "creak",
+   "at": "61:at",
+   "off": 0.2,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "61:cape",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "62:two",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "thunder",
+   "at": "62:winds",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "creak",
+   "at": "63:the",
+   "off": 0.2,
+   "db": -24
+  },
+  {
+   "name": "thunder",
+   "at": "63:waves",
+   "off": 0.0,
+   "db": -16
+  },
+  {
+   "name": "creak",
+   "at": "65:after",
+   "off": 0.2,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "65:helena",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "66:napoleon",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "67:after",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "creak",
+   "at": "67:after",
+   "off": 0.2,
+   "db": -24
+  },
+  {
+   "name": "tick",
+   "at": "69:fresh",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "72:eightyseven",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "hit",
+   "at": "73:april",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "bell",
+   "at": "73:entered",
+   "off": 0.0,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "73:on",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "74:rector",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "75:arab",
+   "off": 0.08,
+   "db": -16
+  },
+  {
+   "name": "gull",
+   "at": "75:the",
+   "off": 0.4,
+   "db": -28
+  },
+  {
+   "name": "tick",
+   "at": "76:hats",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "gull",
+   "at": "78:few",
+   "off": 0.4,
+   "db": -28
+  },
+  {
+   "name": "whoosh",
+   "at": "79:ahmad",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "80:official",
+   "off": 0.08,
+   "db": -16
+  },
+  {
+   "name": "gull",
+   "at": "81:reporters",
+   "off": 0.4,
+   "db": -28
+  },
+  {
+   "name": "pop",
+   "at": "82:mooney",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "83:peabody",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "84:1840",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "85:new",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "86:navy",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "87:steam",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "tick",
+   "at": "88:governor",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "89:expense",
+   "off": 0.08,
+   "db": -16
+  },
+  {
+   "name": "hammer",
+   "at": "89:navy",
+   "off": 0.0,
+   "db": -19
+  },
+  {
+   "name": "hammer",
+   "at": "89:repaired",
+   "off": 0.0,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "90:peacock",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "91:but",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "tick",
+   "at": "94:chandeliers",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "95:large",
+   "off": 0.08,
+   "db": -16
+  },
+  {
+   "name": "whoosh",
+   "at": "97:one",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "97:van",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "98:himself",
+   "off": 0.08,
+   "db": -16
+  },
+  {
+   "name": "tick",
+   "at": "98:law",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "99:congress",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "99:government",
+   "off": 0.08,
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "100:sold",
+   "off": 0.08,
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "101:found",
+   "off": 0.0,
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "101:stolen",
+   "off": 0.08,
+   "db": -16
+  },
+  {
+   "name": "tick",
+   "at": "102:smithsonian",
+   "off": 0.0,
+   "db": -24
+  },
+  {
+   "name": "whoosh",
+   "at": "103:the",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "106:august",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "pop",
+   "at": "107:american",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "creak",
+   "at": "107:and",
+   "off": 0.2,
+   "db": -24
+  },
+  {
+   "name": "gull",
+   "at": "108:the",
+   "off": 0.4,
+   "db": -28
+  },
+  {
+   "name": "hit",
+   "at": "109:december",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "109:on",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "111:year",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "hit",
+   "at": "112:1869",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "hit",
+   "at": "113:1856",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "115:she",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "creak",
+   "at": "115:she",
+   "off": 0.2,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "115:ship",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "119:one",
+   "off": 0.0,
+   "db": -17
+  },
+  {
+   "name": "chime",
+   "at": "120:world",
+   "off": 0.0,
+   "db": -20
+  }
+ ]
+}
