@@ -101,7 +101,7 @@ export const Deck = (o: O): Shot => ({ start, end }) => {
   const n = o.people ?? 5;
   const c: Cam = { x: o.cx ?? 0, y: -380, w: 2000, h: 1125 };
   return (
-    <Scene cam={move(f, len, c, o.v ?? 0)} shake={o.shakeOn && f > tE && f < tE + 20 ? 22 : mood === 'storm' ? 4 : 0} vignette={0.5}>
+    <Scene cam={move(f, len, c, o.v ?? 0)} shake={o.shakeOn && f > tE && f < tE + 20 ? 22 : 0} vignette={0.5}>
       <Sky k={k} horizon={-60} stars={k === 'night'} moon={k === 'night' ? [600, -800] : null} sun={k === 'noon' || k === 'peach' ? [-600, -700, 70] : null} />
       <Clouds k={k} y={-900} n={6} speed={mood === 'storm' ? 40 : 8} />
       <L p={0.35}><Sea k={k} y={-60} rows={4} gap={50} amp={mood === 'storm' ? 16 : 6} />{o.shore && <g>{[-700, -200, 400].map((x, i) => <Barjeel key={i} x={x + f * 0.4} y={-60} s={0.28} seed={i + 5} />)}</g>}</L>
