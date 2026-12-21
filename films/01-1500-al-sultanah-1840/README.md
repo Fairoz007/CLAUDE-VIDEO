@@ -18,7 +18,7 @@ Muscat flag (also the USS Peacock with the US flag of 1840), rowboat, New York b
 chandelier, mirror, Colt, sacks, tusks, carpet, pearls, logbook and ledger, easel with the portrait, museum frame, barge, reef,
 sea gun, world map with the outward and homeward routes), sushots.tsx (templates: Port, Voyage, Under, WMapS, Inside, Show,
 Rail, Deck2, STitle), shots.tsx + bbkit/duwkit/fjkit/zzkit/qkit.tsx (the Al Wajbah kit reused: Card, act, words, Horse,
-Sword, Sheet, Letter, CloveTree, CoralHouse), Video.tsx (120 sentences, 129 shots, timed by part and cue word, so it follows the
+Sword, Sheet, Letter, CloveTree, CoralHouse), Video.tsx (120 sentences, 134 shots, timed by part and cue word, so it follows the
 real voice; all 233 cue words checked), project.json (62 sound beds and 130 effects, free, made in code), en_subtitles.txt
 (English line per sentence, same order: no Gemini translation call needed), metadata.md.
 Engine: one hat added to the skill's Puppet (`tophat`, additive) in skills/storybeyond-puppetcast/templates/remotion/src/engine/
