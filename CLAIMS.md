@@ -35,6 +35,7 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - بو دريا: النداء الذي كان يسرق غواصي اللؤلؤ (Bu Darya, the sea voice that called pearl divers; Omani/Gulf horror legend, long 16:9) — claimed by session omani-horror-long (2026-12-21)
 - إزميرالدا 1503: العاصفة التي أغرقت سفينة عمّ فاسكو دا غاما قبالة جزيرة الحلانيات (Esmeralda wreck, Al Hallaniyah, Oman; history long 16:9) — claimed by session history-long-5 (2026-12-21)
 - أم الدويس: العطر الذي يسبق المنجل (Umm al-Duwais, the perfumed woman of the palm groves; Emirati/Gulf horror legend, long 16:9) — claimed by session legend-long-6 (2026-12-21)
+- حمارة القايلة: المخلوق الذي يمشي في ظهيرة الصيف (Hmarat al-Qayla, the noon donkey-woman of Gulf summers; Gulf/Omani horror legend, long 16:9) — claimed by session legend-long-7 (2026-12-21)
 
 ## Cheating dramas (long, 16:9) — check reels 001-029 and the long dramas first
 - جهاز مراقبة الطفل | The Baby Monitor (long cheating drama: the wife hears his night calls on the baby monitor; the other woman was lied to as well) — claimed by session long-story-2 (2026-12-21)
