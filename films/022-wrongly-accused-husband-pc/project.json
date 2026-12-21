@@ -1,0 +1,247 @@
+{
+ "slug": "022-wrongly-accused-husband-pc",
+ "format": "short",
+ "script": "scripts/reels/022-wrongly-accused-husband-pc.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "room",
+   "from": 0,
+   "to": "8:in",
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "8:in",
+   "to": "19:ten",
+   "db": -36
+  }
+ ],
+ "sfx": [
+  {
+   "name": "hit",
+   "at": 0.3,
+   "db": -12
+  },
+  {
+   "name": "pop",
+   "at": "1:message",
+   "db": -14
+  },
+  {
+   "name": "tick",
+   "at": "1:midnight",
+   "db": -16
+  },
+  {
+   "name": "whoosh",
+   "at": "2:and",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "3:this",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "4:ten",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "5:but",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "6:then",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "7:fatima",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "8:in",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "9:ahmed",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "10:then",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "11:a",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "12:the",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "13:ahmed",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "14:majid",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "15:the",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "16:fatima",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "17:two",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "18:trust",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "19:one",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "pop",
+   "at": "2:fatima",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "4:majid",
+   "db": -16
+  },
+  {
+   "name": "tick",
+   "at": "5:late",
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "6:name",
+   "db": -13
+  },
+  {
+   "name": "tick",
+   "at": "7:night",
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "8:who",
+   "db": -12
+  },
+  {
+   "name": "pop",
+   "at": "9:never",
+   "db": -16
+  },
+  {
+   "name": "hit",
+   "at": "11:rang",
+   "db": -11
+  },
+  {
+   "name": "pop",
+   "at": "11:jacket",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "12:wrote",
+   "db": -12
+  },
+  {
+   "name": "hit",
+   "at": "13:two",
+   "db": -13
+  },
+  {
+   "name": "pop",
+   "at": "14:broken",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "14:distracted",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "15:interview",
+   "db": -16
+  },
+  {
+   "name": "chime",
+   "at": "17:manager",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "17:manager",
+   "off": 0.1,
+   "db": -13
+  },
+  {
+   "name": "hit",
+   "at": "17:never",
+   "db": -13
+  },
+  {
+   "name": "pop",
+   "at": "18:beware",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "19:message",
+   "db": -12
+  },
+  {
+   "name": "chime",
+   "at": "19:years",
+   "db": -13
+  }
+ ]
+}

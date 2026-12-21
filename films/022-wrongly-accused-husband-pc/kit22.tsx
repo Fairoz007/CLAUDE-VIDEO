@@ -1,0 +1,306 @@
+// Reel 022 "The Wrongly Accused Husband" (kit grown from reel 021): this story's modern Gulf cast, sets and props,
+// drawn in the kit's manner (dark outline, flat fill, one darker side, one light edge).
+import React from 'react';
+import { clamp, mix, noise, rnd } from '../engine/core';
+import { Look } from '../engine/Puppet';
+import { Glow } from '../engine/stage';
+import { Cam } from '../engine/stage';
+import { PARTS } from '../engine/time';
+
+export const LN = '#2a1420';
+const sd = (c: string) => mix(c, '#24093f', 0.3), lt = (c: string) => mix(c, '#fff8ea', 0.35);
+
+// time helpers: a point k (0..1) through sentence n, robust to a re-voiced timeline
+export const pt = (n: number, k = 0) => { const p = PARTS.find((x) => x.n === n)!; return p.start + p.dur * k; };
+/** portrait camera box (9:16) */
+export const B = (x: number, y: number, w: number, r = 0): Cam => ({ x, y, w, h: w * 1.78, r });
+
+// ---- cast
+export const C: Record<string, Look> = {
+  ahmed: { skin: '#C98A62', hair: 'short', hairColor: '#1A1210', outfit: 'coat', top: '#F4F0E6', trim: '#E6DCC6', bottom: '#F4F0E6', hat: 'massar', hatColor: '#7A2E3E', beard: true, mustache: true, eye: '#3A2414', seed: 52 },
+  fatima: { skin: '#D9A27A', hair: 'long', hairColor: '#1A1210', outfit: 'dress', top: '#1F3A4A', bottom: '#1F3A4A', hat: 'scarf', hatColor: '#3E8A8A', eye: '#4A2F22', seed: 18 },
+  majid: { skin: '#B87D55', hair: 'side', hairColor: '#2A1A14', outfit: 'coat', top: '#E8E4D8', trim: '#C8C0AA', bottom: '#E8E4D8', hat: 'massar', hatColor: '#4A4E5A', mustache: true, glasses: true, eye: '#2A1A10', seed: 27 },
+};
+
+// ---- living room (modern Gulf flat): wall, window with city, sofa, lamp, plant
+export const Room: React.FC<{ f: number; night?: number; wall?: string }> = ({ f, night = 1, wall = '#C98F7A' }) => {
+  const w = mix(wall, '#2B2347', night * 0.45);
+  return (
+    <g>
+      <rect x={-1800} y={-2400} width={3600} height={2400} fill={w} />
+      {Array.from({ length: 18 }, (_, i) => <rect key={i} x={-1800 + i * 210} y={-2400} width={8} height={2400} fill={sd(w)} opacity={0.35} />)}
+      <rect x={-1800} y={-120} width={3600} height={120} fill={sd(w)} />
+      <rect x={-1800} y={-128} width={3600} height={12} fill={lt(w)} />
+      <CityWindow x={-430} y={-720} w={520} h={640} f={f} night={night} />
+      <Frame2 x={330} y={-860} w={260} h={190} />
+    </g>
+  );
+};
+export const CityWindow: React.FC<{ x: number; y: number; w: number; h: number; f: number; night?: number }> = ({ x, y, w, h, f, night = 1 }) => {
+  const sky = mix('#7FC4E0', '#1A1E4A', night), bld = mix('#B89A8A', '#2A2550', night);
+  return (
+    <g transform={`translate(${x},${y})`}>
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} fill={sky} stroke={LN} strokeWidth={6} />
+      {night > 0.5 && Array.from({ length: 14 }, (_, i) => <circle key={i} cx={-w / 2 + rnd(i) * w} cy={-h / 2 + rnd(i + 9) * h * 0.4} r={3} fill="#FFF4DC" opacity={0.5 + noise(f / 20, i) * 0.4} />)}
+      {Array.from({ length: 6 }, (_, i) => { const bw = w / 6, bh = h * (0.3 + rnd(i * 3) * 0.4); return <g key={i}><rect x={-w / 2 + i * bw} y={h / 2 - bh} width={bw - 6} height={bh} fill={bld} />{Array.from({ length: 8 }, (_, j) => <rect key={j} x={-w / 2 + i * bw + 10 + (j % 2) * 28} y={h / 2 - bh + 16 + Math.floor(j / 2) * 40} width={16} height={20} fill={night > 0.5 && rnd(i * 10 + j) > 0.35 ? '#FFD27A' : mix(bld, '#000', 0.2)} />)}</g>; })}
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} fill="none" stroke="#F2E6D0" strokeWidth={18} />
+      <path d={`M0,${-h / 2} V${h / 2}`} stroke="#F2E6D0" strokeWidth={10} />
+      {[-1, 1].map((s) => <path key={s} d={`M${s * (w / 2 + 50)},${-h / 2 - 30} Q${s * (w / 2 - 30) + Math.sin(f / 22 + s) * 8},${0} ${s * (w / 2 + 10)},${h / 2 + 40} L${s * (w / 2 + 80)},${h / 2 + 40} Z`} fill="#E9DCC4" stroke={LN} strokeWidth={4} />)}
+    </g>
+  );
+};
+export const Frame2: React.FC<{ x: number; y: number; w: number; h: number }> = ({ x, y, w, h }) => (
+  <g transform={`translate(${x},${y})`}><rect x={-w / 2} y={-h / 2} width={w} height={h} fill="#C9962F" stroke={LN} strokeWidth={4} /><rect x={-w / 2 + 16} y={-h / 2 + 16} width={w - 32} height={h - 32} fill="#F3E3BE" /><path d={`M${-w / 2 + 30},${h / 2 - 30} L${-20},${-10} L${20},${20} L${w / 2 - 30},${-h / 2 + 40}`} stroke="#6E9A8A" strokeWidth={8} fill="none" /></g>
+);
+export const Sofa: React.FC<{ x: number; y: number; s?: number; color?: string }> = ({ x, y, s = 1, color = '#6B4E8A' }) => (
+  <g transform={`translate(${x},${y}) scale(${s})`}>
+    <rect x={-420} y={-330} width={840} height={190} rx={50} fill={sd(color)} stroke={LN} strokeWidth={5} />
+    <rect x={-440} y={-170} width={880} height={130} rx={30} fill={color} stroke={LN} strokeWidth={5} />
+    <rect x={-470} y={-250} width={90} height={220} rx={36} fill={color} stroke={LN} strokeWidth={5} />
+    <rect x={380} y={-250} width={90} height={220} rx={36} fill={color} stroke={LN} strokeWidth={5} />
+    <path d="M-420,-160 H420" stroke={lt(color)} strokeWidth={6} />
+    <rect x={-410} y={-40} width={24} height={40} fill={LN} /><rect x={386} y={-40} width={24} height={40} fill={LN} />
+  </g>
+);
+export const Lamp: React.FC<{ x: number; y: number; on?: number; s?: number }> = ({ x, y, on = 1, s = 1 }) => (
+  <g transform={`translate(${x},${y}) scale(${s})`}>
+    {on > 0 && <Glow x={0} y={-600} r={420} color="#FFC46A" o={0.5 * on} />}
+    <rect x={-8} y={-560} width={16} height={560} fill="#3A2A2A" /><ellipse cx={0} cy={0} rx={70} ry={14} fill="#3A2A2A" />
+    <path d="M-90,-540 L90,-540 L60,-680 L-60,-680 Z" fill={on ? '#FFE3A6' : '#D9C49A'} stroke={LN} strokeWidth={4} />
+  </g>
+);
+export const Plant: React.FC<{ x: number; y: number; f: number; s?: number }> = ({ x, y, f, s = 1 }) => (
+  <g transform={`translate(${x},${y}) scale(${s})`}>
+    {Array.from({ length: 7 }, (_, i) => { const a = -150 + i * 50 + Math.sin(f / 25 + i) * 4; return <path key={i} d={`M0,-120 Q${Math.cos((a * Math.PI) / 180) * 100},${-200} ${Math.cos((a * Math.PI) / 180) * 160},${-120 + Math.sin((a * Math.PI) / 180) * 220}`} stroke="#2F6B4A" strokeWidth={34} strokeLinecap="round" fill="none" />; })}
+    <path d="M-70,-130 L70,-130 L50,0 L-50,0 Z" fill="#C26B4A" stroke={LN} strokeWidth={4} /><path d="M-70,-130 L70,-130" stroke={lt('#C26B4A')} strokeWidth={6} />
+  </g>
+);
+export const Table: React.FC<{ x: number; y: number; w?: number; top?: number; color?: string; round?: boolean }> = ({ x, y, w = 520, top = 200, color = '#7A4A32', round }) => (
+  <g transform={`translate(${x},${y})`}>
+    {round ? <><rect x={-14} y={-top} width={28} height={top} fill={sd(color)} /><ellipse cx={0} cy={0} rx={110} ry={16} fill={sd(color)} /></> : <><rect x={-w / 2 + 20} y={-top} width={22} height={top} fill={sd(color)} /><rect x={w / 2 - 42} y={-top} width={22} height={top} fill={sd(color)} /></>}
+    <rect x={-w / 2} y={-top - 26} width={w} height={30} rx={10} fill={color} stroke={LN} strokeWidth={4} />
+    <path d={`M${-w / 2 + 10},${-top - 22} H${w / 2 - 10}`} stroke={lt(color)} strokeWidth={5} />
+  </g>
+);
+
+// ---- café: warm tiled wall, big window on the street, pendant lights, counter with a coffee machine
+export const Cafe: React.FC<{ f: number; dusk?: number }> = ({ f, dusk = 0 }) => {
+  const wall = mix('#E7C9A0', '#C9906A', dusk);
+  return (
+    <g>
+      <rect x={-1800} y={-2400} width={3600} height={2400} fill={wall} />
+      {Array.from({ length: 40 }, (_, i) => Array.from({ length: 6 }, (_, j) => <rect key={i + '-' + j} x={-1800 + i * 90} y={-420 + j * 70} width={86} height={66} fill={(i + j) % 2 ? '#2F7A7A' : '#E9DCC4'} opacity={0.85} />))}
+      <rect x={-1800} y={-430} width={3600} height={16} fill={sd(wall)} />
+      <g transform="translate(-520,-900)"><rect x={-330} y={-330} width={660} height={560} fill={mix('#F7D7A0', '#F08A5A', dusk)} stroke={LN} strokeWidth={6} />
+        {Array.from({ length: 4 }, (_, i) => <rect key={i} x={-320 + i * 170} y={20 - rnd(i) * 160} width={150} height={220 + rnd(i) * 160} fill={mix('#D9A88A', '#9A5A6A', dusk)} />)}
+        <path d="M-330,-60 H330 M0,-330 V230" stroke="#3A2A2A" strokeWidth={14} /><rect x={-330} y={-330} width={660} height={560} fill="none" stroke="#3A2A2A" strokeWidth={22} /></g>
+      <text x={-520} y={-1300} textAnchor="middle" fontFamily="'Alfa Slab One'" fontSize={86} fill="#8E2638" stroke={LN} strokeWidth={3}>CAFE</text>
+      {[-300, 250, 750].map((x, i) => { const sw = Math.sin(f / 30 + i) * 6; return <g key={i} transform={`translate(${x + sw},-1150)`}><path d={`M0,-900 V-40`} stroke="#3A2A2A" strokeWidth={6} /><path d="M-70,0 L70,0 L40,-70 L-40,-70 Z" fill="#E8B84A" stroke={LN} strokeWidth={4} /><Glow x={0} y={60} r={260} color="#FFC46A" o={0.45} /></g>; })}
+      <g transform="translate(620,0)"><rect x={-360} y={-360} width={720} height={360} fill="#6B3A2A" stroke={LN} strokeWidth={5} /><rect x={-380} y={-380} width={760} height={30} rx={8} fill="#3A2A2A" /><rect x={-260} y={-560} width={220} height={180} rx={18} fill="#B8BEC8" stroke={LN} strokeWidth={4} /><rect x={-230} y={-530} width={160} height={40} fill="#5A616E" /><circle cx={-150} cy={-440} r={14} fill="#D7263D" />
+        {[0, 1, 2].map((i) => <path key={i} d={`M${-170 + i * 20},${-600 - ((f * 1.5 + i * 30) % 90)} q12,-20 0,-40`} stroke="#FFF" strokeWidth={6} fill="none" opacity={0.5 - ((f * 1.5 + i * 30) % 90) / 200} />)}
+        {[60, 160, 260].map((x, i) => <rect key={i} x={x - 30} y={-450} width={60} height={70} rx={10} fill={['#E8B84A', '#C2506B', '#2F7A7A'][i]} stroke={LN} strokeWidth={3} />)}</g>
+    </g>
+  );
+};
+export const CafeChair: React.FC<{ x: number; y: number; s?: number; flip?: boolean }> = ({ x, y, s = 1, flip }) => (
+  <g transform={`translate(${x},${y}) scale(${flip ? -s : s},${s})`} fill="#3A2A2A" stroke={LN} strokeWidth={3}><rect x={-60} y={-230} width={16} height={230} /><rect x={-60} y={-130} width={130} height={20} rx={6} /><rect x={50} y={-110} width={14} height={110} /><path d="M-60,-230 Q-30,-260 -20,-130" fill="none" strokeWidth={10} /></g>
+);
+
+// ---- night street with a parked car
+export const Street: React.FC<{ f: number; lit?: number; scroll?: number }> = ({ f, lit = 1, scroll = 0 }) => (
+  <g>
+    {Array.from({ length: 12 }, (_, i) => { const bw = 300 + rnd(i) * 160, bh = 700 + rnd(i * 5) * 700, x = -1900 + i * 340 - (scroll % 340); const c = ['#3A3466', '#463B6E', '#2F3A5E'][i % 3]; return <g key={i}><rect x={x} y={-bh} width={bw} height={bh} fill={c} stroke={LN} strokeWidth={4} />{Array.from({ length: 18 }, (_, j) => <rect key={j} x={x + 30 + (j % 3) * 85} y={-bh + 50 + Math.floor(j / 3) * 110} width={46} height={60} fill={rnd(i * 31 + j) > 0.45 ? '#FFD27A' : '#262046'} opacity={lit} />)}</g>; })}
+  </g>
+);
+export const Car: React.FC<{ x: number; y: number; s?: number; color?: string; f?: number; lights?: number; dir?: 1 | -1; driver?: React.ReactNode }> = ({ x, y, s = 1, color = '#3E6FB0', f = 0, lights = 0, dir = 1, driver }) => (
+  <g transform={`translate(${x},${y}) scale(${s * dir},${s})`}>
+    {lights > 0 && <Glow x={520} y={-110} r={300} color="#FFE9A6" o={0.5 * lights} />}
+    <path d="M-440,-60 L-430,-170 Q-420,-200 -360,-205 L-210,-215 L-110,-330 Q-90,-350 -50,-350 L180,-350 Q220,-350 250,-320 L350,-215 L440,-200 Q480,-195 480,-150 L470,-60 Z" fill={color} stroke={LN} strokeWidth={6} strokeLinejoin="round" />
+    <path d="M-180,-220 L-95,-318 L60,-318 L60,-220 Z" fill="#9FD0E6" stroke={LN} strokeWidth={4} />
+    <path d="M90,-220 L90,-318 L200,-318 L300,-220 Z" fill="#9FD0E6" stroke={LN} strokeWidth={4} />
+    {driver && <g>{driver}</g>}
+    <path d="M-430,-150 H470" stroke={lt(color)} strokeWidth={6} /><rect x={440} y={-160} width={36} height={26} rx={6} fill="#FFF4C0" /><rect x={-440} y={-150} width={24} height={26} rx={6} fill="#D7263D" />
+    {[-260, 290].map((wx, i) => <g key={i} transform={`translate(${wx},-50) rotate(${f * 6})`}><circle r={74} fill="#22202A" stroke={LN} strokeWidth={5} /><circle r={34} fill="#B8BEC8" /><path d="M-30,0 H30 M0,-30 V30" stroke="#5A616E" strokeWidth={6} /></g>)}
+  </g>
+);
+
+// ---- props
+export const VelvetBox: React.FC<{ x: number; y: number; s?: number; open?: number; inner?: 'cert' | 'empty'; glow?: number }> = ({ x, y, s = 1, open = 0, inner = 'empty', glow = 0 }) => (
+  <g transform={`translate(${x},${y}) scale(${s})`}>
+    {glow > 0 && <Glow x={0} y={-90} r={360} color="#FFD27A" o={glow} />}
+    <rect x={-120} y={-110} width={240} height={110} rx={14} fill="#7A1E3A" stroke={LN} strokeWidth={5} />
+    <path d="M-110,-100 H110" stroke="#B8476A" strokeWidth={6} />
+    {open > 0.3 && inner === 'cert' && <g transform={`translate(0,${-100 - open * 40})`}><rect x={-90} y={-70} width={180} height={110} fill="#FFF4DC" stroke="#C9962F" strokeWidth={6} /><circle cx={50} cy={10} r={20} fill="#E8B84A" stroke={LN} strokeWidth={3} /><path d="M-60,-40 H50 M-60,-15 H30" stroke="#7A3550" strokeWidth={6} /></g>}
+    <g transform={`translate(0,-110) rotate(${-open * 105} -120 0)`}><rect x={-124} y={-50} width={248} height={54} rx={14} fill="#8E2A48" stroke={LN} strokeWidth={5} /><path d="M-30,-50 V4 M30,-50 V4" stroke="#E8B84A" strokeWidth={10} /><path d="M-110,-40 H110" stroke="#C25478" strokeWidth={5} /></g>
+  </g>
+);
+export const Phone: React.FC<{ x: number; y: number; s?: number; rot?: number; glow?: number; down?: boolean; f?: number }> = ({ x, y, s = 1, rot = 0, glow = 1, down, f = 0 }) => (
+  <g transform={`translate(${x},${y}) rotate(${rot}) scale(${s})`}>
+    {!down && glow > 0 && <Glow x={0} y={0} r={160} color="#8FD8FF" o={0.45 * glow} />}
+    <rect x={-44} y={-84} width={88} height={168} rx={16} fill={down ? '#2A2A34' : '#1E2230'} stroke={LN} strokeWidth={4} />
+    {!down && <><rect x={-36} y={-72} width={72} height={144} rx={8} fill={mix('#2A3A5A', '#8FD8FF', glow)} />{[0, 1, 2].map((i) => <rect key={i} x={i % 2 ? -26 : -8} y={-58 + i * 36} width={34} height={22} rx={8} fill={i % 2 ? '#FFF4DC' : '#4CC38A'} opacity={clamp((f - i * 8) / 6)} />)}</>}
+  </g>
+);
+export const Envelope: React.FC<{ x: number; y: number; s?: number; rot?: number; label?: string; open?: number }> = ({ x, y, s = 1, rot = 0, label, open = 0 }) => (
+  <g transform={`translate(${x},${y}) rotate(${rot}) scale(${s})`}>
+    <rect x={-170} y={-110} width={340} height={220} rx={8} fill="#D9B27A" stroke={LN} strokeWidth={5} />
+    <path d={`M-170,-110 L0,${-110 + 120 * (1 - open * 2)} L170,-110`} fill={sd('#D9B27A')} stroke={LN} strokeWidth={4} />
+    {label && <text x={0} y={70} textAnchor="middle" fontFamily="'Alfa Slab One'" fontSize={44} fill="#8E2638">{label}</text>}
+  </g>
+);
+export const Cash: React.FC<{ x: number; y: number; s?: number; rot?: number; n?: number }> = ({ x, y, s = 1, rot = 0, n = 4 }) => (
+  <g transform={`translate(${x},${y}) rotate(${rot}) scale(${s})`}>{Array.from({ length: n }, (_, i) => <g key={i} transform={`translate(${i * 8},${-i * 10}) rotate(${(i - 1) * 4})`}><rect x={-110} y={-50} width={220} height={100} rx={8} fill="#7CC08A" stroke={LN} strokeWidth={4} /><circle r={30} fill="#5AA06A" /><rect x={-96} y={-38} width={192} height={76} rx={6} fill="none" stroke="#3E7A4E" strokeWidth={4} /></g>)}</g>
+);
+/** a photograph (polaroid) with its own little picture */
+export const Photo: React.FC<{ x: number; y: number; s?: number; rot?: number; children?: React.ReactNode; bg?: string; id: string }> = ({ x, y, s = 1, rot = 0, children, bg = '#E8C9A0', id }) => (
+  <g transform={`translate(${x},${y}) rotate(${rot}) scale(${s})`}>
+    <defs><clipPath id={id}><rect x={-160} y={-190} width={320} height={300} /></clipPath></defs>
+    <rect x={-190} y={-220} width={380} height={420} rx={6} fill="#FBF6EC" stroke={LN} strokeWidth={5} />
+    <rect x={-160} y={-190} width={320} height={300} fill={bg} />
+    <g clipPath={`url(#${id})`}>{children}</g>
+    <rect x={-160} y={-190} width={320} height={300} fill="none" stroke={LN} strokeWidth={3} />
+  </g>
+);
+export const Clock: React.FC<{ x: number; y: number; r?: number; h: number; m: number }> = ({ x, y, r = 90, h, m }) => (
+  <g transform={`translate(${x},${y})`}><circle r={r + 12} fill="#3A2A2A" stroke={LN} strokeWidth={4} /><circle r={r} fill="#FFF4DC" />{Array.from({ length: 12 }, (_, i) => <path key={i} d={`M0,${-r + 8} v14`} stroke={LN} strokeWidth={5} transform={`rotate(${i * 30})`} />)}<path d={`M0,0 L0,${-r * 0.5}`} stroke={LN} strokeWidth={10} strokeLinecap="round" transform={`rotate(${(h % 12) * 30 + m * 0.5})`} /><path d={`M0,0 L0,${-r * 0.78}`} stroke="#B5303A" strokeWidth={6} strokeLinecap="round" transform={`rotate(${m * 6})`} /><circle r={8} fill={LN} /></g>
+);
+export const Certificate: React.FC<{ x: number; y: number; s?: number; rot?: number; name?: string; title?: string; shine?: number }> = ({ x, y, s = 1, rot = 0, name = 'SARA', title = 'CERTIFICATE OF HONOUR', shine = 0 }) => (
+  <g transform={`translate(${x},${y}) rotate(${rot}) scale(${s})`}>
+    {shine > 0 && <Glow x={0} y={0} r={520} color="#FFD27A" o={0.6 * shine} />}
+    <rect x={-300} y={-210} width={600} height={420} fill="#FFF4DC" stroke="#C9962F" strokeWidth={14} />
+    <rect x={-270} y={-180} width={540} height={360} fill="none" stroke="#E8B84A" strokeWidth={4} />
+    <text x={0} y={-110} textAnchor="middle" fontFamily="'Alfa Slab One'" fontSize={34} fill="#7A3550">{title}</text>
+    <text x={0} y={-20} textAnchor="middle" fontFamily="Fraunces" fontWeight={900} fontSize={86} fill={LN}>{name}</text>
+    <path d="M-200,30 H200" stroke="#C9962F" strokeWidth={4} />
+    <text x={0} y={80} textAnchor="middle" fontFamily="'Baloo 2'" fontWeight={800} fontSize={30} fill="#7A3550">PASTRY SCHOLARSHIP</text>
+    <g transform="translate(200,130)"><circle r={54} fill="#E8B84A" stroke={LN} strokeWidth={4} /><path d="M-30,40 L-44,110 L-10,90 L0,120 L14,60" fill="#B5303A" stroke={LN} strokeWidth={3} /><circle r={34} fill="none" stroke="#FFF4DC" strokeWidth={4} /></g>
+  </g>
+);
+export const Folder: React.FC<{ x: number; y: number; s?: number; rot?: number; open?: number; label?: string }> = ({ x, y, s = 1, rot = 0, open = 0, label = 'CASE 021' }) => (
+  <g transform={`translate(${x},${y}) rotate(${rot}) scale(${s})`}>
+    <path d="M-200,-140 L-80,-140 L-50,-170 L200,-170 L200,140 L-200,140 Z" fill="#C99A4A" stroke={LN} strokeWidth={5} />
+    {open > 0 && <rect x={-180} y={-150} width={360} height={260} fill="#FFF4DC" stroke={LN} strokeWidth={3} transform={`translate(0,${-open * 60})`} />}
+    <g transform={`skewY(${-open * 20})`}><rect x={-200} y={-140 + open * 40} width={400} height={280 - open * 40} fill="#E0B460" stroke={LN} strokeWidth={5} /><text x={0} y={20} textAnchor="middle" fontFamily="'Alfa Slab One'" fontSize={44} fill="#8E2638">{label}</text></g>
+  </g>
+);
+export const Lens: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x, y, s = 1, rot = 0 }) => (
+  <g transform={`translate(${x},${y}) rotate(${rot}) scale(${s})`}><rect x={-60} y={-50} width={120} height={100} rx={14} fill="#2A2A34" stroke={LN} strokeWidth={4} /><rect x={50} y={-34} width={140} height={68} rx={10} fill="#3A3A46" stroke={LN} strokeWidth={4} /><circle cx={190} cy={0} r={30} fill="#5A9AC8" stroke={LN} strokeWidth={4} /><circle cx={182} cy={-8} r={8} fill="#FFF" opacity={0.7} /></g>
+);
+/** a thought bubble with a drawn bakery shop front */
+export const Bakery: React.FC<{ x: number; y: number; s?: number; f: number; ribbon?: number }> = ({ x, y, s = 1, f, ribbon = 0 }) => (
+  <g transform={`translate(${x},${y}) scale(${s})`}>
+    <rect x={-320} y={-420} width={640} height={420} fill="#F7E3C8" stroke={LN} strokeWidth={6} />
+    <path d="M-350,-420 L350,-420 L320,-520 L-320,-520 Z" fill="#C2506B" stroke={LN} strokeWidth={5} />
+    {Array.from({ length: 8 }, (_, i) => <path key={i} d={`M${-320 + i * 80},-420 q40,50 80,0`} fill={i % 2 ? '#FFF4DC' : '#C2506B'} stroke={LN} strokeWidth={3} />)}
+    <rect x={-230} y={-600} width={460} height={80} rx={14} fill="#3A2A2A" /><text x={0} y={-545} textAnchor="middle" fontFamily="'Alfa Slab One'" fontSize={46} fill="#FFD27A">SARA'S BAKERY</text>
+    <rect x={-280} y={-330} width={300} height={240} fill="#9FD0E6" stroke={LN} strokeWidth={5} />
+    {[0, 1, 2].map((i) => <ellipse key={i} cx={-220 + i * 90} cy={-120} rx={34} ry={20} fill={['#E8B84A', '#C2506B', '#B87D55'][i]} stroke={LN} strokeWidth={3} />)}
+    <rect x={70} y={-300} width={190} height={300} fill="#6B3A2A" stroke={LN} strokeWidth={5} /><circle cx={230} cy={-150} r={10} fill="#E8B84A" />
+    {ribbon > 0 && <g><path d={`M-360,-330 L${-360 + 720 * Math.min(1, ribbon)},-330`} stroke="#D7263D" strokeWidth={22} /><path d="M-20,-330 l-50,-40 v80 Z M20,-330 l50,-40 v80 Z" fill="#D7263D" stroke={LN} strokeWidth={3} /></g>}
+    <Glow x={0} y={-250} r={500} color="#FFD27A" o={0.25 + Math.sin(f / 15) * 0.05} />
+  </g>
+);
+
+// ======== reel 022 additions
+/** a big phone filling the frame, with a lock screen and a message bubble that pops in at k (0..1) */
+export const BigPhone: React.FC<{ x: number; y: number; s?: number; rot?: number; k?: number; from?: string; text?: string[]; time?: string; buzz?: number; f?: number; calling?: number }> = ({ x, y, s = 1, rot = 0, k = 1, from = 'UNKNOWN NUMBER', text = ['See you tomorrow.', 'Same place.'], time = '12:00', buzz = 0, f = 0, calling = 0 }) => {
+  const jx = buzz > 0 ? Math.sin(f * 0.9) * 7 * buzz : 0;
+  return (
+    <g transform={`translate(${x + jx},${y}) rotate(${rot}) scale(${s})`}>
+      <Glow x={0} y={0} r={620} color="#8FD8FF" o={0.35} />
+      <rect x={-250} y={-500} width={500} height={1000} rx={70} fill="#15161E" stroke={LN} strokeWidth={8} />
+      <rect x={-224} y={-470} width={448} height={940} rx={50} fill="#1E2A4A" />
+      <rect x={-60} y={-458} width={120} height={22} rx={11} fill="#15161E" />
+      <text x={0} y={-300} textAnchor="middle" fontFamily="'Baloo 2'" fontWeight={800} fontSize={130} fill="#E8F2FF">{time}</text>
+      <text x={0} y={-235} textAnchor="middle" fontFamily="'Baloo 2'" fontWeight={600} fontSize={34} fill="#A8B8D8">{calling > 0 ? 'CALLING...' : 'TUESDAY'}</text>
+      {calling > 0 ? <g>{[0, 1, 2].map((i) => { const r = 90 + ((f * 3 + i * 40) % 120); return <circle key={i} cx={0} cy={40} r={r} fill="none" stroke="#4CC38A" strokeWidth={8} opacity={1 - r / 210} />; })}<circle cx={0} cy={40} r={80} fill="#4CC38A" stroke={LN} strokeWidth={5} /><path d="M-30,10 q-10,40 20,70 l20,-14 -20,-26 -14,8 q-12,-14 -10,-30 l16,-6 -6,-30 Z" fill="#FFF" transform="translate(6,-10)" /><text x={0} y={240} textAnchor="middle" fontFamily="'Baloo 2'" fontWeight={800} fontSize={40} fill="#E8F2FF">{from}</text></g>
+        : <g transform={`translate(0,${-40 + (1 - k) * 40})`} opacity={clamp(k * 1.4)}>
+        <rect x={-200} y={-90} width={400} height={86 + text.length * 56} rx={28} fill="#F4F6FA" stroke={LN} strokeWidth={4} />
+        <circle cx={-152} cy={-46} r={24} fill="#8E2638" /><text x={-152} y={-36} textAnchor="middle" fontFamily="'Baloo 2'" fontWeight={800} fontSize={28} fill="#FFF">?</text>
+        <text x={-116} y={-36} fontFamily="'Baloo 2'" fontWeight={800} fontSize={28} fill="#5A6070">{from}</text>
+        {text.map((t, i) => <text key={i} x={-176} y={30 + i * 54} fontFamily="'Baloo 2'" fontWeight={800} fontSize={44} fill="#1A1E2A">{t}</text>)}
+      </g>}
+      <rect x={-80} y={430} width={160} height={10} rx={5} fill="#A8B8D8" />
+    </g>
+  );
+};
+/** bedroom at night: dark wall, curtain window with moon light, headboard */
+export const Bedroom: React.FC<{ f: number; dawn?: number }> = ({ f, dawn = 0 }) => {
+  const w = mix('#2A2850', '#8A7AA0', dawn);
+  return (
+    <g>
+      <rect x={-1800} y={-2400} width={3600} height={2400} fill={w} />
+      {Array.from({ length: 18 }, (_, i) => <rect key={i} x={-1800 + i * 210} y={-2400} width={8} height={2400} fill={sd(w)} opacity={0.35} />)}
+      <g transform="translate(520,-900)"><rect x={-230} y={-300} width={460} height={520} fill={mix('#141838', '#F2B07A', dawn)} stroke={LN} strokeWidth={6} /><circle cx={60} cy={-120} r={60} fill="#FFF4DC" opacity={1 - dawn} /><Glow x={0} y={0} r={500} color={dawn > 0.5 ? '#FFC46A' : '#9FB8FF'} o={0.25} />
+        {[-1, 1].map((s) => <path key={s} d={`M${s * 260},-340 Q${s * 200 + Math.sin(f / 26 + s) * 10},0 ${s * 250},260 L${s * 320},260 L${s * 320},-340 Z`} fill="#5A4A7A" stroke={LN} strokeWidth={4} />)}</g>
+      <rect x={-1800} y={-120} width={3600} height={120} fill={sd(w)} />
+    </g>
+  );
+};
+/** a bed seen from the side (head at left); a sleeper puppet can lie in front of it */
+export const Bed: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <g transform={`translate(${x},${y}) scale(${s})`}>
+    <rect x={-620} y={-560} width={90} height={560} rx={20} fill="#6B3A2A" stroke={LN} strokeWidth={5} />
+    <rect x={-560} y={-260} width={1180} height={150} rx={30} fill="#E9DCC4" stroke={LN} strokeWidth={5} />
+    <rect x={-560} y={-120} width={1180} height={70} fill="#6B3A2A" stroke={LN} strokeWidth={5} />
+    <rect x={-540} y={-50} width={30} height={50} fill={LN} /><rect x={580} y={-50} width={30} height={50} fill={LN} />
+  </g>
+);
+export const Blanket: React.FC<{ x: number; y: number; s?: number; f: number; color?: string }> = ({ x, y, s = 1, f, color = '#3E5A8A' }) => {
+  const b = Math.sin(f / 22) * 8;
+  return <g transform={`translate(${x},${y}) scale(${s})`}><path d={`M-380,-250 Q-200,${-330 - b} 100,-310 Q400,-300 620,-250 L620,-110 L-380,-110 Z`} fill={color} stroke={LN} strokeWidth={5} /><path d={`M-380,-250 Q-200,${-330 - b} 100,-310`} stroke={lt(color)} strokeWidth={8} fill="none" /></g>;
+};
+export const Nightstand: React.FC<{ x: number; y: number; s?: number; lamp?: number }> = ({ x, y, s = 1, lamp = 0 }) => (
+  <g transform={`translate(${x},${y}) scale(${s})`}>
+    {lamp > 0 && <Glow x={0} y={-420} r={340} color="#FFC46A" o={0.5 * lamp} />}
+    <rect x={-120} y={-240} width={240} height={240} fill="#7A4A32" stroke={LN} strokeWidth={5} /><path d="M-120,-120 H120" stroke={sd('#7A4A32')} strokeWidth={6} /><circle cx={0} cy={-180} r={9} fill="#E8B84A" /><circle cx={0} cy={-60} r={9} fill="#E8B84A" />
+    <rect x={-8} y={-380} width={16} height={140} fill="#3A2A2A" /><path d="M-70,-370 L70,-370 L50,-460 L-50,-460 Z" fill={lamp ? '#FFE3A6' : '#B8A27A'} stroke={LN} strokeWidth={4} />
+  </g>
+);
+/** a hanging jacket (Majid's), shaking when the phone in its pocket rings */
+export const Jacket: React.FC<{ x: number; y: number; s?: number; f: number; ring?: number; color?: string }> = ({ x, y, s = 1, f, ring = 0, color = '#4A4E5A' }) => {
+  const j = ring > 0 ? Math.sin(f * 0.42) * 2 * ring : 0;
+  return (
+    <g transform={`translate(${x},${y}) scale(${s}) rotate(${j})`}>
+      <path d="M0,-40 q-30,-60 0,-80 q30,20 0,80" fill="none" stroke="#3A2A2A" strokeWidth={8} />
+      {[-1, 1].map((d) => <path key={d} d={`M${d * 170},40 L${d * 250},90 L${d * 270},470 L${d * 190},470 Z`} fill={sd(color)} stroke={LN} strokeWidth={5} strokeLinejoin="round" />)}<path d="M-170,40 L-60,-40 L60,-40 L170,40 L185,540 L-185,540 Z" fill={color} stroke={LN} strokeWidth={6} strokeLinejoin="round" />{[120, 230, 340].map((y) => <circle key={y} cx={-22} cy={y} r={10} fill="#C9C2AE" stroke={LN} strokeWidth={2} />)}
+      <path d="M-60,-40 L0,160 L60,-40" fill={sd(color)} stroke={LN} strokeWidth={4} /><path d="M-230,40 L-210,60" stroke={lt(color)} strokeWidth={6} />
+      <g transform="translate(95,330)"><rect x={-70} y={-40} width={140} height={110} rx={8} fill={sd(color)} stroke={LN} strokeWidth={4} />
+        {ring > 0 && <><Glow x={0} y={-50} r={200} color="#8FD8FF" o={0.7 * ring} /><rect x={-30} y={-110} width={60} height={110} rx={10} fill="#1E2230" stroke={LN} strokeWidth={4} /><rect x={-22} y={-102} width={44} height={70} rx={6} fill="#8FD8FF" /></>}</g>
+      {ring > 0 && [0, 1].map((i) => <path key={i} d={`M${200 + i * 50},${200 - i * 10} q30,60 0,120`} stroke="#8FD8FF" strokeWidth={10} fill="none" opacity={0.55 + Math.sin(f / 7 + i) * 0.3} />)}
+    </g>
+  );
+};
+/** a coat stand / chair back for the jacket */
+export const Stand: React.FC<{ x: number; y: number }> = ({ x, y }) => (
+  <g transform={`translate(${x},${y})`}><rect x={-12} y={-1000} width={24} height={1000} fill="#3A2A2A" /><path d="M-120,0 L0,-60 L120,0" stroke="#3A2A2A" strokeWidth={18} fill="none" /><circle cx={0} cy={-1010} r={20} fill="#3A2A2A" /></g>
+);
+/** an office: grey-blue wall, blinds, a door with a nameplate */
+export const Office: React.FC<{ f: number; plate?: string; dusk?: number }> = ({ f, plate = 'BRANCH MANAGER', dusk = 0 }) => {
+  const wall = mix('#8FA6B8', '#3A4466', dusk);
+  return (
+    <g>
+      <rect x={-1800} y={-2400} width={3600} height={2400} fill={wall} />
+      <g transform="translate(-560,-950)"><rect x={-280} y={-300} width={560} height={520} fill={mix('#CFE6F2', '#F08A5A', dusk)} stroke={LN} strokeWidth={6} />{Array.from({ length: 12 }, (_, i) => <rect key={i} x={-280} y={-300 + i * 44} width={560} height={22 + Math.sin(f / 40) * 2} fill="#E9E4D8" opacity={0.85} />)}</g>
+      <g transform="translate(420,0)"><rect x={-200} y={-900} width={400} height={900} fill="#6B4A3A" stroke={LN} strokeWidth={6} /><rect x={-170} y={-860} width={340} height={380} fill="none" stroke={sd('#6B4A3A')} strokeWidth={6} /><circle cx={150} cy={-440} r={14} fill="#E8B84A" />
+        {plate && <><rect x={-170} y={-1010} width={340} height={80} rx={8} fill="#E8B84A" stroke={LN} strokeWidth={4} /><text x={0} y={-956} textAnchor="middle" fontFamily="'Alfa Slab One'" fontSize={36} fill={LN}>{plate}</text></>}</g>
+      <rect x={-1800} y={-110} width={3600} height={110} fill={mix(wall, '#000', 0.25)} />
+    </g>
+  );
+};
+export const Desk: React.FC<{ x: number; y: number; w?: number; color?: string; plate?: string }> = ({ x, y, w = 760, color = '#5A4A3A', plate }) => (
+  <g transform={`translate(${x},${y})`}>
+    <rect x={-w / 2} y={-250} width={w} height={250} fill={sd(color)} stroke={LN} strokeWidth={5} />
+    <rect x={-w / 2 - 20} y={-276} width={w + 40} height={34} rx={8} fill={color} stroke={LN} strokeWidth={5} /><path d={`M${-w / 2},-266 H${w / 2}`} stroke={lt(color)} strokeWidth={5} />
+    {plate && <g transform="translate(0,-300)"><path d="M-150,24 L-130,-30 L130,-30 L150,24 Z" fill="#E8B84A" stroke={LN} strokeWidth={4} /><text x={0} y={10} textAnchor="middle" fontFamily="'Alfa Slab One'" fontSize={28} fill={LN}>{plate}</text></g>}
+  </g>
+);
+/** a tree whose roots tear out of the ground as k goes 0..1 */
+export const Tree: React.FC<{ x: number; y: number; s?: number; f: number; k?: number }> = ({ x, y, s = 1, f, k = 0 }) => (
+  <g transform={`translate(${x},${y}) scale(${s}) rotate(${k * 14})`}>
+    {[-1, -0.4, 0.3, 1].map((d, i) => <path key={i} d={`M0,0 Q${d * 120},${60 - k * 160} ${d * 260},${130 - k * 260}`} stroke="#6B3A2A" strokeWidth={30 - i * 3} fill="none" strokeLinecap="round" opacity={0.4 + k * 0.6} />)}
+    <path d="M-50,0 L-36,-520 L36,-520 L50,0 Z" fill="#7A4A32" stroke={LN} strokeWidth={6} /><path d="M20,-500 L34,0" stroke={lt('#7A4A32')} strokeWidth={6} />
+    {[[-200, -620, 230], [180, -640, 230], [0, -820, 280], [-80, -560, 180], [110, -560, 170]].map(([cx, cy, r], i) => <circle key={i} cx={cx + Math.sin(f / 30 + i) * 6} cy={cy} r={r} fill={mix('#3E8A4A', '#A88A3A', k)} stroke={LN} strokeWidth={6} />)}
+    {k > 0.2 && Array.from({ length: 6 }, (_, i) => <ellipse key={i} cx={-300 + rnd(i) * 600} cy={-400 + ((f * 6 + i * 90) % 500)} rx={22} ry={12} fill="#A88A3A" stroke={LN} strokeWidth={3} />)}
+  </g>
+);
