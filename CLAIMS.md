@@ -49,6 +49,8 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - المغيَّب: الفتاة التي خرجت من قبرها في نزوى (Al-Mughayyab, the Omani legend of the "taken": people said to be buried, then found alive far away, taken by a sorcerer; built on the Nizwa girl of 1109 AH recorded by al-Salimi in Tuhfat al-A'yan; Omani legend long 16:9, fiction story) — claimed by session legend-long-17 (2026-12-22)
 - الرحماني 1775: السفينة العُمانية التي كسرت سلسلة شط العرب (Omani relief of Basra 1775-1776: Imam Ahmad bin Said's fleet and the ship er-Rahmani break the Persian chain across the Shatt al-Arab during Sadiq Khan Zand's siege; Ibn Ruzayq's account vs British records, Ottoman subsidy after; history long 16:9) — claimed by session history-long-18 (2026-12-22)
 
+- الطنطل: الرجل الذي يطول كلّما نظرتَ إليه (The Tantal, the tall night figure of old Kuwait's roads and the Iraqi marshes: long arms, big head, grows taller as you look up, flees from a needle; Kuwaiti/Gulf legend long 16:9, fiction story on the Jahra palm road, 1930s) — claimed by session legend-long-19 (2026-12-22)
+
 ## Cheating dramas (long, 16:9) — check reels 001-029 and the long dramas first
 - جهاز مراقبة الطفل | The Baby Monitor (long cheating drama: the wife hears his night calls on the baby monitor; the other woman was lied to as well) — claimed by session long-story-2 (2026-12-21)
 - الهاتف المخبأ تحت عجلة الاحتياط | The Phone Under the Spare Tyre (long cheating drama: the wife finds his second phone under the spare tyre on a night road; the woman he betrayed her for turns out to be a romance scam) — claimed by session long-story-3 (2026-12-21)
