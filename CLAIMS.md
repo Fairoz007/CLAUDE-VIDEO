@@ -45,6 +45,7 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - سكة الغول: الزقاق الذي لا يدخله أحد بعد المغرب (Ghoul Alley of Barahat Al Jufairi, old Doha, early 20th century: the lane people avoided after sunset; Qatari/Gulf horror legend, long 16:9, fiction story) — claimed by session legend-long-13 (2026-12-22)
 - السلطانة 1840: السفينة العُمانية التي أبحرت إلى نيويورك (Al-Sultanah 1840: Sayyid Said bin Sultan's ship and envoy Ahmad bin Na'aman Al Kaabi sail Muscat-Zanzibar-St Helena-New York, 87 days, first Arab envoy to the United States; history long 16:9) — claimed by session history-long-14 (2026-12-22)
 - السعلوة: الزوجة التي رحلت حين لمع البرق (The Si'luwa, the she-ghoul of Arab and Gulf desert lore who takes a woman's shape and marries men; the old tale of Amr ibn Yarbu' whose si'luwa wife left when she saw lightning; Gulf legend long 16:9, fiction story) — claimed by session legend-long-15 (2026-12-22)
+- جوادر 1958: المدينة العُمانية التي بيعت لباكستان (Gwadar, the Omani town on the Makran coast, 1784-1958: given by Nasir Khan of Kalat to the exiled Sultan bin Ahmad, Omani for 174 years, sold to Pakistan in 1958; history long 16:9) — claimed by session history-long-16 (2026-12-22)
 
 ## Cheating dramas (long, 16:9) — check reels 001-029 and the long dramas first
 - جهاز مراقبة الطفل | The Baby Monitor (long cheating drama: the wife hears his night calls on the baby monitor; the other woman was lied to as well) — claimed by session long-story-2 (2026-12-21)
