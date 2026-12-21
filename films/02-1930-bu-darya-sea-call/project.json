@@ -1,0 +1,347 @@
+{
+ "slug": "02-1930-bu-darya-sea-call",
+ "format": "long",
+ "script": "scripts/2027-01-08/02-1930-bu-darya-sea-call.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "sea",
+   "to": "13:about",
+   "db": -34,
+   "from": 0
+  },
+  {
+   "name": "wind",
+   "to": "13:about",
+   "db": -38,
+   "from": "7:bu"
+  },
+  {
+   "name": "sea",
+   "to": "37:at",
+   "db": -32,
+   "from": "13:about"
+  },
+  {
+   "name": "room",
+   "to": "18:that",
+   "db": -38,
+   "from": "16:they"
+  },
+  {
+   "name": "water",
+   "to": "37:at",
+   "db": -34,
+   "from": "32:a"
+  },
+  {
+   "name": "sea",
+   "to": "43:on",
+   "db": -34,
+   "from": "37:at"
+  },
+  {
+   "name": "water",
+   "to": "74:on",
+   "db": -34,
+   "from": "65:a"
+  },
+  {
+   "name": "wind",
+   "to": "100:when",
+   "db": -34,
+   "from": "83:then"
+  },
+  {
+   "name": "sea",
+   "to": "119:salim",
+   "db": -33,
+   "from": "100:when"
+  },
+  {
+   "name": "room",
+   "to": 625.1,
+   "db": -38,
+   "from": "119:salim"
+  },
+  {
+   "name": "sea",
+   "to": 625.1,
+   "db": -42,
+   "from": "119:salim"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "7:bu",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "13:about",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "19:salim",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "25:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "31:on",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "37:at",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "43:on",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "49:the",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "55:when",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "61:after",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "68:on",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "74:on",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "80:but",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "87:the",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "94:and",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "100:when",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "107:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "112:a",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "119:salim",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "rise",
+   "at": "1:on",
+   "off": 0.0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "2:bu",
+   "off": 0,
+   "db": -17
+  },
+  {
+   "name": "creak",
+   "at": "44:creaking",
+   "off": 0,
+   "db": -20
+  },
+  {
+   "name": "rise",
+   "at": "46:sound",
+   "off": 0,
+   "db": -20
+  },
+  {
+   "name": "rise",
+   "at": "51:voice",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "52:salim",
+   "off": 0,
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "24:not",
+   "off": 0.1,
+   "db": -18
+  },
+  {
+   "name": "splash",
+   "at": "32:dragged",
+   "off": 0,
+   "db": -18
+  },
+  {
+   "name": "splash",
+   "at": "68:down",
+   "off": 0,
+   "db": -19
+  },
+  {
+   "name": "pop",
+   "at": "19:thirty",
+   "off": 0,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "36:fifty",
+   "off": 0,
+   "db": -20
+  },
+  {
+   "name": "chime",
+   "at": "28:pearl",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "73:tug",
+   "off": 0,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "74:dragged",
+   "off": 0,
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "75:heavier",
+   "off": 0.1,
+   "db": -18
+  },
+  {
+   "name": "splash",
+   "at": "77:out",
+   "off": 0,
+   "db": -17
+  },
+  {
+   "name": "creak",
+   "at": "90:tilted",
+   "off": 0,
+   "db": -17
+  },
+  {
+   "name": "wood",
+   "at": "91:hand",
+   "off": 0,
+   "db": -18
+  },
+  {
+   "name": "rise",
+   "at": "92:head",
+   "off": -0.4,
+   "db": -19
+  },
+  {
+   "name": "thunder",
+   "at": "99:scream",
+   "off": 0,
+   "db": -15
+  },
+  {
+   "name": "hit",
+   "at": "102:they",
+   "off": 0,
+   "db": -15
+  },
+  {
+   "name": "chime",
+   "at": "108:pearls",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "wood",
+   "at": "121:shut",
+   "off": 0,
+   "db": -18
+  },
+  {
+   "name": "stamp",
+   "at": "123:not",
+   "off": 0.1,
+   "db": -18
+  },
+  {
+   "name": "gull",
+   "at": "107:in",
+   "off": 0.3,
+   "db": -24
+  },
+  {
+   "name": "gull",
+   "at": "25:in",
+   "off": 0.3,
+   "db": -24
+  }
+ ]
+}
