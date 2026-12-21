@@ -40,6 +40,8 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - حصار حصن يسوع 1696-1698: 33 شهراً حتى رُفع العلم العُماني فوق ممباسا (Omani siege of Fort Jesus, Mombasa, 1696-1698; history long 16:9) — claimed by session history-long-9 (2026-12-21)
 - حرب الثمانية والثلاثين دقيقة: زنجبار 1896، أقصر حرب في التاريخ (Anglo-Zanzibar War, 27 Aug 1896, the Omani-born Busaidi sultanate of Zanzibar; history long 16:9) — claimed by session history-long-10 (2026-12-22)
 
+- ضوء الدعيدعة: النار التي تبتعد كلما اقتربت (Daw al-Du'ayd'a / Edaida, the ember-light of the Gulf desert night that retreats as you follow it; Kuwaiti/Gulf horror legend, long 16:9, fiction story) — claimed by session legend-long-11 (2026-12-22)
+
 ## Cheating dramas (long, 16:9) — check reels 001-029 and the long dramas first
 - جهاز مراقبة الطفل | The Baby Monitor (long cheating drama: the wife hears his night calls on the baby monitor; the other woman was lied to as well) — claimed by session long-story-2 (2026-12-21)
 - الهاتف المخبأ تحت عجلة الاحتياط | The Phone Under the Spare Tyre (long cheating drama: the wife finds his second phone under the spare tyre on a night road; the woman he betrayed her for turns out to be a romance scam) — claimed by session long-story-3 (2026-12-21)
