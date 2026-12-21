@@ -37,6 +37,7 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - أم الدويس: العطر الذي يسبق المنجل (Umm al-Duwais, the perfumed woman of the palm groves; Emirati/Gulf horror legend, long 16:9) — claimed by session legend-long-6 (2026-12-21)
 - حمارة القايلة: المخلوق الذي يمشي في ظهيرة الصيف (Hmarat al-Qayla, the noon donkey-woman of Gulf summers; Gulf/Omani horror legend, long 16:9) — claimed by session legend-long-7 (2026-12-21)
 - بنو بو علي 1820: اليوم الذي هزمت فيه قبيلة عُمانية حملة بريطانية في جعلان (Bani Bu Ali expeditions 1820-1821, Ja'alan, Oman; history long 16:9) — claimed by session history-long-8 (2026-12-21)
+- حصار حصن يسوع 1696-1698: 33 شهراً حتى رُفع العلم العُماني فوق ممباسا (Omani siege of Fort Jesus, Mombasa, 1696-1698; history long 16:9) — claimed by session history-long-9 (2026-12-21)
 
 ## Cheating dramas (long, 16:9) — check reels 001-029 and the long dramas first
 - جهاز مراقبة الطفل | The Baby Monitor (long cheating drama: the wife hears his night calls on the baby monitor; the other woman was lied to as well) — claimed by session long-story-2 (2026-12-21)
