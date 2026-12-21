@@ -1,0 +1,289 @@
+{
+ "slug": "027-betrayal-on-screen-pc",
+ "format": "short",
+ "script": "scripts/reels/027-betrayal-on-screen-pc.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "room",
+   "from": 0,
+   "to": "17:the",
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "17:the",
+   "to": "18:whoever",
+   "db": -34
+  },
+  {
+   "name": "wind",
+   "from": "18:whoever",
+   "to": "18:home",
+   "db": -42
+  }
+ ],
+ "sfx": [
+  {
+   "name": "rise",
+   "at": 0.05,
+   "db": -16
+  },
+  {
+   "name": "chime",
+   "at": 0.12,
+   "db": -12
+  },
+  {
+   "name": "tick",
+   "at": "1:three",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "1:phone",
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": "1:slept",
+   "db": -15
+  },
+  {
+   "name": "chime",
+   "at": "2:message",
+   "db": -12
+  },
+  {
+   "name": "pop",
+   "at": "2:voice",
+   "db": -14
+  },
+  {
+   "name": "pop",
+   "at": "2:same",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "2:table",
+   "db": -11
+  },
+  {
+   "name": "whoosh",
+   "at": "3:this",
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": "4:eight",
+   "db": -15
+  },
+  {
+   "name": "hit",
+   "at": "4:years",
+   "db": -13
+  },
+  {
+   "name": "tick",
+   "at": "5:emptiness",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "5:chat",
+   "db": -13
+  },
+  {
+   "name": "whoosh",
+   "at": "6:there",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "6:stranger",
+   "db": -14
+  },
+  {
+   "name": "pop",
+   "at": "6:night",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "6:missed",
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": "7:phone",
+   "db": -15
+  },
+  {
+   "name": "tick",
+   "at": "7:dawn",
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": "8:badr",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "8:code",
+   "db": -11
+  },
+  {
+   "name": "whoosh",
+   "at": "9:night",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "9:unlocked",
+   "db": -12
+  },
+  {
+   "name": "rise",
+   "at": "10:badr",
+   "db": -17
+  },
+  {
+   "name": "hit",
+   "at": "10:hundreds",
+   "db": -12
+  },
+  {
+   "name": "pop",
+   "at": "10:promises",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "10:date",
+   "db": -11
+  },
+  {
+   "name": "hit",
+   "at": "11:stopped",
+   "db": -12
+  },
+  {
+   "name": "chime",
+   "at": "11:line",
+   "db": -12
+  },
+  {
+   "name": "stamp",
+   "at": "11:married",
+   "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": "12:morning",
+   "db": -14
+  },
+  {
+   "name": "pop",
+   "at": "12:phone",
+   "db": -14
+  },
+  {
+   "name": "hit",
+   "at": "12:bag",
+   "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": "13:she",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "13:met",
+   "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": "14:he",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "14:heart",
+   "db": -13
+  },
+  {
+   "name": "stamp",
+   "at": "14:meeting",
+   "db": -11
+  },
+  {
+   "name": "whoosh",
+   "at": "15:and",
+   "db": -15
+  },
+  {
+   "name": "chime",
+   "at": "15:words",
+   "db": -12
+  },
+  {
+   "name": "stamp",
+   "at": "15:before",
+   "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": "16:breaking",
+   "db": -14
+  },
+  {
+   "name": "hit",
+   "at": "16:touch",
+   "db": -12
+  },
+  {
+   "name": "chime",
+   "at": "16:window",
+   "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": "17:next",
+   "db": -14
+  },
+  {
+   "name": "tick",
+   "at": "17:waiting",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "17:never",
+   "db": -11
+  },
+  {
+   "name": "whoosh",
+   "at": "18:whoever",
+   "db": -14
+  },
+  {
+   "name": "hit",
+   "at": "18:stranger",
+   "db": -12
+  },
+  {
+   "name": "rise",
+   "at": "18:safety",
+   "db": -17
+  },
+  {
+   "name": "stamp",
+   "at": "18:home",
+   "db": -11
+  }
+ ]
+}
