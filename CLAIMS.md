@@ -38,3 +38,7 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - جهاز مراقبة الطفل | The Baby Monitor (long cheating drama: the wife hears his night calls on the baby monitor; the other woman was lied to as well) — claimed by session long-story-2 (2026-12-21)
 - الهاتف المخبأ تحت عجلة الاحتياط | The Phone Under the Spare Tyre (long cheating drama: the wife finds his second phone under the spare tyre on a night road; the woman he betrayed her for turns out to be a romance scam) — claimed by session long-story-3 (2026-12-21)
 - صورة المخالفة | The Speed Camera Photo (long cheating drama: a 2 AM speeding fine on the car in the wife's name shows her husband with a woman wearing the shawl the wife embroidered for his mother; the mother knew) — claimed by session long-story-4 (2026-12-21)
+
+## Instagram cheating reels (PuppetCast rebuilds, 9:16)
+- Reel 021 المحقق الذي استأجرته الزوجة | The Detective the Wife Hired — rebuilt in cloud (silent, voice on PC)
+- Reel 022 الزوج المظلوم | The Wrongly Accused Husband (a forged "see you tomorrow, same place" text; a jealous colleague framed him for his promotion) — claimed by session reel-022 (2026-12-21)
