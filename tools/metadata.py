@@ -89,7 +89,8 @@ def main():
         chapters = [f"{mmss(round(e * scale) if i else 0)} {n.strip()}" for i, (e, (_, _, n)) in enumerate(zip(est, draft))]
     thumb = sec(md, "4. Thumbnail")
     img = re.search(r"\*\*Image:\*\*\s*(.+)", thumb); txt = re.search(r"\*\*Text.*?\*\*\s*\*?\*?(.+?)\*?\*?$", thumb, re.M)
-    slot = re.search(r"\*\*Date / slot:\*\*\s*(.+)", md).group(1)
+    m_slot = re.search(r"\*\*Date / slot:\*\*\s*(.+)", md)
+    slot = m_slot.group(1) if m_slot else "not set (fiction drama: no history slot)"
     tags = sorted({h.lstrip('#').replace('_', ' ') for h in hashtags} | {"ما وراء الحكاية", "Story Beyond", "تاريخ", "قصص تاريخية", "الخليج", "عمان", "وثائقي"})
     description = "\n\n".join(paras + paras_en) + "\n\n⏱️ الفصول:\n" + "\n".join(chapters) + "\n\n" + " ".join(hashtags)
     e = enrich(stem, md, tl, final, paras, [{"key": k, "title": t_.strip()} for k, _, t_, _ in re.findall(r"### Short ([A-Z]) \(([^)]+)\):\s*(.+?)\n(.*?)(?=\n### |\n## |\Z)", md, re.S)])
