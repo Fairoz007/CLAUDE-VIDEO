@@ -1,0 +1,270 @@
+{
+ "slug": "026-secret-second-wife-pc",
+ "format": "short",
+ "script": "scripts/reels/026-secret-second-wife-pc.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "room",
+   "from": 0,
+   "to": "17:she",
+   "db": -38
+  },
+  {
+   "name": "wind",
+   "from": "17:she",
+   "to": "18:and",
+   "db": -40
+  },
+  {
+   "name": "room",
+   "from": "18:and",
+   "to": "19:a",
+   "db": -38
+  },
+  {
+   "name": "wind",
+   "from": "19:a",
+   "to": "19:home",
+   "db": -42
+  }
+ ],
+ "sfx": [
+  {
+   "name": "rise",
+   "at": 0.05,
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": 0.3,
+   "db": -11
+  },
+  {
+   "name": "tick",
+   "at": "1:knocked",
+   "db": -14
+  },
+  {
+   "name": "tick",
+   "at": "1:on",
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": "1:registered",
+   "db": -14
+  },
+  {
+   "name": "hit",
+   "at": "1:court",
+   "db": -12
+  },
+  {
+   "name": "pop",
+   "at": "2:inside",
+   "db": -13
+  },
+  {
+   "name": "whoosh",
+   "at": "2:marriage",
+   "db": -13
+  },
+  {
+   "name": "stamp",
+   "at": "2:abdullah",
+   "db": -10
+  },
+  {
+   "name": "whoosh",
+   "at": "3:this",
+   "db": -14
+  },
+  {
+   "name": "chime",
+   "at": "4:ten",
+   "db": -17
+  },
+  {
+   "name": "pop",
+   "at": "4:everyone",
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": "5:every",
+   "db": -14
+  },
+  {
+   "name": "pop",
+   "at": "5:business",
+   "db": -13
+  },
+  {
+   "name": "stamp",
+   "at": "5:three",
+   "db": -12
+  },
+  {
+   "name": "pop",
+   "at": "6:packed",
+   "db": -15
+  },
+  {
+   "name": "chime",
+   "at": "6:prayed",
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "7:hessa",
+   "db": -14
+  },
+  {
+   "name": "tick",
+   "at": "7:drawer",
+   "db": -13
+  },
+  {
+   "name": "whoosh",
+   "at": "8:lease",
+   "db": -13
+  },
+  {
+   "name": "stamp",
+   "at": "8:own",
+   "db": -11
+  },
+  {
+   "name": "pop",
+   "at": "9:monthly",
+   "db": -14
+  },
+  {
+   "name": "pop",
+   "at": "9:transfers",
+   "db": -14
+  },
+  {
+   "name": "pop",
+   "at": "9:all",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "9:reem",
+   "db": -10
+  },
+  {
+   "name": "rise",
+   "at": "10:trips",
+   "db": -17
+  },
+  {
+   "name": "hit",
+   "at": "10:second",
+   "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": "11:on",
+   "db": -14
+  },
+  {
+   "name": "pop",
+   "at": "11:packed",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "12:contract",
+   "db": -13
+  },
+  {
+   "name": "pop",
+   "at": "12:lease",
+   "db": -13
+  },
+  {
+   "name": "pop",
+   "at": "12:transfers",
+   "db": -13
+  },
+  {
+   "name": "tick",
+   "at": "13:opened",
+   "db": -14
+  },
+  {
+   "name": "hit",
+   "at": "13:froze",
+   "db": -10
+  },
+  {
+   "name": "pop",
+   "at": "14:whim",
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": "15:calmly",
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "15:secret",
+   "db": -10
+  },
+  {
+   "name": "whoosh",
+   "at": "16:hessa",
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": "17:court",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "17:divorce",
+   "db": -12
+  },
+  {
+   "name": "stamp",
+   "at": "17:rights",
+   "db": -11
+  },
+  {
+   "name": "whoosh",
+   "at": "18:next",
+   "db": -14
+  },
+  {
+   "name": "tick",
+   "at": "18:carried",
+   "db": -15
+  },
+  {
+   "name": "hit",
+   "at": "18:no",
+   "db": -13
+  },
+  {
+   "name": "rise",
+   "at": "19:a",
+   "db": -16
+  },
+  {
+   "name": "chime",
+   "at": "19:dignity",
+   "db": -15
+  },
+  {
+   "name": "chime",
+   "at": "19:home",
+   "db": -14
+  }
+ ]
+}
