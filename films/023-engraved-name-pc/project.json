@@ -1,0 +1,247 @@
+{
+ "slug": "023-engraved-name-pc",
+ "format": "short",
+ "script": "scripts/reels/023-engraved-name-pc.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "room",
+   "from": 0,
+   "to": "7:mariam",
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "7:mariam",
+   "to": "11:in",
+   "db": -36
+  },
+  {
+   "name": "room",
+   "from": "11:in",
+   "to": "19:one",
+   "db": -37
+  }
+ ],
+ "sfx": [
+  {
+   "name": "tick",
+   "at": 0.05,
+   "db": -12
+  },
+  {
+   "name": "tick",
+   "at": 0.6,
+   "db": -12
+  },
+  {
+   "name": "hit",
+   "at": "1:bracelet",
+   "db": -13
+  },
+  {
+   "name": "chime",
+   "at": "1:noura",
+   "db": -13
+  },
+  {
+   "name": "whoosh",
+   "at": "2:but",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "3:this",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "4:twelve",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "5:and",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "6:their",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "7:mariam",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "8:the",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "9:and",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "10:mariam",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "11:in",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "12:he",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "13:he",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "14:she",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "15:mariam",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "16:in",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "17:as",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "18:a",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "19:one",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "stamp",
+   "at": "2:mariam",
+   "db": -12
+  },
+  {
+   "name": "pop",
+   "at": "4:khalid",
+   "db": -16
+  },
+  {
+   "name": "tick",
+   "at": "5:night",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "6:gift",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "8:half",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "8:mistake",
+   "db": -12
+  },
+  {
+   "name": "stamp",
+   "at": "9:love",
+   "db": -12
+  },
+  {
+   "name": "pop",
+   "at": "10:rest",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "11:box",
+   "db": -15
+  },
+  {
+   "name": "hit",
+   "at": "12:froze",
+   "db": -11
+  },
+  {
+   "name": "pop",
+   "at": "13:colleague",
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "14:love",
+   "db": -12
+  },
+  {
+   "name": "chime",
+   "at": "15:ring",
+   "db": -14
+  },
+  {
+   "name": "hit",
+   "at": "15:left",
+   "db": -13
+  },
+  {
+   "name": "tick",
+   "at": "16:morning",
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "17:never",
+   "db": -12
+  },
+  {
+   "name": "stamp",
+   "at": "18:wrong",
+   "db": -12
+  },
+  {
+   "name": "chime",
+   "at": "19:years",
+   "db": -13
+  }
+ ]
+}

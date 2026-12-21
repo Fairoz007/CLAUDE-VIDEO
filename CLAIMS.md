@@ -43,3 +43,4 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 ## Instagram cheating reels (PuppetCast rebuilds, 9:16)
 - Reel 021 المحقق الذي استأجرته الزوجة | The Detective the Wife Hired — rebuilt in cloud (silent, voice on PC)
 - Reel 022 الزوج المظلوم | The Wrongly Accused Husband (a forged "see you tomorrow, same place" text; a jealous colleague framed him for his promotion) — claimed by session reel-022 (2026-12-21)
+- Reel 023 الاسم المحفور | The Engraved Name (the gold shop calls the home phone: the bracelet he ordered is engraved "To Noura, my love"; the wife pays the rest and leaves her ring beside it at dinner) — claimed by session reel-023 (2026-12-21)
