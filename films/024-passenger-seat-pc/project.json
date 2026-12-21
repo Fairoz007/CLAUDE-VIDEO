@@ -1,0 +1,272 @@
+{
+ "slug": "024-passenger-seat-pc",
+ "format": "short",
+ "script": "scripts/reels/024-passenger-seat-pc.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "room",
+   "from": 0,
+   "to": "7:huda",
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "7:huda",
+   "to": "14:that",
+   "db": -36
+  },
+  {
+   "name": "wind",
+   "from": "14:that",
+   "to": "15:in",
+   "db": -40
+  },
+  {
+   "name": "room",
+   "from": "15:in",
+   "to": "18:one",
+   "db": -37
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wood",
+   "at": 0.05,
+   "db": -12
+  },
+  {
+   "name": "hit",
+   "at": 0.7,
+   "db": -12
+  },
+  {
+   "name": "stamp",
+   "at": "1:forward",
+   "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": "2:but",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "3:this",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "4:her",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "5:but",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "6:and",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "7:huda",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "8:she",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "9:the",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "10:he",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "11:and",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "12:the",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "13:lamya",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "14:that",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "15:in",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "16:on",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "17:saeed",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "18:one",
+   "off": -0.15,
+   "db": -18
+  },
+  {
+   "name": "pop",
+   "at": "1:huda",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "2:tall",
+   "db": -12
+  },
+  {
+   "name": "pop",
+   "at": "4:saeed",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "4:short",
+   "db": -16
+  },
+  {
+   "name": "creak",
+   "at": "5:open",
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "5:lipstick",
+   "db": -12
+  },
+  {
+   "name": "chime",
+   "at": "6:hairpin",
+   "db": -14
+  },
+  {
+   "name": "pop",
+   "at": "8:note",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "8:belt",
+   "db": -15
+  },
+  {
+   "name": "tick",
+   "at": "9:morning",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "9:line",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "10:years",
+   "db": -12
+  },
+  {
+   "name": "tick",
+   "at": "11:number",
+   "db": -14
+  },
+  {
+   "name": "pop",
+   "at": "12:cafe",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "12:photo",
+   "db": -12
+  },
+  {
+   "name": "hit",
+   "at": "13:lied",
+   "db": -13
+  },
+  {
+   "name": "tick",
+   "at": "14:corner",
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "14:came",
+   "db": -12
+  },
+  {
+   "name": "tick",
+   "at": "15:morning",
+   "db": -16
+  },
+  {
+   "name": "wood",
+   "at": "15:back",
+   "db": -12
+  },
+  {
+   "name": "chime",
+   "at": "16:key",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "16:us",
+   "db": -12
+  },
+  {
+   "name": "hit",
+   "at": "17:back",
+   "db": -13
+  },
+  {
+   "name": "chime",
+   "at": "18:women",
+   "db": -13
+  }
+ ]
+}
