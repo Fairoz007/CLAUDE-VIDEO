@@ -1,0 +1,247 @@
+{
+ "slug": "04-drama-speed-camera-photo",
+ "format": "long",
+ "script": "scripts/dramas/04-drama-speed-camera-photo.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:at",
+   "to": "8:this",
+   "db": -36
+  },
+  {
+   "name": "room",
+   "from": "30:that",
+   "to": "43:she",
+   "db": -40
+  },
+  {
+   "name": "wind",
+   "from": "64:on",
+   "to": "78:the",
+   "db": -37
+  },
+  {
+   "name": "room",
+   "from": "93:khalid",
+   "to": "106:you",
+   "db": -40
+  },
+  {
+   "name": "room",
+   "from": "107:a",
+   "to": "121:when",
+   "db": -40
+  },
+  {
+   "name": "wind",
+   "from": "130:but",
+   "to": "135:and",
+   "db": -36
+  }
+ ],
+ "sfx": [
+  {
+   "name": "hit",
+   "at": "1:speeding",
+   "db": -12
+  },
+  {
+   "name": "tick",
+   "at": "1:phone",
+   "db": -16
+  },
+  {
+   "name": "whoosh",
+   "at": "2:coast",
+   "db": -18
+  },
+  {
+   "name": "pop",
+   "at": "4:fiction",
+   "db": -18
+  },
+  {
+   "name": "stamp",
+   "at": "6:green",
+   "db": -16
+  },
+  {
+   "name": "whoosh",
+   "at": "8:this",
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "9:mariam",
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "17:name",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "20:promise",
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "23:then",
+   "db": -20
+  },
+  {
+   "name": "tick",
+   "at": "31:lit",
+   "db": -14
+  },
+  {
+   "name": "pop",
+   "at": "32:speeding",
+   "db": -16
+  },
+  {
+   "name": "rise",
+   "at": "35:opposite",
+   "db": -18
+  },
+  {
+   "name": "stamp",
+   "at": "37:paid",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "38:photo",
+   "db": -16
+  },
+  {
+   "name": "hit",
+   "at": "39:grey",
+   "db": -14
+  },
+  {
+   "name": "rise",
+   "at": "42:threads",
+   "db": -18
+  },
+  {
+   "name": "tick",
+   "at": "47:silent",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "49:knew",
+   "db": -14
+  },
+  {
+   "name": "hit",
+   "at": "51:five",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "53:same",
+   "db": -16
+  },
+  {
+   "name": "whoosh",
+   "at": "64:on",
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "65:white",
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "70:never",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "78:huda",
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": "79:the",
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "81:divorced",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "91:ring",
+   "db": -16
+  },
+  {
+   "name": "chime",
+   "at": "92:truth",
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "94:five",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "97:name",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "106:last",
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": "107:a",
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "111:door",
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "113:separation",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "120:signed",
+   "db": -16
+  },
+  {
+   "name": "whoosh",
+   "at": "122:six",
+   "db": -20
+  },
+  {
+   "name": "chime",
+   "at": "128:gift",
+   "db": -18
+  },
+  {
+   "name": "pop",
+   "at": "133:wrong",
+   "db": -16
+  },
+  {
+   "name": "hit",
+   "at": "135:flash",
+   "db": -12
+  }
+ ]
+}
