@@ -1,0 +1,850 @@
+{
+ "slug": "02-1930-tantal-jahra-road",
+ "format": "long",
+ "script": "scripts/2027-01-21/02-1930-tantal-jahra-road.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "wind",
+   "from": 0,
+   "db": -34,
+   "to": "7:the"
+  },
+  {
+   "name": "wind",
+   "from": "7:the",
+   "db": -38,
+   "to": "13:about"
+  },
+  {
+   "name": "wind",
+   "from": "13:about",
+   "db": -38,
+   "to": "19:in"
+  },
+  {
+   "name": "wind",
+   "from": "19:in",
+   "db": -40,
+   "to": "25:his"
+  },
+  {
+   "name": "room",
+   "from": "25:his",
+   "db": -40,
+   "to": "31:in"
+  },
+  {
+   "name": "wind",
+   "from": "31:in",
+   "db": -40,
+   "to": "37:after"
+  },
+  {
+   "name": "wind",
+   "from": "37:after",
+   "db": -38,
+   "to": "43:after"
+  },
+  {
+   "name": "wind",
+   "from": "43:after",
+   "db": -34,
+   "to": "49:a"
+  },
+  {
+   "name": "wind",
+   "from": "49:a",
+   "db": -34,
+   "to": "55:but"
+  },
+  {
+   "name": "wind",
+   "from": "55:but",
+   "db": -32,
+   "to": "61:mubarak"
+  },
+  {
+   "name": "wind",
+   "from": "61:mubarak",
+   "db": -32,
+   "to": "67:he"
+  },
+  {
+   "name": "wind",
+   "from": "67:he",
+   "db": -30,
+   "to": "73:mubarak"
+  },
+  {
+   "name": "wind",
+   "from": "73:mubarak",
+   "db": -32,
+   "to": "79:mubarak"
+  },
+  {
+   "name": "wind",
+   "from": "79:mubarak",
+   "db": -28,
+   "to": "85:at"
+  },
+  {
+   "name": "wind",
+   "from": "85:at",
+   "db": -38,
+   "to": "91:two"
+  },
+  {
+   "name": "wind",
+   "from": "91:two",
+   "db": -40,
+   "to": "97:mubarak"
+  },
+  {
+   "name": "wind",
+   "from": "97:mubarak",
+   "db": -36,
+   "to": "103:the"
+  },
+  {
+   "name": "wind",
+   "from": "103:the",
+   "db": -38,
+   "to": "109:years"
+  },
+  {
+   "name": "room",
+   "from": "109:years",
+   "db": -40,
+   "to": "115:later"
+  },
+  {
+   "name": "room",
+   "from": "115:later",
+   "db": -40
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "7:the",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "13:about",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "19:in",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "25:his",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "31:in",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "37:after",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "43:after",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "49:a",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "55:but",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "61:mubarak",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "67:he",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "73:mubarak",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "79:mubarak",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "85:at",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "91:two",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "97:mubarak",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "103:the",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "109:years",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "115:later",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "2:height",
+   "off": 0.05,
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "4:palm",
+   "off": 0.05,
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "6:mubarak",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "7:kuwait",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "8:tall",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "8:arms",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "8:head",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "8:eyes",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "9:empty",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "10:marshes",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "11:needle",
+   "off": 0.05,
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "12:lift",
+   "off": 0.05,
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "13:wall",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "13:hundred",
+   "off": -0.1,
+   "db": -18
+  },
+  {
+   "name": "pop",
+   "at": "14:closed",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "15:oasis",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "16:dates",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "17:house",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "18:dawn",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "19:nineteen",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "20:man",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "21:market",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "22:old",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "24:scare",
+   "off": 0.05,
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "25:hessa",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "29:raise",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "29:turning",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "31:badr",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "34:pranks",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "38:grandmother",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "42:alone",
+   "off": 0.05,
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "44:salt",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "50:donkey",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "50:camel",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "50:lantern",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "53:height",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "56:taller",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "57:human",
+   "off": 0.05,
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "59:feet",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "64:needle",
+   "off": 0.05,
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "67:lift",
+   "off": 0.05,
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "68:road",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "69:sound",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "76:iron",
+   "off": 0.05,
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "77:last",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "83:palm",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "83:man",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "83:donkey",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "83:nothing",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "85:gate",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "86:nasser",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "92:sleeplessness",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "100:head",
+   "off": 0.05,
+   "db": -16
+  },
+  {
+   "name": "hit",
+   "at": "103:imagined",
+   "off": -0.1,
+   "db": -18
+  },
+  {
+   "name": "pop",
+   "at": "106:protected",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "108:companion",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "109:years",
+   "off": -0.1,
+   "db": -18
+  },
+  {
+   "name": "pop",
+   "at": "110:gates",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "111:old",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "117:tale",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "117:prank",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "117:unseen",
+   "off": 0.05,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "118:comments",
+   "off": -0.1,
+   "db": -18
+  },
+  {
+   "name": "stamp",
+   "at": "120:lift",
+   "off": 0.05,
+   "db": -16
+  },
+  {
+   "name": "rise",
+   "at": "3:second",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "4:third",
+   "off": 0,
+   "db": -20
+  },
+  {
+   "name": "chime",
+   "at": "11:needle",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "wood",
+   "at": "14:closed",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "creak",
+   "at": "14:closed",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "chime",
+   "at": "27:knot",
+   "off": 0,
+   "db": -26
+  },
+  {
+   "name": "chime",
+   "at": "29:raise",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "bell",
+   "at": "45:bell",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "tick",
+   "at": "45:hooves",
+   "off": 0,
+   "db": -26
+  },
+  {
+   "name": "bell",
+   "at": "47:sang",
+   "off": 0,
+   "db": -30
+  },
+  {
+   "name": "rise",
+   "at": "46:howled",
+   "off": 0,
+   "db": -30
+  },
+  {
+   "name": "bell",
+   "at": "48:stopped",
+   "off": 0,
+   "db": -28
+  },
+  {
+   "name": "rise",
+   "at": "56:taller",
+   "off": 0,
+   "db": -20
+  },
+  {
+   "name": "rise",
+   "at": "58:opened",
+   "off": 0,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "59:feet",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "63:empty",
+   "off": 0,
+   "db": -16
+  },
+  {
+   "name": "rise",
+   "at": "66:wind",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "71:breath",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "chime",
+   "at": "72:voice",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "75:pricked",
+   "off": 0,
+   "db": -18
+  },
+  {
+   "name": "chime",
+   "at": "76:iron",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "chime",
+   "at": "79:pulled",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "chime",
+   "at": "80:raised",
+   "off": 0,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "81:scream",
+   "off": 0,
+   "db": -16
+  },
+  {
+   "name": "rise",
+   "at": "81:wind",
+   "off": 0,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "83:nothing",
+   "off": 0,
+   "db": -20
+  },
+  {
+   "name": "bell",
+   "at": "84:walked",
+   "off": 0,
+   "db": -28
+  },
+  {
+   "name": "creak",
+   "at": "86:opening",
+   "off": 0,
+   "db": -20
+  },
+  {
+   "name": "wood",
+   "at": "86:opening",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "chime",
+   "at": "93:hand",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "bell",
+   "at": "98:bell",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "whoosh",
+   "at": "101:ran",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "chime",
+   "at": "112:visor",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "rise",
+   "at": "113:tall",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "chime",
+   "at": "114:needle",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "120:longer",
+   "off": 0,
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "120:lift",
+   "off": 0,
+   "db": -16
+  }
+ ]
+}
