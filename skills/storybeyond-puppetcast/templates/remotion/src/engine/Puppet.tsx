@@ -8,7 +8,7 @@ export type Outfit = 'suit' | 'vest' | 'dress' | 'girl' | 'coat';
 export type Hair = 'slick' | 'side' | 'short' | 'updo' | 'long' | 'braids' | 'curly' | 'bob' | 'bald';
 export type Look = {
   skin?: string; hair?: Hair; hairColor?: string; outfit?: Outfit; top?: string; trim?: string; vest?: string; tie?: string; bottom?: string; shoe?: string;
-  hat?: 'bowler' | 'flatcap' | 'boater' | 'bonnet' | 'massar' | 'helmet' | 'pagri' | 'scarf' | 'none'; hatColor?: string; mustache?: boolean; goatee?: boolean; beard?: boolean; glasses?: boolean;
+  hat?: 'bowler' | 'flatcap' | 'boater' | 'bonnet' | 'massar' | 'helmet' | 'pagri' | 'scarf' | 'fez' | 'ghutra' | 'none'; hatColor?: string; mustache?: boolean; goatee?: boolean; beard?: boolean; glasses?: boolean;
   child?: boolean; pregnant?: boolean; suspenders?: string; bow?: string; eye?: string; seed?: number;
 };
 export type Hand = 'relaxed' | 'open' | 'fist' | 'point';
@@ -302,6 +302,8 @@ export const Puppet: React.FC<PuppetProps> = ({ look = {}, pose = {}, x = 0, y =
         {look.hat === 'helmet' && <><path d="M-54,-46 C-60,-120 60,-120 54,-46 Z" fill={c} stroke={line} strokeWidth={3} /><path d="M-90,-40 Q-70,-58 -54,-50 L54,-50 Q70,-58 90,-40 Q0,-30 -90,-40 Z" fill={mix(c, '#000000', 0.18)} stroke={line} strokeWidth={3} /><path d="M0,-118 C-14,-140 14,-140 0,-118 M-8,-118 L0,-150 L8,-118" fill={c} stroke={line} strokeWidth={3} /><path d="M-30,-98 Q0,-110 28,-98" stroke="#ffffff" strokeWidth={6} opacity={0.5} fill="none" /></>}
         {look.hat === 'pagri' && <><path d="M-62,-26 C-76,-112 76,-112 62,-26 C38,-42 -38,-42 -62,-26 Z" fill={c} stroke={line} strokeWidth={3} strokeLinejoin="round" /><path d="M-60,-40 Q0,-104 60,-40 M-56,-58 Q10,-96 52,-30" stroke={mix(c, '#3a0a1a', 0.3)} strokeWidth={6} fill="none" /><circle cx={0} cy={-80} r={9} fill={col('#E8F1FF')} stroke={line} strokeWidth={2} /></>}
         {look.hat === 'scarf' && <><path d="M-72,-10 C-90,-120 90,-120 72,-10 L66,40 Q50,-50 0,-56 Q-50,-50 -66,40 Z" fill={c} stroke={line} strokeWidth={3} strokeLinejoin="round" /></>}
+        {look.hat === 'fez' && <><path d="M-46,-50 L-38,-122 L38,-122 L46,-50 Q0,-40 -46,-50 Z" fill={c} stroke={line} strokeWidth={3} strokeLinejoin="round" /><path d="M-38,-122 Q0,-130 38,-122" stroke={mix(c, '#000000', 0.25)} strokeWidth={5} fill="none" /><path d="M0,-124 Q22,-112 30,-74" stroke={col('#1A1210')} strokeWidth={6} fill="none" strokeLinecap="round" /><circle cx={31} cy={-70} r={7} fill={col('#1A1210')} /></>}
+        {look.hat === 'ghutra' && <><path d="M-74,-6 C-94,-124 94,-124 74,-6 L82,70 Q60,-30 0,-50 Q-60,-30 -82,70 Z" fill={c} stroke={line} strokeWidth={3} strokeLinejoin="round" /><path d="M-60,-72 Q0,-100 60,-72" stroke={col('#141018')} strokeWidth={11} fill="none" strokeLinecap="round" /><path d="M-58,-58 Q0,-86 58,-58" stroke={col('#141018')} strokeWidth={9} fill="none" strokeLinecap="round" /></>}
         {look.hat === 'bonnet' && <><path d="M-72,-26 C-96,-118 96,-118 72,-26 C44,-70 -44,-70 -72,-26 Z" fill={c} stroke={line} strokeWidth={3} /><path d="M-72,-28 C-40,-76 40,-76 72,-28" stroke={trim} strokeWidth={8} fill="none" strokeLinecap="round" /></>}
         {rimC && <path d="M-38,-92 Q-10,-104 24,-96" stroke={rimC} strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.7} />}
       </g>; })()}
