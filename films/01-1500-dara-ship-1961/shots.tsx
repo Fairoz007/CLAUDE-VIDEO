@@ -365,8 +365,8 @@ export const Father = (o: O): Shot => ({ start, end }) => {
     <Scene cam={move(f, len, { x: 0, y: -420, w: 1500, h: 845 }, o.v ?? 0)} vignette={0.55}>
       <L p={0.4}><Sky k="dusk" horizon={-100} /><Skyline y={-60} color="#4A3A5A" seed={8} /></L>
       <L p={0.7}><Wall color="#6A4A5A" stripe="#5A3A4A" floorY={60} wain="#4A2A3A" /><Window x={0} y={-560} w={900} h={560} curtain="#8E3355"><g /></Window></L>
-      <L><Puppet look={DC.father} pose={{ ...EMO.grieving, ...G.paper, headTilt: Math.sin(f / 30) * 4, lids: 0.5 + Math.sin(f / 40) * 0.1 }} x={-120} y={60} frame={f} />
-        <g transform={`translate(-120,${-310 + Math.sin(f / 30) * 4})`}><rect x={-70} y={-50} width={140} height={100} fill="#8A5636" stroke="#2a1420" strokeWidth={4} /><rect x={-56} y={-38} width={112} height={76} fill="#E9E2D2" />{[0, 1, 2, 3].map((i) => <circle key={i} cx={-38 + i * 25} cy={-4} r={9} fill="#B87D55" />)}</g>
+      <L><Puppet look={DC.father} pose={{ ...EMO.grieving, lhx: -52, lhy: -262, rhx: 52, rhy: -262, headTilt: Math.sin(f / 30) * 4, lids: 0.5 + Math.sin(f / 40) * 0.1 }} x={-120} y={60} frame={f} />
+        <g transform={`translate(-120,${-250 + Math.sin(f / 30) * 4}) scale(0.8)`}><rect x={-70} y={-50} width={140} height={100} fill="#8A5636" stroke="#2a1420" strokeWidth={4} /><rect x={-56} y={-38} width={112} height={76} fill="#E9E2D2" />{[0, 1, 2, 3].map((i) => <circle key={i} cx={-38 + i * 25} cy={-4} r={9} fill="#B87D55" />)}</g>
       </L>
       <L p={1.3}><OilLamp x={520} y={140} s={1.7} /></L>
       {words(o, at)}

@@ -1,0 +1,249 @@
+{
+ "slug": "01-1500-dara-ship-1961",
+ "format": "long",
+ "script": "scripts/2027-01-07/01-1500-dara-ship-1961.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "sea",
+   "from": 0,
+   "to": "21:but",
+   "db": -33
+  },
+  {
+   "name": "wind",
+   "from": "21:but",
+   "to": "30:near",
+   "db": -30
+  },
+  {
+   "name": "rain",
+   "from": "22:the",
+   "to": "27:the",
+   "db": -32
+  },
+  {
+   "name": "sea",
+   "from": "30:near",
+   "to": "75:about",
+   "db": -32
+  },
+  {
+   "name": "room",
+   "from": "75:about",
+   "to": "81:to",
+   "db": -38
+  },
+  {
+   "name": "wind",
+   "from": "81:to",
+   "to": "87:in",
+   "db": -37
+  },
+  {
+   "name": "room",
+   "from": "87:in",
+   "to": "99:and",
+   "db": -38
+  },
+  {
+   "name": "water",
+   "from": "106:but",
+   "to": "113:the",
+   "db": -34
+  },
+  {
+   "name": "sea",
+   "from": "113:the",
+   "to": 614.3249999999999,
+   "db": -33
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "9:the",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "15:on",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "21:but",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "27:the",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "33:just",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "39:a",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "45:six",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "51:on",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "57:rescuers",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "63:the",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "69:238",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "75:about",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "81:to",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "87:in",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "93:yet",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "99:and",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "106:but",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "113:the",
+   "off": -0.2,
+   "db": -20
+  },
+  {
+   "name": "thunder",
+   "at": "1:exploded",
+   "db": -12
+  },
+  {
+   "name": "thunder",
+   "at": "33:blast",
+   "db": -9
+  },
+  {
+   "name": "wood",
+   "at": "23:struck",
+   "db": -14
+  },
+  {
+   "name": "thunder",
+   "at": "25:he",
+   "off": 1.0,
+   "db": -16
+  },
+  {
+   "name": "splash",
+   "at": "46:jumped",
+   "db": -16
+  },
+  {
+   "name": "splash",
+   "at": "45:capsized",
+   "db": -16
+  },
+  {
+   "name": "hit",
+   "at": "4:238",
+   "db": -14
+  },
+  {
+   "name": "hit",
+   "at": "58:565",
+   "db": -14
+  },
+  {
+   "name": "hit",
+   "at": "69:238",
+   "db": -14
+  },
+  {
+   "name": "tick",
+   "at": "32:only",
+   "db": -18
+  },
+  {
+   "name": "stamp",
+   "at": "80:unknown",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "98:open",
+   "db": -14
+  },
+  {
+   "name": "gull",
+   "at": "10:she",
+   "db": -24
+  },
+  {
+   "name": "bell",
+   "at": "68:at",
+   "db": -18
+  },
+  {
+   "name": "creak",
+   "at": "66:but",
+   "db": -16
+  }
+ ]
+}

@@ -44,7 +44,7 @@ const beats: Record<number, B[]> = {
   27: [[SeaShip, { k: 'night', storm: true, lit: 1, v: 0 }], [SeaShip, { k: 'night', lit: 1, v: 2, big: { text: '~820 ON BOARD', w: '820', y: 0.06 } }]],
   28: [[SeaShip, { k: 'night', lit: 1, cw: 1300, sx: 0, v: 1 }], [Deck, { k: 'night', mood: 'sad', people: 6, seed: 4, v: 0 }]],
   29: [[Deck, { k: 'night', mood: 'sad', people: 4, seed: 22, v: 3 }]],
-  30: [[Card, { clock: [4, 0], ship: false, v: 2 }], [SeaShip, { k: 'night', lit: 1, v: 1 }]],
+  30: [[Card, { clock: [4, 0], v: 2, big: { text: '4:00 AM', x: 0.75, y: 0.4, w: '4' } }], [SeaShip, { k: 'night', lit: 1, v: 1 }]],
   31: [[Bridge, { k: 'night', emo: 'warm', v: 1 }], [SeaShip, { k: 'dawn', lit: 0.7, v: 0, dir: -1 }]],
   32: [[Card, { ship: true, big: { count: [60, 43], sub: 'minutes left', w: '43' }, glow: '#D7263D' }]],
   // 6. the blast
@@ -88,7 +88,7 @@ const beats: Record<number, B[]> = {
   65: [[SeaShip, { k: 'morning', fire: 0.3, burnt: 1, list: 8, tow: true, v: 1 }], [SeaShip, { k: 'peach', fire: 0.2, burnt: 1, list: 10, tow: true, v: 3 }]],
   66: [[SeaShip, { k: 'peach', fire: 0.1, burnt: 1, list: 14, tow: true, v: 0, cw: 1700 }]],
   67: [[SeaShip, { k: 'morning', burnt: 1, list: 22, tow: true, v: 2, big: { text: '10 APRIL', w: '10', x: 0.3 } }]],
-  68: [[Card, { clock: [9, 20], v: 0 }], [SeaShip, { k: 'morning', burnt: 1, list: 28, sink: true, w: 'disappeared', v: 0 }]],
+  68: [[Card, { clock: [9, 20], v: 0, big: { text: '9:20 AM', x: 0.75, y: 0.4, w: '920' } }], [SeaShip, { k: 'morning', burnt: 1, list: 28, sink: true, w: 'disappeared', v: 0 }]],
   // 12. the toll
   69: [[Card, { floaters: 24, big: { text: '238', w: '238' }, glow: '#FFB04A', v: 1 }]],
   70: [[MapS, { pins: ['bombay', 'karachi', 'dubai', 'bahrain'], v: 0, tags: [{ text: '19 officers', x: 0.25, y: 0.15, w: '19' }, { text: '113 crew', x: 0.75, y: 0.15, w: '113' }] }]],
