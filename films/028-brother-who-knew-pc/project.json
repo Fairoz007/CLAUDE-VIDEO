@@ -1,0 +1,254 @@
+{
+ "slug": "028-brother-who-knew-pc",
+ "format": "short",
+ "script": "scripts/reels/028-brother-who-knew-pc.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "room",
+   "from": 0,
+   "to": "17:that",
+   "db": -38
+  },
+  {
+   "name": "wind",
+   "from": "17:that",
+   "to": "18:asma",
+   "db": -40
+  },
+  {
+   "name": "room",
+   "from": "18:asma",
+   "to": "19:abandonment",
+   "db": -36
+  }
+ ],
+ "sfx": [
+  {
+   "name": "rise",
+   "at": 0.05,
+   "db": -16
+  },
+  {
+   "name": "hit",
+   "at": 0.1,
+   "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": "1:hotel",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "1:husband",
+   "db": -13
+  },
+  {
+   "name": "stamp",
+   "at": "1:hand",
+   "db": -11
+  },
+  {
+   "name": "chime",
+   "at": "2:smiled",
+   "db": -13
+  },
+  {
+   "name": "pop",
+   "at": "2:wedding",
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": "3:this",
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": "4:hamad",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "4:partner",
+   "db": -14
+  },
+  {
+   "name": "hit",
+   "at": "4:ten",
+   "db": -13
+  },
+  {
+   "name": "chime",
+   "at": "5:asma",
+   "db": -13
+  },
+  {
+   "name": "pop",
+   "at": "5:never",
+   "db": -14
+  },
+  {
+   "name": "tick",
+   "at": "6:night",
+   "db": -16
+  },
+  {
+   "name": "whoosh",
+   "at": "6:office",
+   "db": -15
+  },
+  {
+   "name": "hit",
+   "at": "6:proof",
+   "db": -12
+  },
+  {
+   "name": "pop",
+   "at": "7:hotel",
+   "db": -14
+  },
+  {
+   "name": "pop",
+   "at": "7:thursday",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "7:meeting",
+   "db": -11
+  },
+  {
+   "name": "whoosh",
+   "at": "8:every",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "8:work",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "8:trip",
+   "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": "9:morning",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "9:statements",
+   "db": -13
+  },
+  {
+   "name": "tick",
+   "at": "10:pale",
+   "db": -15
+  },
+  {
+   "name": "hit",
+   "at": "10:door",
+   "db": -11
+  },
+  {
+   "name": "pop",
+   "at": "11:friday",
+   "db": -13
+  },
+  {
+   "name": "stamp",
+   "at": "11:will",
+   "db": -11
+  },
+  {
+   "name": "pop",
+   "at": "12:over",
+   "db": -14
+  },
+  {
+   "name": "hit",
+   "at": "12:home",
+   "db": -13
+  },
+  {
+   "name": "whoosh",
+   "at": "13:friday",
+   "db": -15
+  },
+  {
+   "name": "tick",
+   "at": "13:heavy",
+   "db": -16
+  },
+  {
+   "name": "chime",
+   "at": "14:same",
+   "db": -12
+  },
+  {
+   "name": "stamp",
+   "at": "14:statements",
+   "db": -11
+  },
+  {
+   "name": "pop",
+   "at": "15:cry",
+   "db": -15
+  },
+  {
+   "name": "hit",
+   "at": "16:month",
+   "db": -12
+  },
+  {
+   "name": "pop",
+   "at": "16:brother",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "16:silent",
+   "db": -10
+  },
+  {
+   "name": "whoosh",
+   "at": "17:night",
+   "db": -15
+  },
+  {
+   "name": "hit",
+   "at": "17:company",
+   "db": -12
+  },
+  {
+   "name": "chime",
+   "at": "18:hugged",
+   "db": -13
+  },
+  {
+   "name": "pop",
+   "at": "18:lean",
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": "19:virtue",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "19:abandonment",
+   "db": -10
+  },
+  {
+   "name": "rise",
+   "at": "19:silence",
+   "db": -18
+  }
+ ]
+}
