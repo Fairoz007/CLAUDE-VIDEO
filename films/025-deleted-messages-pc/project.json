@@ -1,0 +1,241 @@
+{
+ "slug": "025-deleted-messages-pc",
+ "format": "short",
+ "script": "scripts/reels/025-deleted-messages-pc.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "room",
+   "from": 0,
+   "to": "4:two",
+   "db": -38
+  },
+  {
+   "name": "water",
+   "from": "4:two",
+   "to": "5:tariq",
+   "db": -40
+  },
+  {
+   "name": "room",
+   "from": "5:tariq",
+   "to": "17:mariam",
+   "db": -37
+  },
+  {
+   "name": "wind",
+   "from": "17:mariam",
+   "to": "18:tariq",
+   "db": -40
+  },
+  {
+   "name": "room",
+   "from": "18:tariq",
+   "to": "19:months",
+   "db": -38
+  }
+ ],
+ "sfx": [
+  {
+   "name": "rise",
+   "at": 0.05,
+   "db": -16
+  },
+  {
+   "name": "tick",
+   "at": "1:repair",
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": "1:i",
+   "db": -14
+  },
+  {
+   "name": "hit",
+   "at": "1:whole",
+   "db": -11
+  },
+  {
+   "name": "pop",
+   "at": "2:but",
+   "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": "3:this",
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": "4:two",
+   "db": -14
+  },
+  {
+   "name": "splash",
+   "at": "4:days",
+   "db": -10
+  },
+  {
+   "name": "whoosh",
+   "at": "4:in",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "4:water",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "5:just",
+   "db": -14
+  },
+  {
+   "name": "chime",
+   "at": "6:their",
+   "db": -16
+  },
+  {
+   "name": "whoosh",
+   "at": "7:mariam",
+   "db": -14
+  },
+  {
+   "name": "pop",
+   "at": "8:she",
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": "8:chat",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "8:salma",
+   "db": -11
+  },
+  {
+   "name": "tick",
+   "at": "9:every",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "9:is",
+   "db": -12
+  },
+  {
+   "name": "pop",
+   "at": "10:answers",
+   "db": -13
+  },
+  {
+   "name": "stamp",
+   "at": "10:shes",
+   "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": "11:and",
+   "db": -16
+  },
+  {
+   "name": "whoosh",
+   "at": "12:mariam",
+   "db": -14
+  },
+  {
+   "name": "pop",
+   "at": "12:thanked",
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": "13:at",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "13:and",
+   "db": -12
+  },
+  {
+   "name": "pop",
+   "at": "14:opened",
+   "db": -14
+  },
+  {
+   "name": "rise",
+   "at": "14:and",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "14:the:1",
+   "db": -12
+  },
+  {
+   "name": "stamp",
+   "at": "14:asleep",
+   "db": -11
+  },
+  {
+   "name": "stamp",
+   "at": "15:mariam",
+   "db": -11
+  },
+  {
+   "name": "pop",
+   "at": "15:no",
+   "db": -12
+  },
+  {
+   "name": "hit",
+   "at": "15:months",
+   "db": -10
+  },
+  {
+   "name": "whoosh",
+   "at": "16:word",
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": "17:mariam",
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": "17:left",
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": "18:tariq",
+   "db": -14
+  },
+  {
+   "name": "stamp",
+   "at": "18:forgot",
+   "db": -11
+  },
+  {
+   "name": "hit",
+   "at": "18:a",
+   "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": "19:and",
+   "db": -15
+  },
+  {
+   "name": "chime",
+   "at": "19:months",
+   "db": -14
+  }
+ ]
+}
