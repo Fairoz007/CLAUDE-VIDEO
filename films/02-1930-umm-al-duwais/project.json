@@ -1,0 +1,341 @@
+{
+ "slug": "02-1930-umm-al-duwais",
+ "format": "long",
+ "script": "scripts/2027-01-10/02-1930-umm-al-duwais.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "wind",
+   "from": 0,
+   "to": "13:about",
+   "db": -36
+  },
+  {
+   "name": "wind",
+   "from": "31:the",
+   "to": "35:then",
+   "db": -34
+  },
+  {
+   "name": "water",
+   "from": "33:rashid",
+   "to": "73:rashid",
+   "db": -36
+  },
+  {
+   "name": "room",
+   "from": "19:moza",
+   "to": "25:one",
+   "db": -38
+  },
+  {
+   "name": "water",
+   "from": "79:in",
+   "to": "85:at",
+   "db": -36
+  },
+  {
+   "name": "wind",
+   "from": "103:those",
+   "to": "115:was",
+   "db": -38
+  },
+  {
+   "name": "wind",
+   "from": "115:was",
+   "to": "120:ground",
+   "db": -36
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "7:umm",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "13:about",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "19:moza",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "25:one",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "31:the",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "37:it",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "43:and",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "49:he",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "55:rashid",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "61:rashid",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "67:after",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "73:rashid",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "79:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "85:at",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "91:some",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "97:umm",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "103:those",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "109:fifty",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "115:was",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "stamp",
+   "at": "1:turn",
+   "off": -0.1,
+   "db": -18
+  },
+  {
+   "name": "rise",
+   "at": "5:umm",
+   "off": -0.1,
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "11:daas",
+   "off": -0.1,
+   "db": -18
+  },
+  {
+   "name": "hit",
+   "at": "13:seventy",
+   "off": -0.1,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "16:nineteen",
+   "off": -0.1,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "18:night",
+   "off": -0.1,
+   "db": -18
+  },
+  {
+   "name": "pop",
+   "at": "20:god",
+   "off": -0.1,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "21:ground",
+   "off": -0.1,
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "22:run",
+   "off": -0.1,
+   "db": -24
+  },
+  {
+   "name": "tick",
+   "at": "27:drums",
+   "off": -0.1,
+   "db": -24
+  },
+  {
+   "name": "rise",
+   "at": "35:stopped",
+   "off": -0.1,
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "43:her",
+   "off": -0.1,
+   "db": -17
+  },
+  {
+   "name": "stamp",
+   "at": "52:iron",
+   "off": -0.1,
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "54:ground",
+   "off": -0.1,
+   "db": -18
+  },
+  {
+   "name": "rise",
+   "at": "56:moon",
+   "off": -0.1,
+   "db": -19
+  },
+  {
+   "name": "hit",
+   "at": "58:hooves",
+   "off": -0.1,
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "58:hooves",
+   "off": -0.1,
+   "db": -19
+  },
+  {
+   "name": "hit",
+   "at": "63:sickle",
+   "off": -0.1,
+   "db": -16
+  },
+  {
+   "name": "whoosh",
+   "at": "66:ash",
+   "off": -0.1,
+   "db": -20
+  },
+  {
+   "name": "thunder",
+   "at": "70:scream",
+   "off": -0.1,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "72:one",
+   "off": -0.1,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "76:three",
+   "off": -0.1,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "81:prints",
+   "off": -0.1,
+   "db": -19
+  },
+  {
+   "name": "stamp",
+   "at": "82:track",
+   "off": -0.1,
+   "db": -20
+  },
+  {
+   "name": "rise",
+   "at": "93:soft",
+   "off": -0.1,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "106:night",
+   "off": -0.1,
+   "db": -19
+  },
+  {
+   "name": "hit",
+   "at": "109:fifty",
+   "off": -0.1,
+   "db": -20
+  },
+  {
+   "name": "rise",
+   "at": "114:jasmine",
+   "off": -0.1,
+   "db": -19
+  },
+  {
+   "name": "hit",
+   "at": "120:look",
+   "off": -0.1,
+   "db": -17
+  }
+ ]
+}
