@@ -43,6 +43,7 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - ضوء الدعيدعة: النار التي تبتعد كلما اقتربت (Daw al-Du'ayd'a / Edaida, the ember-light of the Gulf desert night that retreats as you follow it; Kuwaiti/Gulf horror legend, long 16:9, fiction story) — claimed by session legend-long-11 (2026-12-22)
 - معركة الوجبة 1893: اليوم الذي هزمت فيه قطر جيش والي البصرة (Battle of Al Wajbah, March 1893, Sheikh Jassim bin Mohammed Al Thani vs the Ottoman governor of Basra; history long 16:9) — claimed by session history-long-12 (2026-12-22)
 - سكة الغول: الزقاق الذي لا يدخله أحد بعد المغرب (Ghoul Alley of Barahat Al Jufairi, old Doha, early 20th century: the lane people avoided after sunset; Qatari/Gulf horror legend, long 16:9, fiction story) — claimed by session legend-long-13 (2026-12-22)
+- السلطانة 1840: السفينة العُمانية التي أبحرت إلى نيويورك (Al-Sultanah 1840: Sayyid Said bin Sultan's ship and envoy Ahmad bin Na'aman Al Kaabi sail Muscat-Zanzibar-St Helena-New York, 87 days, first Arab envoy to the United States; history long 16:9) — claimed by session history-long-14 (2026-12-22)
 
 ## Cheating dramas (long, 16:9) — check reels 001-029 and the long dramas first
 - جهاز مراقبة الطفل | The Baby Monitor (long cheating drama: the wife hears his night calls on the baby monitor; the other woman was lied to as well) — claimed by session long-story-2 (2026-12-21)
