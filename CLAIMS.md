@@ -32,3 +32,4 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - الحيرة: مملكة المناذرة العربية قبل الإسلام — claimed by session story-beyond-1 (2026-12-23)
 - القسطنطينية 1453: كيف سقطت المدينة التي لا تسقط؟ — claimed by session story-beyond-1 (2026-12-24)
 - سفينة دارا 1961: انفجار قبالة دبي لم يُحلّ لغزه (MV Dara) — claimed by session dara-thread (2026-12-21)
+- بودرياه: وحش البحر الذي أرعب غواصي اللؤلؤ (Bu Darya, Gulf sea legend) — claimed by session long-story-2 (2026-12-21)
