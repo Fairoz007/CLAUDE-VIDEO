@@ -36,3 +36,4 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 
 ## Cheating dramas (long, 16:9) — check reels 001-029 and the long dramas first
 - جهاز مراقبة الطفل | The Baby Monitor (long cheating drama: the wife hears his night calls on the baby monitor; the other woman was lied to as well) — claimed by session long-story-2 (2026-12-21)
+- الهاتف المخبأ تحت عجلة الاحتياط | The Phone Under the Spare Tyre (long cheating drama: the wife finds his second phone under the spare tyre on a night road; the woman he betrayed her for turns out to be a romance scam) — claimed by session long-story-3 (2026-12-21)
