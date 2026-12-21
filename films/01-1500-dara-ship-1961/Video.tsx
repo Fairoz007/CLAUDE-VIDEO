@@ -65,8 +65,8 @@ const beats: Record<number, B[]> = {
   45: [[Water, { k: 'dawn', lower: true, w: 'capsized', v: 0, big: { text: '6 LIFEBOATS', x: 0.3, w: '6' } }], [Water, { k: 'dawn', lower: true, w: 'capsized', v: 2, at: 'two', stamp: { text: '2 CAPSIZED', w: 'capsized' } }]],
   46: [[Water, { k: 'dawn', jump: true, v: 1 }]],
   47: [[Water, { k: 'dawn', pull: true, seed: 3, w: 'catch', v: 0 }], [Water, { k: 'dawn', pull: true, seed: 9, w: 'catch', v: 3 }]],
-  48: [[Card, { floaters: 5, big: { text: 'A MOTHER, 4 DAUGHTERS', y: 0.1, w: 'four' }, glow: '#FFB04A', v: 0 }]],
-  49: [[Card, { floaters: 5, glow: '#7A6AA8', v: 2, big: { text: 'YOUNGEST: 3 MONTHS', y: 0.62, w: '3' } }]],
+  48: [[Card, { floaters: 5, big: { text: '4 DAUGHTERS', sub: 'and their mother', y: 0.1, w: 'four' }, glow: '#FFB04A', v: 0 }]],
+  49: [[Card, { floaters: 5, glow: '#7A6AA8', v: 2, big: { text: '3 MONTHS', sub: 'the youngest', y: 0.55, w: '3' } }]],
   50: [[Father, { v: 0 }], [Father, { v: 2 }]],
   // 9. Dubai wakes
   51: [[Shore, { k: 'dawn', glow: true, people: 5, v: 0 }]],
