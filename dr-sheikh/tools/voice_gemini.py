@@ -15,7 +15,7 @@ MODELS = ['gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts']   # 3.
 FX = {'mask': 'bass=g=3:f=140,aecho=0.9:0.5:16|29:0.24|0.14', 'sky': 'bass=g=4:f=120,aecho=0.85:0.7:90|210|380:0.4|0.28|0.16'}
 NAME = 'شيخ'                                                          # how Bill reads "Sheikh": the Arabic word itself
 GAP, SCENE_GAP, LEAD, TAIL = 0.26, 0.9, 0.15, 2.7
-SAY = {'headcloths': 'HH EH D K L AO TH S', 'heartwell': 'HH AA R T W EH L', 'ninetynine': 'N AY N T IY N AY N', "layan's": 'L EY AA N Z', "salim's": 'S AH L IY M Z', 'salim': 'S AH L IY M', 'nabda': 'N AA B D AH', 'unpicks': 'AH N P IH K S', 'najmara': 'N AH JH M AA R AH', 'layan': 'L EY AA N', 'bilal': 'B IH L AA L', "bilal's": 'B IH L AA L Z', 'sheikh': 'SH EY K', "sheikh's": 'SH EY K S', 'unstrung': 'AH N S T R AH NG', 'dr': 'D AA K T ER', 'harun': 'HH AA R UW N', 'thurayya': 'TH UH R AY AH', 'faris': 'F AA R IH S'}
+SAY = {'headcloth': 'HH EH D K L AO TH', 'fadil': 'F AA D IY L', 'ninetyeight': 'N AY N T IY EY T', 'headcloths': 'HH EH D K L AO TH S', 'heartwell': 'HH AA R T W EH L', 'ninetynine': 'N AY N T IY N AY N', "layan's": 'L EY AA N Z', "salim's": 'S AH L IY M Z', 'salim': 'S AH L IY M', 'nabda': 'N AA B D AH', 'unpicks': 'AH N P IH K S', 'najmara': 'N AH JH M AA R AH', 'layan': 'L EY AA N', 'bilal': 'B IH L AA L', "bilal's": 'B IH L AA L Z', 'sheikh': 'SH EY K', "sheikh's": 'SH EY K S', 'unstrung': 'AH N S T R AH NG', 'dr': 'D AA K T ER', 'harun': 'HH AA R UW N', 'thurayya': 'TH UH R AY AH', 'faris': 'F AA R IH S'}
 norm = lambda w: re.sub(r'[^a-z0-9]', '', w.lower()); spoken = lambda w: re.sub(r"[^a-z0-9']", '', w.lower()).strip("'")
 
 def lines(md, short=None):

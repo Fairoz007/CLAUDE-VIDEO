@@ -41,5 +41,9 @@
  "FISHERMAN": {
   "voice": "Achird",
   "style": "as a terrified fisherman, shouting and out of breath"
+ },
+ "FADIL": {
+  "voice": "Umbriel",
+  "style": "as a gentle, worried young baker, soft and a little breathless"
  }
 }
