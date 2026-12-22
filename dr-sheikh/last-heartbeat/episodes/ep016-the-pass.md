@@ -3,7 +3,7 @@
 From the brief in season-1-100-episodes.md; one block is one scene. Ends on 84 lamps.
 
 ```narration
-They had one day to stop a mountain. They had eleven spades.
+They had one day to stop a mountain, and eleven spades.
 ```
 
 ```narration

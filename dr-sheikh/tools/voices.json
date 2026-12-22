@@ -69,5 +69,38 @@
  "BOY": {
   "voice": "Zephyr",
   "style": "as a delighted five-year-old boy"
+ },
+ "THIEF": {
+  "voice": "Despina",
+  "style": "as a tired, frightened mother, fierce and out of breath"
+ },
+ "REEM": {
+  "voice": "Aoede",
+  "style": "as a quick, teasing young woman of twenty-five"
+ },
+ "RAMI": {
+  "voice": "Sadachbia",
+  "style": "as a lively, slightly offended young man of twenty-five"
+ },
+ "TARIQ": {
+  "voice": "Zubenelgenubi",
+  "style": "as a proud young scout who is trying to sound brave"
+ },
+ "VILLAGER": {
+  "voice": "Alnilam",
+  "style": "as a plain, stubborn desert farmer"
+ },
+ "HAMMER": {
+  "voice": "Charon",
+  "style": "in an extremely deep, slow, heavy voice, like a millstone",
+  "fx": "sky"
+ },
+ "ZAHRA": {
+  "voice": "Erinome",
+  "style": "as a sharp, cool young archer who uses very few words"
+ },
+ "WIFE": {
+  "voice": "Vindemiatrix",
+  "style": "as a small, calm old wife, dry and loving"
  }
 }

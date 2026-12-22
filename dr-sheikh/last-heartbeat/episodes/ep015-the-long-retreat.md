@@ -3,7 +3,7 @@
 From the brief in season-1-100-episodes.md; one block is one scene. Ends on 85 lamps.
 
 ```narration
-Two hundred people had to cross the desert without making a sound.
+Two hundred people must cross the desert without a sound.
 ```
 
 ```narration

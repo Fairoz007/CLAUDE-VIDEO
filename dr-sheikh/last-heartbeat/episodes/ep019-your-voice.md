@@ -3,7 +3,7 @@
 From the brief in season-1-100-episodes.md; one block is one scene. Ends on 81 lamps.
 
 ```narration
-Three hundred and fifty people wanted one answer. He gave them half.
+Three hundred people wanted one answer. He gave them half.
 ```
 
 ```narration
@@ -55,7 +55,7 @@ ZAHRA: One true answer.
 ```
 
 ```narration
-ZAHRA: I was on the cliff at the Pass. I saw it. I heard it. I have heard a lot of animals die. They don't lie, at the end.
+ZAHRA: I was on the cliff at the Pass. I saw it. I heard it. I have hunted all my life. Nothing lies, at the end.
 ZAHRA: It was your voice. It said it was angry with itself. So I ask you. What did you do?
 There was no wind in the trees. Three hundred and fifty people had wanted to ask it just like that, and had been too polite.
 Layan looked at his sleeve. The fingers were moving.
@@ -91,7 +91,7 @@ RAMI: I was going to say that!
 
 ```narration
 But something was happening to Zahra.
-A little gold spark was moving in her eyes. There was not only one of her arrow now. Every time that she pulled the string, the point turned by itself, like a dog that smells its dinner.
+A little gold spark was moving in her eyes. Every time she pulled the string now, the point turned by itself, like a dog that smells its dinner.
 She shot at the sky. It went up, and round, and came back down behind him.
 He heard it just in time. He turned his head, to the left. It was a strange thing. The arrow was on the right.
 It cut the strap of his horn.

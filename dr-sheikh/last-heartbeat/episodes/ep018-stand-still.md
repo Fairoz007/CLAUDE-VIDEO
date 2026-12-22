@@ -10,7 +10,7 @@ Tonight, nobody was allowed to fight back. Not even once.
 They thought that they had not heard him right.
 VILLAGER: Nothing?
 SHEIKH: Nothing. No ropes, and no stones. When it hits you, you do not hit it. When it shouts, you do not shout.
-WOMAN: And what if it kills us?
+WOMAN: And what if it squashes us?
 It was very quiet round the fire. There was only the booming, behind the hill of stones. It was much nearer now.
 SHEIKH: It has thrown us, and buried us, and chased us for eight days. Count yourselves. Is anybody missing?
 They looked round. They counted. There were bandages, and there were black eyes. But there was nobody missing.
