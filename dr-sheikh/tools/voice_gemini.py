@@ -78,6 +78,9 @@ def align(raw24, ls):
     d.set_align_text(' '.join(x for l in ws for x in l)); d.start_utt(); d.process_raw(a.tobytes(), full_utt=True); d.end_utt()
     seg = [(re.sub(r'\(\d+\)$', '', s.word), s.start_frame / 100, (s.end_frame + 1) / 100) for s in d.seg() if not s.word.startswith(('<', '[', '+'))]
     flat = [x for l in ws for x in l]
+    if [s[0] for s in seg] == flat[:-1] and seg:                             # the aligner can stop before a short last word: take it from the sound
+        z = seg[-1][2]; e = [z + i / 100 for i in range(int((len(a) / 16000 - z) * 100)) if np.abs(a[int((z + i / 100) * 16000):][:160].astype('f4')).mean() > 500]
+        if e and 0.1 < e[-1] - e[0] < 1.2: seg.append((flat[-1], e[0], e[-1] + 0.01))
     if [s[0] for s in seg] != flat: return None
     it = iter(seg); return [[next(it)[1:] for _ in l] for l in ws]
 
@@ -105,16 +108,26 @@ def main():
         v = V[r[0]]; text = '\n\n'.join(x['text'] for x in r[1]); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text] + ([v['settings'], NAME if 'Sheikh' in text else ''] if 'settings' in v else [])).encode()).hexdigest()[:14] + '.pcm')
         if not f.exists(): b, m = ask(text, v); f.write_bytes(b); print(f'  {r[0]}: {len(b) / 48000:.1f} s from {m}')
         if not f.with_suffix('.ok').exists() and heard(f.read_bytes(), text): f.with_suffix('.ok').touch()
-    with ThreadPoolExecutor(4) as ex: list(ex.map(first, req))
+    draft = '--draft' in sys.argv                                         # draw before all voices exist: a missing take becomes silence with guessed word times
+    if not draft: list(ThreadPoolExecutor(4).map(first, req))
     for who, xs in req:
         v = V[who]; text = '\n\n'.join(x['text'] for x in xs); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text] + ([v['settings'], NAME if 'Sheikh' in text else ''] if 'settings' in v else [])).encode()).hexdigest()[:14] + '.pcm')
-        for t in range(2):
+        if draft and not f.with_suffix('.ok').exists():
+            t0, T = 0.1, []
+            for x in xs:
+                T.append([]);
+                for w in x['text'].split():
+                    if spoken(w): T[-1].append((t0, t0 + 0.3)); t0 += 0.38
+                t0 += 0.5
+            raw = b'\0' * (int(t0 * 24000) * 2); print('  DRAFT, no voice yet:', who)
+        else: T = None
+        for t in range(0 if T else 2):
             if not f.exists(): b, m = ask(text, v); f.write_bytes(b); print(f'  {who}: {len(b) / 48000:.1f} s from {m}')
             raw = tight(f.read_bytes(), tempo); ok = f.with_suffix('.ok').exists() or heard(raw, text); T = align(raw, [x['text'] for x in xs]) if ok else None
             if T: f.with_suffix('.ok').touch(); break
             print(f'  {who}: audio does not match the text, asking again'); f.with_suffix('.ok').unlink(missing_ok=True); f.rename(f.with_suffix(f'.bad{t}'))
         if not T: sys.exit(f'{who}: could not align')
-        pcm = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', 'loudnorm=I=-18:TP=-2,' + FX.get(v.get('fx'), 'anull'), '-ar', '48000', '-ac', '1', '-f', 's16le', '-'], input=raw, capture_output=True, check=True).stdout, '<i2').astype('f4')
+        pcm = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', ('loudnorm=I=-18:TP=-2,' if any(raw[:200000]) else '') + FX.get(v.get('fx'), 'anull'), '-ar', '48000', '-ac', '1', '-f', 's16le', '-'], input=raw, capture_output=True, check=True).stdout, '<i2').astype('f4')
         total = len(raw) / 48000
         for i, (x, tt) in enumerate(zip(xs, T)):
             lo = (T[i - 1][-1][1] + tt[0][0]) / 2 if i else 0; hi = (tt[-1][1] + T[i + 1][0][0]) / 2 if i + 1 < len(xs) else total
