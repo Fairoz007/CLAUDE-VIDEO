@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Dr. Sheikh voices with Google Gemini: script .md -> voice.wav + timeline.json (time of every word) for the
 episode AND its Shorts in one go.
-  ~/.puppetcast/venv/bin/python dr-sheikh/tools/voice_gemini.py SCRIPT.md [--dry-run] [--tempo 1.12 --gap 0.1 --tail 1.6]
+  ~/.puppetcast/venv/bin/python dr-sheikh/tools/voice_gemini.py SCRIPT.md [--dry-run] [--tempo 1.12 --gap 0.1 --tail 1.6 --speed 1.0]
 All lines of one character are one request (the narrator: two), because the free tier allows few requests a day.
 Gemini gives no timings, so pocketsphinx (offline) force-aligns the known text to the audio; that also cuts the lines.
 Audio is kept by its text: a re-run only asks for what changed. Key: ~/.config/story-beyond/gemini_key, never in the repo."""
@@ -30,6 +30,10 @@ def lines(md, short=None):
     return out
 
 def ask(text, v):
+    if v.get('engine') == 'elevenlabs':                                   # the proxy adds the key; counts against the monthly characters
+        r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{v['id']}?output_format=pcm_24000", json.dumps({'text': text, 'model_id': 'eleven_multilingual_v2', 'voice_settings': v['settings']}).encode(), {'xi-api-key': 'proxy', 'Content-Type': 'application/json'})
+        try: return urllib.request.urlopen(r, timeout=200).read(), f'ElevenLabs, {len(text)} characters'
+        except urllib.error.HTTPError as e: sys.exit(f'ElevenLabs HTTP {e.code}: {e.read().decode()[:300]}')
     key = (pathlib.Path.home() / '.config/story-beyond/gemini_key').read_text().strip()
     body = json.dumps({'contents': [{'role': 'user', 'parts': [{'text': f"Say {v['style']}:\n{text}"}]}],
         'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': v['voice']}}}}}).encode()
@@ -79,6 +83,7 @@ def tight(raw, k):
 def main():
     opt = lambda n, d: float(sys.argv[sys.argv.index(n) + 1]) if n in sys.argv else d
     tempo, gap0 = opt('--tempo', 1), opt('--gap', GAP)
+    if '--speed' in sys.argv: V['NARRATOR']['settings']['speed'] = opt('--speed', 1)      # trailers only; episodes keep the chosen slow reading
     md = pathlib.Path(sys.argv[1]); src = md.read_text(); sets = {None: lines(src)}
     for s in re.findall(r'```narration short-(\w)', src): sets[s] = lines(src, s)
     D = ROOT / 'voice' / f'dr-sheikh-{md.stem}'; cache = D / 'gemini'; cache.mkdir(parents=True, exist_ok=True)
@@ -92,12 +97,12 @@ def main():
     print(len(req), 'requests:', [(w, sum(len(x['text'].split()) for x in xs)) for w, xs in req])
     if '--dry-run' in sys.argv: return
     def first(r):                                                          # record and check all characters side by side
-        v = V[r[0]]; text = '\n\n'.join(x['text'] for x in r[1]); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text]).encode()).hexdigest()[:14] + '.pcm')
+        v = V[r[0]]; text = '\n\n'.join(x['text'] for x in r[1]); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text] + ([v['settings']] if 'settings' in v else [])).encode()).hexdigest()[:14] + '.pcm')
         if not f.exists(): b, m = ask(text, v); f.write_bytes(b); print(f'  {r[0]}: {len(b) / 48000:.1f} s from {m}')
         if not f.with_suffix('.ok').exists() and heard(f.read_bytes(), text): f.with_suffix('.ok').touch()
     with ThreadPoolExecutor(4) as ex: list(ex.map(first, req))
     for who, xs in req:
-        v = V[who]; text = '\n\n'.join(x['text'] for x in xs); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text]).encode()).hexdigest()[:14] + '.pcm')
+        v = V[who]; text = '\n\n'.join(x['text'] for x in xs); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text] + ([v['settings']] if 'settings' in v else [])).encode()).hexdigest()[:14] + '.pcm')
         for t in range(2):
             if not f.exists(): b, m = ask(text, v); f.write_bytes(b); print(f'  {who}: {len(b) / 48000:.1f} s from {m}')
             raw = tight(f.read_bytes(), tempo); ok = f.with_suffix('.ok').exists() or heard(raw, text); T = align(raw, [x['text'] for x in xs]) if ok else None

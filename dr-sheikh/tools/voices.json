@@ -1,7 +1,16 @@
 {
  "NARRATOR": {
-  "voice": "Algieba",
-  "style": "in a sweet, soft, gentle voice, like a kind old storyteller by lamplight, smiling"
+  "engine": "elevenlabs",
+  "voice": "Bill",
+  "id": "pqHfZKP75CvOlQylNhV4",
+  "style": "sweet old storyteller",
+  "settings": {
+   "stability": 0.6,
+   "similarity_boost": 0.8,
+   "style": 0.15,
+   "speed": 0.88
+  },
+  "note": "Chosen by Fairoz 2026-12-22 (sample 1)"
  },
  "SHEIKH": {
   "voice": "Algenib",
@@ -32,18 +41,5 @@
  "FISHERMAN": {
   "voice": "Achird",
   "style": "as a terrified fisherman, shouting and out of breath"
- },
- "NARRATOR_FINAL": {
-  "engine": "elevenlabs",
-  "voice": "Bill",
-  "voice_id": "pqHfZKP75CvOlQylNhV4",
-  "model": "eleven_multilingual_v2",
-  "settings": {
-   "stability": 0.6,
-   "similarity_boost": 0.8,
-   "style": 0.15,
-   "speed": 0.88
-  },
-  "note": "Chosen by Fairoz 2026-12-22 (sample 1). voice_gemini.py does not use this yet; NARRATOR above is the temporary trailer voice."
  }
 }
