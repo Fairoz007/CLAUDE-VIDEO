@@ -38,7 +38,7 @@ quiet 116:they 118:boom
 31:thud stamp:-6
 31:window creak:-20
 31:opened creak:-20
-34:door creak:-22
+34:grain creak:-22
 34:sat stamp:-14
 35:behind wood:-22
 37:sandwich snap:-24

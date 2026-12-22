@@ -1,0 +1,356 @@
+{
+ "score": {
+  "hits": [
+   "11:grey",
+   "17:nineteen",
+   "28:cured",
+   "32:something",
+   "34:mask",
+   "38:now",
+   "46:roof",
+   "49:rider",
+   "52:dark",
+   "53:jumped",
+   "60:flew",
+   "68:short",
+   "69:wall",
+   "79:bed",
+   "86:buried",
+   "95:boom",
+   "98:moved",
+   "101:running"
+  ],
+  "calm": [
+   [
+    "2:but",
+    "9:remember"
+   ],
+   [
+    "70:she",
+    "78:him"
+   ],
+   [
+    "87:behind",
+    "91:question"
+   ]
+  ],
+  "quiet": [
+   [
+    "45:nothing",
+    "46:somebody"
+   ],
+   [
+    "85:there",
+    "86:ask"
+   ],
+   [
+    "97:the",
+    "98:and"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:the",
+   "to": "2:but",
+   "db": -30.0
+  },
+  {
+   "name": "water",
+   "from": "2:but",
+   "to": "10:it",
+   "db": -33.0
+  },
+  {
+   "name": "wind",
+   "from": "10:it",
+   "to": "12:layan",
+   "db": -29.0
+  },
+  {
+   "name": "water",
+   "from": "12:layan",
+   "to": "16:they",
+   "db": -33.0
+  },
+  {
+   "name": "room",
+   "from": "16:they",
+   "to": "19:dr",
+   "db": -33.0
+  },
+  {
+   "name": "water",
+   "from": "19:dr",
+   "to": "26:one",
+   "db": -33.0
+  },
+  {
+   "name": "rain",
+   "from": "26:one",
+   "to": "28:in",
+   "db": -30.0
+  },
+  {
+   "name": "water",
+   "from": "28:in",
+   "to": "35:she",
+   "db": -33.0
+  },
+  {
+   "name": "wind",
+   "from": "35:she",
+   "to": 671.0,
+   "db": -30.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "at": "4:sandwich",
+   "db": -24.0
+  },
+  {
+   "name": "wood",
+   "at": "4:stick",
+   "db": -22.0
+  },
+  {
+   "name": "whoosh",
+   "at": "10:wind",
+   "db": -12.0
+  },
+  {
+   "name": "chime",
+   "at": "11:grey",
+   "db": -20.0
+  },
+  {
+   "name": "whoosh",
+   "at": "13:colour",
+   "db": -20.0
+  },
+  {
+   "name": "stamp",
+   "at": "18:doctor",
+   "db": -24.0
+  },
+  {
+   "name": "thunder",
+   "at": "26:storm",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "27:cat",
+   "db": -20.0
+  },
+  {
+   "name": "gull",
+   "at": "28:song",
+   "db": -24.0
+  },
+  {
+   "name": "stamp",
+   "at": "30:danced",
+   "db": -18.0
+  },
+  {
+   "name": "snap",
+   "at": "34:clapped",
+   "db": -20.0
+  },
+  {
+   "name": "stamp",
+   "at": "35:ran",
+   "db": -20.0
+  },
+  {
+   "name": "stamp",
+   "at": "37:stopped",
+   "db": -18.0
+  },
+  {
+   "name": "whoosh",
+   "at": "39:ran",
+   "db": -18.0
+  },
+  {
+   "name": "creak",
+   "at": "41:door",
+   "db": -16.0
+  },
+  {
+   "name": "creak",
+   "at": "42:cage",
+   "db": -20.0
+  },
+  {
+   "name": "tick",
+   "at": "45:tile",
+   "db": -12.0
+  },
+  {
+   "name": "wood",
+   "at": "45:tile",
+   "db": -14.0,
+   "off": 1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "47:window",
+   "db": -20.0
+  },
+  {
+   "name": "rise",
+   "at": "49:rider",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "52:hood",
+   "db": -16.0
+  },
+  {
+   "name": "whoosh",
+   "at": "53:jumped",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "55:jumped",
+   "db": -14.0
+  },
+  {
+   "name": "stamp",
+   "at": "55:landed",
+   "db": -12.0
+  },
+  {
+   "name": "whoosh",
+   "at": "56:hit",
+   "db": -12.0
+  },
+  {
+   "name": "pop",
+   "at": "56:trousers",
+   "db": -16.0
+  },
+  {
+   "name": "tight",
+   "at": "58:pulled",
+   "db": -16.0
+  },
+  {
+   "name": "hit",
+   "at": "60:knock",
+   "db": -10.0
+  },
+  {
+   "name": "wood",
+   "at": "60:jumped",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "60:flew",
+   "db": -10.0
+  },
+  {
+   "name": "rise",
+   "at": "63:looking",
+   "db": -20.0
+  },
+  {
+   "name": "whoosh",
+   "at": "66:threw",
+   "db": -10.0
+  },
+  {
+   "name": "chime",
+   "at": "67:touched",
+   "db": -18.0
+  },
+  {
+   "name": "whoosh",
+   "at": "69:wall",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "74:tiles",
+   "db": -20.0
+  },
+  {
+   "name": "pop",
+   "at": "80:hand",
+   "db": -22.0
+  },
+  {
+   "name": "tick",
+   "at": "81:folded",
+   "db": -22.0
+  },
+  {
+   "name": "rise",
+   "at": "86:ask",
+   "db": -14.0
+  },
+  {
+   "name": "hit",
+   "at": "86:buried",
+   "db": -14.0
+  },
+  {
+   "name": "hit",
+   "at": "95:boom",
+   "db": -6.0
+  },
+  {
+   "name": "thunder",
+   "at": "95:boom",
+   "db": -14.0
+  },
+  {
+   "name": "snap",
+   "at": "96:ninety",
+   "db": -14.0
+  },
+  {
+   "name": "hit",
+   "at": "98:moved",
+   "db": -6.0
+  },
+  {
+   "name": "snap",
+   "at": "99:cups",
+   "db": -10.0
+  },
+  {
+   "name": "wood",
+   "at": "99:fell",
+   "db": -10.0
+  },
+  {
+   "name": "splash",
+   "at": "99:water",
+   "db": -10.0
+  },
+  {
+   "name": "rise",
+   "at": "101:stood",
+   "db": -12.0
+  },
+  {
+   "name": "stamp",
+   "at": "101:running",
+   "db": -6.0
+  },
+  {
+   "name": "thunder",
+   "at": "101:running",
+   "db": -8.0
+  }
+ ]
+}

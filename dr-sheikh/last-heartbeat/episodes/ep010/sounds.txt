@@ -1,0 +1,65 @@
+bed wind 1:the 2:but -30
+bed water 2:but 10:it -33
+bed wind 10:it 12:layan -29
+bed water 12:layan 16:they -33
+bed room 16:they 19:dr -33
+bed water 19:dr 26:one -33
+bed rain 26:one 28:in -30
+bed water 28:in 35:she -33
+bed wind 35:she 671 -30
+hits 11:grey 17:nineteen 28:cured 32:something 34:mask 38:now 46:roof 49:rider 52:dark 53:jumped 60:flew 68:short 69:wall 79:bed 86:buried 95:boom 98:moved 101:running
+calm 2:but 9:remember
+calm 70:she 78:him
+calm 87:behind 91:question
+quiet 45:nothing 46:somebody
+quiet 85:there 86:ask
+quiet 97:the 98:and
+4:sandwich pop:-24
+4:stick wood:-22
+10:wind whoosh:-12
+11:grey chime:-20
+13:colour whoosh:-20
+18:doctor stamp:-24
+26:storm thunder:-8
+27:cat whoosh:-20
+28:song gull:-24
+30:danced stamp:-18
+34:clapped snap:-20
+35:ran stamp:-20
+37:stopped stamp:-18
+39:ran whoosh:-18
+41:door creak:-16
+42:cage creak:-20
+45:tile tick:-12
+45:tile#1 wood:-14
+47:window whoosh:-20
+49:rider rise:-14
+52:hood whoosh:-16
+53:jumped whoosh:-8
+55:jumped whoosh:-14
+55:landed stamp:-12
+56:hit whoosh:-12
+56:trousers pop:-16
+58:pulled tight:-16
+60:knock hit:-10
+60:jumped wood:-14
+60:flew whoosh:-10
+63:looking rise:-20
+66:threw whoosh:-10
+67:touched chime:-18
+69:wall whoosh:-8
+74:tiles wood:-20
+80:hand pop:-22
+81:folded tick:-22
+86:ask rise:-14
+86:buried hit:-14
+95:boom hit:-6
+95:boom thunder:-14
+96:ninety snap:-14
+98:moved hit:-6
+99:cups snap:-10
+99:fell wood:-10
+99:water splash:-10
+101:stood rise:-12
+101:running stamp:-6
+101:running thunder:-8
