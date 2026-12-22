@@ -1,0 +1,51 @@
+bed wind 1:every 106:mouth -33
+bed wind 107:then 116:round -31
+hits 1:grew 10:another 34:down 36:held 51:harder 53:hit 57:quiet 85:no 96:retreat 108:boom 116:turned
+quiet 18:and 18:anything
+calm 58:layan 66:together
+calm 92:it 96:retreat
+calm 97:it 106:mouth
+quiet 114:behind 116:and
+1:hit stamp:-10
+1:grew creak:-10
+1:hit#1 stamp:-8
+4:step stamp:-10
+4:hammer stamp:-8
+10:another creak:-14
+20:gloves whoosh:-22
+25:down stamp:-22
+32:arm creak:-12
+34:down whoosh:-6
+35:held stamp:-1
+35:held bell:-10
+36:cracked snap:-8
+37:pots bell:-20
+41:red whoosh:-16
+45:hit stamp:-10
+45:sound rise:-16
+45:again rise:-14
+48:pots bell:-20
+50:fist creak:-10
+51:harder thunder:-8
+53:hit stamp:-1
+53:hit thunder:-6
+54:up whoosh:-6
+55:over whoosh:-10
+56:wall stamp:-6
+56:second stamp:-6
+56:third stamp:-6
+56:hay pop:-12
+57:tink tick:-14
+57:tink#1 tick:-16
+57:tink#2 tick:-18
+61:something pop:-22
+62:chicken pop:-24
+77:shook stamp:-8
+77:fell pop:-18
+93:bent creak:-24
+99:hit stamp:-4
+99:hit wood:-10
+108:boom stamp:-10
+109:eightysix snap:-14
+115:cry rise:-20
+116:turned creak:-6

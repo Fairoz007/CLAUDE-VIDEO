@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "hook": "They hit it. It grew.",
+  "a": 1,
+  "b": 8
+ },
+ {
+  "n": 2,
+  "hook": "It is a symptom",
+  "a": 9,
+  "b": 18
+ },
+ {
+  "n": 3,
+  "hook": "Are your hands warm?",
+  "a": 19,
+  "b": 31
+ },
+ {
+  "n": 4,
+  "hook": "Not one step!",
+  "a": 32,
+  "b": 42
+ },
+ {
+  "n": 5,
+  "hook": "Stop! It likes it!",
+  "a": 43,
+  "b": 51
+ },
+ {
+  "n": 6,
+  "hook": "They flew over the people",
+  "a": 52,
+  "b": 61
+ },
+ {
+  "n": 7,
+  "hook": "I didn't move",
+  "a": 62,
+  "b": 66
+ },
+ {
+  "n": 8,
+  "hook": "It's like an oven",
+  "a": 67,
+  "b": 76
+ },
+ {
+  "n": 9,
+  "hook": "No. We are leaving.",
+  "a": 77,
+  "b": 86
+ },
+ {
+  "n": 10,
+  "hook": "Half a shield",
+  "a": 87,
+  "b": 96
+ },
+ {
+  "n": 11,
+  "hook": "You knew already",
+  "a": 97,
+  "b": 110
+ },
+ {
+  "n": 12,
+  "hook": "The baby cried",
+  "a": 111,
+  "b": 116
+ }
+]

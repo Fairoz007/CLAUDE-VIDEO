@@ -1,0 +1,64 @@
+bed wind 1:dinner 31:simsim -34
+bed wind 32:hey 98:room -31
+bed wind 99:they 109:wants -34
+hits 17:pointed 23:lights 27:landed 38:down 45:horse 59:boom 71:harder 86:stopped 99:they
+quiet 8:at 11:door
+quiet 18:she 22:oh
+quiet 36:she 38:then
+quiet 68:the 70:word
+calm 87:it 90:doll
+calm 96:she 104:eightyseven
+6:thin chime:-20
+9:cough tick:-16
+11:opened creak:-14
+13:lit snap:-16
+17:pointed whoosh:-18
+23:opened tick:-10
+25:knees creak:-10
+25:up whoosh:-6
+27:landed thunder:-2
+27:landed stamp:-2
+28:walls wood:-8
+28:another wood:-10
+30:in whoosh:-22
+30:out whoosh:-22
+31:valley whoosh:-18
+34:turned creak:-12
+34:down stamp:-6
+35:lifted creak:-14
+38:oven stamp:-2
+38:oven snap:-10
+42:hooves tick:-16
+44:rolling whoosh:-18
+52:hit stamp:-6
+53:yard stamp:-4
+53:tower stamp:-4
+53:tower snap:-10
+56:left stamp:-20
+59:boom thunder:-2
+59:boom stamp:-4
+61:back pop:-16
+61:again wood:-12
+62:hit stamp:-8
+63:fell stamp:-8
+65:fell stamp:-18
+66:rolled creak:-12
+67:now rise:-12
+68:swinging creak:-24
+69:voice thunder:-22
+71:harder thunder:-8
+77:clap snap:-10
+77:clap#1 snap:-10
+77:two snap:-16
+80:left stamp:-8
+80:right stamp:-8
+80:left#1 stamp:-8
+80:right#1 stamp:-8
+86:stopped whoosh:-14
+89:doll chime:-20
+91:turned creak:-12
+91:hit stamp:-6
+92:hard stamp:-4
+92:top thunder:-10
+101:hitting stamp:-20
+104:eightyseven snap:-14

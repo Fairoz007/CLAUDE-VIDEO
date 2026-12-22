@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "hook": "Nobody was in the village",
+  "a": 1,
+  "b": 8
+ },
+ {
+  "n": 2,
+  "hook": "Forty faces in a well",
+  "a": 9,
+  "b": 17
+ },
+ {
+  "n": 3,
+  "hook": "There were no stars there",
+  "a": 18,
+  "b": 24
+ },
+ {
+  "n": 4,
+  "hook": "It jumped",
+  "a": 25,
+  "b": 31
+ },
+ {
+  "n": 5,
+  "hook": "You missed",
+  "a": 32,
+  "b": 41
+ },
+ {
+  "n": 6,
+  "hook": "He had to hold the wall",
+  "a": 42,
+  "b": 51
+ },
+ {
+  "n": 7,
+  "hook": "Her biggest BOOM",
+  "a": 52,
+  "b": 60
+ },
+ {
+  "n": 8,
+  "hook": "It got bigger",
+  "a": 61,
+  "b": 71
+ },
+ {
+  "n": 9,
+  "hook": "Hold my hand!",
+  "a": 72,
+  "b": 78
+ },
+ {
+  "n": 10,
+  "hook": "The boy came back for his doll",
+  "a": 79,
+  "b": 88
+ },
+ {
+  "n": 11,
+  "hook": "It stopped",
+  "a": 89,
+  "b": 98
+ },
+ {
+  "n": 12,
+  "hook": "It told us what it wants",
+  "a": 99,
+  "b": 109
+ }
+]

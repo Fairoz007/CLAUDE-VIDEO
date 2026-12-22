@@ -1,0 +1,275 @@
+{
+ "score": {
+  "hits": [
+   "1:grew",
+   "10:another",
+   "34:down",
+   "36:held",
+   "51:harder",
+   "53:hit",
+   "57:quiet",
+   "85:no",
+   "96:retreat",
+   "108:boom",
+   "116:turned"
+  ],
+  "calm": [
+   [
+    "58:layan",
+    "66:together"
+   ],
+   [
+    "92:it",
+    "96:retreat"
+   ],
+   [
+    "97:it",
+    "106:mouth"
+   ]
+  ],
+  "quiet": [
+   [
+    "18:and",
+    "18:anything"
+   ],
+   [
+    "114:behind",
+    "116:and"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:every",
+   "to": "106:mouth",
+   "db": -33.0
+  },
+  {
+   "name": "wind",
+   "from": "107:then",
+   "to": "116:round",
+   "db": -31.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "stamp",
+   "at": "1:hit",
+   "db": -10.0
+  },
+  {
+   "name": "creak",
+   "at": "1:grew",
+   "db": -10.0
+  },
+  {
+   "name": "stamp",
+   "at": "1:hit",
+   "db": -8.0,
+   "off": 1.0
+  },
+  {
+   "name": "stamp",
+   "at": "4:step",
+   "db": -10.0
+  },
+  {
+   "name": "stamp",
+   "at": "4:hammer",
+   "db": -8.0
+  },
+  {
+   "name": "creak",
+   "at": "10:another",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "20:gloves",
+   "db": -22.0
+  },
+  {
+   "name": "stamp",
+   "at": "25:down",
+   "db": -22.0
+  },
+  {
+   "name": "creak",
+   "at": "32:arm",
+   "db": -12.0
+  },
+  {
+   "name": "whoosh",
+   "at": "34:down",
+   "db": -6.0
+  },
+  {
+   "name": "stamp",
+   "at": "35:held",
+   "db": -1.0
+  },
+  {
+   "name": "bell",
+   "at": "35:held",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "36:cracked",
+   "db": -8.0
+  },
+  {
+   "name": "bell",
+   "at": "37:pots",
+   "db": -20.0
+  },
+  {
+   "name": "whoosh",
+   "at": "41:red",
+   "db": -16.0
+  },
+  {
+   "name": "stamp",
+   "at": "45:hit",
+   "db": -10.0
+  },
+  {
+   "name": "rise",
+   "at": "45:sound",
+   "db": -16.0
+  },
+  {
+   "name": "rise",
+   "at": "45:again",
+   "db": -14.0
+  },
+  {
+   "name": "bell",
+   "at": "48:pots",
+   "db": -20.0
+  },
+  {
+   "name": "creak",
+   "at": "50:fist",
+   "db": -10.0
+  },
+  {
+   "name": "thunder",
+   "at": "51:harder",
+   "db": -8.0
+  },
+  {
+   "name": "stamp",
+   "at": "53:hit",
+   "db": -1.0
+  },
+  {
+   "name": "thunder",
+   "at": "53:hit",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "54:up",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "55:over",
+   "db": -10.0
+  },
+  {
+   "name": "stamp",
+   "at": "56:wall",
+   "db": -6.0
+  },
+  {
+   "name": "stamp",
+   "at": "56:second",
+   "db": -6.0
+  },
+  {
+   "name": "stamp",
+   "at": "56:third",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "56:hay",
+   "db": -12.0
+  },
+  {
+   "name": "tick",
+   "at": "57:tink",
+   "db": -14.0
+  },
+  {
+   "name": "tick",
+   "at": "57:tink",
+   "db": -16.0,
+   "off": 1.0
+  },
+  {
+   "name": "tick",
+   "at": "57:tink",
+   "db": -18.0,
+   "off": 2.0
+  },
+  {
+   "name": "pop",
+   "at": "61:something",
+   "db": -22.0
+  },
+  {
+   "name": "pop",
+   "at": "62:chicken",
+   "db": -24.0
+  },
+  {
+   "name": "stamp",
+   "at": "77:shook",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "77:fell",
+   "db": -18.0
+  },
+  {
+   "name": "creak",
+   "at": "93:bent",
+   "db": -24.0
+  },
+  {
+   "name": "stamp",
+   "at": "99:hit",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "99:hit",
+   "db": -10.0
+  },
+  {
+   "name": "stamp",
+   "at": "108:boom",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "109:eightysix",
+   "db": -14.0
+  },
+  {
+   "name": "rise",
+   "at": "115:cry",
+   "db": -20.0
+  },
+  {
+   "name": "creak",
+   "at": "116:turned",
+   "db": -6.0
+  }
+ ]
+}

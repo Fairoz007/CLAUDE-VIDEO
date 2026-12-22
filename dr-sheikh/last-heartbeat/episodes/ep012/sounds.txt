@@ -1,0 +1,65 @@
+bed wind 1:the 95:one -31
+bed wind 96:the 107:and -34
+hits 4:hat 9:oh 23:down 29:goat 31:eye 44:majesty 56:simsim 66:carpet 76:broke 77:rope 83:boom 91:ate 97:boom 100:running 104:warm 107:wind
+calm 10:he 18:then
+calm 86:layan 95:one
+quiet 30:it 32:nobody
+quiet 61:he 63:simsim
+quiet 99:there 106:then
+4:eating pop:-22
+13:shell chime:-18
+21:ten stamp:-22
+23:down stamp:-10
+26:pulled tight:-20
+26:took pop:-16
+27:hills stamp:-16
+29:goat pop:-16
+31:eye tick:-16
+32:spark chime:-12
+34:stood rise:-14
+36:behind whoosh:-6
+37:round whoosh:-22
+38:flapping whoosh:-16
+38:bird gull:-20
+39:gone whoosh:-18
+40:stop whoosh:-18
+41:faster whoosh:-10
+43:flew whoosh:-14
+45:suddenly stamp:-10
+45:landed splash:-18
+48:jumped stamp:-6
+48:coughed splash:-14
+51:tied wood:-20
+52:doors stamp:-14
+57:walk stamp:-22
+62:laughed chime:-22
+64:tied tight:-20
+67:moved whoosh:-8
+69:down stamp:-10
+70:roared thunder:-8
+70:fell stamp:-10
+71:jumping wood:-12
+71:flying snap:-18
+72:breaking tight:-12
+74:stood rise:-18
+75:jumped whoosh:-14
+76:broke snap:-6
+77:caught tight:-10
+80:lines whoosh:-18
+81:faster whoosh:-8
+82:cork pop:-8
+83:boom thunder:-4
+84:stopped creak:-16
+87:blew whoosh:-20
+91:ate pop:-14
+97:boom hit:-8
+97:boom thunder:-16
+98:eightyeight snap:-14
+102:hello bell:-34
+104:warm tick:-24
+105:backwards stamp:-24
+106:closed wood:-8
+106:closed#1 wood:-10
+106:another wood:-12
+106:far wood:-10
+106:towards wood:-8
