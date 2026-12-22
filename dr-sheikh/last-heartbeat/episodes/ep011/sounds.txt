@@ -1,0 +1,66 @@
+bed wind 1:forty 8:i -29
+bed room 8:i 13:they -34
+bed wind 13:they 53:far -29
+bed room 53:far 54:its -32
+bed wind 54:its 87:she -28
+bed room 87:she 89:hes -33
+bed wind 89:hes 661 -30
+hits 1:something 7:six 12:lightning 25:forty 27:afraid 45:footprint 53:hitting 59:boom 62:ride 78:not 79:fell 88:stomach 92:lunch 106:boom 110:boom 113:shoulders 115:dune
+calm 33:he 36:and
+calm 93:they 104:then
+quiet 44:then 45:they
+quiet 49:he 51:a
+quiet 82:it 85:captain
+quiet 109:and 110:boom
+1:running stamp:-14
+2:fell stamp:-18
+2:jumped snap:-20
+13:rode stamp:-18
+16:foxes whoosh:-18
+17:hum rise:-20
+20:slid whoosh:-24
+24:came whoosh:-12
+24:shook whoosh:-14
+32:stick wood:-20
+34:shaking stamp:-18
+38:holes pop:-20
+40:holes stamp:-20
+49:tore snap:-20
+52:heel stamp:-22
+56:closed wood:-22
+58:jumped hit:-6
+59:boom thunder:-6
+60:jumped stamp:-10
+61:round whoosh:-8
+62:ride rise:-10
+63:rode stamp:-14
+64:bending whoosh:-12
+68:picked whoosh:-14
+69:past whoosh:-12
+71:stones splash:-26
+74:pulled tight:-18
+77:slap snap:-14
+77:shield wood:-14
+78:not stamp:-8
+78:one stamp:-8
+78:step stamp:-8
+79:fell thunder:-4
+80:noise whoosh:-6
+81:thrown whoosh:-10
+81:stopped stamp:-14
+86:hands whoosh:-22
+87:falling splash:-28
+88:stomach creak:-12
+90:dug whoosh:-18
+91:shield wood:-18
+93:bag pop:-22
+94:cleaned pop:-22
+106:boom hit:-8
+106:boom thunder:-16
+107:eightynine snap:-14
+110:boom thunder:-4
+112:rock stamp:-22
+114:lifted rise:-14
+115:down whoosh:-8
+115:dune thunder:-4
+116:chasing hit:-18

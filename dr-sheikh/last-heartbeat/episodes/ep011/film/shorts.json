@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "hook": "Hills don't run",
+  "a": 1,
+  "b": 7
+ },
+ {
+  "n": 2,
+  "hook": "The slowest horse",
+  "a": 8,
+  "b": 14
+ },
+ {
+  "n": 3,
+  "hook": "They're scared",
+  "a": 15,
+  "b": 22
+ },
+ {
+  "n": 4,
+  "hook": "As high as the palace",
+  "a": 23,
+  "b": 31
+ },
+ {
+  "n": 5,
+  "hook": "Ask it where it hurts",
+  "a": 32,
+  "b": 38
+ },
+ {
+  "n": 6,
+  "hook": "It is a footprint",
+  "a": 39,
+  "b": 49
+ },
+ {
+  "n": 7,
+  "hook": "Something is hitting",
+  "a": 50,
+  "b": 59
+ },
+ {
+  "n": 8,
+  "hook": "The hill ran at us",
+  "a": 60,
+  "b": 66
+ },
+ {
+  "n": 9,
+  "hook": "Leave the horse! Jump!",
+  "a": 67,
+  "b": 76
+ },
+ {
+  "n": 10,
+  "hook": "Not! One! Step!",
+  "a": 77,
+  "b": 85
+ },
+ {
+  "n": 11,
+  "hook": "He's hungry! Dig!",
+  "a": 86,
+  "b": 99
+ },
+ {
+  "n": 12,
+  "hook": "The other boom",
+  "a": 100,
+  "b": 118
+ }
+]

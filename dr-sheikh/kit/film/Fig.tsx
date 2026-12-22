@@ -31,7 +31,9 @@ export const TOWN = [{ y: '#d8c39a', b: '#2f8c86', sk: '#b07850', st: '#a83a2c' 
   // even 18 to 28: the palace guards in red coats
   { y: '#3a6a8a', b: '#7a3a5a', sk: '#a87048', hc: '#24130e' }, { y: '#c4553a', b: '#f0dcb4', sk: '#a06844', st: '#2a3a7a' }, { y: '#3a6a8a', b: '#7a3a5a', sk: '#a87048', hc: '#24130e' }, { y: '#c4553a', b: '#f0dcb4', sk: '#8e5b3c', st: '#2a3a7a', beard: true }, { y: '#3a6a8a', b: '#7a3a5a', sk: '#a87048', hc: '#24130e' }, { y: '#c4553a', b: '#f0dcb4', sk: '#b88058', st: '#2a3a7a' }, { y: '#3a6a8a', b: '#7a3a5a', sk: '#a87048', hc: '#24130e' }, { y: '#c4553a', b: '#f0dcb4', sk: '#a87048', st: '#2a3a7a', hc: '#24130e' }, { y: '#3a6a8a', b: '#7a3a5a', sk: '#a87048', hc: '#24130e' }, { y: '#c4553a', b: '#f0dcb4', sk: '#8e5b3c', st: '#2a3a7a' }, { y: '#3a6a8a', b: '#7a3a5a', sk: '#a87048', hc: '#24130e' }, { y: '#c4553a', b: '#f0dcb4', sk: '#b07850', st: '#2a3a7a', beard: true },
   // 29 Reem (blue), 30 Rami (red): the twins
-  { y: '#f0b030', b: '#2f62c0', sk: '#b57c54', hc: '#24130e' }, { y: '#d8302c', b: '#f0dcb4', sk: '#b57c54', st: '#f0b030' }];
+  { y: '#f0b030', b: '#2f62c0', sk: '#b57c54', hc: '#24130e' }, { y: '#d8302c', b: '#f0dcb4', sk: '#b57c54', st: '#f0b030' },
+  // 31 village woman, 32 Tariq the scout
+  { y: '#5a9a8a', b: '#a8483a', sk: '#a06844', hc: '#24130e' }, { y: '#3f7d5c', b: '#e8c05a', sk: '#8a5a38', st: '#f0e2c0' }];
 
 export const Fig: React.FC<FigProps> = ({ who, pose = {}, x = 0, y = 0, s = 1, frame: f = 0, handL = 'relaxed', handR = 'relaxed', hold, hornAng, shadow = true }) => {
   const id = 'q' + useId().replace(/[^a-zA-Z0-9]/g, ''), p: P = { ...REST, ...pose }, seed = typeof who === 'number' ? 70 + who : ({ sheikh: 4, layan: 13, salim: 31, maysa: 22, noura: 41, boy: 51, girl: 57 } as any)[who], kid = who === 'layan' || who === 'boy' || who === 'girl';
