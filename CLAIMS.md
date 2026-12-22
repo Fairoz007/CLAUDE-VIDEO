@@ -58,6 +58,8 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 
 - النسناس: نصف إنسانٍ يقول نصف بيت (The Nasnas: Half a Man, Half a Verse; the half-man of Arab lore: half a head, one eye, one arm, one leg, hopping; said to live in the thickets of Hadramawt and al-Shihr and to recite poetry; fiction story on a Dhofar frankincense caravan to al-Shihr, 1936; script 2027-01-23/02-1930-nasnas-shihr-thicket; Arab/Omani legend long 16:9, fiction story) — claimed by session legend-long-25 (2026-12-22)
 
+- القرامطة 930: الليلة التي سُرق فيها الحجر الأسود من مكة (The Qarmatians of al-Ahsa/Bahrayn under Abu Tahir al-Jannabi attack Mecca during the Hajj of 317 AH / 930 CE and carry the Black Stone to Hajar for about 22 years, returned 339 AH / 951 CE; Gulf/Arab history long 16:9) — claimed by session history-long-26 (2026-12-22)
+
 ## Cheating dramas (long, 16:9) — check reels 001-029 and the long dramas first
 - جهاز مراقبة الطفل | The Baby Monitor (long cheating drama: the wife hears his night calls on the baby monitor; the other woman was lied to as well) — claimed by session long-story-2 (2026-12-21)
 - الهاتف المخبأ تحت عجلة الاحتياط | The Phone Under the Spare Tyre (long cheating drama: the wife finds his second phone under the spare tyre on a night road; the woman he betrayed her for turns out to be a romance scam) — claimed by session long-story-3 (2026-12-21)
