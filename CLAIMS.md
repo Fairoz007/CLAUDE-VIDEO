@@ -50,6 +50,7 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - الرحماني 1775: السفينة العُمانية التي كسرت سلسلة شط العرب (Omani relief of Basra 1775-1776: Imam Ahmad bin Said's fleet and the ship er-Rahmani break the Persian chain across the Shatt al-Arab during Sadiq Khan Zand's siege; Ibn Ruzayq's account vs British records, Ottoman subsidy after; history long 16:9) — claimed by session history-long-18 (2026-12-22)
 
 - الطنطل: الرجل الذي يطول كلّما نظرتَ إليه (The Tantal, the tall night figure of old Kuwait's roads and the Iraqi marshes: long arms, big head, grows taller as you look up, flees from a needle; Kuwaiti/Gulf legend long 16:9, fiction story on the Jahra palm road, 1930s) — claimed by session legend-long-19 (2026-12-22)
+- الجاثوم: الضيف الذي يجلس على صدرك (Al-Jathoom, the night sitter of Gulf and Arab folklore that sits on a sleeper's chest; fiction story in Samail, Oman, 1958, three generations in one upstairs room, folk belief beside the science of sleep paralysis; Gulf legend long 16:9, fiction story) — claimed by session legend-long-21 (2026-12-22)
 
 ## Cheating dramas (long, 16:9) — check reels 001-029 and the long dramas first
 - جهاز مراقبة الطفل | The Baby Monitor (long cheating drama: the wife hears his night calls on the baby monitor; the other woman was lied to as well) — claimed by session long-story-2 (2026-12-21)
