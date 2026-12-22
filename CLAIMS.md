@@ -54,6 +54,8 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 
 - خطّاف رفّاي: الشراع الذي يمشي بلا قارب (Khattaf Rafai, the Emirati sea creature like a huge white sail with long limbs and a swinging rope that snatches people at night, said to have come to Sharjah town with the last pearl divers in the 1940s; fiction story in Sharjah, 1949; Emirati legend long 16:9) — claimed by session legend-long-23 (2026-12-22)
 
+- رأس الخيمة 1819: الحملة البريطانية على القواسم… قراصنة أم تجّار؟ (British expedition against Ras al-Khaimah, Dec 1819, Sir William Keir Grant's fleet and the Qawasim; the 'Pirate Coast' charge vs the case in Sultan Al Qasimi's 'The Myth of Arab Piracy in the Gulf'; the General Maritime Treaty of 1820; history long 16:9) — claimed by session history-long-24 (2026-12-22)
+
 ## Cheating dramas (long, 16:9) — check reels 001-029 and the long dramas first
 - جهاز مراقبة الطفل | The Baby Monitor (long cheating drama: the wife hears his night calls on the baby monitor; the other woman was lied to as well) — claimed by session long-story-2 (2026-12-21)
 - الهاتف المخبأ تحت عجلة الاحتياط | The Phone Under the Spare Tyre (long cheating drama: the wife finds his second phone under the spare tyre on a night road; the woman he betrayed her for turns out to be a romance scam) — claimed by session long-story-3 (2026-12-21)
