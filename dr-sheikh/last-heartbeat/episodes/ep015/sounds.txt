@@ -1,0 +1,49 @@
+bed wind 1:two 60:what -37
+bed wind 62:it 95:captain -31
+bed wind 96:he 115:canyon -36
+hits 1:sound 36:fourteen 43:ran 48:clang 52:down 69:hitting 84:step 92:stood 114:eightyfive
+quiet 6:everybody 7:place
+quiet 37:two 40:wait
+calm 28:you 30:cook
+calm 79:she 80:laughed
+quiet 89:there 90:pink
+calm 97:she 112:have
+3:foot creak:-14
+5:snore pop:-24
+7:down stamp:-20
+18:hush whoosh:-26
+18:hush#1 whoosh:-26
+18:hush#2 whoosh:-26
+35:stone tick:-16
+36:hit wood:-10
+36:marbles chime:-12
+36:laughing chime:-14
+36:bells bell:-22
+38:tink chime:-16
+38:tink#1 chime:-20
+39:lights tick:-12
+41:arm creak:-10
+41:threw whoosh:-6
+42:whistling whoosh:-8
+42:landed stamp:-1
+48:clang bell:-6
+48:clang#1 bell:-6
+48:clang#2 bell:-6
+50:harder thunder:-8
+52:blow stamp:-2
+52:blow bell:-12
+54:hit stamp:-8
+55:time stamp:-6
+63:threw whoosh:-18
+63:mouth pop:-16
+64:bang stamp:-3
+66:bang stamp:-3
+69:hitting stamp:-6
+69:hitting#1 stamp:-6
+79:slid stamp:-6
+82:blow stamp:-10
+83:time stamp:-14
+86:not stamp:-16
+113:boom stamp:-10
+114:eightyfive snap:-14
+115:turned creak:-10

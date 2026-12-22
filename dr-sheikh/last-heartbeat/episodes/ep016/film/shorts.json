@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "hook": "Eleven spades",
+  "a": 1,
+  "b": 9
+ },
+ {
+  "n": 2,
+  "hook": "Is there any tea?",
+  "a": 10,
+  "b": 14
+ },
+ {
+  "n": 3,
+  "hook": "It began with a bucket",
+  "a": 15,
+  "b": 22
+ },
+ {
+  "n": 4,
+  "hook": "Your hole is crooked",
+  "a": 23,
+  "b": 31
+ },
+ {
+  "n": 5,
+  "hook": "Not about a bucket",
+  "a": 32,
+  "b": 40
+ },
+ {
+  "n": 6,
+  "hook": "Somebody threw a tomato",
+  "a": 41,
+  "b": 47
+ },
+ {
+  "n": 7,
+  "hook": "It was not a battle",
+  "a": 48,
+  "b": 53
+ },
+ {
+  "n": 8,
+  "hook": "Just one second",
+  "a": 54,
+  "b": 62
+ },
+ {
+  "n": 9,
+  "hook": "Shh! She's asleep",
+  "a": 63,
+  "b": 71
+ },
+ {
+  "n": 10,
+  "hook": "A cat in a drawer",
+  "a": 72,
+  "b": 81
+ },
+ {
+  "n": 11,
+  "hook": "She did nothing",
+  "a": 82,
+  "b": 94
+ },
+ {
+  "n": 12,
+  "hook": "It is early",
+  "a": 95,
+  "b": 108
+ }
+]

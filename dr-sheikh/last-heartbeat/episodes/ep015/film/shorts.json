@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "hook": "Not a sound!",
+  "a": 1,
+  "b": 8
+ },
+ {
+  "n": 2,
+  "hook": "The donkeys had socks",
+  "a": 9,
+  "b": 16
+ },
+ {
+  "n": 3,
+  "hook": "Hush, hush, hush",
+  "a": 17,
+  "b": 21
+ },
+ {
+  "n": 4,
+  "hook": "The real front",
+  "a": 22,
+  "b": 30
+ },
+ {
+  "n": 5,
+  "hook": "Fourteen glass marbles",
+  "a": 31,
+  "b": 38
+ },
+ {
+  "n": 6,
+  "hook": "Two red lights went on",
+  "a": 39,
+  "b": 43
+ },
+ {
+  "n": 7,
+  "hook": "Over here, you ugly wall!",
+  "a": 44,
+  "b": 51
+ },
+ {
+  "n": 8,
+  "hook": "Ten steps at a time",
+  "a": 52,
+  "b": 59
+ },
+ {
+  "n": 9,
+  "hook": "I am being a hero!",
+  "a": 60,
+  "b": 69
+ },
+ {
+  "n": 10,
+  "hook": "Two miles",
+  "a": 70,
+  "b": 80
+ },
+ {
+  "n": 11,
+  "hook": "Not one step",
+  "a": 81,
+  "b": 94
+ },
+ {
+  "n": 12,
+  "hook": "I can't lift my arms",
+  "a": 95,
+  "b": 115
+ }
+]

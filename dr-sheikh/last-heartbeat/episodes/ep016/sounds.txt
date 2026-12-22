@@ -1,0 +1,40 @@
+bed wind 1:they 87:stopped -38
+bed wind 88:she 108:running -35
+hits 1:mountain 13:cheered 43:landed 47:other 48:battle 70:quiet 87:stopped 97:eightyfour 108:running
+quiet 44:there 46:new
+quiet 57:she 59:head
+calm 62:she 63:air
+calm 69:they 77:up
+calm 82:up 87:stopped
+10:dug hammer:-22
+11:noise creak:-16
+13:cheered pop:-20
+15:bucket hit:-14
+20:shops creak:-22
+22:bucket creak:-18
+29:layan whoosh:-22
+41:threw whoosh:-10
+43:landed splash:-8
+46:that hit:-22
+47:picked wood:-14
+49:cushions pop:-14
+49:frying bell:-12
+50:clap snap:-8
+52:falling hit:-14
+58:banging hammer:-18
+59:pumpkin whoosh:-16
+63:stopped creak:-16
+67:lowered creak:-22
+72:snored pop:-24
+80:ropes creak:-20
+80:stones hit:-18
+80:oil splash:-22
+95:boom stamp:-10
+96:rings chime:-22
+97:eightyfour snap:-14
+98:cup tick:-16
+99:rings chime:-22
+104:spoons bell:-20
+105:dust thunder:-12
+105:red tick:-12
+108:running stamp:-4
