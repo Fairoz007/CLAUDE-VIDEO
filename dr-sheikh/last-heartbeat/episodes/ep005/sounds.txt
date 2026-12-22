@@ -1,0 +1,131 @@
+bed wind 1:layans 72:she -36
+bed room 77:at 82:the -34
+bed wind 82:the 104:she -36
+bed room 104:she 117:outside -32
+bed wind 117:outside 566 -35
+hits 1:move 32:jumped 53:boom 58:folded 73:once 82:landed 83:stomach 85:click 89:jumped 107:something 114:stopped 118:boom 123:knock 124:door 129:back
+calm 12:she 21:yes
+calm 65:she 71:that
+calm 77:at 81:and
+calm 98:say 106:and
+quiet 39:it 41:and
+quiet 66:dr 70:he
+quiet 76:she 80:behind
+quiet 112:he 116:it
+quiet 126:she 566
+1:move snap:-16
+2:awake pop:-24
+3:flying whoosh:-20
+7:bird pop:-24
+12:longest tick:-22
+12:minute tick:-22
+12:life tick:-22
+13:bird pop:-24
+16:noise pop:-18
+17:hand stamp:-26
+17:stone tick:-22
+17:walks stamp:-24
+17:pass stamp:-26
+19:hand stamp:-26
+23:asleep creak:-24
+26:rope tight:-20
+29:water splash:-24
+32:jumped whoosh:-16
+34:turned creak:-24
+37:six stamp:-18
+37:sticks wood:-18
+39:quiet tick:-28
+42:drew whoosh:-24
+42:circle whoosh:-26
+43:stick wood:-20
+44:falls wood:-18
+44:leave whoosh:-24
+44:bite snap:-20
+45:fight bell:-20
+46:ran whoosh:-16
+47:side stamp:-22
+47:across whoosh:-20
+47:basket hit:-12
+47:onions wood:-18
+48:one bell:-24
+50:tapped tick:-16
+50:somebody whoosh:-18
+51:two bell:-24
+52:stamped rise:-18
+53:boom hit:-6
+53:boom thunder:-14
+54:fell stamp:-12
+54:flour whoosh:-16
+54:clothes snap:-18
+54:captain hit:-14
+55:arms chime:-18
+58:folded creak:-16
+58:carpet stamp:-14
+60:three bell:-24
+62:everything wood:-14
+62:air whoosh:-14
+62:foot hit:-14
+63:gone wood:-16
+63:lying stamp:-16
+64:five bell:-24
+70:fingers creak:-28
+72:cloth whoosh:-22
+72:tied creak:-20
+76:stepped stamp:-24
+76:flat stamp:-22
+77:heart hit:-22
+78:something hit:-26
+79:left stamp:-16
+79:heavy stamp:-14
+80:toes stamp:-26
+81:loose snap:-22
+81:shoe snap:-20
+82:foot whoosh:-20
+82:landed hit:-10
+83:swung whoosh:-12
+83:stomach hit:-10
+84:moved whoosh:-18
+85:click wood:-10
+85:clack wood:-10
+87:turned whoosh:-20
+87:tap stamp:-16
+88:knock wood:-20
+89:jumped hit:-14
+89:sat stamp:-10
+90:sticks wood:-14
+91:nobody tick:-28
+92:one bell:-20
+95:cloth whoosh:-20
+95:laughing chime:-20
+101:bowl splash:-26
+102:guards stamp:-26
+102:orange rise:-28
+103:foot stamp:-26
+104:kitchen tick:-24
+105:horses stamp:-22
+105:door creak:-18
+105:closing wood:-20
+106:something rise:-20
+107:something stamp:-26
+107:walking stamp:-24
+107:behind stamp:-24
+107:wall stamp:-24
+111:quickly stamp:-20
+112:hand stamp:-26
+114:stopped tight:-20
+116:listening creak:-26
+118:boom hit:-6
+118:boom thunder:-14
+119:ninetyfive snap:-14
+120:ran rise:-20
+121:thick hit:-22
+121:thin chime:-22
+123:knock wood:-10
+123:knock#1 wood:-10
+123:knock#2 wood:-10
+124:door creak:-20
+125:hollow rise:-20
+129:something rise:-18
+129:back#0.35 wood:-9
+129:back#0.65 wood:-9
+129:back#0.95 wood:-9

@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "hook": "Rule one: do not move",
+  "a": 1,
+  "b": 11
+ },
+ {
+  "n": 2,
+  "hook": "The longest minute of her life",
+  "a": 12,
+  "b": 21
+ },
+ {
+  "n": 3,
+  "hook": "This is not fast!",
+  "a": 22,
+  "b": 31
+ },
+ {
+  "n": 4,
+  "hook": "If I win, no more listening",
+  "a": 32,
+  "b": 41
+ },
+ {
+  "n": 5,
+  "hook": "If you bite, you lose",
+  "a": 42,
+  "b": 51
+ },
+ {
+  "n": 6,
+  "hook": "I win! ...Can you walk?",
+  "a": 52,
+  "b": 60
+ },
+ {
+  "n": 7,
+  "hook": "Nobody was laughing",
+  "a": 61,
+  "b": 71
+ },
+ {
+  "n": 8,
+  "hook": "But you can't see!",
+  "a": 72,
+  "b": 81
+ },
+ {
+  "n": 9,
+  "hook": "Click. Clack.",
+  "a": 82,
+  "b": 91
+ },
+ {
+  "n": 10,
+  "hook": "I still hate it",
+  "a": 92,
+  "b": 101
+ },
+ {
+  "n": 11,
+  "hook": "Something is behind the wall",
+  "a": 102,
+  "b": 116
+ },
+ {
+  "n": 12,
+  "hook": "Never knock on this wall",
+  "a": 117,
+  "b": 129
+ }
+]
