@@ -1,0 +1,18 @@
+{
+ "slug": "dr-sheikh-sample-30s", "format": "long", "script": "dr-sheikh/scripts/sample-30s.md",
+ "music": "music/score.wav", "music_lufs": -22,
+ "score": {"hits": ["1:falling", "3:snapping", "7:dr", "9:my"], "calm": [[13.0, 15.0], ["8:cutting", 25.4]]},
+ "beds": [{"name": "wind", "from": 0, "to": "2:in", "db": -30}, {"name": "room", "from": "6:a", "to": "6:ruler", "db": -38}, {"name": "wind", "from": "3:tonight", "to": "5:one", "db": -32}, {"name": "wind", "from": "7:his", "to": "9:and", "db": -31}],
+ "sfx": [
+  {"file": "sfx/tight.wav", "at": 0.1, "db": -15}, {"name": "thunder", "at": "1:falling", "off": -0.05, "db": -16},
+  {"name": "whoosh", "at": "1:someone", "off": -0.35, "db": -18}, {"name": "hammer", "at": "1:taking", "off": 0.2, "db": -20}, {"file": "sfx/snap.wav", "at": "1:taking", "off": 0.23, "db": -11},
+  {"name": "whoosh", "at": "2:in", "off": -0.3, "db": -20}, {"name": "pop", "at": "2:najmara", "db": -18}, {"name": "chime", "at": "2:hangs", "db": -22},
+  {"file": "sfx/snap.wav", "at": "3:threads", "db": -13}, {"file": "sfx/snap.wav", "at": "3:snapping", "db": -10}, {"file": "sfx/snap.wav", "at": "3:snapping", "off": 0.25, "db": -14},
+  {"name": "hit", "at": "4:falls", "off": 0.1, "db": -12}, {"name": "wood", "at": "4:turns", "off": 0.05, "db": -13}, {"name": "creak", "at": "4:turns", "off": 0.2, "db": -17},
+  {"name": "whoosh", "at": "5:one", "off": -0.2, "db": -20}, {"file": "sfx/tight.wav", "at": "5:tie", "off": -0.1, "db": -19}, {"name": "chime", "at": "5:them", "db": -17},
+  {"name": "tick", "at": "6:a", "off": -0.1, "db": -20}, {"name": "hit", "at": "6:ruler", "off": -0.1, "db": -15}, {"name": "whoosh", "at": "6:never", "off": -0.1, "db": -19},
+  {"name": "rise", "at": "7:his", "off": -0.4, "db": -17}, {"name": "thunder", "at": "7:dr", "off": -0.05, "db": -11}, {"name": "hit", "at": "7:dr", "off": -0.05, "db": -10},
+  {"name": "whoosh", "at": "8:he", "off": -0.3, "db": -18}, {"name": "whoosh", "at": "8:see", "off": -0.4, "db": -20}, {"file": "sfx/snap.wav", "at": "8:cutting", "off": 0.1, "db": -13},
+  {"name": "rise", "at": "9:and", "off": -0.9, "db": -20}, {"name": "wood", "at": "9:my", "off": -0.05, "db": -16}, {"name": "bell", "at": "9:face", "off": 0.55, "db": -15}, {"name": "hit", "at": "9:face", "off": 0.55, "db": -12}
+ ]
+}
