@@ -45,5 +45,29 @@
  "FADIL": {
   "voice": "Umbriel",
   "style": "as a gentle, worried young baker, soft and a little breathless"
+ },
+ "JABER": {
+  "voice": "Orus",
+  "style": "as a strong, quiet pearl diver and loving father, soft and serious"
+ },
+ "WOMAN": {
+  "voice": "Gacrux",
+  "style": "as an angry market woman, loud and quick"
+ },
+ "OLDMAN": {
+  "voice": "Charon",
+  "style": "as a cheerful old man, loud and shaky"
+ },
+ "SELLER": {
+  "voice": "Puck",
+  "style": "as a panicking cart seller, shouting"
+ },
+ "HATTER": {
+  "voice": "Iapetus",
+  "style": "as a nervous hat seller, polite"
+ },
+ "BOY": {
+  "voice": "Zephyr",
+  "style": "as a delighted five-year-old boy"
  }
 }
