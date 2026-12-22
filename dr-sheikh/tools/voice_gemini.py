@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
 """Dr. Sheikh voices with Google Gemini: script .md -> voice.wav + timeline.json (time of every word) for the
 episode AND its Shorts in one go.
-  ~/.puppetcast/venv/bin/python dr-sheikh/tools/voice_gemini.py SCRIPT.md [--dry-run]
+  ~/.puppetcast/venv/bin/python dr-sheikh/tools/voice_gemini.py SCRIPT.md [--dry-run] [--tempo 1.12 --gap 0.1 --tail 1.6]
 All lines of one character are one request (the narrator: two), because the free tier allows few requests a day.
 Gemini gives no timings, so pocketsphinx (offline) force-aligns the known text to the audio; that also cuts the lines.
 Audio is kept by its text: a re-run only asks for what changed. Key: ~/.config/story-beyond/gemini_key, never in the repo."""
 import base64, hashlib, json, pathlib, re, subprocess, sys, time, urllib.request, urllib.error
 import numpy as np
+from concurrent.futures import ThreadPoolExecutor
 from pocketsphinx import Decoder
 ROOT = pathlib.Path(__file__).resolve().parents[2]; HERE = pathlib.Path(__file__).parent
 V = json.loads((HERE / 'voices.json').read_text()); SR = 48000
-MODELS = ['gemini-3.8-flash-tts', 'gemini-2.5-flash-preview-tts', 'gemini-3.1-flash-tts-preview']
+MODELS = ['gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts']   # 3.8-flash-tts reads the style note aloud: do not use it
 FX = {'mask': 'bass=g=3:f=140,aecho=0.9:0.5:16|29:0.24|0.14', 'sky': 'bass=g=4:f=120,aecho=0.85:0.7:90|210|380:0.4|0.28|0.16'}
 GAP, SCENE_GAP, LEAD, TAIL = 0.26, 0.9, 0.15, 2.7
 SAY = {'nabda': 'N AA B D AH', 'unpicks': 'AH N P IH K S', 'najmara': 'N AH JH M AA R AH', 'layan': 'L EY AA N', 'bilal': 'B IH L AA L', "bilal's": 'B IH L AA L Z', 'sheikh': 'SH EY K', "sheikh's": 'SH EY K S', 'unstrung': 'AH N S T R AH NG', 'dr': 'D AA K T ER', 'harun': 'HH AA R UW N', 'thurayya': 'TH UH R AY AH', 'faris': 'F AA R IH S'}
@@ -30,7 +31,7 @@ def lines(md, short=None):
 
 def ask(text, v):
     key = (pathlib.Path.home() / '.config/story-beyond/gemini_key').read_text().strip()
-    body = json.dumps({'contents': [{'role': 'user', 'parts': [{'text': f"Read aloud as {v['style']}. Pause clearly between lines:\n\n{text}"}]}],
+    body = json.dumps({'contents': [{'role': 'user', 'parts': [{'text': f"Say {v['style']}:\n{text}"}]}],
         'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': v['voice']}}}}}).encode()
     for m in MODELS:
         for t in range(3):
@@ -43,6 +44,19 @@ def ask(text, v):
                 time.sleep(25)
             except (KeyError, IndexError, TimeoutError) as e: print('  ', m, 'empty', e); time.sleep(5)
     sys.exit('no Gemini model answered (daily limit?): run again later, finished audio is kept')
+
+def heard(raw24, text):
+    """What a listener hears, against the text: extra or missing words fail the take (a style note read aloud, a lost line)."""
+    wav = subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', '-', '-ar', '16000', '-f', 'wav', '-'], input=raw24, capture_output=True, check=True).stdout
+    key = (pathlib.Path.home() / '.config/story-beyond/gemini_key').read_text().strip()
+    body = json.dumps({'contents': [{'parts': [{'text': 'Transcribe every spoken word exactly, from the very first second. Words only.'}, {'inlineData': {'mimeType': 'audio/wav', 'data': base64.b64encode(wav).decode()}}]}]}).encode()
+    for m in ('gemini-3.1-flash-lite', 'gemini-3.5-flash', 'gemini-3.1-flash-lite'):
+        try:
+            r = json.load(urllib.request.urlopen(urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent', body, {'x-goog-api-key': key, 'Content-Type': 'application/json'}), timeout=60))
+            got = r['candidates'][0]['content']['parts'][0]['text'].split(); n = len(text.split()); ok = abs(len(got) - n) <= max(1, 0.06 * n)
+            print(f"  heard {len(got)} of {n} words {'ok' if ok else 'WRONG: ' + ' '.join(got)[:160]}"); return ok
+        except Exception as e: print('  transcript', m, str(e)[:80]); time.sleep(3)
+    sys.exit('could not check the audio by transcript: run again')
 
 def align(raw24, ls):
     """[[(start, end) per word] per line] by forced alignment of the whole request."""
@@ -58,7 +72,13 @@ def align(raw24, ls):
     if [s[0] for s in seg] != flat: return None
     it = iter(seg); return [[next(it)[1:] for _ in l] for l in ws]
 
+def tight(raw, k):
+    """--tempo k: shorten the pauses and speak k times faster (trailers and Shorts); pitch stays."""
+    return raw if k == 1 else subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', f'silenceremove=stop_periods=-1:stop_duration=0.14:stop_silence=0.14:stop_threshold=-40dB,atempo={k}', '-ar', '24000', '-f', 's16le', '-'], input=raw, capture_output=True, check=True).stdout
+
 def main():
+    opt = lambda n, d: float(sys.argv[sys.argv.index(n) + 1]) if n in sys.argv else d
+    tempo, gap0 = opt('--tempo', 1), opt('--gap', GAP)
     md = pathlib.Path(sys.argv[1]); src = md.read_text(); sets = {None: lines(src)}
     for s in re.findall(r'```narration short-(\w)', src): sets[s] = lines(src, s)
     D = ROOT / 'voice' / f'dr-sheikh-{md.stem}'; cache = D / 'gemini'; cache.mkdir(parents=True, exist_ok=True)
@@ -71,12 +91,17 @@ def main():
         req += [(who, xs[i:i + per]) for i in range(0, len(xs), per)]
     print(len(req), 'requests:', [(w, sum(len(x['text'].split()) for x in xs)) for w, xs in req])
     if '--dry-run' in sys.argv: return
+    def first(r):                                                          # record and check all characters side by side
+        v = V[r[0]]; text = '\n\n'.join(x['text'] for x in r[1]); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text]).encode()).hexdigest()[:14] + '.pcm')
+        if not f.exists(): b, m = ask(text, v); f.write_bytes(b); print(f'  {r[0]}: {len(b) / 48000:.1f} s from {m}')
+        if not f.with_suffix('.ok').exists() and heard(f.read_bytes(), text): f.with_suffix('.ok').touch()
+    with ThreadPoolExecutor(4) as ex: list(ex.map(first, req))
     for who, xs in req:
         v = V[who]; text = '\n\n'.join(x['text'] for x in xs); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text]).encode()).hexdigest()[:14] + '.pcm')
         for t in range(2):
             if not f.exists(): b, m = ask(text, v); f.write_bytes(b); print(f'  {who}: {len(b) / 48000:.1f} s from {m}')
-            raw = f.read_bytes(); T = align(raw, [x['text'] for x in xs])
-            if T: break
+            raw = tight(f.read_bytes(), tempo); ok = f.with_suffix('.ok').exists() or heard(raw, text); T = align(raw, [x['text'] for x in xs]) if ok else None
+            if T: f.with_suffix('.ok').touch(); break
             print(f'  {who}: audio does not match the text, asking again'); f.rename(f.with_suffix(f'.bad{t}'))
         if not T: sys.exit(f'{who}: could not align')
         pcm = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', 'loudnorm=I=-18:TP=-2,' + FX.get(v.get('fx'), 'anull'), '-ar', '48000', '-ac', '1', '-f', 's16le', '-'], input=raw, capture_output=True, check=True).stdout, '<i2').astype('f4')
@@ -88,11 +113,11 @@ def main():
     for s, L in sets.items():
         out = D if s is None else D.with_name(D.name + f'-short-{s}'); out.mkdir(exist_ok=True); t, parts, ch = 0.0, [], []
         for i, x in enumerate(L):
-            g = np.zeros(int((LEAD if i == 0 else x['gap']) * SR), 'f4'); ch += [g, x['pcm']]; t += len(g) / SR
+            g = np.zeros(int((LEAD if i == 0 else gap0 if x['gap'] == GAP else x['gap']) * SR), 'f4'); ch += [g, x['pcm']]; t += len(g) / SR
             toks = [w for w in x['text'].split() if norm(w)]
             ws = [{'w': norm(w), 't': w, 's': round(p + t, 3), 'e': round(q + t, 3)} for w, (p, q) in zip(toks, x['t'])]
             parts.append({'n': i + 1, 'who': x['who'], 'scene': x['scene'], 'start': ws[0]['s'], 'dur': round(ws[-1]['e'] - ws[0]['s'], 3), 'words': ws}); t += len(x['pcm']) / SR
         subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 's16le', '-ar', '48000', '-ac', '1', '-i', '-', str(out / 'voice.wav')], input=np.concatenate(ch).clip(-32767, 32767).astype('<i2').tobytes(), check=True)
-        tail = TAIL if s is None else 0.9
+        tail = opt('--tail', TAIL) if s is None else 0.9
         (out / 'timeline.json').write_text(json.dumps({'fps': 30, 'intro': 0.0, 'end': round(t + tail, 3), 'estimated': False, 'parts': parts}, indent=1)); print(f'{out.name}: {len(parts)} lines, {t + tail:.1f} s')
 main()

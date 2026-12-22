@@ -6,18 +6,18 @@ import React, { useId } from 'react';
 import { P, clamp, frac, lerp, mix, noise, rnd } from './core';
 
 export type Outfit = 'suit' | 'vest' | 'dress' | 'girl' | 'coat' | 'robe';
-export type Hair = 'slick' | 'side' | 'short' | 'updo' | 'long' | 'braids' | 'curly' | 'bob' | 'bald';
+export type Hair = 'slick' | 'side' | 'short' | 'updo' | 'long' | 'braids' | 'curly' | 'bob' | 'bald' | 'braid1';
 export type Look = {
   skin?: string; hair?: Hair; hairColor?: string; outfit?: Outfit; top?: string; trim?: string; vest?: string; tie?: string; bottom?: string; shoe?: string;
-  hat?: 'bowler' | 'flatcap' | 'boater' | 'bonnet' | 'massar' | 'helmet' | 'pagri' | 'scarf' | 'fez' | 'ghutra' | 'tophat' | 'ming' | 'crown' | 'cone' | 'cap' | 'agal7' | 'hood' | 'band' | 'none'; hatColor?: string; mustache?: boolean; goatee?: boolean; beard?: boolean; glasses?: boolean;
-  mask?: 'sheikh'; halfMask?: boolean; bisht?: string; sash?: string; plate?: string; patches?: boolean; tools?: boolean; veil?: string; lines?: number; stubble?: string;
+  hat?: 'bowler' | 'flatcap' | 'boater' | 'bonnet' | 'massar' | 'helmet' | 'pagri' | 'scarf' | 'fez' | 'ghutra' | 'tophat' | 'ming' | 'crown' | 'cone' | 'cap' | 'agal7' | 'hood' | 'band' | 'cloth' | 'circlet' | 'shawl' | 'none'; hatColor?: string; mustache?: boolean; goatee?: boolean; beard?: boolean; glasses?: boolean;
+  mask?: 'sheikh' | 'palm'; living?: boolean; barefoot?: boolean; belly?: boolean; wide?: number; bigStache?: boolean; bag?: boolean; shell?: boolean; grey?: string; halfMask?: boolean; bisht?: string; sash?: string; plate?: string; patches?: boolean; tools?: boolean; veil?: string; lines?: number; stubble?: string;
   child?: boolean; pregnant?: boolean; suspenders?: string; bow?: string; eye?: string; seed?: number;
 };
 export type Hand = 'relaxed' | 'open' | 'fist' | 'point';
 
 export const REST: P = {
   lean: 0, hipY: 0, headTilt: 0, headX: 0, headY: 0, turn: 0, eyeX: 0, eyeY: 0, blink: -1, lids: 0.12, wide: 1, pupil: 1,
-  browUp: 0, browIn: 0, smile: 0.2, open: 0, round: 0, mouthW: 1, talk: 0, tear: 0, sweat: 0, blush: 0.35, tremble: 0, shrug: 0,
+  browUp: 0, browIn: 0, smile: 0.2, open: 0, round: 0, mouthW: 1, talk: 0, tear: 0, sweat: 0, blush: 0.35, tremble: 0, shrug: 0, glow: 0,
   lhx: -70, lhy: -204, rhx: 70, rhy: -204, lBend: 0, rBend: 0, lfx: -30, lfy: 0, rfx: 30, rfy: 0,
 };
 
@@ -81,6 +81,7 @@ const HAIR_BACK: Partial<Record<Hair, string>> = {
   long: 'M-60,-20 C-82,-96 82,-96 60,-20 C72,30 84,70 70,98 Q40,84 36,60 L-36,60 Q-40,84 -70,98 C-84,70 -72,30 -60,-20 Z',
   updo: 'M-66,-6 C-96,-52 -66,-92 -30,-86 C-34,-124 34,-124 30,-86 C66,-92 96,-52 66,-6 C74,18 58,38 46,36 L-46,36 C-58,38 -74,18 -66,-6 Z',
   braids: 'M-58,-20 C-78,-92 78,-92 58,-20 L56,30 L-56,30 Z',
+  braid1: 'M-58,-20 C-78,-92 78,-92 58,-20 L54,14 L-54,14 Z',
   bob: 'M-62,-20 C-84,-96 84,-96 62,-20 L70,34 Q52,56 34,38 L-34,38 Q-52,56 -70,34 Z',
   curly: 'M-62,-8 C-90,-20 -80,-60 -62,-62 C-70,-90 -30,-98 -18,-84 C-6,-104 30,-98 36,-80 C62,-92 84,-62 66,-48 C88,-36 82,-6 62,-6 Z',
 };
@@ -91,6 +92,7 @@ const HAIR_FRONT: Partial<Record<Hair, string>> = {
   updo: 'M-56,-2 C-70,-70 -30,-92 4,-84 C40,-92 72,-66 56,-2 C48,-36 28,-52 6,-50 C-8,-34 -36,-34 -56,-2 Z',
   long: 'M-57,0 C-68,-74 -24,-90 2,-84 C34,-92 70,-70 57,0 C50,-34 30,-54 4,-58 C-12,-38 -40,-32 -57,0 Z',
   braids: 'M-57,-4 C-66,-78 66,-78 57,-4 C46,-40 24,-52 0,-54 C-24,-52 -46,-40 -57,-4 Z',
+  braid1: 'M-57,-4 C-70,-82 66,-82 57,-4 C48,-36 30,-50 12,-54 C-4,-36 -36,-30 -57,-4 Z',
   bob: 'M-57,0 C-68,-86 68,-86 57,0 C50,-34 40,-46 30,-48 L-34,-44 C-46,-36 -54,-20 -57,0 Z',
   curly: 'M-56,-14 C-66,-48 -46,-66 -30,-58 C-26,-80 6,-80 10,-62 C30,-78 62,-62 56,-14 C46,-40 30,-40 20,-38 C6,-52 -12,-46 -16,-38 C-32,-50 -52,-36 -56,-14 Z',
 };
@@ -134,7 +136,7 @@ export const Puppet: React.FC<PuppetProps> = ({ look = {}, pose = {}, x = 0, y =
   const tl = child ? 128 : 166; // torso length
   const lr = ((p.lean + sway) * Math.PI) / 180, cs = Math.cos(lr), sn = Math.sin(lr);
   const T = (px: number, py: number) => ({ x: px * cs - py * sn, y: hipY + px * sn + py * cs });
-  const wk = (child ? 0.84 : 1) * (1 - at * 0.13); // torso width
+  const wk = (look.wide ?? 1) * (child ? 0.84 : 1) * (1 - at * 0.13); // torso width
   const shL = T(-50 * wk, -tl + 18 - breath - p.shrug * 16), shR = T(50 * wk, -tl + 18 - breath - p.shrug * 16);
   const neck = T(0, -tl - breath);
   const au = child ? 66 : 84, af = child ? 62 : 80;
@@ -174,12 +176,16 @@ export const Puppet: React.FC<PuppetProps> = ({ look = {}, pose = {}, x = 0, y =
   // ---- legs and shoes
   const shoeAt = (g: any, side: number) => {
     const dir = at > 0.25 ? face : side;
+    if (look.barefoot) return <g transform={`translate(${g.hx},${g.hy + 14})`}>
+      {p.glow > 0.02 && <><ellipse cx={8 * dir} cy={-6} rx={70 * p.glow} ry={44 * p.glow} fill="#FFD34E" opacity={0.28 * p.glow} /><ellipse cx={8 * dir} cy={-6} rx={42} ry={24} fill="#FFE9A0" opacity={0.5 * p.glow} /></>}
+      <path d={`M${-9 * dir},-24 C${-14 * dir},-8 ${-14 * dir},0 ${-8 * dir},0 L${26 * dir},0 C${33 * dir},-3 ${27 * dir},-11 ${18 * dir},-12 C${12 * dir},-13 ${9 * dir},-18 ${8 * dir},-26 Z`} fill={mix(skin, '#FFD34E', clamp(p.glow) * 0.75)} stroke={skinLine} strokeWidth={3} strokeLinejoin="round" />
+      <path d={`M${17 * dir},-1 l${-1 * dir},-5 M${22 * dir},-1 l${-1 * dir},-5`} stroke={skinLine} strokeWidth={2} /></g>;
     return <g transform={`translate(${g.hx},${g.hy + 14})`}>
       <path d={`M${-16 * dir},-26 C${-22 * dir},-8 ${-22 * dir},0 ${-14 * dir},0 L${30 * dir},0 C${38 * dir},-4 ${30 * dir},-18 ${14 * dir},-19 L${10 * dir},-28 Z`} fill={shoe} stroke={line} strokeWidth={3} strokeLinejoin="round" />
       <path d={`M${-2 * dir},-15 Q${12 * dir},-17 ${24 * dir},-11`} stroke={rimC || mix(shoe, '#ffffff', 0.35)} strokeWidth={3.5} fill="none" strokeLinecap="round" opacity={0.8} />
     </g>;
   };
-  const legColor = outfit === 'girl' ? col('#EFE3D3') : outfit === 'dress' ? top : bottom;
+  const legColor = outfit === 'girl' ? (look.barefoot ? skin : col('#EFE3D3')) : outfit === 'dress' ? top : bottom;
   const legSeg = (hp: any, g: any, side: number) => (
     <g key={side}>
       <Limb line={line} segs={[
@@ -226,9 +232,12 @@ export const Puppet: React.FC<PuppetProps> = ({ look = {}, pose = {}, x = 0, y =
       {outfit === 'robe' && <g>
         <path d={`M${cxT},${-tl + 6} L${cxT},${-tl + 74}`} stroke={mix(top, '#24093f', 0.3)} strokeWidth={4} />
         <path d={`M${W2(-56)},-52 Q${cxT},-38 ${W2(56)},-52 L${W2(56)},-24 Q${cxT},-10 ${W2(-56)},-24 Z`} fill={col(look.sash || '#C9812E')} stroke={line} strokeWidth={3} />
+        {look.belly && <><Cel d={`M${W2(-54)},-70 C${W2(-66)},-128 ${W2(66)},-128 ${W2(54)},-70 C${W2(74)},-10 ${W2(40)},14 ${cxT},14 C${W2(-40)},14 ${W2(-74)},-10 ${W2(-54)},-70 Z`} fill={top} light={light} rim={rimC} line={line} k={18} /><path d={`M${W2(-60)},-56 Q${cxT},-26 ${W2(60)},-56 L${W2(62)},-22 Q${cxT},12 ${W2(-62)},-22 Z`} fill={col(look.sash || '#B3262E')} stroke={line} strokeWidth={3} /><path d={`M${W2(-34)},-30 L${W2(-46)},52 L${W2(-22)},44 L${W2(-18)},-22 Z`} fill={mix(col(look.sash || '#B3262E'), '#24093f', 0.18)} stroke={line} strokeWidth={3} strokeLinejoin="round" /></>}
         {look.plate && <g><path d={`M${cxT - 40},${-tl + 26} Q${cxT},${-tl + 6} ${cxT + 40},${-tl + 26} L${cxT + 34},${-tl + 84} Q${cxT},${-tl + 116} ${cxT - 34},${-tl + 84} Z`} fill={col(look.plate)} stroke={line} strokeWidth={3} strokeLinejoin="round" />{[0, 1, 2].map((r) => [-1, 0, 1].map((c) => <path key={`${r}${c}`} d={`M${cxT + c * 21},${-tl + 34 + r * 20} l9,9 l-9,9 l-9,-9 Z`} fill={mix(col(look.plate!), '#ffffff', 0.35)} stroke={line} strokeWidth={1.5} />))}</g>}
         {look.patches && [[-44, -130, 30], [10, -100, 34], [-30, -84, 24]].map(([px, py, ps], i) => <rect key={i} x={px + cxT} y={py} width={ps} height={ps} fill={mix(top, i % 2 ? '#C9812E' : '#4A3F8C', 0.45)} stroke={trim} strokeWidth={3} strokeDasharray="6 5" transform={`rotate(${i * 11 - 9} ${px} ${py})`} />)}
         {look.bisht && [-1, 1].map((sd) => <g key={sd}><Cel d={bishtHalf(sd)} fill={col(look.bisht!)} light={light} rim={rimC} line={line} k={16} /><path d={bishtEdge(sd)} stroke={line} strokeWidth={15} fill="none" /><path d={bishtEdge(sd)} stroke={trim} strokeWidth={10} fill="none" /><path d={bishtEdge(sd)} stroke={mix(trim, '#7a3a10', 0.5)} strokeWidth={2.5} strokeDasharray="5 6" fill="none" /></g>)}
+        {look.bag && <g><path d={`M${W2(-44)},${-tl + 12} L${W2(52)},-26`} stroke={line} strokeWidth={17} /><path d={`M${W2(-44)},${-tl + 12} L${W2(52)},-26`} stroke={col('#8A5230')} strokeWidth={11} />
+          <path d={`M${W2(30)},-40 h50 q8,0 8,8 v44 q0,10 -10,10 h-46 q-10,0 -10,-10 v-44 q0,-8 8,-8 Z`} fill={col('#8A5230')} stroke={line} strokeWidth={3.5} /><path d={`M${W2(24)},-32 q31,42 62,0`} fill={col('#A4683E')} stroke={line} strokeWidth={3} /><circle cx={W2(24) + 31} cy={-10} r={5} fill={col('#F0D9A0')} stroke={line} strokeWidth={2} /></g>}
         {look.tools && <g>{/* the healer's roll on the sash: thread spools and curved needles */}
           {[-1, 1].map((sd) => <g key={sd} transform={`translate(${cxT + sd * 30},-36)`}><rect x={-9} y={-13} width={18} height={26} rx={3} fill={col(sd < 0 ? '#F4C64E' : '#E9E2D0')} stroke={line} strokeWidth={2.5} /><path d="M-11,-13 h22 M-11,13 h22" stroke={col('#6B3F24')} strokeWidth={5} strokeLinecap="round" /></g>)}
           <path d={`M${cxT - 10},-26 q10,-26 20,0`} stroke={col('#F7F2E2')} strokeWidth={4} fill="none" strokeLinecap="round" />
@@ -254,6 +263,7 @@ export const Puppet: React.FC<PuppetProps> = ({ look = {}, pose = {}, x = 0, y =
           <path d={`M${cxT - 26},${-tl + 8} Q${cxT},${-tl + 62} ${cxT + 26},${-tl + 8}`} fill="none" stroke={trim} strokeWidth={11} strokeLinecap="round" />
           <ellipse cx={cxT} cy={-tl + 44} rx={9} ry={12} fill="#F2C65A" stroke={line} strokeWidth={2.5} />
         </> : <path d={`M${cxT - 36},${-tl} L${cxT},${-tl + 44} L${cxT + 36},${-tl} Z`} fill={trim} stroke={line} strokeWidth={2.5} strokeLinejoin="round" />}
+        {look.shell && <g><path d={`M${cxT - 24},${-tl + 2} Q${cxT},${-tl + 62} ${cxT + 24},${-tl + 2}`} stroke={col('#6B3F24')} strokeWidth={3.5} fill="none" /><path d={`M${cxT},${-tl + 26} c14,2 16,20 0,26 c-16,-6 -14,-24 0,-26 Z`} fill={col('#FFF3E4')} stroke={line} strokeWidth={2.4} /></g>}
       </g>}
     </g>
   );
@@ -324,9 +334,10 @@ export const Puppet: React.FC<PuppetProps> = ({ look = {}, pose = {}, x = 0, y =
   const head = (
     <g transform={`translate(${hx},${hy}) rotate(${headRot} 0 56) scale(${hsc})`}>
       {HAIR_BACK[hair] && <path d={HAIR_BACK[hair]} transform={`translate(${-fx * 0.35},0)`} fill={mix(hairC, '#24093f', 0.18)} stroke={line} strokeWidth={3} strokeLinejoin="round" />}
-      {look.hat === 'agal7' && <path d={`M-66,-30 C-84,-112 84,-112 66,-30 C78,20 ${96 + skirtSw},70 ${92 + skirtSw * 2},112 L${48 + skirtSw},100 Q46,50 0,44 Q-46,50 ${-48 + skirtSw},100 L${-92 + skirtSw * 2},112 C${-96 + skirtSw},70 -78,20 -66,-30 Z`} fill={mix(col(look.hatColor || '#EFE4CC'), '#24093f', 0.26)} stroke={line} strokeWidth={3} strokeLinejoin="round" />}
+      {(look.hat === 'agal7' || look.hat === 'cloth') && <path d={`M-66,-30 C-84,-112 84,-112 66,-30 C78,20 ${96 + skirtSw},70 ${92 + skirtSw * 2},112 L${48 + skirtSw},100 Q46,50 0,44 Q-46,50 ${-48 + skirtSw},100 L${-92 + skirtSw * 2},112 C${-96 + skirtSw},70 -78,20 -66,-30 Z`} fill={mix(col(look.hatColor || '#EFE4CC'), '#24093f', 0.26)} stroke={line} strokeWidth={3} strokeLinejoin="round" />}
       {look.hat === 'hood' && <path d="M-74,-20 C-100,-138 100,-138 74,-20 C88,40 96,80 84,112 L-84,112 C-96,80 -88,40 -74,-20 Z" fill={mix(col(look.hatColor || '#EFE4CC'), '#24093f', 0.45)} stroke={line} strokeWidth={3} strokeLinejoin="round" />}
-      {look.hat === 'band' && <path d="M-68,-20 C-88,-116 88,-116 68,-20 C80,30 78,70 64,104 L-64,104 C-78,70 -80,30 -68,-20 Z" fill={mix(col(look.veil || '#1E5B66'), '#24093f', 0.2)} stroke={line} strokeWidth={3} strokeLinejoin="round" />}
+      {(look.hat === 'band' || look.hat === 'circlet' || look.hat === 'shawl') && <path d="M-68,-20 C-88,-116 88,-116 68,-20 C80,30 78,70 64,104 L-64,104 C-78,70 -80,30 -68,-20 Z" fill={mix(col(look.veil || '#1E5B66'), '#24093f', 0.2)} stroke={line} strokeWidth={3} strokeLinejoin="round" />}
+      {hair === 'braid1' && <g>{[0, 1, 2, 3].map((i) => <ellipse key={i} cx={56 + i * 5 - fx * 0.2 - p.lean * i * 0.8 + noise(t * 2.4, seed + i) * 3} cy={16 + i * 17} rx={13 - i} ry={12} fill={hairC} stroke={line} strokeWidth={2.5} />)}<rect x={64 - fx * 0.2 - p.lean * 2.6} y={78} width={18} height={9} rx={4} fill={col(look.bow || '#2FA6A0')} stroke={line} strokeWidth={2} /></g>}
       {hair === 'braids' && [-1, 1].map((sd) => <g key={sd}>{[0, 1, 2, 3].map((i) => <ellipse key={i} cx={sd * (56 + i * 3) - fx * 0.2 + noise(t * 2, seed + i) * 2} cy={24 + i * 19} rx={13 - i} ry={13} fill={hairC} stroke={line} strokeWidth={2.5} />)}<path d={`M${sd * 65 - fx * 0.2},96 l${sd * 14},-8 l0,18 Z M${sd * 65 - fx * 0.2},96 l${-sd * 14},-8 l0,18 Z`} fill={col(look.bow || '#E4572E')} stroke={line} strokeWidth={2} /></g>)}
       {[-1, 1].map((sd) => (turn * sd < 0.45 ? <g key={sd}><ellipse cx={earX(sd)} cy={6} rx={11} ry={15} fill={mix(skin, '#a0402a', 0.12)} stroke={skinLine} strokeWidth={3} /><path d={`M${earX(sd) - 3 * sd},0 Q${earX(sd) + 5 * sd},6 ${earX(sd) - 2 * sd},13`} stroke={skinLine} strokeWidth={2.5} fill="none" /></g> : null))}
       <Cel d={headD} fill={skin} light={light} rim={rimC} line={skinLine} k={13}>
@@ -338,7 +349,7 @@ export const Puppet: React.FC<PuppetProps> = ({ look = {}, pose = {}, x = 0, y =
         {!!look.lines && <path d={`M${fx - 40},${eyeY + 17} q12,8 26,3 M${fx + 40},${eyeY + 17} q-12,8 -26,3 M${fx - 26},-40 q26,-8 52,0 M${fx - 20},-50 q20,-6 40,0`} stroke={skinLine} strokeWidth={2.6} fill="none" opacity={0.6 * look.lines} strokeLinecap="round" />}</g>}
       {wood > 0.05 && <g opacity={wood * 0.75} stroke={mix('#5A3318', tint || '#5A3318', tint ? tintK : 0)} strokeWidth={2.6} fill="none" strokeLinecap="round"><path d="M-44,-34 q14,40 4,76 M-30,-54 q16,60 6,108 M32,-54 q-14,56 -4,106 M45,-30 q-12,36 -4,66 M-8,-60 q6,20 2,34 M10,48 q-3,8 0,14" /><ellipse cx={30} cy={34} rx={5} ry={8} /></g>}
       {/* marionette jaw hinge: two lines from mouth to chin, on every bare face */}
-      {!look.mask && !look.beard && !child && <path d={`M${fx - 22},${my + 2} Q${fx - 21},${my + 18} ${fx - 16},58 M${fx + 22},${my + 2} Q${fx + 21},${my + 18} ${fx + 16},58`} stroke={skinLine} strokeWidth={2.6} fill="none" opacity={0.55} strokeLinecap="round" />}
+      {!look.living && !look.mask && !look.beard && !child && <path d={`M${fx - 22},${my + 2} Q${fx - 21},${my + 18} ${fx - 16},58 M${fx + 22},${my + 2} Q${fx + 21},${my + 18} ${fx + 16},58`} stroke={skinLine} strokeWidth={2.6} fill="none" opacity={0.55} strokeLinecap="round" />}
       {look.mask === 'sheikh' && (() => { const mc = col('#1F2C6E'), gold = col('#F0BC4A'), pearl = col('#F6EEE4'), mD = `M-57,-40 Q0,-66 57,-40 C64,10 46,52 ${fx * 0.4},92 C-46,52 -64,10 -57,-40 Z`; const cid2 = `${uid}mk`; return <g>
         <defs><clipPath id={cid2}><path d={look.halfMask ? `M${fx * 0.4},-90 h90 v220 h-90 Z` : 'M-100,-100 h200 v260 h-200 Z'} /></clipPath></defs>
         <g clipPath={`url(#${cid2})`}>
@@ -356,10 +367,22 @@ export const Puppet: React.FC<PuppetProps> = ({ look = {}, pose = {}, x = 0, y =
             {[0, 1, 2].map((i) => <path key={i} d="M0,-6 L4.5,0 L0,6 L-4.5,0 Z" transform={`translate(${fx * 0.9 + sd * (25 - i * 4)},${26 + i * 14}) scale(${1.05 - i * 0.16})`} fill={pearl} stroke={line} strokeWidth={1.4} />)}
           </g>)}
         </g></g>; })()}
-      {look.mask === 'sheikh' ? [-1, 1].map((sd) => (look.halfMask && sd < 0 ? eye(sd) : maskEye(sd))) : [-1, 1].map(eye)}
+      {look.mask === 'palm' && (() => { const pw = col('#E0A95F'), dk = mix(pw, '#4A1A08', 0.72), mD = `M-55,-36 Q0,-60 55,-36 C62,8 48,52 ${fx * 0.4},80 C-48,52 -62,8 -55,-36 Z`; return <g>
+        <Cel d={mD} fill={pw} light={light} rim={rimC} line={line} k={15}>
+          {[-5, -4, -3, -2, -1, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M${fx * 0.5 + i * 11},-58 C${fx + i * (13 + Math.sin(i * 2) * 2)},-20 ${fx + i * (10 + Math.cos(i) * 2)},30 ${fx * 0.4 + i * 5},84`} stroke={mix(pw, i % 2 ? '#5A2A12' : '#F2C48A', 0.42)} strokeWidth={i % 3 ? 2 : 3} fill="none" opacity={0.7} />)}
+          <path d={`M${fx - 3},-6 C${fx - 7 + turn * 8},14 ${fx - 12 + turn * 16},24 ${fx + turn * 8},30 C${fx + 12 + turn * 10},25 ${fx + 7 + turn * 6},14 ${fx + 3},-6 Z`} fill={mix(pw, '#F6D2A0', 0.35)} />
+          <path d={`M${fx - 10 + turn * 6},28 Q${fx + turn * 6},35 ${fx + 11 + turn * 6},28`} stroke={dk} strokeWidth={3} fill="none" strokeLinecap="round" />
+          <path d={`M${fx - 15},47 Q${fx},51 ${fx + 15},47`} stroke={dk} strokeWidth={3.4} fill="none" strokeLinecap="round" />
+        </Cel>
+        <path d={`M-54,-19 Q${fx * 0.6},-37 54,-19`} stroke={dk} strokeWidth={13} fill="none" strokeLinecap="round" /><path d={`M-54,-19 Q${fx * 0.6},-37 54,-19`} stroke={col('#39B7D6')} strokeWidth={8} fill="none" strokeLinecap="round" /><path d={`M-40,-23 Q${fx * 0.5 - 14},-31 -4,-30`} stroke="#D8FBFF" strokeWidth={2} fill="none" strokeLinecap="round" />
+        {[-1, 1].map((sd) => { const ex = fx + sd * 23, o = 1 - lids; return <g key={sd}><path d={`M${ex - 17},${eyeY + 2} Q${ex},${eyeY - 15} ${ex + 17},${eyeY + 2} Q${ex},${eyeY + 13} ${ex - 17},${eyeY + 2} Z`} fill="#1C0B08" stroke={dk} strokeWidth={3} />
+          {o > 0.15 && <><ellipse cx={ex} cy={eyeY} rx={11.5} ry={7.5 * o} fill="#FFF6E6" /><circle cx={ex + p.eyeX * 4.5 + turn * 2} cy={eyeY + p.eyeY * 2} r={Math.min(6, 7.5 * o)} fill="#6B3D16" /><circle cx={ex + p.eyeX * 4.5 + turn * 2} cy={eyeY + p.eyeY * 2} r={Math.min(3.2, 5 * o)} fill="#120606" /><circle cx={ex + p.eyeX * 4.5 + 2.6} cy={eyeY - 2.4} r={1.8} fill="#fff" /></>}</g>; })}
+        <path d={mD} fill="none" stroke={line} strokeWidth={5.5} />
+      </g>; })()}
+      {look.mask === 'palm' ? null : look.mask === 'sheikh' ? [-1, 1].map((sd) => (look.halfMask && sd < 0 ? eye(sd) : maskEye(sd))) : [-1, 1].map(eye)}
       {!(look.mask && !look.halfMask) && <g clipPath={look.halfMask ? `url(#${uid}hf)` : undefined}><defs><clipPath id={`${uid}hf`}><path d={`M-100,-100 H${fx * 0.4} V160 H-100 Z`} /></clipPath></defs><path d={`M${fx + turn * 4 - 1},${eyeY + 6} Q${fx + turn * 20 + (turn >= 0 ? 7 : -7)},${eyeY + 22} ${fx + turn * 6},${eyeY + 24}`} stroke={skinLine} strokeWidth={3.6} fill="none" strokeLinecap="round" strokeLinejoin="round" />
       {mouth}</g>}
-      {look.mustache && <path d={`M${fx},${my - 13} C${fx - 14},${my - 18} ${fx - 24},${my - 6} ${fx - 33},${my - 2} C${fx - 24},${my + 5} ${fx - 9},${my - 1} ${fx},${my - 5} C${fx + 9},${my - 1} ${fx + 24},${my + 5} ${fx + 33},${my - 2} C${fx + 24},${my - 6} ${fx + 14},${my - 18} ${fx},${my - 13} Z`} fill={hairC} stroke={line} strokeWidth={2} strokeLinejoin="round" />}
+      {look.mustache && <path transform={look.bigStache ? `translate(${fx},${my - 8}) scale(2.05,${2.1 + 0.5 * p.browUp / 10}) translate(${-fx},${-(my - 8)})` : undefined} d={`M${fx},${my - 13} C${fx - 14},${my - 18} ${fx - 24},${my - 6} ${fx - 33},${my - 2} C${fx - 24},${my + 5} ${fx - 9},${my - 1} ${fx},${my - 5} C${fx + 9},${my - 1} ${fx + 24},${my + 5} ${fx + 33},${my - 2} C${fx + 24},${my - 6} ${fx + 14},${my - 18} ${fx},${my - 13} Z`} fill={hairC} stroke={line} strokeWidth={2} strokeLinejoin="round" />}
       {look.goatee && <path d={`M${fx - 13},${my + 14 + mh} Q${fx},${my + 40 + mh} ${fx + 13},${my + 14 + mh} Q${fx},${my + 19 + mh} ${fx - 13},${my + 14 + mh} Z`} fill={hairC} />}
       {look.glasses && <g fill="rgba(255,255,255,0.14)" stroke={line} strokeWidth={3.5}><circle cx={fx - eyeDX} cy={eyeY} r={18} /><circle cx={fx + eyeDX} cy={eyeY} r={18} /><path d={`M${fx - 4},${eyeY} Q${fx},${eyeY - 6} ${fx + 4},${eyeY}`} fill="none" /></g>}
       {HAIR_FRONT[hair] && <g transform={`translate(${-fx * 0.22},0)`}><path d={HAIR_FRONT[hair]} fill={hairC} stroke={line} strokeWidth={3} strokeLinejoin="round" /><path d={hair === 'braids' ? 'M-32,-56 Q-10,-66 16,-63' : 'M-34,-62 Q-6,-80 28,-70'} stroke={rimC || mix(hairC, '#ffffff', 0.28)} strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.7} /></g>}
@@ -374,6 +397,13 @@ export const Puppet: React.FC<PuppetProps> = ({ look = {}, pose = {}, x = 0, y =
           <path d="M-63,-41 Q0,-79 63,-41" stroke={line} strokeWidth={33} fill="none" />
           {[0, 1, 2, 3, 4, 5, 6].map((i) => <path key={i} d={`M${-61},${-30 - i * 4} Q0,${-67 - i * 4} ${61},${-30 - i * 4}`} stroke={col(i % 2 ? '#C98A2C' : '#F0BC4A')} strokeWidth={3.7} fill="none" strokeLinecap="round" />)}
           {[-46, -16, 16, 46].map((q) => { const yy = -59.5 + (q * q) / 122; return <path key={q} d={`M${q - 2},${yy - 14} L${q + 2},${yy + 14}`} stroke={col('#1F2C6E')} strokeWidth={8} />; })}</>}
+        {look.hat === 'cloth' && <><path d="M-68,-22 C-88,-118 88,-118 68,-22 C60,-52 34,-62 0,-62 C-34,-62 -60,-52 -68,-22 Z" fill={c} stroke={line} strokeWidth={3} strokeLinejoin="round" /><path d={`M-68,-24 C-78,16 ${-92 + skirtSw},60 ${-80 + skirtSw * 2},104 L${-54 + skirtSw * 2},96 C-62,50 -58,10 -57,-30 Z M68,-24 C78,16 ${92 + skirtSw},60 ${80 + skirtSw * 2},104 L${54 + skirtSw * 2},96 C62,50 58,10 57,-30 Z`} fill={c} stroke={line} strokeWidth={3} strokeLinejoin="round" />
+          <path d="M-30,-92 Q-10,-80 0,-68 M34,-90 Q22,-80 18,-70 M-76,10 Q-74,50 -70,84 M76,10 Q74,50 70,84" stroke={mix(c, '#24093f', 0.22)} strokeWidth={4} fill="none" strokeLinecap="round" />
+          {[-56, -45].map((q) => <g key={q}><path d={`M-62,${q + 14} Q0,${q - 24} 62,${q + 14}`} stroke={line} strokeWidth={12} fill="none" strokeLinecap="round" /><path d={`M-62,${q + 14} Q0,${q - 24} 62,${q + 14}`} stroke={col('#2A2350')} strokeWidth={8} fill="none" strokeLinecap="round" /></g>)}</>}
+        {(look.hat === 'circlet' || look.hat === 'shawl') && <>
+          <path d="M-70,-10 C-92,-122 92,-122 70,-10 C62,-46 40,-58 0,-58 C-40,-58 -62,-46 -70,-10 Z" fill={c} stroke={line} strokeWidth={3} strokeLinejoin="round" /><path d={`M-70,-10 C-78,30 ${-80 + skirtSw},70 ${-66 + skirtSw},112 L${-38 + skirtSw},92 C-56,56 -58,10 -56,-30 Z M70,-10 C78,30 ${80 + skirtSw},70 ${66 + skirtSw},112 L${38 + skirtSw},92 C56,56 58,10 56,-30 Z`} fill={c} stroke={line} strokeWidth={3} strokeLinejoin="round" />
+          {look.hat === 'shawl' ? <><path d="M-52,-34 C-40,-62 -8,-64 10,-58 C-8,-46 -34,-42 -52,-20 Z" fill={hairC} stroke={line} strokeWidth={2.5} /><path d="M-44,-34 Q-24,-52 2,-55" stroke={col(look.grey || '#D9D6DC')} strokeWidth={5} fill="none" strokeLinecap="round" /><path d="M-60,-46 Q0,-88 60,-46" stroke={mix(c, '#B5601E', 0.4)} strokeWidth={5} strokeDasharray="4 9" fill="none" /></>
+            : <><path d="M-62,-40 Q0,-74 62,-40" stroke={line} strokeWidth={15} fill="none" /><path d="M-62,-40 Q0,-74 62,-40" stroke={col('#C9D3E4')} strokeWidth={9} fill="none" />{[-3, -2, -1, 0, 1, 2, 3].map((q) => { const yy = -60 + q * q * 2; return <path key={q} d={`M${q * 17 - 6},${yy} L${q * 17},${yy - 34 + Math.abs(q) * 5} L${q * 17 + 6},${yy} Z`} fill={col(q % 2 ? '#FFFFFF' : '#FFD3E2')} stroke={line} strokeWidth={2} strokeLinejoin="round" />; })}<path d="M0,-56 l7,10 l-7,12 l-7,-12 Z" fill={col('#FF9FC2')} stroke={line} strokeWidth={2} /></>}</>}
         {look.hat === 'hood' && <><path d="M-76,-14 C-104,-140 104,-140 76,-14 C78,30 88,70 78,108 L52,104 C64,40 62,-24 40,-48 Q0,-66 -40,-48 C-62,-24 -64,40 -52,104 L-78,108 C-88,70 -78,30 -76,-14 Z" fill={c} stroke={line} strokeWidth={3} strokeLinejoin="round" /><path d="M-52,100 C-64,40 -62,-24 -40,-48 Q0,-66 40,-48 C62,-24 64,40 52,100" stroke={trim} strokeWidth={5} strokeDasharray="9 7" fill="none" /><path d="M0,-108 L0,-62 M-46,-94 L-30,-56 M46,-94 L30,-56" stroke={mix(c, '#24093f', 0.35)} strokeWidth={4} /></>}
         {look.hat === 'band' && <><path d="M-70,-10 C-92,-120 92,-120 70,-10 C62,-46 40,-58 0,-58 C-40,-58 -62,-46 -70,-10 Z" fill={col(look.veil || '#1E5B66')} stroke={line} strokeWidth={3} strokeLinejoin="round" /><path d="M-70,-10 C-76,30 -74,66 -58,98 L-40,72 C-56,50 -58,10 -56,-30 Z M70,-10 C76,30 74,66 58,98 L40,72 C56,50 58,10 56,-30 Z" fill={col(look.veil || '#1E5B66')} stroke={line} strokeWidth={3} strokeLinejoin="round" /><path d="M-64,-42 Q0,-76 64,-42" stroke={line} strokeWidth={17} fill="none" strokeLinecap="round" /><path d="M-64,-42 Q0,-76 64,-42" stroke={c} strokeWidth={11} fill="none" strokeLinecap="round" />{[-2, -1, 0, 1, 2].map((i) => <circle key={i} cx={i * 22} cy={-59 + i * i * 3.4} r={4.2} fill={col('#F6EEE4')} stroke={line} strokeWidth={1.4} />)}</>}
         {look.hat === 'massar' && <><path d="M-60,-30 C-70,-100 70,-100 60,-30 C40,-44 -40,-44 -60,-30 Z" fill={c} stroke={line} strokeWidth={3} strokeLinejoin="round" /><path d="M-58,-44 Q0,-70 58,-44 M-52,-62 Q0,-88 52,-62 M-40,-80 Q0,-98 40,-80" stroke={mix(c, '#3a0a1a', 0.35)} strokeWidth={6} fill="none" /><path d="M-60,-34 Q-10,-58 50,-40" stroke={col('#F2C14E')} strokeWidth={5} fill="none" strokeDasharray="10 8" /><path d="M48,-46 q26,6 22,34 q-14,-10 -26,-14 Z" fill={mix(c, '#3a0a1a', 0.2)} stroke={line} strokeWidth={3} /></>}
@@ -388,7 +418,7 @@ export const Puppet: React.FC<PuppetProps> = ({ look = {}, pose = {}, x = 0, y =
         {look.hat === 'cone' && <><path d="M-112,-40 L0,-138 L112,-40 Q0,-24 -112,-40 Z" fill={c} stroke={line} strokeWidth={3} strokeLinejoin="round" /><path d="M-56,-62 L0,-112 M0,-138 L0,-34 M56,-62 L0,-112" stroke={mix(c, '#3a1a0a', 0.3)} strokeWidth={4} fill="none" /></>}
         {look.hat === 'cap' && <><path d="M-54,-48 C-56,-104 56,-104 54,-48 Q0,-60 -54,-48 Z" fill={c} stroke={line} strokeWidth={3} /><path d="M-50,-60 Q0,-72 50,-60" stroke={mix(c, '#000000', 0.15)} strokeWidth={4} fill="none" /></>}
         {look.hat === 'bonnet' && <><path d="M-72,-26 C-96,-118 96,-118 72,-26 C44,-70 -44,-70 -72,-26 Z" fill={c} stroke={line} strokeWidth={3} /><path d="M-72,-28 C-40,-76 40,-76 72,-28" stroke={trim} strokeWidth={8} fill="none" strokeLinecap="round" /></>}
-        {rimC && look.hat !== 'band' && look.hat !== 'massar' && look.hat !== 'agal7' && <path d="M-38,-92 Q-10,-104 24,-96" stroke={rimC} strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.7} />}
+        {rimC && look.hat !== 'band' && look.hat !== 'massar' && look.hat !== 'agal7' && look.hat !== 'cloth' && look.hat !== 'circlet' && look.hat !== 'shawl' && <path d="M-38,-92 Q-10,-104 24,-96" stroke={rimC} strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.7} />}
       </g>; })()}
       {p.sweat > 0.05 && (() => { const k = frac(frame / 34); return <path d="M0,-12 C9,0 10,9 0,12 C-10,9 -9,0 0,-12 Z" transform={`translate(${52 - turn * 10},${-34 + k * 26}) scale(${p.sweat})`} fill="#D4F0FF" stroke="#5FA8D8" strokeWidth={2.5} opacity={1 - k * 0.6} />; })()}
     </g>
