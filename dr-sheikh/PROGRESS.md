@@ -1,0 +1,7 @@
+# Dr. Sheikh: finished episodes
+
+(Own list: the shared PROGRESS.md is rewritten by tools/progress.py, which counts Story Beyond only.)
+
+| Episode | Folder | Title | Finished |
+|---|---|---|---|
+| S1E1 | last-heartbeat/episodes/ep001 | The Sea That Stopped (12:31) + 12 vertical Shorts | 2026-12-22 |
