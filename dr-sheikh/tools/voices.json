@@ -1,9 +1,28 @@
 {
-  "NARRATOR":  {"voice": "Charon",    "style": "a warm, deep, close storyteller by a fire, telling an epic about the end of the world. Quiet intensity, short dramatic pauses, never shouting"},
-  "SHEIKH":    {"voice": "Algenib",   "style": "a calm, deep, tired ruler who is a doctor. Low, gentle, exact, few words, great authority", "fx": "mask"},
-  "TENTMAKER": {"voice": "Algenib",   "style": "the same deep calm man, a thousand years older, very slow, weary and certain", "fx": "sky"},
-  "LAYAN":     {"voice": "Leda",      "style": "a bold, curious twelve-year-old girl, quick and cheeky"},
-  "THURAYYA":  {"voice": "Kore",      "style": "a brave woman captain, firm and urgent"},
-  "HARUN":     {"voice": "Enceladus", "style": "a very old, blind, kind grandfather, breathy and slow"},
-  "FARIS":     {"voice": "Achird",    "style": "a charming, clever court minister, smooth and smiling, with a threat underneath"}
+ "NARRATOR": {
+  "voice": "Charon",
+  "style": "a deep, gripping movie-trailer storyteller. Brisk and confident, natural pace, no long pauses"
+ },
+ "SHEIKH": {
+  "voice": "Algenib",
+  "style": "a calm, deep, commanding ruler who is a doctor. Low and certain, natural pace, never shouting",
+  "fx": "mask"
+ },
+ "ECHO": {
+  "voice": "Algenib",
+  "style": "the same deep calm man, but whispering slowly like a lonely child who is happy to be found",
+  "fx": "sky"
+ },
+ "LAYAN": {
+  "voice": "Leda",
+  "style": "a brave twelve-year-old girl, alarmed, calling out loud"
+ },
+ "SALIM": {
+  "voice": "Enceladus",
+  "style": "a funny, loyal, round old captain with a big moustache, breathless and worried"
+ },
+ "FISHERMAN": {
+  "voice": "Achird",
+  "style": "a terrified fisherman, shouting and out of breath"
+ }
 }
