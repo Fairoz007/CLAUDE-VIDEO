@@ -1,0 +1,471 @@
+{
+ "slug": "02-1930-qutrub-sur",
+ "format": "long",
+ "script": "scripts/2027-01-28/02-1930-qutrub-sur.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "wind",
+   "from": 0,
+   "to": "7:in",
+   "db": -34
+  },
+  {
+   "name": "sea",
+   "from": 0,
+   "to": "7:in",
+   "db": -39
+  },
+  {
+   "name": "wind",
+   "from": "7:in",
+   "to": "19:sur",
+   "db": -38
+  },
+  {
+   "name": "sea",
+   "from": "19:sur",
+   "to": "25:one",
+   "db": -32
+  },
+  {
+   "name": "sea",
+   "from": "25:one",
+   "to": "31:by",
+   "db": -38
+  },
+  {
+   "name": "wind",
+   "from": "25:one",
+   "to": "31:by",
+   "db": -40
+  },
+  {
+   "name": "room",
+   "from": "31:by",
+   "to": "37:on",
+   "db": -40
+  },
+  {
+   "name": "wind",
+   "from": "37:on",
+   "to": "49:in",
+   "db": -33
+  },
+  {
+   "name": "sea",
+   "from": "37:on",
+   "to": "49:in",
+   "db": -38
+  },
+  {
+   "name": "sea",
+   "from": "49:in",
+   "to": "61:in",
+   "db": -36
+  },
+  {
+   "name": "room",
+   "from": "61:in",
+   "to": "73:on",
+   "db": -38
+  },
+  {
+   "name": "wind",
+   "from": "73:on",
+   "to": "91:in",
+   "db": -34
+  },
+  {
+   "name": "sea",
+   "from": "73:on",
+   "to": "91:in",
+   "db": -39
+  },
+  {
+   "name": "room",
+   "from": "91:in",
+   "to": "97:what",
+   "db": -40
+  },
+  {
+   "name": "room",
+   "from": "97:what",
+   "to": "103:but",
+   "db": -42
+  },
+  {
+   "name": "wind",
+   "from": "103:but",
+   "to": "109:khalfan",
+   "db": -32
+  },
+  {
+   "name": "sea",
+   "from": "109:khalfan",
+   "to": 669.5,
+   "db": -36
+  }
+ ],
+ "sfx": [
+  {
+   "name": "hit",
+   "at": "1:grave",
+   "db": -18
+  },
+  {
+   "name": "rise",
+   "at": "4:sound",
+   "db": -20
+  },
+  {
+   "name": "rise",
+   "at": "6:story",
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "7:in",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "7:qutrub",
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "9:graveyards",
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "13:the",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "15:nicknamed",
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "19:sur",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "19:sur",
+   "db": -17
+  },
+  {
+   "name": "hit",
+   "at": "22:forty",
+   "db": -17
+  },
+  {
+   "name": "pop",
+   "at": "22:saleh",
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "23:khalfan",
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "24:imagined",
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "25:one",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "30:again",
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "31:by",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "31:fifth",
+   "db": -17
+  },
+  {
+   "name": "stamp",
+   "at": "36:tonight",
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "37:on",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "40:howl",
+   "db": -20
+  },
+  {
+   "name": "tick",
+   "at": "41:lit",
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "42:again",
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "43:on",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "44:thin",
+   "db": -21
+  },
+  {
+   "name": "wood",
+   "at": "47:snapped",
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": "49:in",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "54:mariam",
+   "db": -20
+  },
+  {
+   "name": "chime",
+   "at": "54:mariam",
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "55:juma",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "55:juma",
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "58:shut",
+   "db": -17
+  },
+  {
+   "name": "creak",
+   "at": "58:shut",
+   "db": -20
+  },
+  {
+   "name": "gull",
+   "at": "60:sand",
+   "db": -26
+  },
+  {
+   "name": "whoosh",
+   "at": "61:in",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "61:rashid",
+   "db": -20
+  },
+  {
+   "name": "creak",
+   "at": "61:went",
+   "db": -24
+  },
+  {
+   "name": "creak",
+   "at": "63:took",
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "67:illness",
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "67:in",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "68:flees",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "68:hides",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "68:night",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "69:graveyards",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "69:loves",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "70:pale",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "70:sores",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "71:winter",
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "72:grieving",
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "73:on",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "75:shadow",
+   "db": -20
+  },
+  {
+   "name": "wood",
+   "at": "78:lit",
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "79:the",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "82:juma",
+   "db": -20
+  },
+  {
+   "name": "chime",
+   "at": "84:alone",
+   "db": -24
+  },
+  {
+   "name": "whoosh",
+   "at": "85:saleh",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "whoosh",
+   "at": "91:in",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "splash",
+   "at": "95:pushing",
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "95:three",
+   "db": -17
+  },
+  {
+   "name": "hit",
+   "at": "97:medicine",
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "97:what",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "102:alone",
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": "103:but",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "107:circling",
+   "db": -21
+  },
+  {
+   "name": "rise",
+   "at": "108:sound",
+   "db": -19
+  },
+  {
+   "name": "whoosh",
+   "at": "109:khalfan",
+   "off": -0.2,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "110:two",
+   "db": -17
+  },
+  {
+   "name": "hit",
+   "at": "113:grief",
+   "db": -19
+  }
+ ]
+}
