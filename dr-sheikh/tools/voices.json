@@ -1,10 +1,9 @@
 {
-  "NARRATOR":  {"id": "JBFqnCBsd6RMkjVDRZzb", "name": "George", "stability": 0.42, "style": 0.35, "speed": 0.98},
-  "SHEIKH":    {"id": "nPczCjzI2devNBz1zQrb", "name": "Brian",  "stability": 0.5,  "style": 0.35, "speed": 0.92, "fx": "mask"},
-  "UNMASKED":  {"id": "nPczCjzI2devNBz1zQrb", "name": "Brian",  "stability": 0.45, "style": 0.3,  "speed": 0.92},
-  "TENTMAKER": {"id": "nPczCjzI2devNBz1zQrb", "name": "Brian",  "stability": 0.6,  "style": 0.2,  "speed": 0.86, "fx": "sky"},
-  "LAYAN":     {"id": "cgSgspJ2msm6clMCkdW9", "name": "Jessica","stability": 0.4,  "style": 0.35, "speed": 1.0},
-  "THURAYYA":  {"id": "Xb7hH8MSUJpSbSDYk0k2", "name": "Alice",  "stability": 0.5,  "style": 0.3,  "speed": 1.0},
-  "HARUN":     {"id": "pqHfZKP75CvOlQylNhV4", "name": "Bill",   "stability": 0.5,  "style": 0.3,  "speed": 0.92},
-  "FARIS":     {"id": "onwK4e9ZLuTAKqWW03F9", "name": "Daniel", "stability": 0.5,  "style": 0.35, "speed": 0.98}
+  "NARRATOR":  {"voice": "Charon",    "style": "a warm, deep, close storyteller by a fire, telling an epic about the end of the world. Quiet intensity, short dramatic pauses, never shouting"},
+  "SHEIKH":    {"voice": "Algenib",   "style": "a calm, deep, tired ruler who is a doctor. Low, gentle, exact, few words, great authority", "fx": "mask"},
+  "TENTMAKER": {"voice": "Algenib",   "style": "the same deep calm man, a thousand years older, very slow, weary and certain", "fx": "sky"},
+  "LAYAN":     {"voice": "Leda",      "style": "a bold, curious twelve-year-old girl, quick and cheeky"},
+  "THURAYYA":  {"voice": "Kore",      "style": "a brave woman captain, firm and urgent"},
+  "HARUN":     {"voice": "Enceladus", "style": "a very old, blind, kind grandfather, breathy and slow"},
+  "FARIS":     {"voice": "Achird",    "style": "a charming, clever court minister, smooth and smiling, with a threat underneath"}
 }
