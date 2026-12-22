@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "hook": "Nobody would sell her bread",
+  "a": 1,
+  "b": 8
+ },
+ {
+  "n": 2,
+  "hook": "Her first secret",
+  "a": 9,
+  "b": 18
+ },
+ {
+  "n": 3,
+  "hook": "I am wearing a pot!",
+  "a": 19,
+  "b": 24
+ },
+ {
+  "n": 4,
+  "hook": "Do not walk near the oven",
+  "a": 25,
+  "b": 33
+ },
+ {
+  "n": 5,
+  "hook": "The cart began to roll",
+  "a": 34,
+  "b": 39
+ },
+ {
+  "n": 6,
+  "hook": "Who else is there?",
+  "a": 40,
+  "b": 52
+ },
+ {
+  "n": 7,
+  "hook": "That was the first shop",
+  "a": 53,
+  "b": 60
+ },
+ {
+  "n": 8,
+  "hook": "Don't hit it. Bounce it.",
+  "a": 61,
+  "b": 73
+ },
+ {
+  "n": 9,
+  "hook": "Do it again!",
+  "a": 74,
+  "b": 84
+ },
+ {
+  "n": 10,
+  "hook": "Where does it hurt?",
+  "a": 85,
+  "b": 97
+ },
+ {
+  "n": 11,
+  "hook": "He said NO to the king",
+  "a": 98,
+  "b": 108
+ },
+ {
+  "n": 12,
+  "hook": "What her father saw",
+  "a": 109,
+  "b": 115
+ }
+]
