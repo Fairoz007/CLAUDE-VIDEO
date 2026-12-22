@@ -52,6 +52,8 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 - الطنطل: الرجل الذي يطول كلّما نظرتَ إليه (The Tantal, the tall night figure of old Kuwait's roads and the Iraqi marshes: long arms, big head, grows taller as you look up, flees from a needle; Kuwaiti/Gulf legend long 16:9, fiction story on the Jahra palm road, 1930s) — claimed by session legend-long-19 (2026-12-22)
 - الجاثوم: الضيف الذي يجلس على صدرك (Al-Jathoom, the night sitter of Gulf and Arab folklore that sits on a sleeper's chest; fiction story in Samail, Oman, 1958, three generations in one upstairs room, folk belief beside the science of sleep paralysis; Gulf legend long 16:9, fiction story) — claimed by session legend-long-21 (2026-12-22)
 
+- بو سلاسل: صوت السلاسل في سكك الليل (Bu Salasil, the chain-dragger of old Gulf lanes: the night figure people said you hear before you see, the sound of chains in the sikkak after the evening prayer; Emirati/Gulf legend long 16:9, fiction story in an old Gulf town, 1950s) — claimed by session legend-long-23 (2026-12-22)
+
 ## Cheating dramas (long, 16:9) — check reels 001-029 and the long dramas first
 - جهاز مراقبة الطفل | The Baby Monitor (long cheating drama: the wife hears his night calls on the baby monitor; the other woman was lied to as well) — claimed by session long-story-2 (2026-12-21)
 - الهاتف المخبأ تحت عجلة الاحتياط | The Phone Under the Spare Tyre (long cheating drama: the wife finds his second phone under the spare tyre on a night road; the woman he betrayed her for turns out to be a romance scam) — claimed by session long-story-3 (2026-12-21)
