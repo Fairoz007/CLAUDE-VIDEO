@@ -1,0 +1,52 @@
+bed wind 1:it 78:lifted -33
+bed wind 85:then 110:nothing -36
+hits 1:running 21:caught 32:down 44:harder 53:broken 63:gold 78:blew 85:down 101:hit 106:eightythree 110:nothing
+quiet 36:quiet 42:cliff
+quiet 79:stopped 84:opening
+calm 92:what 99:feel
+calm 103:they 110:nothing
+3:boots hit:-22
+11:rope creak:-14
+15:jumping stamp:-12
+16:red tick:-12
+20:rope creak:-8
+21:shins hit:-6
+25:once stamp:-4
+25:string snap:-6
+28:planks wood:-14
+30:one stamp:-8
+30:two stamp:-6
+31:there hit:-3
+32:noise stamp:-2
+35:over creak:-10
+35:rolled hit:-4
+35:fell stamp:-3
+41:coals whoosh:-18
+43:moved hit:-10
+44:harder thunder:-6
+46:rocks hit:-12
+47:left stamp:-3
+47:right stamp:-3
+47:slide thunder:-10
+49:clap snap:-10
+49:clap#1 snap:-10
+49:clap#2 snap:-10
+57:foot splash:-14
+58:left whoosh:-14
+62:finger tick:-14
+63:gold whoosh:-3
+71:out whoosh:-18
+72:ground stamp:-4
+72:it#1 stamp:-6
+78:blew rise:-10
+85:down stamp:-1
+88:left stamp:-6
+88:right stamp:-6
+88:left#1 stamp:-7
+88:right#1 stamp:-7
+91:hit hit:-10
+91:hole stamp:-4
+101:hit stamp:-3
+101:road stamp:-3
+105:boom stamp:-10
+106:eightythree snap:-14
