@@ -1,0 +1,104 @@
+bed room 1:fadil 8:layan -34
+bed wind 8:layan 10:fadil -34
+bed room 10:fadil 17:she -34
+bed wind 17:she 19:dr -32
+bed room 19:dr 36:that -34
+bed wind 36:that 95:he -29
+bed room 95:he 102:in -34
+bed wind 102:in 697 -32
+hits 4:spark 21:hiss 38:up 44:bars 49:moved 55:boom 63:hands 71:glass 77:ladder 83:boom 85:wall 97:up 105:boom 112:forty 113:step
+calm 27:you 34:love
+calm 91:dr 94:waste
+calm 96:he 101:had
+quiet 1:own 2:she
+quiet 37:the 38:then
+quiet 48:click 50:layan
+quiet 69:nothing 70:then
+quiet 108:he 109:captain
+1:baby pop:-22
+2:voice rise:-20
+4:spark chime:-14
+5:spoon wood:-22
+5:fire whoosh:-12
+9:flour stamp:-20
+9:smoke whoosh:-24
+12:hand wood:-20
+15:glowing rise:-20
+18:cat pop:-22
+19:bowl wood:-16
+21:hiss splash:-12
+21:hiss whoosh:-10
+26:burned pop:-16
+30:hotter rise:-18
+35:cry rise:-22
+36:gate creak:-22
+38:stood whoosh:-12
+39:arms stamp:-18
+39:shoulders stamp:-16
+40:another whoosh:-14
+40:line rise:-14
+41:ring bell:-10
+41:close bell:-10
+42:gate creak:-14
+42:push creak:-14
+43:pushed creak:-12
+43:closed hit:-8
+43:bolt wood:-10
+44:through splash:-16
+44:out splash:-14
+46:hit hit:-8
+46:pieces splash:-14
+46:twenty stamp:-14
+47:lock tick:-14
+48:click snap:-8
+49:moved creak:-10
+50:rope tight:-18
+54:bending creak:-10
+54:pouring splash:-16
+55:boom hit:-5
+55:fell stamp:-14
+55:walked stamp:-16
+57:running stamp:-18
+59:house stamp:-20
+62:slipper pop:-16
+63:stopped whoosh:-20
+66:in rise:-14
+68:iron wood:-14
+70:red rise:-12
+70:orange whoosh:-14
+70:yellow whoosh:-12
+70:sing bell:-16
+71:shone chime:-14
+71:broke snap:-8
+72:moving creak:-14
+75:pushed creak:-12
+75:pulled creak:-12
+75:folded hammer:-12
+75:pressed hammer:-12
+75:pie hammer:-10
+77:ladder stamp:-14
+77:top whoosh:-14
+78:ran whoosh:-16
+81:now rise:-14
+82:jumped whoosh:-14
+83:boom hit:-4
+83:boom thunder:-10
+84:bell bell:-6
+84:threw whoosh:-10
+84:raining splash:-24
+85:wall chime:-16
+86:down stamp:-14
+87:blanket whoosh:-22
+87:five whoosh:-20
+87:dog pop:-18
+93:what pop:-22
+95:stairs stamp:-20
+98:thumb chime:-20
+103:cat pop:-22
+105:boom hit:-6
+105:boom thunder:-14
+106:ninetytwo snap:-14
+107:iron bell:-18
+112:forty rise:-12
+113:step stamp:-6
+113:step thunder:-12

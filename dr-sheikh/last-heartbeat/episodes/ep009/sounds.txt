@@ -1,0 +1,76 @@
+bed room 1:dr 10:the -34
+bed wind 10:the 26:layan -32
+bed wind 26:layan 698 -31
+hits 1:lie 16:tired 24:not 27:thief 38:clear 48:clap 59:go 64:tap 70:stamped 74:fire 77:stopped 91:hills 94:five 99:holding 108:before 109:step
+calm 14:you 16:left
+calm 28:but 30:me
+calm 33:then 34:ninetytwo
+calm 92:you 93:so
+quiet 15:nobody 16:it
+quiet 77:everything 78:the
+quiet 103:somebody 104:it
+1:lines tick:-24
+3:burning whoosh:-26
+9:folded tick:-22
+10:roofs stamp:-24
+12:stopped stamp:-18
+14:heart hit:-16
+14:beats hit:-14
+14:drum hit:-12
+20:laughed pop:-22
+26:flat stamp:-20
+27:running hit:-20
+29:spark chime:-20
+33:feet stamp:-24
+35:chicken pop:-16
+36:step stamp:-10
+39:nearer stamp:-20
+46:brother pop:-22
+48:clap snap:-6
+48:clap whoosh:-12
+50:water splash:-16
+51:purpose splash:-20
+53:kicked wood:-16
+57:flour whoosh:-20
+57:barrel wood:-18
+59:go rise:-14
+60:ran whoosh:-16
+61:clap snap:-6
+61:clap whoosh:-12
+61:down stamp:-14
+64:tap hit:-12
+64:landed stamp:-12
+64:ouch pop:-20
+67:cheering rise:-20
+69:pushed whoosh:-16
+70:stamped hit:-6
+71:smoke whoosh:-10
+71:broke wood:-8
+72:clap snap:-8
+72:clap#1 snap:-8
+72:clap#2 snap:-8
+72:fell stamp:-14
+74:fire whoosh:-8
+74:ran whoosh:-12
+76:note bell:-10
+76:note rise:-14
+77:stopped chime:-14
+78:drop splash:-26
+79:cloak whoosh:-14
+81:pressed tight:-20
+82:back whoosh:-12
+91:walking stamp:-18
+92:melon pop:-18
+94:one stamp:-20
+94:top stamp:-18
+99:shoulders stamp:-22
+99:ring rise:-18
+100:boom hit:-6
+100:boom thunder:-14
+101:ninetyone snap:-14
+103:laughed tick:-20
+104:stick wood:-14
+105:pointing whoosh:-18
+106:step wood:-14
+107:move tick:-24
+109:step stamp:-12
