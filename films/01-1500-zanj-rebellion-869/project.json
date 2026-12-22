@@ -1,0 +1,1079 @@
+{
+ "slug": "01-1500-zanj-rebellion-869",
+ "format": "long",
+ "script": "scripts/2027-01-29/01-1500-zanj-rebellion-869.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "wind",
+   "from": 0,
+   "to": "7:south",
+   "db": -34
+  },
+  {
+   "name": "wind",
+   "from": "7:south",
+   "to": "14:in",
+   "db": -34
+  },
+  {
+   "name": "room",
+   "from": "14:in",
+   "to": "19:at",
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "19:at",
+   "to": "25:in",
+   "db": -38
+  },
+  {
+   "name": "wind",
+   "from": "25:in",
+   "to": "30:in",
+   "db": -34
+  },
+  {
+   "name": "wind",
+   "from": "30:in",
+   "to": "36:at",
+   "db": -34
+  },
+  {
+   "name": "water",
+   "from": "36:at",
+   "to": "41:in",
+   "db": -34
+  },
+  {
+   "name": "sea",
+   "from": "41:in",
+   "to": "45:basra",
+   "db": -33
+  },
+  {
+   "name": "sea",
+   "from": "45:basra",
+   "to": "51:on",
+   "db": -33
+  },
+  {
+   "name": "sea",
+   "from": "51:on",
+   "to": "58:scholars",
+   "db": -33
+  },
+  {
+   "name": "room",
+   "from": "58:scholars",
+   "to": "63:in",
+   "db": -38
+  },
+  {
+   "name": "water",
+   "from": "63:in",
+   "to": "68:baghdad",
+   "db": -34
+  },
+  {
+   "name": "water",
+   "from": "68:baghdad",
+   "to": "73:in",
+   "db": -34
+  },
+  {
+   "name": "wind",
+   "from": "73:in",
+   "to": "78:the",
+   "db": -34
+  },
+  {
+   "name": "room",
+   "from": "78:the",
+   "to": "84:in",
+   "db": -38
+  },
+  {
+   "name": "water",
+   "from": "84:in",
+   "to": "89:almuwaffaq",
+   "db": -34
+  },
+  {
+   "name": "water",
+   "from": "89:almuwaffaq",
+   "to": "94:in",
+   "db": -34
+  },
+  {
+   "name": "water",
+   "from": "94:in",
+   "to": "100:basra",
+   "db": -34
+  },
+  {
+   "name": "sea",
+   "from": "100:basra",
+   "to": "105:today",
+   "db": -33
+  },
+  {
+   "name": "wind",
+   "from": "105:today",
+   "to": 602.0,
+   "db": -34
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "7:south",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "14:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "19:at",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "25:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "30:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "36:at",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "41:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "45:basra",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "51:on",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "58:scholars",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "63:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "68:baghdad",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "73:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "78:the",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "84:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "89:almuwaffaq",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "94:in",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "100:basra",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "whoosh",
+   "at": "105:today",
+   "off": -0.2,
+   "db": -21
+  },
+  {
+   "name": "hit",
+   "at": "1:fourteen",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "rise",
+   "at": "1:salt",
+   "off": -0.6,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "2:eleven",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "pop",
+   "at": "3:basra",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "3:burned",
+   "off": -0.6,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "4:eighty",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "stamp",
+   "at": "5:argue",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "chime",
+   "at": "6:this",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "tick",
+   "at": "7:salty",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "pop",
+   "at": "9:zanj",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "10:scraped",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "10:carried",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "10:piled",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "pop",
+   "at": "12:altabari",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "12:flour",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "12:sawiq",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "12:dates",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "pop",
+   "at": "14:abbasid",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "16:turkish",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "17:treasury",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "17:pay",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "hit",
+   "at": "18:rare",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "pop",
+   "at": "19:ali",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "20:arab",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "pop",
+   "at": "21:samarra",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "22:claimed",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "tick",
+   "at": "23:poet",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "23:speaker",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "23:stars",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "hit",
+   "at": "25:eight",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "stamp",
+   "at": "28:failed",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "tick",
+   "at": "28:jailed",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "28:released",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "stamp",
+   "at": "29:lose",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "hit",
+   "at": "30:september",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "stamp",
+   "at": "32:masters",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "tick",
+   "at": "32:freedom",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "32:wealth",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "32:houses",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "hit",
+   "at": "34:thousands",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "wood",
+   "at": "34:dropped",
+   "off": 0,
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "35:master",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "36:sticks",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "36:hoes",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "36:swords",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "stamp",
+   "at": "39:boats",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "tick",
+   "at": "39:month",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "splash",
+   "at": "39:beat",
+   "off": 0,
+   "db": -27
+  },
+  {
+   "name": "hit",
+   "at": "41:june",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "pop",
+   "at": "41:port",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "42:burned",
+   "off": -0.6,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "43:next",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "stamp",
+   "at": "44:alone",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "pop",
+   "at": "45:basra",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "45:india",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "45:china",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "46:alkhalil",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "46:sibawayh",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "46:aljahiz",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "47:roads",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "47:villages",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "splash",
+   "at": "47:cut",
+   "off": 0,
+   "db": -27
+  },
+  {
+   "name": "tick",
+   "at": "48:hungry",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "48:disease",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "48:fought",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "hit",
+   "at": "49:summer",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "tick",
+   "at": "50:said",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "chime",
+   "at": "50:eclipse",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "51:friday",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "creak",
+   "at": "51:entered",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "tick",
+   "at": "52:mosque",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "rise",
+   "at": "52:palace",
+   "off": -0.6,
+   "db": -24
+  },
+  {
+   "name": "hit",
+   "at": "53:three",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "tick",
+   "at": "54:safety",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "stamp",
+   "at": "55:trick",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "hit",
+   "at": "56:exact",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "stamp",
+   "at": "56:exaggeration",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "hit",
+   "at": "57:but",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "pop",
+   "at": "59:durayd",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "60:alrumi",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "61:sold",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "tick",
+   "at": "63:canal",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "pop",
+   "at": "64:almukhtara",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "hammer",
+   "at": "64:called",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "tick",
+   "at": "65:walls",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "65:palaces",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "65:mosque",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "65:canals",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "66:real",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "splash",
+   "at": "66:walls",
+   "off": 0,
+   "db": -27
+  },
+  {
+   "name": "stamp",
+   "at": "67:own",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "tick",
+   "at": "68:army",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "splash",
+   "at": "69:horses",
+   "off": 0,
+   "db": -27
+  },
+  {
+   "name": "hit",
+   "at": "70:eight",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "pop",
+   "at": "71:yaqub",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "73:eight",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "hit",
+   "at": "74:eighty",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "hit",
+   "at": "76:ten",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "pop",
+   "at": "78:almuwaffaq",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "79:learned",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "pop",
+   "at": "80:alabbas",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "81:light",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "splash",
+   "at": "81:ships",
+   "off": 0,
+   "db": -27
+  },
+  {
+   "name": "hit",
+   "at": "82:eight",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "hit",
+   "at": "84:february",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "pop",
+   "at": "85:almuwaffaqiyya",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "hammer",
+   "at": "85:built",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "tick",
+   "at": "86:markets",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "86:storehouses",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "86:food",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "87:food",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "splash",
+   "at": "87:cut",
+   "off": 0,
+   "db": -27
+  },
+  {
+   "name": "hit",
+   "at": "88:two",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "stamp",
+   "at": "89:amnesty",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "chime",
+   "at": "89:amnesty",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "splash",
+   "at": "91:shown",
+   "off": 0,
+   "db": -27
+  },
+  {
+   "name": "hit",
+   "at": "92:two",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "hit",
+   "at": "94:spring",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "tick",
+   "at": "94:fell",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "hit",
+   "at": "95:august",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "rise",
+   "at": "95:entered",
+   "off": -0.6,
+   "db": -24
+  },
+  {
+   "name": "splash",
+   "at": "95:entered",
+   "off": 0,
+   "db": -27
+  },
+  {
+   "name": "creak",
+   "at": "95:entered",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "rise",
+   "at": "96:house",
+   "off": -0.6,
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "97:killed",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "hit",
+   "at": "98:november",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "pop",
+   "at": "98:baghdad",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "99:fourteen",
+   "off": -0.05,
+   "db": -19
+  },
+  {
+   "name": "tick",
+   "at": "100:recovered",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "stamp",
+   "at": "101:plantations",
+   "off": 0.05,
+   "db": -19
+  },
+  {
+   "name": "pop",
+   "at": "102:qarmatians",
+   "off": 0,
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "102:same",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "104:liberator",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "104:ambitious",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "106:trace",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "108:freedom",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "tick",
+   "at": "108:injustice",
+   "off": 0,
+   "db": -25
+  },
+  {
+   "name": "chime",
+   "at": "109:stranger",
+   "off": 0,
+   "db": -24
+  },
+  {
+   "name": "chime",
+   "at": "6:this",
+   "off": 0,
+   "db": -23
+  }
+ ]
+}
