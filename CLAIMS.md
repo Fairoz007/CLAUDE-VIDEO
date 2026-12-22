@@ -56,6 +56,8 @@ Add a line before drafting a topic; every worker checks this and PROGRESS.md fir
 
 - رأس الخيمة 1819: الحملة البريطانية على القواسم… قراصنة أم تجّار؟ (British expedition against Ras al-Khaimah, Dec 1819, Sir William Keir Grant's fleet and the Qawasim; the 'Pirate Coast' charge vs the case in Sultan Al Qasimi's 'The Myth of Arab Piracy in the Gulf'; the General Maritime Treaty of 1820; history long 16:9) — claimed by session history-long-24 (2026-12-22)
 
+- النسناس: نصف الإنسان الذي يُكمل بيت الشعر (The Nasnas, the half-man of Arab lore: half a head, one eye, one arm, one leg, hopping; said to live in the thickets of Hadramawt and al-Shihr and to recite poetry; fiction story on a Dhofar frankincense caravan to al-Shihr, 1936; script 2027-01-23/02-1930-nasnas-shihr-thicket; Arab/Omani legend long 16:9, fiction story) — claimed by session legend-long-25 (2026-12-22)
+
 ## Cheating dramas (long, 16:9) — check reels 001-029 and the long dramas first
 - جهاز مراقبة الطفل | The Baby Monitor (long cheating drama: the wife hears his night calls on the baby monitor; the other woman was lied to as well) — claimed by session long-story-2 (2026-12-21)
 - الهاتف المخبأ تحت عجلة الاحتياط | The Phone Under the Spare Tyre (long cheating drama: the wife finds his second phone under the spare tyre on a night road; the woman he betrayed her for turns out to be a romance scam) — claimed by session long-story-3 (2026-12-21)
