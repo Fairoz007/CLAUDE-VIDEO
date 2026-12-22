@@ -14,7 +14,7 @@ for f in ('partA', 'partB'):
         try: cue(int(m[1]), m[2], int(m[3] or 0))
         except KeyError as e: bad += 1; print(f, e)
     for m in re.finditer(r"^scene\('(\w+)', \[(.*?)\], \(\{", s, re.M):
-        for i, q in enumerate(re.finditer(r"\[((?:0|cue|ps|pe)[^\[\]]*?), \[", m[2])):
+        for i, q in enumerate(re.finditer(r"\[((?:0|cue|ps|pe)[^\[\]]*?), (?:\[|\.\.\.)", m[2])):
             try: cuts.append((m[1] + (str(i + 1) if i else ''), eval(q[1], env)))
             except KeyError as e: bad += 1; print(m[1], e)
 for (x, s), (y, t) in zip(cuts, cuts[1:] + [('end', TL['end'])]):

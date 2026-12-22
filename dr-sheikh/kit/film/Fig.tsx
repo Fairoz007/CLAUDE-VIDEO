@@ -24,7 +24,10 @@ const armSvg = (A: Arm, H0: V, sd: number, kind: string, hold = '', holdFirst = 
   else { const W: V = [H[0] - u[0] * 6, H[1] - u[1] * 6]; s += D.limb(A.S, E, W, ...A.w, A.c); if (A.cuff) s += D.line(`M${W[0] - u[1] * A.w[2]},${W[1] + u[0] * A.w[2]} L${W[0] + u[1] * A.w[2]},${W[1] - u[0] * A.w[2]}`, A.cuff, 4); }
   const hp = hold ? D.T(H[0], H[1], 1, hold) : ''; return holdFirst ? hp + s + hd : s + hp + hd;
 };
-const TOWN = [{ y: '#d8c39a', b: '#2f8c86', sk: '#b07850', st: '#a83a2c' }, { y: '#2f7f86', b: '#6b3a58', sk: '#b57c54', hc: '#24130e' }, { y: '#c9d3cf', b: '#c5762e', sk: '#8e5b3c', st: '#3e62a8', beard: true }, { y: '#a83e4e', b: '#3a4a7a', sk: '#a06a46', hc: '#24130e' }, { y: '#e3c9b0', b: '#7c3b5a', sk: '#a06844', st: '#2f7f86' }, { y: '#5a6ab0', b: '#7a4a2c', sk: '#c08a60', hc: '#24130e' }];
+const TOWN = [{ y: '#d8c39a', b: '#2f8c86', sk: '#b07850', st: '#a83a2c' }, { y: '#2f7f86', b: '#6b3a58', sk: '#b57c54', hc: '#24130e' }, { y: '#c9d3cf', b: '#c5762e', sk: '#8e5b3c', st: '#3e62a8', beard: true }, { y: '#a83e4e', b: '#3a4a7a', sk: '#a06a46', hc: '#24130e' }, { y: '#e3c9b0', b: '#7c3b5a', sk: '#a06844', st: '#2f7f86' }, { y: '#5a6ab0', b: '#7a4a2c', sk: '#c08a60', hc: '#24130e' },
+  // 6 rope seller, 8 worried man, 10 hatter, 12 carter, 14 the old man (white beard), 16 carpet seller; odd = women
+  { y: '#8a7a4a', b: '#5a3a28', sk: '#a56c46', st: '#3a6a5a', beard: true }, { y: '#c98a4a', b: '#4a5a3a', sk: '#a87048', hc: '#24130e' }, { y: '#7a9a6a', b: '#e6dcc0', sk: '#b07a50', st: '#8a4a2a' }, { y: '#6a4a86', b: '#a87a3a', sk: '#8e5b3c', hc: '#24130e' }, { y: '#8a4a5e', b: '#2f4a86', sk: '#b88058', st: '#e0b050' }, { y: '#3a7a5a', b: '#7a2f3a', sk: '#b57c54', hc: '#24130e' },
+  { y: '#b0683a', b: '#ece2cc', sk: '#8e5b3c', st: '#4a3a5a' }, { y: '#e0b0a0', b: '#3a4a5a', sk: '#a06a46', hc: '#24130e' }, { y: '#efe6d2', b: '#6a8a9a', sk: '#a87048', st: '#7a5a3a', hc: '#e4ded4', beard: true }, { y: '#4a6a7a', b: '#8a3a2a', sk: '#c08a60', hc: '#24130e' }, { y: '#6a3a5a', b: '#c9923a', sk: '#a06844', st: '#2f7f86', beard: true }];
 
 export const Fig: React.FC<FigProps> = ({ who, pose = {}, x = 0, y = 0, s = 1, frame: f = 0, handL = 'relaxed', handR = 'relaxed', hold, hornAng, shadow = true }) => {
   const id = 'q' + useId().replace(/[^a-zA-Z0-9]/g, ''), p: P = { ...REST, ...pose }, seed = typeof who === 'number' ? 70 + who : ({ sheikh: 4, layan: 13, salim: 31, maysa: 22, noura: 41, boy: 51, girl: 57 } as any)[who], kid = who === 'layan' || who === 'boy' || who === 'girl';
@@ -52,10 +55,10 @@ export const Fig: React.FC<FigProps> = ({ who, pose = {}, x = 0, y = 0, s = 1, f
     const mk = (sd: number): Arm => ({ S: [sd * 66, -542], L1: 112, L2: 110, w: [28, 25, 27], c: '#d8708e', skin: '#b5794f', hs: 0.95, cuff: '#cfd8e8' }), a = split(armSvg(mk(-1), L, -1, handL), L, -640);
     g = D.maysa({ head, Q, back: a.back, front: a.front + armSvg(mk(1), R, 1, handR, hold === 'staff' ? D.T(0, 152, 1, D.STAFF) : '') });
   } else if (typeof who === 'number' && who % 2 === 0) {
-    const c = TOWN[who % 6], mk = (sd: number): Arm => ({ S: [sd * 78, -544], L1: 118, L2: 116, w: [29, 26, 27], c: c.y, skin: c.sk, hs: 1 });
+    const c = TOWN[who % TOWN.length], mk = (sd: number): Arm => ({ S: [sd * 78, -544], L1: 118, L2: 116, w: [29, 26, 27], c: c.y, skin: c.sk, hs: 1 });
     g = D.townsman({ c, head, Q, back: armSvg(mk(-1), L, -1, handL) + armSvg(mk(1), R, 1, handR), front: '' });
   } else if (!kid) {
-    const c: any = typeof who === 'number' ? TOWN[who % 6] : null, mk = (sd: number): Arm => ({ S: [sd * 62, -532], L1: 116, L2: 114, w: [27, 25, 26], c: c ? c.b : '#7a4632', skin: c ? c.sk : '#a96f49', hs: 0.95 });
+    const c: any = typeof who === 'number' ? TOWN[who % TOWN.length] : null, mk = (sd: number): Arm => ({ S: [sd * 62, -532], L1: 116, L2: 114, w: [27, 25, 26], c: c ? c.b : '#7a4632', skin: c ? c.sk : '#a96f49', hs: 0.95 });
     g = D.noura({ c, head, Q, back: armSvg(mk(-1), L, -1, handL) + armSvg(mk(1), R, 1, handR), front: hold === 'orb' ? D.orb(f) : '' });
   } else {
     const mk = (sd: number): Arm => ({ S: [sd * 38, -290], L1: 72, L2: 74, w: [21, 20, 18], bare: [13, 11, 9], c: D.OR, skin: D.SK, hs: 0.84 }); drop = p.hipY * 0.8;

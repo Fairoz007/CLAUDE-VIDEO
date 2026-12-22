@@ -1,0 +1,118 @@
+bed surf 0 43:the -31
+bed wind 24:it 36:tap -38
+bed wind 43:the 97:they -29
+bed water 59:cold 72:it -30
+bed surf 97:they 561 -29
+hits 1:hand 19:not 24:hand 31:tap 36:tap 40:tap 45:fingers 46:closed 48:is 54:gone 58:boom 67:dry 80:jumped 85:boom 88:crack 90:hit 95:mine 102:tall 108:yes 118:boom 121:hand 124:hundred
+calm 2:before 17:you
+calm 32:baba 35:somebody
+calm 97:they 104:he
+calm 106:later 116:i
+calm 120:jaber 123:train
+quiet 1:there 2:before
+quiet 27:it 30:it
+quiet 31:tap 32:baba
+quiet 36:tap 40:tap
+quiet 65:jaber 67:it
+quiet 87:for 88:then
+quiet 92:but 97:they
+quiet 107:the 109:will
+quiet 125:fast 561
+1:hand rise:-14
+1:looking thunder:-16
+2:pushed wood:-18 splash:-16
+3:bread pop:-22
+3:note whoosh:-26
+4:rowed splash:-18 creak:-20
+4:rowed#1.1 splash:-19 creak:-22
+4:sat wood:-22
+6:sneezed pop:-10 splash:-24
+7:how whoosh:-22
+8:glowing chime:-22
+9:climbed splash:-20
+9:fish pop:-18
+13:turned creak:-20
+18:stopped tight:-18
+19:lifted whoosh:-16 rise:-14
+19:not tight:-12 snap:-18
+21:clear chime:-22
+23:back thunder:-14
+24:hand thunder:-10
+24:came rise:-14
+25:wrapped tight:-18
+26:closed tight:-20
+26:water splash:-28
+30:knocked wood:-14
+31:tap wood:-5
+31:tap#0.55 wood:-5
+31:tap#1.1 wood:-4
+36:tap wood:-4
+40:tap wood:-4
+40:tap#0.5 wood:-3
+41:under creak:-14
+43:stopped tight:-14
+43:hard snap:-18
+44:pillars splash:-8 thunder:-10
+44:one splash:-12
+44:another splash:-12
+45:fingers whoosh:-14
+46:closed hit:-5 thunder:-8
+47:screamed creak:-6 snap:-14
+47:mast creak:-8
+47:rose rise:-12 splash:-12
+47:inside creak:-14
+53:pulled whoosh:-16
+53:hit stamp:-8
+53:went tight:-14
+54:pulled creak:-12
+54:gone whoosh:-14 tight:-14
+58:boom stamp:-3 hit:-8
+58:planks snap:-8 wood:-10
+58:off splash:-16
+59:water splash:-12
+64:bent creak:-12 tight:-14
+64:light rise:-18
+66:hiss splash:-30
+66:falling tight:-20
+69:look splash:-20
+73:rope tight:-18
+77:tied tight:-18
+77:own tight:-18
+80:ran stamp:-20
+80:ran#0.3 stamp:-20
+80:ran#0.6 stamp:-20
+80:jumped whoosh:-8 rise:-14
+81:out whoosh:-10
+81:circle whoosh:-10
+81:shining chime:-18
+82:turned creak:-12
+82:pulling tight:-14
+83:swung whoosh:-7
+83:straight rise:-10
+85:boom stamp:-2 hit:-6
+86:broke snap:-6 splash:-10
+88:pale tight:-14
+88:crack snap:-6 creak:-10
+89:blew whoosh:-8
+89:flour whoosh:-12
+90:fell whoosh:-12
+90:hit splash:-4 stamp:-12
+90:up splash:-10
+92:stretched whoosh:-18
+92:stopped tick:-20
+96:wind whoosh:-16
+102:walking splash:-14
+104:pulled creak:-14 splash:-18
+107:water splash:-28
+117:touched splash:-26
+118:boom stamp:-4 hit:-10
+119:ninetysix whoosh:-18 chime:-18
+120:untied tight:-22
+121:hand tight:-18
+124:knocked wood:-8
+124:hundred wood:-8 thunder:-12
+124:knocks wood:-7
+124:knocks#0.3 wood:-7
+124:knocks#0.55 wood:-6
+124:knocks#0.8 wood:-6
+124:knocks#1 wood:-5

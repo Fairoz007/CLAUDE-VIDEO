@@ -1,0 +1,116 @@
+bed wind 0 8:behind -38
+bed room 8:behind 21:clang -34
+bed wind 21:clang 109:that -37
+bed room 109:that 114:because -32
+bed surf 114:because 557 -28
+hits 1:nobody 18:land 38:crack 40:my 48:closed 52:opened 57:boom 59:landed 68:boom 73:fell 76:do 85:shadow 104:no 110:boom 115:holding
+calm 2:in 17:i
+calm 19:then 33:she
+calm 74:nobody 84:im
+calm 93:he 108:and
+quiet 9:her 18:land
+quiet 25:when 26:a
+quiet 48:her 52:opened
+quiet 64:she 66:there
+quiet 71:it 73:the
+quiet 95:my 97:yes
+quiet 104:no 106:the
+quiet 112:in 114:because
+1:twice pop:-20
+1:nobody wood:-16
+3:flowers chime:-20
+4:list whoosh:-24 snap:-22
+5:crack snap:-18
+6:medal pop:-20
+8:door wood:-22
+8:glowing chime:-22
+8:blanket whoosh:-24
+18:land stamp:-18
+20:cloth whoosh:-24
+20:sock whoosh:-22
+20:pot hammer:-12
+21:clang hammer:-6
+21:clang#0.7 hammer:-6
+21:clang#1.4 hammer:-6
+23:pot hammer:-18
+24:carpets whoosh:-26
+24:copper hammer:-20
+24:oranges pop:-20
+26:ran whoosh:-24
+26:pulled whoosh:-22
+27:fish pop:-20
+27:closed wood:-10
+31:loaf pop:-24
+35:cart creak:-16
+35:heavy creak:-18
+36:block wood:-12
+37:split creak:-14
+38:crack snap:-6 wood:-10
+39:slowly creak:-12
+39:roll creak:-10 rise:-20
+41:down whoosh:-14 wood:-14
+41:faster wood:-14 creak:-16
+42:carpet whoosh:-12 tight:-16
+42:table snap:-10 wood:-10
+42:threw pop:-12 whoosh:-14
+43:jumped whoosh:-16
+43:climbed whoosh:-18
+44:small tick:-20
+45:orange pop:-22
+46:looked whoosh:-24
+48:closed tight:-18
+52:opened rise:-18
+53:kicked hammer:-8 whoosh:-12
+53:ran whoosh:-14
+54:clang hammer:-5
+54:hit hit:-12 snap:-12
+54:fell wood:-10
+56:jumped whoosh:-12
+56:lifted rise:-14
+57:boom stamp:-3 hit:-8
+58:rolled thunder:-14
+58:flew whoosh:-8
+58:turned creak:-14
+58:landed stamp:-10
+59:landed snap:-8 wood:-8
+61:rolling creak:-12 wood:-14
+61:fountain splash:-20
+62:soup pop:-20
+62:fell stamp:-18
+64:stone tight:-22
+65:bounce pop:-14
+68:boom stamp:-6
+68:boom#0.45 stamp:-6
+68:boom#0.9 stamp:-5
+68:boom#1.35 stamp:-5
+68:boom#1.8 stamp:-4
+69:shook thunder:-14
+69:jumped pop:-10
+69:jumped#0.3 pop:-12
+69:rolled pop:-14
+69:wheels pop:-14 wood:-14
+70:slipped whoosh:-12
+70:spun whoosh:-10 creak:-12
+70:slid creak:-12
+70:slower creak:-18
+71:stopped tick:-16
+72:kiss pop:-14
+73:fell snap:-8 wood:-6 hit:-12
+74:juice splash:-22
+76:do pop:-20
+78:carpet tight:-22
+83:juice splash:-24
+85:shadow rise:-18
+86:stepped stamp:-24
+89:coin chime:-14
+89:second chime:-14
+89:third chime:-13
+90:hat pop:-20
+93:knelt whoosh:-24
+101:hands tick:-22
+104:no stamp:-16
+110:boom stamp:-4 hit:-10
+111:ninetyseven whoosh:-18 chime:-18
+112:rope splash:-28 tight:-24
+114:wave tight:-18
+115:holding thunder:-12 rise:-14
