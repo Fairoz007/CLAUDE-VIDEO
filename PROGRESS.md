@@ -27,3 +27,8 @@ Each worker session appends here after a video passes QA (0 glitch frames) and i
 | 21/100 | 01-1500-bahla-jinn-legends | أساطير الجن في عُمان — الجزء 1: بهلاء، مدينة الجن والسحر — Oman's Jinn Legends, Part 1: Bahla | 2026-12-18 |
 | 22/100 | 02-1930-oman-jinn-legends-part-two | أساطير الجن في عُمان — الجزء 2: من هم الجن؟ — Oman's Jinn Legends, Part 2: Who Are the Jinn? | 2026-12-19 |
 | 23/100 | 03-2200-october-war-1973 | حرب أكتوبر 1973: لماذا يحتفل الطرفان بالنصر؟ | The 1973 October War: Why Both Sides Claim Victory |
+
+## Dr. Sheikh (separate English series; not counted in the Story Beyond numbers)
+| Episode | Folder | Title | Date |
+|---|---|---|---|
+| 1/100 | dr-sheikh/last-heartbeat/episodes/ep001 | The Sea That Stopped (12:31) + 12 vertical Shorts | 2026-12-22 |
