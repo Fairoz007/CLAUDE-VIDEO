@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "hook": "He gave them half",
+  "a": 1,
+  "b": 11
+ },
+ {
+  "n": 2,
+  "hook": "Nobody asked him to walk with them",
+  "a": 12,
+  "b": 20
+ },
+ {
+  "n": 3,
+  "hook": "A sound like a mosquito",
+  "a": 21,
+  "b": 27
+ },
+ {
+  "n": 4,
+  "hook": "The girl in the tree",
+  "a": 28,
+  "b": 37
+ },
+ {
+  "n": 5,
+  "hook": "What did you do?",
+  "a": 38,
+  "b": 46
+ },
+ {
+  "n": 6,
+  "hook": "I have thirty arrows",
+  "a": 47,
+  "b": 53
+ },
+ {
+  "n": 7,
+  "hook": "He walks through the arrows",
+  "a": 54,
+  "b": 63
+ },
+ {
+  "n": 8,
+  "hook": "I can't miss",
+  "a": 64,
+  "b": 71
+ },
+ {
+  "n": 9,
+  "hook": "She has a Gift",
+  "a": 72,
+  "b": 79
+ },
+ {
+  "n": 10,
+  "hook": "She missed!",
+  "a": 80,
+  "b": 90
+ },
+ {
+  "n": 11,
+  "hook": "I came here to shoot you",
+  "a": 91,
+  "b": 98
+ },
+ {
+  "n": 12,
+  "hook": "I'm staying to watch him",
+  "a": 99,
+  "b": 116
+ }
+]

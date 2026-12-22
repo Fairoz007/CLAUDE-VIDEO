@@ -1,0 +1,186 @@
+{
+ "score": {
+  "hits": [
+   "1:three",
+   "12:they",
+   "24:something",
+   "45:draw",
+   "54:first",
+   "64:something",
+   "87:arrow",
+   "99:they",
+   "109:that",
+   "116:again"
+  ],
+  "calm": [
+   [
+    "14:layan",
+    "20:who"
+   ],
+   [
+    "92:he",
+    "98:annoying"
+   ],
+   [
+    "109:that",
+    "113:again"
+   ]
+  ],
+  "quiet": [
+   [
+    "44:wont",
+    "46:bag"
+   ],
+   [
+    "79:he",
+    "83:half"
+   ],
+   [
+    "115:he",
+    "116:closer"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:three",
+   "to": "20:who",
+   "db": -38.0
+  },
+  {
+   "name": "wind",
+   "from": "21:by",
+   "to": "90:it",
+   "db": -36.0
+  },
+  {
+   "name": "wind",
+   "from": "91:she",
+   "to": "116:closer",
+   "db": -38.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wood",
+   "at": "24:hit",
+   "db": -5.0
+  },
+  {
+   "name": "wood",
+   "at": "26:landed",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "54:first",
+   "db": -12.0
+  },
+  {
+   "name": "wood",
+   "at": "54:pinned",
+   "db": -5.0
+  },
+  {
+   "name": "snap",
+   "at": "56:tore",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "57:through",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "60:three",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "60:four",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "60:five",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "60:fast",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "60:shoulder",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "60:knee",
+   "db": -14.0
+  },
+  {
+   "name": "chime",
+   "at": "65:spark",
+   "db": -18.0
+  },
+  {
+   "name": "whoosh",
+   "at": "66:shot",
+   "db": -12.0
+  },
+  {
+   "name": "whoosh",
+   "at": "66:down",
+   "db": -14.0
+  },
+  {
+   "name": "snap",
+   "at": "68:cut",
+   "db": -10.0
+  },
+  {
+   "name": "creak",
+   "at": "81:creaking",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "86:go",
+   "db": -10.0
+  },
+  {
+   "name": "wood",
+   "at": "87:tree",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "87:pop",
+   "db": -6.0
+  },
+  {
+   "name": "stamp",
+   "at": "101:boom",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "102:eightyone",
+   "db": -14.0
+  },
+  {
+   "name": "snap",
+   "at": "114:snapped",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "116:again",
+   "db": -7.0
+  }
+ ]
+}

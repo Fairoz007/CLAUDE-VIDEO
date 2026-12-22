@@ -1,0 +1,34 @@
+bed wind 1:three 20:who -38
+bed wind 21:by 90:it -36
+bed wind 91:she 116:closer -38
+hits 1:three 12:they 24:something 45:draw 54:first 64:something 87:arrow 99:they 109:that 116:again
+quiet 44:wont 46:bag
+quiet 79:he 83:half
+quiet 115:he 116:closer
+calm 14:layan 20:who
+calm 92:he 98:annoying
+calm 109:that 113:again
+24:hit wood:-5
+26:landed wood:-5
+54:first whoosh:-12
+54:pinned wood:-5
+56:tore snap:-14
+57:through whoosh:-10
+60:three whoosh:-14
+60:four whoosh:-14
+60:five whoosh:-14
+60:fast whoosh:-14
+60:shoulder whoosh:-14
+60:knee whoosh:-14
+65:spark chime:-18
+66:shot whoosh:-12
+66:down whoosh:-14
+68:cut snap:-10
+81:creaking creak:-14
+86:go whoosh:-10
+87:tree wood:-6
+87:pop pop:-6
+101:boom stamp:-10
+102:eightyone snap:-14
+114:snapped snap:-8
+116:again snap:-7

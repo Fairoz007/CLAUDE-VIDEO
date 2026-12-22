@@ -1,0 +1,29 @@
+bed wind 1:for 9:spoon -40
+bed wind 64:and 92:be -36
+hits 1:nobody 10:they 25:friends 33:i 53:captain 56:after 75:she 93:the 103:and 110:somebody
+quiet 35:she 37:twenty
+quiet 50:she 51:nose
+quiet 87:and 91:time
+quiet 102:she 109:out
+calm 15:zahra 24:window
+calm 59:even 63:anything
+calm 64:and 92:be
+12:break snap:-12
+26:not creak:-10
+28:grape pop:-16
+35:down wood:-10
+49:spat pop:-16
+51:kissed pop:-8
+53:flat stamp:-2
+54:jumped wood:-8
+55:shout rise:-12
+58:ouch pop:-14
+94:boom stamp:-10
+95:eighty snap:-14
+96:birds whoosh:-14
+99:jumped whoosh:-14
+110:walked tick:-10
+110:softly tick:-10
+110:pair tick:-10
+110:feet tick:-10
+110:noise tick:-9

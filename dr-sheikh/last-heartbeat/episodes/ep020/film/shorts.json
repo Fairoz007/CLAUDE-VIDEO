@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "hook": "The dunes came home",
+  "a": 1,
+  "b": 9
+ },
+ {
+  "n": 2,
+  "hook": "The camel has a chair",
+  "a": 10,
+  "b": 14
+ },
+ {
+  "n": 3,
+  "hook": "He always turns his head",
+  "a": 15,
+  "b": 24
+ },
+ {
+  "n": 4,
+  "hook": "Who can beat the captain?",
+  "a": 25,
+  "b": 33
+ },
+ {
+  "n": 5,
+  "hook": "You left the lamp on",
+  "a": 34,
+  "b": 45
+ },
+ {
+  "n": 6,
+  "hook": "One kiss",
+  "a": 46,
+  "b": 55
+ },
+ {
+  "n": 7,
+  "hook": "On top of his feet",
+  "a": 56,
+  "b": 63
+ },
+ {
+  "n": 8,
+  "hook": "His other side",
+  "a": 64,
+  "b": 74
+ },
+ {
+  "n": 9,
+  "hook": "What if it was you?",
+  "a": 75,
+  "b": 84
+ },
+ {
+  "n": 10,
+  "hook": "Five words",
+  "a": 85,
+  "b": 92
+ },
+ {
+  "n": 11,
+  "hook": "Eighty is a lot",
+  "a": 93,
+  "b": 100
+ },
+ {
+  "n": 12,
+  "hook": "There was no stamp",
+  "a": 101,
+  "b": 110
+ }
+]

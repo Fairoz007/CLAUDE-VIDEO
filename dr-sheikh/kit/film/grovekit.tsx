@@ -1,0 +1,29 @@
+// Episode 19 on: the olive trees under the city, Zahra the archer, her bow and arrows, the lit window across the roofs.
+import React from 'react';
+import { clamp, lerp, mix, rnd } from '../engine/core';
+import { EMO } from '../engine/acting';
+import { L } from '../engine/stage';
+import { Fig, Glow, Raw } from './epkit';
+import { Nabda } from './lhkit';
+import { GOLD } from './dunekit';
+import { Desert } from './ironkit';
+import { Tn } from './actkit';
+// @ts-ignore
+import * as D from './lhdesign';
+export const LATE: any = { ...GOLD, sand: '#a8864a', rim: '#ffe08a' };
+/** an olive tree, foot at 0,0. h = height of the trunk */
+export const tree = (sd = 1, h = 330, f = 0) => { const blob = (x: number, y: number, r: number, c: string) => D.cloth(`M${x - r},${y + r * 0.25} C${x - r * 1.25},${y - r * 0.35} ${x - r * 0.75},${y - r * 0.95} ${x - r * 0.25},${y - r * 0.8} C${x},${y - r * 1.15} ${x + r * 0.65},${y - r} ${x + r * 0.75},${y - r * 0.5} C${x + r * 1.25},${y - r * 0.3} ${x + r * 1.15},${y + r * 0.35} ${x + r * 0.7},${y + r * 0.45} C${x + r * 0.3},${y + r * 0.8} ${x - r * 0.6},${y + r * 0.75} ${x - r},${y + r * 0.25} Z`, c) + Array.from({ length: 9 }, (_, i) => { const a = i * 2.4 + sd, q = r * 0.62 * Math.sqrt((i + 1) / 9); return `<path d="M${x + Math.cos(a) * q},${y - r * 0.15 + Math.sin(a) * q * 0.7} q14,-12 28,-4" stroke="${i % 2 ? '#c8d0a0' : '#4a6a4a'}" stroke-width="6" fill="none" stroke-linecap="round"/>`; }).join(''), w = Math.sin(f / 40 + sd) * 6;
+  return D.cloth(`M-70,10 C-40,-40 -54,-${h * 0.4} -34,-${h * 0.6} C-60,-${h * 0.8} -120,-${h * 0.9} -150,-${h * 1.1} L-116,-${h * 1.16} C-80,-${h} -30,-${h * 0.9} -6,-${h * 0.8} C20,-${h * 0.95} 80,-${h} 110,-${h * 1.2} L144,-${h * 1.12} C110,-${h * 0.9} 50,-${h * 0.75} 32,-${h * 0.56} C40,-${h * 0.3} 40,-40 80,10 Q0,24 -70,10 Z`, '#7a5a44', `M-20,-10 C-6,-${h * 0.2} -20,-${h * 0.4} -6,-${h * 0.6} M20,-20 C8,-${h * 0.2} 14,-${h * 0.36} 8,-${h * 0.5}`) + D.T(w, 0, 1, blob(-150, -h * 1.25, 130, '#6a8a5c') + blob(150, -h * 1.3, 140, '#6a8a5c') + blob(0, -h * 1.5, 170, '#86a470')); };
+/** the grove: a row of trees behind, the city far off */
+export const Grove: React.FC<{ f: number; mood?: any; city?: boolean; X?: number; children?: React.ReactNode }> = ({ f, mood = LATE, city = true, X = 0, children }) => <Desert f={f} mood={mood} sun>{city && <g opacity={0.75}><Nabda y={0} s={0.5} c={mood.far} f={f} seed={12} w={3600} lit /></g>}<Raw d={() => [-6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6].map((i) => D.T(i * 470 + 120 - ((X * 0.6) % 470), 20 + (Math.abs(i) % 2) * 16, 0.85, tree(((i % 2) + 2) % 2 + 1, 300, f))).join('')} />{children}</Desert>;
+/** an arrow, point at 0,0, pointing left (r turns it) */
+export const arrow = () => D.line('M4,0 H190', '#c89a5a', 9) + D.cloth('M-6,0 L26,-13 L20,0 L26,13 Z', '#c9d0dc', '') + D.cloth('M150,-3 L176,-24 H214 L194,-2 Z', '#3fae5a', '') + D.cloth('M150,3 L176,24 H214 L194,2 Z', '#2f8a4a', '');
+/** arrow stuck in the ground at 0,0 */
+export const Stuck: React.FC<{ f: number; x: number; y: number; t?: number; s?: number; r?: number }> = ({ f, x, y, t = -99, s = 1, r = -62 }) => { const k = f - t; return k < 0 ? null : <Raw x={x} y={y} s={s} r={r + Math.sin(k * 1.9) * 9 * Math.exp(-k / 14)} d={arrow} />; };
+export const ZC = { y: '#2f8a4a', b: '#8a5a34', sk: '#a06a44', hc: '#24130e' };
+/** Zahra facing left. aim 0..1 = bow up, dr 0..1 = string pulled, nock = arrow on the string */
+export const Zah: React.FC<any> = ({ f, x = 0, y = 110, s = 1, aim = 0, dr = 0, nock = true, up = 0, o = {}, bow = true, eyes = 0 }) => { const lx = lerp(-90, -150, aim), ly = lerp(-130, -330 - up * 90, aim), pull = dr * 104, rx = aim > 0.4 ? lx + 22 + pull : 84, ry = aim > 0.4 ? ly + 4 : -140, ang = lerp(-24, up * 40, aim); return <g><Tn f={f} n={33} x={x} y={y} s={s} o={{ ...EMO.determined, browUp: -3, browIn: 6, smile: -0.1, open: 0, lids: 0.1, turn: -0.4, eyeX: -0.8, lhx: lx, lhy: ly, rhx: rx, rhy: ry, ...o, c: ZC }} />{bow && <g transform={`translate(${x + lx * s},${y + ly * s}) rotate(${ang}) scale(${s})`}><Raw d={() => `<path d="M44,-190 L${22 + pull},0 L44,190" stroke="#fff4dc" stroke-width="4" fill="none"/>` + D.line('M44,-190 C-10,-150 -14,-60 -6,0 C-14,60 -10,150 44,190', '#8a4a24', 14) + D.line('M-7,-26 V26', '#3fae5a', 16)} />{nock && aim > 0.4 && <Raw x={-172 + pull} y={0} d={arrow} />}</g>}{eyes > 0 && <Glow x={x - 8 * s} y={y - 412 * s} r={120} color="#FFD84A" o={0.7 * eyes} />}</g>; };
+/** an arrow in flight from x0,y0 to x1,y1 in 5 frames after t */
+export const Shot: React.FC<{ f: number; t: number; x0: number; y0: number; x1: number; y1: number; d?: number }> = ({ f, t, x0, y0, x1, y1, d = 5 }) => { const q = (f - t) / d; if (q < 0 || q > 1) return null; const x = lerp(x0, x1, q), y = lerp(y0, y1, q); return <g><path d={`M${x + 180},${y} L${lerp(x, x0, 0.7) + 180},${lerp(y, y0, 0.7)}`} stroke="#fff4c8" strokeWidth={9} opacity={0.6} /><Raw x={x} y={y} r={(Math.atan2(y1 - y0, x1 - x0) * 180) / Math.PI - 180} d={arrow} /></g>; };
+/** a tall house wall at night with one lit window, a man inside */
+export const LitWin: React.FC<{ f: number; x?: number; y?: number; s?: number; children?: React.ReactNode }> = ({ f, x = 0, y = 0, s = 1, children }) => <g transform={`translate(${x},${y}) scale(${s})`}><Raw d={() => D.cloth('M-330,900 V-560 H330 V900 Z', '#5a5e9a', 'M-300,-400 H-190 M200,-420 H310 M-310,60 H-200 M190,100 H300') + D.cloth('M-360,-556 H360 V-610 H-360 Z', '#6a70b0', '')} /><Glow x={0} y={-150} r={420} color="#FFC060" o={0.4 + 0.04 * Math.sin(f / 9)} /><clipPath id="lwin"><path d="M-160,40 V-260 Q0,-400 160,-260 V40 Z" /></clipPath><Raw d={() => D.cloth('M-160,40 V-260 Q0,-400 160,-260 V40 Z', '#ffd27a', '')} /><g clipPath="url(#lwin)">{children}</g><Raw d={() => D.line('M-160,40 V-260 Q0,-400 160,-260 V40', '#3a3060', 16) + D.cloth('M-190,30 H190 V66 H-190 Z', '#7a80c0', '')} /></g>;
