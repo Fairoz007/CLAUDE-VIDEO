@@ -7,8 +7,9 @@ export const LN = '#24103a';
 const st = { stroke: LN, strokeWidth: 4, strokeLinejoin: 'round' as const };
 
 export type Mood = { top: string; mid: string; low: string; sun: string; far: string; wall: string; sand: string; rim: string };
-export const M: Record<'sunset' | 'night' | 'grey' | 'salt', Mood> = {
+export const M: Record<'dusk' | 'sunset' | 'night' | 'grey' | 'salt', Mood> = {
   sunset: { top: '#2B2A78', mid: '#E0577A', low: '#FFC062', sun: '#FFF0B0', far: '#A8527E', wall: '#F0B45A', sand: '#E8A860', rim: '#FFE6A0' },
+  dusk: { top: '#1D1C62', mid: '#8E4690', low: '#FFA070', sun: '#FFE3A0', far: '#6A3C78', wall: '#C98055', sand: '#C08B70', rim: '#FFD2A0' },
   night: { top: '#0A1240', mid: '#1F4A8E', low: '#4FB6B8', sun: '#FFF7D6', far: '#24427E', wall: '#C98E58', sand: '#8E7C8E', rim: '#BFE9FF' },
   grey: { top: '#2A2C3A', mid: '#5E6272', low: '#A6A6AC', sun: '#D8D6D0', far: '#6A6C78', wall: '#8E8C8C', sand: '#8A8684', rim: '#D8D8DC' },
   salt: { top: '#3E7CC8', mid: '#9CD3F0', low: '#FFD9E6', sun: '#FFFFFF', far: '#E3EAF6', wall: '#FFFFFF', sand: '#F6EAF0', rim: '#FFFFFF' },
@@ -70,10 +71,10 @@ export const SandMan: React.FC<{ x: number; y: number; s?: number; f: number; se
 /** salt crystals growing: g 0..1 */
 export const Crystals: React.FC<{ x: number; y: number; g: number; n?: number; w?: number; h?: number; seed?: number }> = ({ x, y, g, n = 9, w = 700, h = 420, seed = 1 }) => <g transform={`translate(${x},${y})`}>{Array.from({ length: n }, (_, i) => { const q = clamp(g * 1.8 - rnd(seed + i) * 0.8), u = E.back(q), px = ((i + 0.5) / n - 0.5) * w, hh = h * (0.45 + rnd(seed + i * 3) * 0.6), ww = 34 + rnd(i + seed) * 30; return q <= 0 ? null : <g key={i} transform={`translate(${px},0) rotate(${(px / w) * 50}) scale(${u})`}><path d={`M${-ww},20 L${-ww * 0.7},${-hh * 0.7} L0,${-hh} L${ww * 0.8},${-hh * 0.62} L${ww},20 Z`} fill={i % 3 ? '#F4FBFF' : '#FFC9DC'} stroke="#7C8FC4" strokeWidth={4} strokeLinejoin="round" /><path d={`M${ww * 0.1},20 L0,${-hh} L${ww * 0.8},${-hh * 0.62} L${ww},20 Z`} fill="#9CB6EA" opacity={0.45} /><path d={`M${-ww * 0.5},-10 L${-ww * 0.4},${-hh * 0.66}`} stroke="#fff" strokeWidth={7} opacity={0.9} strokeLinecap="round" /></g>; })}</g>;
 /** lamp ring + spiral stair of the Heart-Well, seen from above; out = how many of 100 are dark */
-export const Well: React.FC<{ f: number; out: number }> = ({ f, out }) => { const { W, H } = useStage(); return <><rect width={W} height={H} fill="#0C1238" /><L>
+export const Well: React.FC<{ f: number; out: number; bend?: number }> = ({ f, out, bend = 0 }) => { const { W, H } = useStage(); return <><rect width={W} height={H} fill="#0C1238" /><L>
   {Array.from({ length: 9 }, (_, i) => { const r = 1500 * Math.pow(0.73, i); return <g key={i} transform={`rotate(${f * 0.12 + i * 9})`}><circle r={r} fill={mix('#3A55A8', '#070A24', i / 8.5)} stroke="#0A0E2E" strokeWidth={r * 0.02} />{Array.from({ length: 36 }, (_, j) => <path key={j} d={`M${Math.cos((j / 36) * 6.283) * r * 0.99},${Math.sin((j / 36) * 6.283) * r * 0.99} L${Math.cos((j / 36) * 6.283 + 0.05) * r * 0.74},${Math.sin((j / 36) * 6.283 + 0.05) * r * 0.74}`} stroke="#0A0E2E" strokeWidth={r * 0.012} opacity={0.75} />)}</g>; })}
   <Glow x={0} y={0} r={620} color="#FFB04A" o={0.75} />
-  {Array.from({ length: 100 }, (_, i) => { const a = (i / 100) * 6.283 - 1.57, r = i % 2 ? 385 : 335, on = i >= out, q = 1 + 0.25 * Math.sin(f / 4 + i * 2); return <g key={i} transform={`translate(${Math.cos(a) * r},${Math.sin(a) * r})`}>{on ? <><circle r={21 * q} fill="#FF9A2E" opacity={0.35} /><path d={`M0,${-19 * q} C11,-4 9,10 0,10 C-9,10 -11,-4 0,${-19 * q} Z`} fill="#FFE27A" stroke="#FF8A1E" strokeWidth={3} /></> : <circle r={7} fill="#2A2F5E" />}</g>; })}
+  {Array.from({ length: 100 }, (_, i) => { const a = (i / 100) * 6.283 - 1.57, r = i % 2 ? 385 : 335, on = i >= out, q = 1 + 0.25 * Math.sin(f / 4 + i * 2); return <g key={i} transform={`translate(${Math.cos(a) * r},${Math.sin(a) * r})${!i && bend ? ` rotate(${bend * 80}) scale(${1 + 0.5 * bend},${1.6 - bend * 0.9})` : ''}`}>{on ? <><circle r={21 * q} fill="#FF9A2E" opacity={0.35} /><path d={`M0,${-19 * q} C11,-4 9,10 0,10 C-9,10 -11,-4 0,${-19 * q} Z`} fill="#FFE27A" stroke="#FF8A1E" strokeWidth={3} /></> : <circle r={7} fill="#2A2F5E" />}</g>; })}
   <circle r={210} fill="#04061A" opacity={0.72} /></L></>; };
 /** the Echo: a tall robe of flowing grey sand with no face. reach 0..1 = its small hand comes forward */
 export const Echo: React.FC<{ x: number; y: number; s?: number; f: number; reach?: number; rise?: number; tilt?: number }> = ({ x, y, s = 1, f, reach = 0, rise = 1, tilt = 0 }) => {

@@ -3,6 +3,7 @@
 Sound of the series: a low bowed drone in D, a men's-hum pad, big frame drums, a plucked oud motif of four notes
 (D - Eb - F# - D: "the cord"), and a slow riser before each hit. project.json may hold
   "score": {"hits": [2.0, "7:sheikh"], "calm": [[13, 15]]}   hits = drum + brass-like swell; calm = drums rest.
+  "quiet": [[a, b]] = the music fades out completely there (long episodes need silence); the oud changes its tune every 45 s.
 Also writes sfx/snap.wav (a string snapping) and sfx/tight.wav (a cord pulled tight, deep creak)."""
 import json, os, re, sys, wave
 import numpy as np
@@ -12,7 +13,7 @@ def when(x):
     if isinstance(x, (int, float)): return float(x)
     a, w, *k = x.split(':'); k = int(k[0]) if k else 0
     return [y['s'] for p in TL['parts'] if p['n'] == int(a) for y in p['words'] if y['w'] == re.sub('[^a-z0-9]', '', w.lower())][k]
-hits = [when(h) for h in cfg.get('hits', [])]; calm = [(when(a), when(b)) for a, b in cfg.get('calm', [])]
+hits = [when(h) for h in cfg.get('hits', [])]; calm = [(when(a), when(b)) for a, b in cfg.get('calm', [])]; quiet = [(when(a), when(b)) for a, b in cfg.get('quiet', [])]
 out = np.zeros((n, 2)); hz = lambda st: 73.416 * 2 ** (st / 12)          # D2
 def add(x, at, g=1.0, pan=0.0):
     a = int(at * SR); a0 = max(0, a); b = min(n, a + len(x))
@@ -47,9 +48,10 @@ for b in range(int(D / beat)):
     if b % 4 == 0: add(drum(True), x, 0.42 * grow)
     if b % 4 in (2, 3) or (b % 8 == 5): add(drum(False), x, 0.2 * grow, 0.25 if b % 2 else -0.25)
     if b % 4 == 3: add(drum(False), x + beat / 2, 0.15 * grow, -0.3)
-motif = [(0, 24), (1, 25), (2, 28), (3.5, 24), (6, 22), (7, 24)]
+motifs = [[(0, 24), (1, 25), (2, 28), (3.5, 24), (6, 22), (7, 24)], [(0, 31), (1.5, 30), (2, 28), (4, 25), (5, 28), (6, 24)], [(0, 24), (2, 19), (3, 22), (4, 24), (6, 25), (6.5, 24)], [(0, 28), (1, 30), (2, 31), (3, 33), (4, 31), (6, 28), (7, 25)]]
 for k in range(int(D / (8 * beat)) + 1):
-    for off, st in motif:
+    if k % 8 == 7: continue                                               # the oud takes a breath
+    for off, st in motifs[(k // 8) % 4 if D > 90 else 0]:
         x = (k * 8 + off) * beat + beat
         if x < D - 3: add(pluck(hz(st)), x, 0.2, 0.2); add(pluck(hz(st - 12)), x + 0.02, 0.13, -0.25)
 for h in hits:                                                            # riser, then the big drum and a low brass chord
@@ -57,6 +59,7 @@ for h in hits:                                                            # rise
     m = int(2.6 * SR); tt = np.arange(m) / SR; e = np.minimum(1, tt / 0.05) * np.exp(-tt * 1.1)
     for st in (-12, 0, 7, 12): add(np.tanh(tone(hz(st), m, 10) * 1.3) * e, h, 0.13)
 fade = np.ones(n); fade[:SR // 4] = np.linspace(0, 1, SR // 4); fade[-2 * SR:] = np.linspace(1, 0, 2 * SR); out *= fade[:, None]
+for a, b in quiet: out *= (1 - np.clip(np.minimum((t - a) / 0.5, (b - t) / 1.2), 0, 1))[:, None]
 wet = np.zeros_like(out)                                                  # a large stone room
 for d, g in ((0.061, .3), (0.113, .24), (0.187, .2), (0.291, .15), (0.433, .1), (0.61, .07)): k = int(d * SR); wet[k:] += out[:-k, ::-1] * g
 def save(p, x):

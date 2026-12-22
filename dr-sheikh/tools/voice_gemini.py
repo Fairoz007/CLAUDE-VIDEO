@@ -112,7 +112,7 @@ def main():
             if not f.exists(): b, m = ask(text, v); f.write_bytes(b); print(f'  {who}: {len(b) / 48000:.1f} s from {m}')
             raw = tight(f.read_bytes(), tempo); ok = f.with_suffix('.ok').exists() or heard(raw, text); T = align(raw, [x['text'] for x in xs]) if ok else None
             if T: f.with_suffix('.ok').touch(); break
-            print(f'  {who}: audio does not match the text, asking again'); f.rename(f.with_suffix(f'.bad{t}'))
+            print(f'  {who}: audio does not match the text, asking again'); f.with_suffix('.ok').unlink(missing_ok=True); f.rename(f.with_suffix(f'.bad{t}'))
         if not T: sys.exit(f'{who}: could not align')
         pcm = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', 'loudnorm=I=-18:TP=-2,' + FX.get(v.get('fx'), 'anull'), '-ar', '48000', '-ac', '1', '-f', 's16le', '-'], input=raw, capture_output=True, check=True).stdout, '<i2').astype('f4')
         total = len(raw) / 48000
