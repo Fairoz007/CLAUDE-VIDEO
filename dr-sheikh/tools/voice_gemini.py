@@ -13,8 +13,9 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]; HERE = pathlib.Path(__file__
 V = json.loads((HERE / 'voices.json').read_text()); SR = 48000
 MODELS = ['gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts']   # 3.8-flash-tts reads the style note aloud: do not use it
 FX = {'mask': 'bass=g=3:f=140,aecho=0.9:0.5:16|29:0.24|0.14', 'sky': 'bass=g=4:f=120,aecho=0.85:0.7:90|210|380:0.4|0.28|0.16'}
+NAME = 'شيخ'                                                          # how Bill reads "Sheikh": the Arabic word itself
 GAP, SCENE_GAP, LEAD, TAIL = 0.26, 0.9, 0.15, 2.7
-SAY = {'nabda': 'N AA B D AH', 'unpicks': 'AH N P IH K S', 'najmara': 'N AH JH M AA R AH', 'layan': 'L EY AA N', 'bilal': 'B IH L AA L', "bilal's": 'B IH L AA L Z', 'sheikh': 'SH EY K', "sheikh's": 'SH EY K S', 'unstrung': 'AH N S T R AH NG', 'dr': 'D AA K T ER', 'harun': 'HH AA R UW N', 'thurayya': 'TH UH R AY AH', 'faris': 'F AA R IH S'}
+SAY = {'headcloths': 'HH EH D K L AO TH S', 'heartwell': 'HH AA R T W EH L', 'ninetynine': 'N AY N T IY N AY N', "layan's": 'L EY AA N Z', "salim's": 'S AH L IY M Z', 'salim': 'S AH L IY M', 'nabda': 'N AA B D AH', 'unpicks': 'AH N P IH K S', 'najmara': 'N AH JH M AA R AH', 'layan': 'L EY AA N', 'bilal': 'B IH L AA L', "bilal's": 'B IH L AA L Z', 'sheikh': 'SH EY K', "sheikh's": 'SH EY K S', 'unstrung': 'AH N S T R AH NG', 'dr': 'D AA K T ER', 'harun': 'HH AA R UW N', 'thurayya': 'TH UH R AY AH', 'faris': 'F AA R IH S'}
 norm = lambda w: re.sub(r'[^a-z0-9]', '', w.lower()); spoken = lambda w: re.sub(r"[^a-z0-9']", '', w.lower()).strip("'")
 
 def lines(md, short=None):
@@ -31,9 +32,13 @@ def lines(md, short=None):
 
 def ask(text, v):
     if v.get('engine') == 'elevenlabs':                                   # the proxy adds the key; counts against the monthly characters
-        r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{v['id']}?output_format=pcm_24000", json.dumps({'text': text, 'model_id': 'eleven_multilingual_v2', 'voice_settings': v['settings']}).encode(), {'xi-api-key': 'proxy', 'Content-Type': 'application/json'})
-        try: return urllib.request.urlopen(r, timeout=200).read(), f'ElevenLabs, {len(text)} characters'
-        except urllib.error.HTTPError as e: sys.exit(f'ElevenLabs HTTP {e.code}: {e.read().decode()[:300]}')
+        r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{v['id']}?output_format=pcm_24000", json.dumps({'text': re.sub(r'\bSheikh\b', NAME, text), 'model_id': 'eleven_multilingual_v2', 'voice_settings': v['settings']}).encode(), {'xi-api-key': 'proxy', 'Content-Type': 'application/json'})
+        for t in range(8):
+            try: return urllib.request.urlopen(r, timeout=200).read(), f'ElevenLabs, {len(text)} characters'
+            except urllib.error.HTTPError as e:
+                if e.code == 429: time.sleep(8); continue                      # two at a time on the free plan
+                sys.exit(f'ElevenLabs HTTP {e.code}: {e.read().decode()[:300]}')
+        sys.exit('ElevenLabs stayed busy')
     key = (pathlib.Path.home() / '.config/story-beyond/gemini_key').read_text().strip()
     body = json.dumps({'contents': [{'role': 'user', 'parts': [{'text': f"Say {v['style']}:\n{text}"}]}],
         'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': v['voice']}}}}}).encode()
@@ -97,12 +102,12 @@ def main():
     print(len(req), 'requests:', [(w, sum(len(x['text'].split()) for x in xs)) for w, xs in req])
     if '--dry-run' in sys.argv: return
     def first(r):                                                          # record and check all characters side by side
-        v = V[r[0]]; text = '\n\n'.join(x['text'] for x in r[1]); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text] + ([v['settings']] if 'settings' in v else [])).encode()).hexdigest()[:14] + '.pcm')
+        v = V[r[0]]; text = '\n\n'.join(x['text'] for x in r[1]); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text] + ([v['settings'], NAME if 'Sheikh' in text else ''] if 'settings' in v else [])).encode()).hexdigest()[:14] + '.pcm')
         if not f.exists(): b, m = ask(text, v); f.write_bytes(b); print(f'  {r[0]}: {len(b) / 48000:.1f} s from {m}')
         if not f.with_suffix('.ok').exists() and heard(f.read_bytes(), text): f.with_suffix('.ok').touch()
     with ThreadPoolExecutor(4) as ex: list(ex.map(first, req))
     for who, xs in req:
-        v = V[who]; text = '\n\n'.join(x['text'] for x in xs); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text] + ([v['settings']] if 'settings' in v else [])).encode()).hexdigest()[:14] + '.pcm')
+        v = V[who]; text = '\n\n'.join(x['text'] for x in xs); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text] + ([v['settings'], NAME if 'Sheikh' in text else ''] if 'settings' in v else [])).encode()).hexdigest()[:14] + '.pcm')
         for t in range(2):
             if not f.exists(): b, m = ask(text, v); f.write_bytes(b); print(f'  {who}: {len(b) / 48000:.1f} s from {m}')
             raw = tight(f.read_bytes(), tempo); ok = f.with_suffix('.ok').exists() or heard(raw, text); T = align(raw, [x['text'] for x in xs]) if ok else None
