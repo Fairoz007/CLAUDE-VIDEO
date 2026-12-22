@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "hook": "He ate eleven chickens",
+  "a": 1,
+  "b": 8
+ },
+ {
+  "n": 2,
+  "hook": "A horse can't move him",
+  "a": 9,
+  "b": 17
+ },
+ {
+  "n": 3,
+  "hook": "Every gift has a price",
+  "a": 18,
+  "b": 28
+ },
+ {
+  "n": 4,
+  "hook": "He is still hungry",
+  "a": 29,
+  "b": 38
+ },
+ {
+  "n": 5,
+  "hook": "Thirty thieves in the dark",
+  "a": 39,
+  "b": 49
+ },
+ {
+  "n": 6,
+  "hook": "Not one step!",
+  "a": 50,
+  "b": 58
+ },
+ {
+  "n": 7,
+  "hook": "What are you? Hungry.",
+  "a": 59,
+  "b": 66
+ },
+ {
+  "n": 8,
+  "hook": "One bite and he is strong",
+  "a": 67,
+  "b": 73
+ },
+ {
+  "n": 9,
+  "hook": "Thirty hearts, too fast",
+  "a": 74,
+  "b": 81
+ },
+ {
+  "n": 10,
+  "hook": "Children first",
+  "a": 82,
+  "b": 92
+ },
+ {
+  "n": 11,
+  "hook": "The boy who shared his bread",
+  "a": 93,
+  "b": 98
+ },
+ {
+  "n": 12,
+  "hook": "The hills were running",
+  "a": 99,
+  "b": 119
+ }
+]

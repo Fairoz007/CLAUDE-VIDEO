@@ -1,0 +1,130 @@
+bed wind 1:there 16:nobody -36
+bed room 16:nobody 104:all -31
+bed wind 104:all 113:it -34
+bed room 112:and 641 -34
+hits 13:turned 28:broken 34:bed 35:up 38:pointed 41:jumped 42:landed 44:swung 48:four 52:boom 58:out 66:jumped 67:both 96:touch 110:boom 113:cook
+calm 15:hello 32:then
+calm 69:behind 95:she
+calm 104:all 109:the
+quiet 11:there 12:she
+quiet 32:then 35:very
+quiet 59:it 62:she
+quiet 82:it 85:you
+quiet 92:and 94:dr
+quiet 101:which 103:and
+1:hundred rise:-20
+4:soup pop:-26
+5:midnight chime:-22
+6:halt hit:-16
+9:half snap:-22
+11:cold creak:-26
+11:foot stamp:-24
+12:tap wood:-18
+13:dust whoosh:-24
+13:wall creak:-12
+13:turned hit:-14
+13:hinge creak:-14
+14:air whoosh:-20
+16:lamp chime:-26
+17:longest rise:-20
+18:ten tick:-22
+18:twenty tick:-22
+18:stopped tick:-22
+19:cup tick:-22
+20:hospital chime:-20
+21:touched tick:-24
+22:colour whoosh:-26
+24:voice whoosh:-26
+25:wooden wood:-22
+27:one tick:-22
+27:two tick:-22
+27:three tick:-22
+28:pressed creak:-20
+28:broken snap:-12
+32:behind stamp:-22
+32:sandals stamp:-22
+33:flat stamp:-22
+34:bed rise:-16
+35:slowly creak:-18
+35:up whoosh:-14
+36:running whoosh:-26
+37:arm creak:-20
+38:pointed hit:-14
+41:jumped whoosh:-10
+42:rolled whoosh:-16
+42:landed hit:-8
+42:broke wood:-10
+43:hit stamp:-14
+43:stayed pop:-16
+44:swung whoosh:-10
+44:cups snap:-14
+44:flew snap:-14
+44:shelf wood:-14
+45:ran stamp:-20
+45:ten tight:-18
+45:eleven tight:-16
+45:twelve tight:-14
+45:bounced tight:-16
+47:pulled whoosh:-14
+47:bigger rise:-16
+48:third whoosh:-14
+48:four hit:-12
+50:lifted whoosh:-20
+51:cracks creak:-16
+51:asleep bell:-28
+52:boom thunder:-12
+54:softly stamp:-26
+54:open whoosh:-16
+56:four pop:-16
+58:blew whoosh:-14
+58:out snap:-18
+59:stop tick:-24
+59:left stamp:-22
+59:right stamp:-22
+61:heavy stamp:-14
+61:slow stamp:-14
+62:tied creak:-20
+63:swung whoosh:-10
+63:next creak:-20
+64:once whoosh:-18
+64:twice whoosh:-17
+64:three whoosh:-16
+65:tap wood:-18
+65:knock stamp:-18
+66:jumped hit:-10
+66:rolled creak:-14
+66:left wood:-18
+66:right wood:-18
+67:both snap:-10
+68:flour stamp:-10
+68:falling whoosh:-14
+69:lit chime:-22
+77:cups tick:-24
+82:needle tight:-22
+83:shaking creak:-28
+89:lamp chime:-28
+90:ninetyeight tick:-22
+90:ninetynine tick:-22
+92:yellow chime:-14
+95:touch rise:-20
+96:touch hit:-10
+97:cups snap:-22
+97:shook snap:-22
+98:four stamp:-18
+98:took whoosh:-18
+99:robe whoosh:-24
+103:shouted pop:-20
+104:stones wood:-16
+104:closed hit:-16
+106:hundred tick:-24
+106:cups tick:-24
+106:fever tick:-24
+106:nineteen rise:-20
+107:yellow chime:-18
+108:afraid rise:-20
+110:boom hit:-6
+110:boom thunder:-14
+111:ninetyfour snap:-14
+112:scream rise:-12
+113:cook hit:-12
+113:cook#0.4 whoosh:-12

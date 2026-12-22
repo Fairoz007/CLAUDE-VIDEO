@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "hook": "100 empty beds behind a wall",
+  "a": 1,
+  "b": 10
+ },
+ {
+  "n": 2,
+  "hook": "The wall turned",
+  "a": 11,
+  "b": 15
+ },
+ {
+  "n": 3,
+  "hook": "Somebody painted it grey?",
+  "a": 16,
+  "b": 22
+ },
+ {
+  "n": 4,
+  "hook": "Who was sick here?",
+  "a": 23,
+  "b": 31
+ },
+ {
+  "n": 5,
+  "hook": "It was in the bed",
+  "a": 32,
+  "b": 40
+ },
+ {
+  "n": 6,
+  "hook": "Don't fight with a pillow",
+  "a": 41,
+  "b": 49
+ },
+ {
+  "n": 7,
+  "hook": "One stamp and the hill falls",
+  "a": 50,
+  "b": 56
+ },
+ {
+  "n": 8,
+  "hook": "Oh. You can't see either!",
+  "a": 57,
+  "b": 68
+ },
+ {
+  "n": 9,
+  "hook": "You lied.",
+  "a": 69,
+  "b": 78
+ },
+ {
+  "n": 10,
+  "hook": "Why hide a good story?",
+  "a": 79,
+  "b": 88
+ },
+ {
+  "n": 11,
+  "hook": "The only yellow thing",
+  "a": 89,
+  "b": 103
+ },
+ {
+  "n": 12,
+  "hook": "What is not afraid of yellow?",
+  "a": 104,
+  "b": 113
+ }
+]

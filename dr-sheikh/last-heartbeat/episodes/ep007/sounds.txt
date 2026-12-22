@@ -1,0 +1,112 @@
+bed room 1:captain 16:they -34
+bed wind 16:they 17:hes -32
+bed room 17:hes 30:they -34
+bed wind 30:they 658 -31
+hits 8:spark 18:move 20:mountain 31:thud 43:guards 45:axe 56:step 57:hit 64:chest 67:hiding 72:step 81:stop 88:hole 107:hear 114:boom 118:boom
+calm 34:he 38:you
+calm 75:she 80:this
+calm 82:she 104:not
+calm 109:in 113:that
+quiet 8:it 9:when
+quiet 39:that 41:layan
+quiet 71:the 74:hold
+quiet 105:nobody 106:our
+quiet 116:they 118:boom
+1:chickens pop:-18
+2:screamed rise:-14
+2:empty tick:-24
+3:hat pop:-18
+8:spark chime:-16
+8:blinked chime:-22
+10:boom hit:-14
+10:window whoosh:-20
+10:hit stamp:-14
+15:pulled tight:-18
+15:four tight:-16
+15:shoe pop:-14
+16:rope creak:-18
+16:horse stamp:-20
+16:pulled tight:-14
+16:sat stamp:-10
+19:walked stamp:-24
+20:mountain hit:-12
+20:shakes stamp:-18
+24:bones tick:-20
+29:biscuits snap:-20
+29:pickles snap:-20
+29:candle pop:-18
+31:thud stamp:-6
+31:window creak:-20
+31:opened creak:-20
+34:door creak:-22
+34:sat stamp:-14
+35:behind wood:-22
+37:sandwich snap:-24
+39:whisper whoosh:-20
+41:flat stamp:-22
+42:twenty stamp:-24
+42:thirty stamp:-22
+42:wheels creak:-18
+45:dark whoosh:-22
+45:axe rise:-16
+46:stopped stamp:-20
+53:ran whoosh:-18
+54:shield wood:-18
+55:one stamp:-12
+55:other stamp:-10
+57:ran whoosh:-14
+57:hit hit:-6
+57:house stamp:-12
+58:slid creak:-20
+58:one stamp:-18
+58:another stamp:-18
+59:swung whoosh:-10
+59:caught wood:-10
+60:pulled tight:-16
+63:all whoosh:-14
+64:pushed stamp:-18
+64:cart creak:-14
+64:ran whoosh:-14
+64:drove whoosh:-10
+64:chest hit:-5
+65:broke wood:-8
+65:wheels creak:-14
+65:rolled creak:-16
+67:mountain creak:-20
+68:slid creak:-20
+69:door chime:-22
+70:bite snap:-22
+75:ran whoosh:-16
+75:slid whoosh:-12
+78:flat stamp:-22
+78:hearts hit:-20
+78:fast hit:-18
+80:small hit:-26
+81:stop stamp:-14
+82:blanket whoosh:-24
+83:axe wood:-18
+87:closed wood:-14
+88:shield wood:-14
+88:hole hit:-8
+89:opened creak:-12
+91:bread chime:-24
+94:pulled tight:-24
+96:thud stamp:-10
+106:hills stamp:-14
+106:went stamp:-14
+106:sheep stamp:-14
+108:once hit:-18
+108:again hit:-14
+108:again#1 hit:-10
+108:than hit:-7
+109:names tick:-22
+113:olive pop:-26
+114:boom hit:-6
+114:boom thunder:-14
+115:ninetythree snap:-14
+117:answered rise:-16
+118:boom hit:-14
+118:boom#1 hit:-10
+118:boom#2 hit:-6
+119:louder thunder:-12
+119:louder rise:-14
