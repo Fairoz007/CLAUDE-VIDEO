@@ -7,7 +7,7 @@ import { REST } from '../engine/Puppet';
 import * as D from './lhdesign';
 type V = [number, number];
 type Hold = 'horn' | 'staff' | 'shield' | 'orb';
-export type FigProps = { who: string | number; pose?: P; x?: number; y?: number; s?: number; frame?: number; handL?: string; handR?: string; hold?: Hold; hornAng?: number; rim?: string };
+export type FigProps = { who: string | number; pose?: P; x?: number; y?: number; s?: number; frame?: number; handL?: string; handR?: string; hold?: Hold; hornAng?: number; rim?: string; shadow?: boolean };
 const DEG = 180 / Math.PI;
 /** elbow: outward and a little down; where the side is ambiguous the arm foreshortens instead of flipping */
 const elbow = (S: V, H: V, sd: number, L1: number, L2: number): V => {
@@ -26,7 +26,7 @@ const armSvg = (A: Arm, H0: V, sd: number, kind: string, hold = '', holdFirst = 
 };
 const TOWN = [{ y: '#d8c39a', b: '#2f8c86', sk: '#b07850', st: '#a83a2c' }, { y: '#2f7f86', b: '#6b3a58', sk: '#b57c54', hc: '#24130e' }, { y: '#c9d3cf', b: '#c5762e', sk: '#8e5b3c', st: '#3e62a8', beard: true }, { y: '#a83e4e', b: '#3a4a7a', sk: '#a06a46', hc: '#24130e' }, { y: '#e3c9b0', b: '#7c3b5a', sk: '#a06844', st: '#2f7f86' }, { y: '#5a6ab0', b: '#7a4a2c', sk: '#c08a60', hc: '#24130e' }];
 
-export const Fig: React.FC<FigProps> = ({ who, pose = {}, x = 0, y = 0, s = 1, frame: f = 0, handL = 'relaxed', handR = 'relaxed', hold, hornAng }) => {
+export const Fig: React.FC<FigProps> = ({ who, pose = {}, x = 0, y = 0, s = 1, frame: f = 0, handL = 'relaxed', handR = 'relaxed', hold, hornAng, shadow = true }) => {
   const id = 'q' + useId().replace(/[^a-zA-Z0-9]/g, ''), p: P = { ...REST, ...pose }, seed = typeof who === 'number' ? 70 + who : ({ sheikh: 4, layan: 13, salim: 31, maysa: 22, noura: 41, boy: 51, girl: 57 } as any)[who], kid = who === 'layan' || who === 'boy' || who === 'girl';
   const t = f / 30, br = Math.sin(t * 1.9 + seed), sway = noise(t * 0.45, seed) * 1.1, trem = p.tremble ? noise(f * 0.9, seed + 5) * 4 * p.tremble : 0;
   let bl = p.blink; if (bl < 0) { const per = 70 + Math.floor(rnd(seed * 3.1) * 70), h = (f + Math.floor(rnd(seed) * per)) % per; bl = h < 2 ? h / 2 : h < 3 ? 1 : h < 5 ? 1 - (h - 3) / 2 : 0; }
@@ -63,14 +63,14 @@ export const Fig: React.FC<FigProps> = ({ who, pose = {}, x = 0, y = 0, s = 1, f
       const X = fx * 1.2 + (Math.abs(p.turn) < 0.6 ? sd * 14 : 0), F: V = [X, fy * 1.05 - 20], S: V = [sd * 20, -176 + drop], d = p.turn > 0.3 ? 1 : p.turn < -0.3 ? -1 : sd, E = elbow(S, F, d, 82, 80), q: V = [E[0] + (F[0] - E[0]) * 0.7, E[1] + (F[1] - E[1]) * 0.7], air = clamp(-fy / 60);
       return D.limb(S, E, F, 20, 16, 11, D.SK, 0) + D.bare(X, F[1] + 20, d * air * 16, d, p.glow > 0.05 ? '#ffd06a' : D.SK) + D.limb([S[0], S[1] - 6], E, q, 29, 28, 20, '#155e68');
     };
-    legs = (p.glow > 0.05 ? `<g opacity="${p.glow}">${D.spark(20, 165)}</g>` : '') + `<ellipse cx="0" cy="3" rx="110" ry="12" fill="#000" opacity=".3"/>` + leg(-1, p.lfx, p.lfy) + leg(1, p.rfx, p.rfy);
+    legs = (p.glow > 0.05 ? `<g opacity="${p.glow}">${D.spark(20, 165)}</g>` : '') + `<ellipse cx="0" cy="3" rx="110" ry="12" fill="#000" opacity="${shadow ? 0.3 : 0}"/>` + leg(-1, p.lfx, p.lfy) + leg(1, p.rfx, p.rfy);
     const a = split(armSvg(mk(-1), L, -1, handL), L, -330), b = split(armSvg(mk(1), R, 1, handR), R, -330);
     g = D.layanC({ lean: p.lean * 0.9 + sway, head: head - 1, Q, back: a.back + b.back, front: a.front + b.front }); lean = 0;
   }
   const html = D.DEFS + legs + `<g transform="translate(0,${drop + kneel * 268 + p.headY * (kid ? 0.6 : 0.4)}) rotate(${lean}) scale(1,${1 + br * 0.0035})">${g}</g>`;
   const robe = kneel > 0.02 ? D.T(0, 0, [1, kneel], D.cloth('M-176,4 C-190,-50 -130,-190 -70,-246 L84,-252 C140,-226 156,-176 206,-150 C262,-120 268,-40 250,4 Q40,22 -176,4 Z', '#25287a', 'M-60,-230 Q-110,-120 -120,-10 M10,-230 Q0,-110 -10,-4 M80,-236 Q130,-150 200,-120 M110,-90 Q150,-50 160,-6', 'M-90,-200 Q-140,-110 -156,-30') + D.line('M-170,-8 Q40,12 246,-8', '#5cc4de', 4)) : '';
   const all = kneel > 0.02 ? `<clipPath id="${id}kn"><rect x="-900" y="-1400" width="1800" height="1396"/></clipPath><g clip-path="url(#${id}kn)">${html}</g>${robe}` : html;
-  return <g transform={`translate(${x},${y}) scale(${s * sc})`} dangerouslySetInnerHTML={{ __html: all }} />;
+  return <g transform={`translate(${x},${y}) scale(${s * sc})`} dangerouslySetInnerHTML={{ __html: shadow ? all : all.replace(/fill="#000" opacity="[.\d]+"/, 'fill="none"') }} />;
 };
 export const EchoFig: React.FC<{ x: number; y: number; s?: number; f: number; reach?: number; rise?: number; tilt?: number }> = ({ x, y, s = 1, f, reach: r = 0, rise = 1, tilt = 0 }) => {
   D.begin('q' + useId().replace(/[^a-zA-Z0-9]/g, '')); const H: V = [lerp(196, 352, r) + Math.sin(f / 13) * 4, lerp(-420, -452, r) + Math.sin(f / 10) * 5], E: V = [lerp(176, 226, r), lerp(-500, -520, r)];
