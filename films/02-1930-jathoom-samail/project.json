@@ -1,0 +1,805 @@
+{
+ "slug": "02-1930-jathoom-samail",
+ "format": "long",
+ "script": "scripts/2027-01-22/02-1930-jathoom-samail.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "wind",
+   "from": 0,
+   "to": 609.7,
+   "db": -44
+  },
+  {
+   "name": "room",
+   "from": "1:you",
+   "to": 9.85,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "6:this",
+   "to": 28.75,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "8:they",
+   "to": 52.98,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "25:two",
+   "to": 138.72,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "27:so",
+   "to": 159.12,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "32:khalfan",
+   "to": 177.03,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "35:he",
+   "to": 203.62,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "43:khalfan",
+   "to": 224.03,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "46:in",
+   "to": 244.78,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "53:it",
+   "to": 268.02,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "56:she",
+   "to": 283.07,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "62:he",
+   "to": 318.68,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "64:when",
+   "to": 342.93,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "70:then",
+   "to": 359.32,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "88:so",
+   "to": 452.77,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "93:so",
+   "to": 474.68,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "99:and",
+   "to": 508.27,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "104:he",
+   "to": 534.02,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "110:on",
+   "to": 559.62,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "112:he",
+   "to": 575.67,
+   "db": -38
+  },
+  {
+   "name": "room",
+   "from": "118:if",
+   "to": 599.92,
+   "db": -38
+  },
+  {
+   "name": "water",
+   "from": "20:mud",
+   "to": 109.47,
+   "db": -37
+  },
+  {
+   "name": "water",
+   "from": "31:it",
+   "to": 170.32,
+   "db": -37
+  },
+  {
+   "name": "water",
+   "from": "74:the",
+   "to": 374.88,
+   "db": -37
+  },
+  {
+   "name": "water",
+   "from": "81:he",
+   "to": 421.0,
+   "db": -37
+  },
+  {
+   "name": "water",
+   "from": "91:khalfan",
+   "to": 463.48,
+   "db": -37
+  },
+  {
+   "name": "water",
+   "from": "97:then",
+   "to": 496.07,
+   "db": -37
+  },
+  {
+   "name": "water",
+   "from": "103:khalfan",
+   "to": 528.67,
+   "db": -37
+  },
+  {
+   "name": "water",
+   "from": "105:weeks",
+   "to": 537.88,
+   "db": -37
+  },
+  {
+   "name": "water",
+   "from": "107:uncle",
+   "to": 544.58,
+   "db": -37
+  },
+  {
+   "name": "water",
+   "from": "117:and",
+   "to": 595.58,
+   "db": -37
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "7:jathoom",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "13:the",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "19:we",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "25:two",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "31:it",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "37:then",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "43:khalfan",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "49:in",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "55:then",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "61:six",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "67:khalfan",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "73:within",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "79:his",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "85:saeed",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "91:khalfan",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "97:then",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "103:khalfan",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "109:forty",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "whoosh",
+   "at": "115:science",
+   "off": -0.3,
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "1:finger",
+   "db": -15
+  },
+  {
+   "name": "rise",
+   "at": "2:sits",
+   "off": -0.5,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "5:samail",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "7:press",
+   "db": -23
+  },
+  {
+   "name": "rise",
+   "at": "8:sits",
+   "off": -0.5,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "9:mind",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "9:body",
+   "db": -23
+  },
+  {
+   "name": "creak",
+   "at": "10:it",
+   "off": 0.4,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "11:sunset",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "14:kanashibari",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "15:hag",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "16:swiss",
+   "db": -23
+  },
+  {
+   "name": "hit",
+   "at": "16:seventeen",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "17:guest",
+   "db": -23
+  },
+  {
+   "name": "hit",
+   "at": "19:nineteen",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "20:mud",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "21:khalfan",
+   "db": -21
+  },
+  {
+   "name": "pop",
+   "at": "22:merchant",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "24:imagined",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "25:suleiman",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "26:shamsa",
+   "db": -21
+  },
+  {
+   "name": "pop",
+   "at": "28:cane",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "29:hot",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "31:thursday",
+   "db": -23
+  },
+  {
+   "name": "stamp",
+   "at": "35:nothing",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "37:own",
+   "db": -23
+  },
+  {
+   "name": "creak",
+   "at": "38:at",
+   "off": 0.4,
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "39:sat",
+   "off": -0.5,
+   "db": -20
+  },
+  {
+   "name": "creak",
+   "at": "39:the",
+   "off": 0.4,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "40:weight",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "44:minute",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "44:hour",
+   "db": -23
+  },
+  {
+   "name": "tick",
+   "at": "44:perhaps",
+   "off": 0.3,
+   "db": -22
+  },
+  {
+   "name": "chime",
+   "at": "45:then",
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "48:one",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "50:mouza",
+   "db": -21
+  },
+  {
+   "name": "pop",
+   "at": "53:suleiman",
+   "db": -23
+  },
+  {
+   "name": "creak",
+   "at": "53:it",
+   "off": 0.4,
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "54:heart",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "56:right",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "57:recite",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "58:lamp",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "58:full",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "59:iron",
+   "db": -23
+  },
+  {
+   "name": "stamp",
+   "at": "60:finger",
+   "db": -15
+  },
+  {
+   "name": "wood",
+   "at": "63:went",
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "67:finger",
+   "db": -23
+  },
+  {
+   "name": "stamp",
+   "at": "69:moved",
+   "db": -15
+  },
+  {
+   "name": "stamp",
+   "at": "70:broke",
+   "db": -15
+  },
+  {
+   "name": "wood",
+   "at": "72:and",
+   "off": 0.3,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "73:house",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "74:haunted",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "75:lock",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "78:bahrain",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "79:bahrain",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "79:hospital",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "80:came",
+   "db": -21
+  },
+  {
+   "name": "pop",
+   "at": "83:india",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "83:england",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "83:gulf",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "84:sleep",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "87:mind",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "87:body",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "88:awake",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "88:asleep",
+   "db": -23
+  },
+  {
+   "name": "stamp",
+   "at": "90:first",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "92:dream",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "92:room",
+   "db": -23
+  },
+  {
+   "name": "rise",
+   "at": "93:weight",
+   "off": -0.5,
+   "db": -20
+  },
+  {
+   "name": "creak",
+   "at": "93:so",
+   "off": 0.4,
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "94:three",
+   "db": -16
+  },
+  {
+   "name": "stamp",
+   "at": "95:fear",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "96:stranger",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "96:weight",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "98:little",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "98:grieves",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "99:back",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "99:heat",
+   "db": -23
+  },
+  {
+   "name": "hit",
+   "at": "100:eight",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "101:seconds",
+   "db": -23
+  },
+  {
+   "name": "tick",
+   "at": "101:it",
+   "off": 0.3,
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "102:fear",
+   "db": -15
+  },
+  {
+   "name": "pop",
+   "at": "103:friday",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "105:weeks",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "105:months",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "109:beard",
+   "db": -21
+  },
+  {
+   "name": "hit",
+   "at": "109:forty",
+   "db": -16
+  },
+  {
+   "name": "pop",
+   "at": "110:hamad",
+   "db": -21
+  },
+  {
+   "name": "pop",
+   "at": "113:smiling",
+   "db": -23
+  },
+  {
+   "name": "wood",
+   "at": "114:khalfan",
+   "off": 0.3,
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "115:science",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "118:awake",
+   "db": -23
+  },
+  {
+   "name": "pop",
+   "at": "118:pass",
+   "db": -23
+  },
+  {
+   "name": "chime",
+   "at": "119:dawn",
+   "db": -20
+  },
+  {
+   "name": "chime",
+   "at": "6:this",
+   "db": -18
+  }
+ ]
+}
