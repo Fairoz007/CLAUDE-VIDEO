@@ -1,0 +1,52 @@
+bed wind 1:tonight 38:joke -38
+bed wind 39:the 82:all -32
+bed wind 83:it 112:voice -38
+hits 1:once 39:open 46:one 56:eleven 71:seventeen 81:twenty 92:voice 105:eightytwo 112:voice
+quiet 60:arm 61:what
+quiet 79:trembling 80:anywhere
+quiet 92:it 95:myself
+calm 24:he 29:eat
+calm 96:and 103:me
+calm 107:and 111:sheikh
+6:booming stamp:-18
+11:wood wood:-18
+24:onion pop:-20
+25:loaf pop:-20
+25:egg pop:-20
+31:gold rise:-20
+34:thud stamp:-10
+34:thud#1 stamp:-10
+34:thud#2 stamp:-10
+39:blew stamp:-1
+40:sideways hit:-10
+44:harder thunder:-6
+46:one stamp:-3
+48:two stamp:-4
+48:three stamp:-4
+50:four stamp:-4
+50:five stamp:-4
+50:six stamp:-4
+52:seven stamp:-4
+52:eight stamp:-4
+54:nine stamp:-4
+54:ten stamp:-4
+55:left stamp:-8
+55:right stamp:-8
+56:eleven stamp:-2
+56:turban whoosh:-14
+65:twelve stamp:-4
+65:thirteen stamp:-4
+65:fourteen stamp:-4
+66:slower stamp:-6
+68:sixteen stamp:-6
+71:seventeen stamp:-7
+72:crack snap:-10
+74:eighteen stamp:-7
+76:nineteen stamp:-8
+84:cracks snap:-10
+85:stone hit:-16
+85:fell#1 hit:-18
+96:up whoosh:-20
+96:gold chime:-16
+104:boom stamp:-10
+105:eightytwo snap:-14

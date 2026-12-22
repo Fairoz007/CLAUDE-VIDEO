@@ -1,0 +1,278 @@
+{
+ "score": {
+  "hits": [
+   "1:once",
+   "39:open",
+   "46:one",
+   "56:eleven",
+   "71:seventeen",
+   "81:twenty",
+   "92:voice",
+   "105:eightytwo",
+   "112:voice"
+  ],
+  "calm": [
+   [
+    "24:he",
+    "29:eat"
+   ],
+   [
+    "96:and",
+    "103:me"
+   ],
+   [
+    "107:and",
+    "111:sheikh"
+   ]
+  ],
+  "quiet": [
+   [
+    "60:arm",
+    "61:what"
+   ],
+   [
+    "79:trembling",
+    "80:anywhere"
+   ],
+   [
+    "92:it",
+    "95:myself"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:tonight",
+   "to": "38:joke",
+   "db": -38.0
+  },
+  {
+   "name": "wind",
+   "from": "39:the",
+   "to": "82:all",
+   "db": -32.0
+  },
+  {
+   "name": "wind",
+   "from": "83:it",
+   "to": "112:voice",
+   "db": -38.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "stamp",
+   "at": "6:booming",
+   "db": -18.0
+  },
+  {
+   "name": "wood",
+   "at": "11:wood",
+   "db": -18.0
+  },
+  {
+   "name": "pop",
+   "at": "24:onion",
+   "db": -20.0
+  },
+  {
+   "name": "pop",
+   "at": "25:loaf",
+   "db": -20.0
+  },
+  {
+   "name": "pop",
+   "at": "25:egg",
+   "db": -20.0
+  },
+  {
+   "name": "rise",
+   "at": "31:gold",
+   "db": -20.0
+  },
+  {
+   "name": "stamp",
+   "at": "34:thud",
+   "db": -10.0
+  },
+  {
+   "name": "stamp",
+   "at": "34:thud",
+   "db": -10.0,
+   "off": 1.0
+  },
+  {
+   "name": "stamp",
+   "at": "34:thud",
+   "db": -10.0,
+   "off": 2.0
+  },
+  {
+   "name": "stamp",
+   "at": "39:blew",
+   "db": -1.0
+  },
+  {
+   "name": "hit",
+   "at": "40:sideways",
+   "db": -10.0
+  },
+  {
+   "name": "thunder",
+   "at": "44:harder",
+   "db": -6.0
+  },
+  {
+   "name": "stamp",
+   "at": "46:one",
+   "db": -3.0
+  },
+  {
+   "name": "stamp",
+   "at": "48:two",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "48:three",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "50:four",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "50:five",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "50:six",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "52:seven",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "52:eight",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "54:nine",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "54:ten",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "55:left",
+   "db": -8.0
+  },
+  {
+   "name": "stamp",
+   "at": "55:right",
+   "db": -8.0
+  },
+  {
+   "name": "stamp",
+   "at": "56:eleven",
+   "db": -2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "56:turban",
+   "db": -14.0
+  },
+  {
+   "name": "stamp",
+   "at": "65:twelve",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "65:thirteen",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "65:fourteen",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "66:slower",
+   "db": -6.0
+  },
+  {
+   "name": "stamp",
+   "at": "68:sixteen",
+   "db": -6.0
+  },
+  {
+   "name": "stamp",
+   "at": "71:seventeen",
+   "db": -7.0
+  },
+  {
+   "name": "snap",
+   "at": "72:crack",
+   "db": -10.0
+  },
+  {
+   "name": "stamp",
+   "at": "74:eighteen",
+   "db": -7.0
+  },
+  {
+   "name": "stamp",
+   "at": "76:nineteen",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "84:cracks",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "85:stone",
+   "db": -16.0
+  },
+  {
+   "name": "hit",
+   "at": "85:fell",
+   "db": -18.0,
+   "off": 1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "96:up",
+   "db": -20.0
+  },
+  {
+   "name": "chime",
+   "at": "96:gold",
+   "db": -16.0
+  },
+  {
+   "name": "stamp",
+   "at": "104:boom",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "105:eightytwo",
+   "db": -14.0
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "hook": "Do nothing",
+  "a": 1,
+  "b": 10
+ },
+ {
+  "n": 2,
+  "hook": "A job for me",
+  "a": 11,
+  "b": 18
+ },
+ {
+  "n": 3,
+  "hook": "He isn't empty. He's hungry",
+  "a": 19,
+  "b": 29
+ },
+ {
+  "n": 4,
+  "hook": "Tell me a joke",
+  "a": 30,
+  "b": 38
+ },
+ {
+  "n": 5,
+  "hook": "Good evening",
+  "a": 39,
+  "b": 45
+ },
+ {
+  "n": 6,
+  "hook": "Eight blows",
+  "a": 46,
+  "b": 53
+ },
+ {
+  "n": 7,
+  "hook": "Humphrey!",
+  "a": 54,
+  "b": 64
+ },
+ {
+  "n": 8,
+  "hook": "It is getting tired",
+  "a": 65,
+  "b": 73
+ },
+ {
+  "n": 9,
+  "hook": "Twenty",
+  "a": 74,
+  "b": 82
+ },
+ {
+  "n": 10,
+  "hook": "As big as a man",
+  "a": 83,
+  "b": 89
+ },
+ {
+  "n": 11,
+  "hook": "I was so angry",
+  "a": 90,
+  "b": 103
+ },
+ {
+  "n": 12,
+  "hook": "Why did it have your voice?",
+  "a": 104,
+  "b": 112
+ }
+]
