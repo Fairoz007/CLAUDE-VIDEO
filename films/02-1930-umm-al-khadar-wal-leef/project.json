@@ -1,0 +1,755 @@
+{
+ "slug": "02-1930-umm-al-khadar-wal-leef",
+ "format": "long",
+ "script": "scripts/2027-01-29/02-1930-umm-al-khadar-wal-leef.md",
+ "music": "music/score.wav",
+ "music_lufs": -23,
+ "beds": [
+  {
+   "name": "wind",
+   "from": 0,
+   "to": "7:in",
+   "db": -32
+  },
+  {
+   "name": "water",
+   "from": 0,
+   "to": "7:in",
+   "db": -40
+  },
+  {
+   "name": "wind",
+   "from": "7:in",
+   "to": "19:bahrain",
+   "db": -38
+  },
+  {
+   "name": "water",
+   "from": "19:bahrain",
+   "to": "21:in",
+   "db": -36
+  },
+  {
+   "name": "sea",
+   "from": "21:in",
+   "to": "22:in",
+   "db": -30
+  },
+  {
+   "name": "water",
+   "from": "22:in",
+   "to": "31:latifa",
+   "db": -38
+  },
+  {
+   "name": "wind",
+   "from": "31:latifa",
+   "to": "37:when",
+   "db": -36
+  },
+  {
+   "name": "water",
+   "from": "31:latifa",
+   "to": "37:when",
+   "db": -40
+  },
+  {
+   "name": "wind",
+   "from": "37:when",
+   "to": "43:yousef",
+   "db": -28
+  },
+  {
+   "name": "room",
+   "from": "43:yousef",
+   "to": "49:yousef",
+   "db": -34
+  },
+  {
+   "name": "wind",
+   "from": "49:yousef",
+   "to": "79:in",
+   "db": -31
+  },
+  {
+   "name": "water",
+   "from": "49:yousef",
+   "to": "61:at",
+   "db": -40
+  },
+  {
+   "name": "wind",
+   "from": "79:in",
+   "to": "85:what",
+   "db": -38
+  },
+  {
+   "name": "water",
+   "from": "79:in",
+   "to": "85:what",
+   "db": -40
+  },
+  {
+   "name": "wind",
+   "from": "85:what",
+   "to": "91:but",
+   "db": -36
+  },
+  {
+   "name": "wind",
+   "from": "91:but",
+   "to": "97:the",
+   "db": -40
+  },
+  {
+   "name": "room",
+   "from": "97:the",
+   "to": "104:this",
+   "db": -40
+  },
+  {
+   "name": "wind",
+   "from": "104:this",
+   "to": 621.6,
+   "db": -30
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "7:in",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "13:but",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "19:bahrain",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "25:the",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "31:latifa",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "37:when",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "43:yousef",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "49:yousef",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "55:the",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "61:at",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "67:yousef",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "73:soon",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "79:in",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "85:what",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "91:but",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "whoosh",
+   "at": "97:the",
+   "db": -22,
+   "off": -0.2
+  },
+  {
+   "name": "rise",
+   "at": "1:come",
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "3:voice",
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "5:three",
+   "db": -18
+  },
+  {
+   "name": "rise",
+   "at": "6:story",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "7:umm",
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "8:fronds",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "8:fibre",
+   "db": -22
+  },
+  {
+   "name": "chime",
+   "at": "9:noon",
+   "db": -26
+  },
+  {
+   "name": "chime",
+   "at": "9:sunset",
+   "db": -28
+  },
+  {
+   "name": "rise",
+   "at": "10:lost",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "11:bahrain",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "12:hmarat",
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "13:name",
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "14:khadar",
+   "db": -21
+  },
+  {
+   "name": "pop",
+   "at": "14:leef",
+   "db": -21
+  },
+  {
+   "name": "stamp",
+   "at": "15:itself",
+   "db": -17
+  },
+  {
+   "name": "rise",
+   "at": "16:moans",
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "16:whistles",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "17:voices",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "18:edges",
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "19:1948",
+   "db": -18
+  },
+  {
+   "name": "pop",
+   "at": "20:springs",
+   "db": -22
+  },
+  {
+   "name": "gull",
+   "at": "21:sea",
+   "db": -26
+  },
+  {
+   "name": "splash",
+   "at": "21:pearling",
+   "db": -28
+  },
+  {
+   "name": "pop",
+   "at": "22:yousef",
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "23:latifa",
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "23:sharifa",
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "24:imagined",
+   "db": -17
+  },
+  {
+   "name": "pop",
+   "at": "26:channel",
+   "db": -22
+  },
+  {
+   "name": "hit",
+   "at": "27:third",
+   "db": -19
+  },
+  {
+   "name": "stamp",
+   "at": "27:third",
+   "db": -18
+  },
+  {
+   "name": "rise",
+   "at": "28:waiting",
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "31:zafrana",
+   "db": -20
+  },
+  {
+   "name": "wood",
+   "at": "32:snapped",
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "32:august",
+   "db": -22
+  },
+  {
+   "name": "splash",
+   "at": "33:filling",
+   "db": -26
+  },
+  {
+   "name": "pop",
+   "at": "34:calling",
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "35:first",
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "35:second",
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "35:third",
+   "db": -20
+  },
+  {
+   "name": "stamp",
+   "at": "36:silent",
+   "db": -18
+  },
+  {
+   "name": "splash",
+   "at": "37:lifted",
+   "db": -28
+  },
+  {
+   "name": "pop",
+   "at": "38:name",
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "39:moaning",
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "41:voice",
+   "db": -19
+  },
+  {
+   "name": "pop",
+   "at": "42:mothers",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "42:grandmothers",
+   "db": -22
+  },
+  {
+   "name": "creak",
+   "at": "43:folding",
+   "db": -26
+  },
+  {
+   "name": "hit",
+   "at": "46:umm",
+   "db": -18
+  },
+  {
+   "name": "tick",
+   "at": "47:lit",
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "47:water",
+   "db": -22
+  },
+  {
+   "name": "creak",
+   "at": "48:neighbours",
+   "db": -28
+  },
+  {
+   "name": "pop",
+   "at": "50:man",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "50:hand",
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "51:first",
+   "db": -22
+  },
+  {
+   "name": "tick",
+   "at": "51:second",
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "52:stopped",
+   "db": -17
+  },
+  {
+   "name": "rise",
+   "at": "53:tall",
+   "db": -18
+  },
+  {
+   "name": "rise",
+   "at": "54:hair",
+   "db": -22
+  },
+  {
+   "name": "wood",
+   "at": "56:pointed",
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "56:left",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "57:water",
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "58:crying",
+   "db": -24
+  },
+  {
+   "name": "stamp",
+   "at": "60:darkness",
+   "db": -18
+  },
+  {
+   "name": "pop",
+   "at": "61:well",
+   "db": -21
+  },
+  {
+   "name": "wood",
+   "at": "63:fallen",
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "63:black",
+   "db": -19
+  },
+  {
+   "name": "hit",
+   "at": "64:two",
+   "db": -18
+  },
+  {
+   "name": "rise",
+   "at": "65:bottom",
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "66:walk",
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "68:door",
+   "db": -21
+  },
+  {
+   "name": "rise",
+   "at": "69:fell",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "70:back",
+   "db": -20
+  },
+  {
+   "name": "pop",
+   "at": "71:brother",
+   "db": -21
+  },
+  {
+   "name": "creak",
+   "at": "72:rope",
+   "db": -24
+  },
+  {
+   "name": "pop",
+   "at": "75:steps",
+   "db": -21
+  },
+  {
+   "name": "hit",
+   "at": "76:one",
+   "db": -17
+  },
+  {
+   "name": "rise",
+   "at": "78:whispered",
+   "db": -24
+  },
+  {
+   "name": "hammer",
+   "at": "79:stones",
+   "db": -24
+  },
+  {
+   "name": "hammer",
+   "at": "80:covered",
+   "db": -24
+  },
+  {
+   "name": "hammer",
+   "at": "80:wall",
+   "db": -26
+  },
+  {
+   "name": "stamp",
+   "at": "82:safe",
+   "db": -17
+  },
+  {
+   "name": "pop",
+   "at": "83:wells",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "83:channels",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "83:noon",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "84:careful",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "84:tall",
+   "db": -22
+  },
+  {
+   "name": "stamp",
+   "at": "85:science",
+   "db": -17
+  },
+  {
+   "name": "pop",
+   "at": "86:rubbing",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "87:heatstroke",
+   "db": -21
+  },
+  {
+   "name": "pop",
+   "at": "88:shadows",
+   "db": -22
+  },
+  {
+   "name": "rise",
+   "at": "89:face",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "90:wind",
+   "db": -21
+  },
+  {
+   "name": "pop",
+   "at": "90:shadow",
+   "db": -21
+  },
+  {
+   "name": "pop",
+   "at": "90:frond",
+   "db": -21
+  },
+  {
+   "name": "wood",
+   "at": "92:snapped",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "93:fibre",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "93:leaf",
+   "db": -22
+  },
+  {
+   "name": "creak",
+   "at": "96:box",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "97:years",
+   "db": -22
+  },
+  {
+   "name": "pop",
+   "at": "99:eighty",
+   "db": -20
+  },
+  {
+   "name": "rise",
+   "at": "100:tall",
+   "db": -21
+  },
+  {
+   "name": "pop",
+   "at": "101:cars",
+   "db": -22
+  },
+  {
+   "name": "creak",
+   "at": "102:opened",
+   "db": -20
+  },
+  {
+   "name": "chime",
+   "at": "102:green",
+   "db": -24
+  },
+  {
+   "name": "rise",
+   "at": "103:children",
+   "db": -24
+  },
+  {
+   "name": "rise",
+   "at": "104:name",
+   "db": -20
+  },
+  {
+   "name": "hit",
+   "at": "104:home",
+   "db": -18
+  }
+ ]
+}
