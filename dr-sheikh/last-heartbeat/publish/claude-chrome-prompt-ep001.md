@@ -34,6 +34,24 @@ The desert has a heartbeat. Tonight, it skipped.
 When the sea of Nabda turns to glass, eleven people are trapped on top of a frozen wave. Only a masked ruler, who is also the city's doctor, and a barefoot girl named Layan can feel what is wrong.
 Dr. Sheikh: The Last Heartbeat is an original animated story in 100 episodes. This is Episode 1.
 Subscribe so you don't miss Episode 2.
+
+TIMELINE
+0:00 The heartbeat skips
+0:45 The sea that stopped
+1:25 Layan runs onto the frozen sea
+1:53 The man in the mask
+2:34 Where does it hurt?
+3:49 Bring me every drum
+5:05 The sea wakes up
+6:18 Who is still drumming?
+7:09 The door behind the throne
+7:40 The Heart-Well
+8:13 One hundred days
+9:03 The gold spark
+9:49 The soldiers of sand
+11:26 The voice in the well
+12:10 The first dune walks
+
 #DrSheikh #TheLastHeartbeat #animation
 
 Description for every Short:
