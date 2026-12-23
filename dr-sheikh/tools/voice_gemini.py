@@ -160,6 +160,7 @@ def main():
         if not f.exists(): b, m = ask(text, v); f.write_bytes(b); print(f'  {r[0]}: {len(b) / 48000:.1f} s from {m}')
         if not f.with_suffix('.ok').exists() and heard(f.read_bytes(), text): f.with_suffix('.ok').touch()
     draft = '--draft' in sys.argv                                         # draw before all voices exist: a missing take becomes silence with guessed word times
+    if '--cast' in sys.argv: list(map(first, [r for r in req if V[r[0]].get('engine') != 'elevenlabs'])); return    # only the Gemini characters, one by one
     if not draft: list(ThreadPoolExecutor(4).map(first, req))
     for who, xs in req:
         v = V[who]; text = '\n\n'.join(x['text'] for x in xs); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text] + ([v['settings'], NAME if 'Sheikh' in text else ''] if 'settings' in v else [])).encode()).hexdigest()[:14] + '.pcm')
