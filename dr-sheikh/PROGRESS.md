@@ -8,3 +8,4 @@
 | S1E2 | last-heartbeat/episodes/ep002 | Locked In (9:32) + 12 vertical Shorts | 2026-12-23 |
 | S1E3 | last-heartbeat/episodes/ep003 | The Girl With the Loud Feet (9:19) + 12 vertical Shorts | 2026-12-23 |
 | S1E4 | last-heartbeat/episodes/ep004 | What Jaber Saw (9:19) + 12 vertical Shorts | 2026-12-23 |
+| S1E5 | last-heartbeat/episodes/ep005 | First Lesson (11:07) + 12 vertical Shorts | 2026-12-23 |
