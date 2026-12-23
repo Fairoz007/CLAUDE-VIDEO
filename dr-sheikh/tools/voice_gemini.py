@@ -76,13 +76,64 @@ def align(raw24, ls):
         if w in SAY: d.add_word(w, SAY[w], True) if d.lookup_word(w) is None else None
         if d.lookup_word(w) is None: sys.exit(f'add a pronunciation for "{w}" to SAY')
     d.set_align_text(' '.join(x for l in ws for x in l)); d.start_utt(); d.process_raw(a.tobytes(), full_utt=True); d.end_utt()
-    seg = [(re.sub(r'\(\d+\)$', '', s.word), s.start_frame / 100, (s.end_frame + 1) / 100) for s in d.seg() if not s.word.startswith(('<', '[', '+'))]
+    seg = [(re.sub(r'\(\d+\)$', '', s.word), s.start_frame / 100, (s.end_frame + 1) / 100) for s in (d.seg() or []) if not s.word.startswith(('<', '[', '+'))]
     flat = [x for l in ws for x in l]
     if [s[0] for s in seg] == flat[:-1] and seg:                             # the aligner can stop before a short last word: take it from the sound
         z = seg[-1][2]; e = [z + i / 100 for i in range(int((len(a) / 16000 - z) * 100)) if np.abs(a[int((z + i / 100) * 16000):][:160].astype('f4')).mean() > 500]
         if e and 0.1 < e[-1] - e[0] < 1.2: seg.append((flat[-1], e[0], e[-1] + 0.01))
-    if [s[0] for s in seg] != flat: return None
+    if [s[0] for s in seg] != flat: return by_line(d, a, ws)
     it = iter(seg); return [[next(it)[1:] for _ in l] for l in ws]
+
+def pieces(a, cuts):
+    """What is said between two pauses, for every piece (Gemini text model, its own daily limit)."""
+    key = (pathlib.Path.home() / '.config/story-beyond/gemini_key').read_text().strip()
+    keep = ROOT / 'voice' / 'heard'; keep.mkdir(parents=True, exist_ok=True)      # kept by sound: about 15 requests a minute are free
+    def one(c):
+        memo = keep / hashlib.sha1(a[c[0] * 160:c[1] * 160].tobytes()).hexdigest()[:16]
+        if memo.exists(): return memo.read_text()
+        wav = subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', '16000', '-ac', '1', '-i', '-', '-f', 'wav', '-'], input=a[c[0] * 160:c[1] * 160].tobytes(), capture_output=True, check=True).stdout
+        body = json.dumps({'contents': [{'parts': [{'text': 'Transcribe every spoken word exactly. Words only, numbers as words.'}, {'inlineData': {'mimeType': 'audio/wav', 'data': base64.b64encode(wav).decode()}}]}], 'generationConfig': {'temperature': 0}}).encode()
+        for t in range(6):
+            try: got = norm(json.load(urllib.request.urlopen(urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent', body, {'x-goog-api-key': key, 'Content-Type': 'application/json'}), timeout=60))['candidates'][0]['content']['parts'][0].get('text', '')); memo.write_text(got); return got
+            except KeyError: return ''
+            except Exception as x: print('  ', str(x)[:60]) if t > 2 else None; time.sleep(8 + 8 * t)
+        sys.exit('could not listen to the pieces of the take: run again')
+    return list(ThreadPoolExecutor(2).map(one, cuts))
+
+def by_line(d, a, ws):
+    """A long lively take can lose the aligner: listen to it pause by pause, match the pieces to the lines, then time each line alone."""
+    from difflib import SequenceMatcher
+    n = len(a) // 160; e = np.abs(a[:n * 160].astype('f4')).reshape(-1, 160).mean(1); loud = e > max(60, 0.03 * np.percentile(e, 95))
+    P, i = [0], 0
+    while i < n:
+        if loud[i]: i += 1; continue
+        j = i
+        while j < n and not loud[j]: j += 1
+        if j - i >= 14 and i > 0 and j < n: P.append((i + j) // 2)
+        i = j
+    P.append(n); txt = pieces(a, list(zip(P, P[1:]))); want = [''.join(map(norm, l)) for l in ws]
+    miss = lambda x, y: max(len(x), len(y)) - sum(m.size for m in SequenceMatcher(None, x, y, False).get_matching_blocks())
+    best = {0: (0, [])}
+    for k in range(len(ws)):
+        nxt = {}
+        for p, (c, path) in best.items():
+            for q in range(p + 1, min(p + 9, len(P))):
+                v = c + miss(''.join(txt[p:q]), want[k])
+                if q not in nxt or v < nxt[q][0]: nxt[q] = (v, path + [(p, q)])
+        best = nxt
+    if len(P) - 1 not in best: return None
+    out, bad = [], 0
+    for l, w0, (p, q) in zip(ws, want, best[len(P) - 1][1]):
+        got = ''.join(txt[p:q]); m = miss(got, w0)
+        if m > max(4, 0.25 * len(w0)): print('  line not clean:', ' '.join(l), '| heard:', got); bad += 1
+        d.set_align_text(' '.join(l)); d.start_utt(); d.process_raw(a[P[p] * 160:P[q] * 160].tobytes(), full_utt=True); d.end_utt()
+        w = [(re.sub(r'\(\d+\)$', '', s.word), s.start_frame, s.end_frame + 1) for s in (d.seg() or []) if not s.word.startswith(('<', '[', '+'))]
+        on = np.nonzero(loud[P[p]:P[q]])[0]
+        if [s[0] for s in w] != l or w[0][1] > on[0] + 40 or w[-1][2] < on[-1] - 40:       # too lively for the aligner: share the sound out by word length
+            c = np.cumsum([0] + [len(x) + 1 for x in l]); at = lambda z: int(on[min(len(on) - 1, int(z / c[-1] * len(on)))])
+            w = [(x, at(c[i]), at(c[i + 1]) + 1) for i, x in enumerate(l)]
+        out.append([((P[p] + s[1]) / 100, (P[p] + s[2]) / 100) for s in w])
+    return None if bad else out
 
 def tight(raw, k):
     """--tempo k: shorten the pauses and speak k times faster (trailers and Shorts); pitch stays."""
