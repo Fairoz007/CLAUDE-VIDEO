@@ -5,3 +5,4 @@
 | Episode | Folder | Title | Finished |
 |---|---|---|---|
 | S1E1 | last-heartbeat/episodes/ep001 | The Sea That Stopped (12:31) + 12 vertical Shorts | 2026-12-22 |
+| S1E2 | last-heartbeat/episodes/ep002 | Locked In (9:32) + 12 vertical Shorts | 2026-12-23 |
