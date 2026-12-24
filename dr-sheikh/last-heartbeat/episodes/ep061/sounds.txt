@@ -1,0 +1,31 @@
+bed wind 21:grey 27:sand -47
+bed wind 79:nobody 91:white -47
+hits 31:pulled 36:people
+hits 42:idea 49:hugged
+hits 59:pointed 60:three
+calm 64:coat 68:salim
+calm 82:knew 85:know
+quiet 3:looked 3:bed
+quiet 28:good 29:morning
+quiet 73:small 74:father
+quiet 84:looked 85:know
+quiet 89:nobody 91:white
+1:red pop:-6
+2:sun rise:-12
+10:ate pop:-8
+19:went whoosh:-7
+31:jars pop:-4
+31:lamps snap:-6
+35:hit hit:-6
+46:crunch snap:-3
+52:seven chime:-12
+56:string tick:-10
+59:well pop:-6
+59:table pop:-6
+62:arms creak:-6
+63:blue whoosh:-4
+69:stood boom:-6
+70:orange chime:-9
+76:finger creak:-8
+86:out tick:-3
+90:clack stone:-2
