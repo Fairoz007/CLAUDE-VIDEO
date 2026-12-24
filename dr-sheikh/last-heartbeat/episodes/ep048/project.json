@@ -1,0 +1,162 @@
+{
+ "score": {
+  "hits": [
+   "1:sand",
+   "11:nothing",
+   "18:minutes",
+   "37:step",
+   "43:boom",
+   "57:keep",
+   "74:stamped",
+   "84:home"
+  ],
+  "calm": [
+   [
+    "1:friend",
+    "6:kept"
+   ]
+  ],
+  "quiet": [
+   [
+    "69:there",
+    "72:fair"
+   ],
+   [
+    "77:door",
+    "84:home"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:friend",
+   "to": "84:home",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "7:breathed",
+   "db": -6.0
+  },
+  {
+   "name": "rise",
+   "at": "10:stood",
+   "db": -4.0
+  },
+  {
+   "name": "stone",
+   "at": "10:stood",
+   "db": -6.0,
+   "off": 1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "19:shot",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "20:broke",
+   "db": -4.0
+  },
+  {
+   "name": "snap",
+   "at": "22:broke",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "26:down",
+   "db": -4.0
+  },
+  {
+   "name": "stone",
+   "at": "27:fell",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "28:swapped",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "28:swapped",
+   "db": -8.0,
+   "off": 1.0
+  },
+  {
+   "name": "pop",
+   "at": "28:left",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "28:right",
+   "db": -8.0
+  },
+  {
+   "name": "boom",
+   "at": "34:foot",
+   "db": -5.0
+  },
+  {
+   "name": "stone",
+   "at": "35:pushed",
+   "db": -4.0
+  },
+  {
+   "name": "rise",
+   "at": "38:salt",
+   "db": -10.0
+  },
+  {
+   "name": "boom",
+   "at": "43:boom",
+   "db": -1.0
+  },
+  {
+   "name": "wood",
+   "at": "53:hit",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "56:market",
+   "db": -3.0
+  },
+  {
+   "name": "stone",
+   "at": "63:down",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "73:boom",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "74:stamped",
+   "db": -1.0
+  },
+  {
+   "name": "splash",
+   "at": "75:windows",
+   "db": -5.0
+  },
+  {
+   "name": "stone",
+   "at": "75:crack",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "79:out",
+   "db": -8.0
+  }
+ ]
+}

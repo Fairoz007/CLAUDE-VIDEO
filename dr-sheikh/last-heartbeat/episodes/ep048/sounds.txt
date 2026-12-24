@@ -1,0 +1,29 @@
+bed wind 1:friend 84:home -44
+hits 1:sand 11:nothing 18:minutes 37:step 43:boom 57:keep 74:stamped 84:home
+calm 1:friend 6:kept
+quiet 69:there 72:fair
+quiet 77:door 84:home
+7:breathed whoosh:-6
+10:stood rise:-4
+10:stood#1 stone:-6
+19:shot whoosh:-8
+20:broke snap:-4
+22:broke snap:-5
+26:down boom:-4
+27:fell stone:-4
+28:swapped pop:-8
+28:swapped#1 pop:-8
+28:left pop:-8
+28:right pop:-8
+34:foot boom:-5
+35:pushed stone:-4
+38:salt rise:-10
+43:boom boom:-1
+53:hit wood:-5
+56:market boom:-3
+63:down stone:-6
+73:boom boom:-6
+74:stamped boom:-1
+75:windows splash:-5
+75:crack stone:-4
+79:out pop:-8
