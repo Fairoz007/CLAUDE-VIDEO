@@ -88,7 +88,7 @@ SHEIKH: You're welcome!
 They ran. The queen went left. The king went right. And then the chain went tight, and they both sat down.
 MAYSA: Left! I said left!
 SHEIKH: I can't hear you!
-MAYSA: I know! I'm sorry! Left!
+MAYSA: I know! I am sorry! Left!
 They got up, and they tried again. He went left. She went right. They met in the middle, with their heads.
 OLDMAN: This is the worst fight that I have ever seen! And I was asleep for most of the last one!
 ```
@@ -139,7 +139,7 @@ He looked at it for a long time. There was a girl out there, and she had his hor
 And then he picked up the prisoner's chair. It had lost one leg. He put it back in its place, and he sat down on it, very carefully, with his two bare feet on the floor.
 SHEIKH: I think that you were asking me a question.
 And the queen of the Salt Lands sat down on the floor in front of him, because she had no chair.
-MAYSA: Why don't you run?
+MAYSA: Why do you not run?
 SHEIKH: I ran once. It took me seven years.
 ```
 

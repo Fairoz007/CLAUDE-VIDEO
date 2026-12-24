@@ -127,7 +127,7 @@ And a long way up, over the edge of a bath, somebody saw it. And he waved. He kn
 ```narration
 But nobody can fight all day under a sun like that, and not get thirsty.
 They had six cups. And then they had four. On the second evening, there was a wind, and the jug fell over. It was only for a moment. But a moment is a long time, for a jug.
-MAYSA: Don't say anything.
+MAYSA: Do not say anything.
 SHEIKH: I can't hear you.
 Dr. Sheikh picked it up, and he turned it over. And he looked at what was left.
 It was one cup. It wasn't even a big one.

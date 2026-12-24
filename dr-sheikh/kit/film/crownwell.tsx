@@ -1,0 +1,28 @@
+// Second and third landing: a small table with a sign, and the Crown in the dark (first used in Episode 95).
+import React from 'react';
+import { clamp, lerp, rnd } from '../engine/core';
+import { Glow, Raw } from './epkit';
+import { Stair } from './stairkit';
+// @ts-ignore
+import * as D from './lhdesign';
+const O = '#1a1020';
+/** the Tax Collector's little table: cloth, bell. feet at 0 */
+export const taxT = (smoke = 0, f = 0) => D.line('M-150,-140 L-160,0 M150,-140 L160,0', '#6a3a24', 16) + D.cloth('M-210,-170 H210 L222,-70 Q180,-52 140,-72 Q90,-50 40,-72 Q-10,-50 -60,-72 Q-110,-50 -150,-72 Q-190,-54 -222,-70 Z', '#fff6e8', 'M-120,-150 V-84 M0,-150 V-84 M120,-150 V-84') + D.cloth('M-216,-184 H216 V-166 H-216 Z', '#ffffff') + D.T(160, -186, 0.7, D.cloth('M-34,0 C-34,-50 34,-50 34,0 Z', '#e0b040') + `<circle cy="-46" r="9" fill="#e0b040" stroke="${O}" stroke-width="5"/>`) + (smoke > 0 ? Array.from({ length: 10 }, (_, i) => { const q = ((f * 1.6 + i * 11) % 70) / 70; return `<circle cx="${(i % 2 ? 44 : -44) + Math.sin(q * 6 + i) * 18}" cy="${-190 - q * 190}" r="${10 + q * 24}" fill="#e8e0f0" opacity="${(1 - q) * 0.55 * smoke}"/>`; }).join('') : '');
+export const chairW = () => D.cloth('M-60,-330 H-40 L-44,0 H-66 Z', '#8a5030') + D.cloth('M-60,-330 H60 V-290 H-60 Z', '#a8643a') + D.cloth('M-66,-150 H70 V-126 H-66 Z', '#a8643a') + D.line('M58,-126 L62,0', '#8a5030', 16);
+/** a sign on a post */
+export const signP = (l: string[]) => D.line('M0,0 V-250', '#8a5030', 18) + D.cloth('M-150,-400 H150 V-230 H-150 Z', '#f0d8a8', 'M-130,-250 H130') + l.map((t, i) => `<text x="0" y="${-338 + i * 56}" text-anchor="middle" font-family="'Baloo 2'" font-weight="800" font-size="50" fill="#4a2a3a">${t}</text>`).join('');
+/** warmth given away: a glowing roll. big for close-ups */
+export const warmR = (k = 1) => `<circle r="${70 * k}" fill="#ffd060" opacity=".35"/><circle r="${46 * k}" fill="#ffe8a0" opacity=".6"/>` + D.T(0, 14, 0.5 * k, D.cloth('M-64,0 C-78,-46 -30,-60 0,-58 C34,-60 78,-46 64,0 Q0,14 -64,0 Z', '#e8a04a', 'M-34,-40 L-22,-16 M0,-46 L12,-18'));
+/** a pile of little warm rolls, n of them */
+export const rollsP = (n: number) => Array.from({ length: n }, (_, i) => { const r = Math.floor(i / 7), c = i % 7; return D.T(-90 + c * 30 + (r % 2) * 14, -r * 20, 0.3, D.cloth('M-64,0 C-78,-46 -30,-60 0,-58 C34,-60 78,-46 64,0 Q0,14 -64,0 Z', '#f0b060')); }).join('');
+/** a long receipt, h long */
+export const slipL = (h: number, f = 0) => { let p = `M-46,0 H46 V${h}`; for (let i = 0; i < 6; i++) p += ` l-8,12 l-8,-12`; return D.cloth(p + ' Z', '#fffaf0') + Array.from({ length: Math.floor(h / 26) }, (_, i) => `<path d="M-32,${20 + i * 26} h${30 + rnd(i) * 26}" stroke="#4a4a6a" stroke-width="6"/><circle cx="34" cy="${20 + i * 26}" r="5" fill="#c8323a"/>`).join(''); };
+/** two hands on the table, palms up. hot 0..1 */
+export const twoH = (hot: number, f = 0) => [-1, 1].map((d) => (hot > 0 ? `<circle cx="${d * 210}" cy="-20" r="${190 + Math.sin(f / 8) * 10}" fill="#ff9030" opacity="${0.3 * hot}"/><circle cx="${d * 210}" cy="-20" r="130" fill="#ffd060" opacity="${0.35 * hot}"/>` : '') + D.T(d * 210, 0, [d, 1], D.limb([60, 420], [40, 240], [10, 90], 116, 100, 84, '#a8704c', 0) + D.cloth('M-60,240 H120 L140,560 H-80 Z', '#f0802a') + D.cloth('M-86,90 C-104,10 -80,-50 0,-56 C80,-50 104,10 86,90 Q0,126 -86,90 Z', hot > 0.4 ? '#d88a50' : '#b88468', 'M-44,30 Q0,6 50,36') + [-64, -22, 22, 62].map((x, i) => D.limb([x, -34], [x * 1.2, -136], [x * 1.4, -226 - (i === 1 || i === 2 ? 34 : 0)], 37, 34, 30, hot > 0.4 ? '#d88a50' : '#b88468', 0)).join('') + D.limb([84, 60], [150, 26], [190, -30], 42, 38, 33, hot > 0.4 ? '#d88a50' : '#b88468', 0))).join('');
+/** the third landing: dark, with the Crown's cold light. k 1 dark */
+export const Dark3: React.FC<any> = ({ f, k = 1, warm = 0.35, wx = 0, children, front }) => <Stair f={f} dp={0.4} warm={warm} wx={wx} wy={-200}><rect x={-6000} y={-4000} width={12000} height={8000} fill="#0c0820" opacity={0.28 * k} />{children}{front}</Stair>;
+/** sacks of salt lying on somebody's back, n */
+export const sacks = (n: number) => Array.from({ length: n }, (_, i) => D.T((i % 2 ? 26 : -18), -i * 74, 1, D.cloth('M-92,30 C-116,-20 -80,-56 0,-52 C80,-56 116,-20 92,30 Q0,50 -92,30 Z', '#d8c8b0', 'M-50,-30 Q0,-14 50,-30') + '<path d="M-24,0 h48 M-14,-14 h28" stroke="#8a7a68" stroke-width="7" stroke-linecap="round"/>')).join('');
+/** looking up the stair like a chimney: heads all round the edge */
+export const Rim: React.FC<any> = ({ f, talk = 0 }) => <Raw d={() => [6, 5, 4, 3, 2, 1].map((i) => `<circle r="${190 + i * 125}" fill="${['#8878c8', '#6a5cae', '#54489a', '#40367e', '#2c2460', '#1c1644'][i - 1]}" stroke="${O}" stroke-width="6"/>`).join('') + `<circle r="215" fill="#8ab4f0" stroke="${O}" stroke-width="8"/>` + Array.from({ length: 34 }, (_, i) => { const a = i * 0.1848, r = 210, sk = ['#a87048', '#8a5a3a', '#c08a60'][i % 3], c = ['#f0802a', '#3a6ac8', '#c8486a', '#3a9a5a', '#e8dcc8', '#8a5ac8'][i % 6]; const op = talk > 0 && (i * 7 + Math.floor(f / 9)) % 3 !== 0; return `<g transform="translate(${(Math.cos(a) * r).toFixed(1)},${(Math.sin(a) * r).toFixed(1)}) rotate(${(a * 57.3 + 90).toFixed(1)})"><path d="M-24,-44 q24,-22 48,0 l4,30 h-56 Z" fill="${c}" stroke="${O}" stroke-width="4"/><circle cy="0" r="17" fill="${sk}" stroke="${O}" stroke-width="4"/><circle cx="-6" cy="-1" r="2.6" fill="${O}"/><circle cx="6" cy="-1" r="2.6" fill="${O}"/>${op ? `<ellipse cy="8" rx="5" ry="6" fill="#5a1a20"/>` : `<path d="M-4,8 h8" stroke="${O}" stroke-width="3"/>`}</g>`; }).join('')} />;
+void clamp; void lerp; void Glow;

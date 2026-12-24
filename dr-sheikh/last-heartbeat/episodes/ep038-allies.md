@@ -25,7 +25,7 @@ HERALD: Yes. You are very neatly folded.
 ```narration
 By lunch time, there was a line down the middle of the camp. Somebody had drawn it with a stick. And there were two pots.
 Dr. Sheikh and the queen stood on a hill, and they looked at it.
-MAYSA: They held on to each other in the sky. They sewed two flags together. And they can't share a spoon.
+MAYSA: They held on to each other in the sky. They sewed two flags together. And they cannot share a spoon.
 SHEIKH: In the sky, they were afraid. It is easy to be friends when you are afraid.
 MAYSA: So what do we do?
 And Dr. Sheikh looked at forty sacks of flour. And there was something in his eyes that Layan knew very well.
@@ -144,5 +144,5 @@ She sat in her tent, by one small candle, and she looked at her sleeve. It was w
 She had seen that shape before. She did not know where. And that frightened her more than any army.
 MAYSA: Guard. Come in, and close the door.
 He came in. She held out her arm, very carefully, so that it did not fall off.
-MAYSA: Bring me some paper. And don't tell anybody. I want you to copy the shape of that ring.
+MAYSA: Bring me some paper. And do not tell anybody. I want you to copy the shape of that ring.
 ```
