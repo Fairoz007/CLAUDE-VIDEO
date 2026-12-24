@@ -253,7 +253,7 @@
    "style": 0.2,
    "speed": 0.75
   },
-  "fx": "sky"
+  "fx": "stone"
  },
  "ZAHRA": {
   "engine": "elevenlabs",

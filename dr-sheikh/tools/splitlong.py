@@ -30,7 +30,7 @@ for x, y in zip(cuts, cuts[1:] + [[TL['end']]]):
     s, p, w, k, g = min(c, key=lambda w: abs(w[0] - mid) - min(1.6, 5 * w[4])); b = x[3]
     z = lambda n, big: str(round(float(n) * (1.45 if big else 0.68)))
     if b.startswith('...'): m = re.search(r"\((-?[\d.]+), (-?[\d.]+)\)$", b); big = float(m[2]) <= 700; b = b[:m.start()] + f'({z(m[2], big)}, {z(float(m[2]) * 0.92, big)})'
-    else: q = [float(n) for n in re.findall(r'-?[\d.]+', b)][-3:]; big = q[2] <= 700; b = f'[{q[0]:g}, {q[1]:g}, {z(q[2], big)}], [{q[0]:g}, {q[1]:g}, {z(q[2] * 0.92, big)}]'
+    else: q = [t.strip() for t in b.rstrip(']').split('[')[-1].split(', ')]; big = float(q[2]) <= 700; b = f'[{q[0]}, {q[1]}, {z(q[2], big)}], [{q[0]}, {q[1]}, {z(float(q[2]) * 0.92, big)}]'
     new.append((x[1], x[2], f", [cue({p}, '{w}'{f', {k}' if k else ''}) + a, {b}]")); print(x[4], f'{x[0]:.1f}-{y[0]:.1f} s: cut at {s:.1f} on "{w}", {"wider" if big else "closer"}')
 for f, at, t in sorted(new, key=lambda x: (x[0], -x[1])): F[f] = F[f][:at] + t + F[f][at:]
 for f, s in F.items(): open(f, 'w').write(s)
