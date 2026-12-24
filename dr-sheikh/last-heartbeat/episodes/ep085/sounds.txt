@@ -1,0 +1,30 @@
+bed wind 1:how 116:that -48
+hits 43:walked 58:hopped
+calm 11:fadil 24:camel
+quiet 81:im 90:it
+quiet 97:captain 116:that
+19:hard bell:4
+33:one boom:-4
+46:clonk wood:4
+49:met hit:0
+51:down pop:0
+57:fist hit:0
+57:fist#1 hit:0
+57:elbow hit:0
+57:kick whoosh:0
+57:shins crack:0
+58:hopped pop:-2
+62:dance chime:-6
+64:round whoosh:-6
+68:threw whoosh:-2
+69:sneezed pop:2
+76:railing wood:0
+76:fell whoosh:-8
+85:out tick:-2
+89:knees hit:-8
+90:strange chime:-10
+93:begins tick:-8
+109:out tick:-4
+111:flowers chime:-10
+112:smoke whoosh:-10
+116:that boom:-4

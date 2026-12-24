@@ -1,0 +1,160 @@
+{
+ "score": {
+  "hits": [
+   "43:walked",
+   "58:hopped"
+  ],
+  "calm": [
+   [
+    "11:fadil",
+    "24:camel"
+   ]
+  ],
+  "quiet": [
+   [
+    "81:im",
+    "90:it"
+   ],
+   [
+    "97:captain",
+    "116:that"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:how",
+   "to": "116:that",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "bell",
+   "at": "19:hard",
+   "db": 4.0
+  },
+  {
+   "name": "boom",
+   "at": "33:one",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "46:clonk",
+   "db": 4.0
+  },
+  {
+   "name": "hit",
+   "at": "49:met",
+   "db": 0.0
+  },
+  {
+   "name": "pop",
+   "at": "51:down",
+   "db": 0.0
+  },
+  {
+   "name": "hit",
+   "at": "57:fist",
+   "db": 0.0
+  },
+  {
+   "name": "hit",
+   "at": "57:fist",
+   "db": 0.0,
+   "off": 1.0
+  },
+  {
+   "name": "hit",
+   "at": "57:elbow",
+   "db": 0.0
+  },
+  {
+   "name": "whoosh",
+   "at": "57:kick",
+   "db": 0.0
+  },
+  {
+   "name": "crack",
+   "at": "57:shins",
+   "db": 0.0
+  },
+  {
+   "name": "pop",
+   "at": "58:hopped",
+   "db": -2.0
+  },
+  {
+   "name": "chime",
+   "at": "62:dance",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "64:round",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "68:threw",
+   "db": -2.0
+  },
+  {
+   "name": "pop",
+   "at": "69:sneezed",
+   "db": 2.0
+  },
+  {
+   "name": "wood",
+   "at": "76:railing",
+   "db": 0.0
+  },
+  {
+   "name": "whoosh",
+   "at": "76:fell",
+   "db": -8.0
+  },
+  {
+   "name": "tick",
+   "at": "85:out",
+   "db": -2.0
+  },
+  {
+   "name": "hit",
+   "at": "89:knees",
+   "db": -8.0
+  },
+  {
+   "name": "chime",
+   "at": "90:strange",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "93:begins",
+   "db": -8.0
+  },
+  {
+   "name": "tick",
+   "at": "109:out",
+   "db": -4.0
+  },
+  {
+   "name": "chime",
+   "at": "111:flowers",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "112:smoke",
+   "db": -10.0
+  },
+  {
+   "name": "boom",
+   "at": "116:that",
+   "db": -4.0
+  }
+ ]
+}
