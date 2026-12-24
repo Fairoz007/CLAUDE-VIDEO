@@ -1,0 +1,33 @@
+bed wind 1:war 91:happy -46
+hits 1:breakfast 18:idea 29:hit 33:white 61:two 68:white 83:feet 97:ring
+calm 14:held 16:do
+calm 86:pot 91:happy
+quiet 26:quiet 26:smile
+quiet 30:move 30:moustache
+quiet 82:breath 82:one
+quiet 93:candle 97:ring
+3:swords wood:-10
+11:folded pop:-12
+12:stick creak:-14
+24:threw whoosh:-14
+29:hit pop:-6 hit:-10
+34:birds whoosh:-10
+34:rain whoosh:-10
+34:together whoosh:-8
+35:jumped whoosh:-10
+37:arrow snap:-10
+37:opened pop:-6
+38:caught pop:-10
+38:bread chime:-12
+42:nine whoosh:-12
+46:cut tick:-12
+57:threw whoosh:-10 pop:-6
+66:threw whoosh:-10
+67:threw whoosh:-10
+68:hit pop:-6
+68:fell hit:-6 boom:-10
+82:breath rise:-8
+83:feet whoosh:-4 boom:-6
+83:hats pop:-8
+93:ring#0 chime:-14
+95:door wood:-14
