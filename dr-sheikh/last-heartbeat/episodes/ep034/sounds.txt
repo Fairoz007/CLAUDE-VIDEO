@@ -1,0 +1,38 @@
+bed wind 1:can 98:sky -46
+hits 1:questions 14:prisoner 36:mistake 42:bury 46:else 76:heap 82:father 91:chair 98:sky
+calm 2:night 8:ask
+calm 88:girl 93:years
+calm 95:sleep 97:looked
+quiet 39:yes 46:else
+quiet 82:father 83:man
+quiet 96:father 98:sky
+9:opened creak:-10
+13:chain hit:-14
+24:laughed pop:-14
+41:step hit:-14 stamp:-14
+47:stopped boom:-10
+49:climbed rise:-10
+50:poured whoosh:-10
+52:pulled hit:-10 whoosh:-10
+53:cut snap:-4 wood:-6
+56:tight hit:-8
+60:heads wood:-6 pop:-10
+62:fell wood:-4 hit:-8
+62:wind whoosh:-6
+63:pulled hit:-14
+65:pulled hit:-14
+67:pull hit:-14
+67:hit stone:-6
+68:pulls hit:-14
+68:over whoosh:-6
+73:ran whoosh:-8
+75:pulls hit:-10
+76:through whoosh:-4 boom:-8
+79:over wood:-6
+81:jumped#0 wood:-6
+81:jumped#1 wood:-6
+85:fell hit:-8
+89:picked wood:-12
+97:dry wood:-14
+98:drop chime:-8
+98:sky rise:-14
