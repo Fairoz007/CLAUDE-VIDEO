@@ -1,0 +1,33 @@
+bed room 1:there 53:frightened -44
+bed wind 54:they 85:whole -44
+bed rain 87:it 87:moved -22
+hits 1:there 10:he 18:it 32:so 54:they 68:she 86:they 109:all 115:so 121:and
+calm 37:layan 53:frightened
+calm 93:the 108:know
+quiet 59:they 67:table
+quiet 115:so 121:too
+4:shook tick:-10
+13:hit wood:-6
+13:rolled creak:-16
+15:fell snap:-6
+18:sound rise:-16
+68:stamped stamp:-2 thunder:-14
+69:came whoosh:-10
+73:ducked whoosh:-12
+73:cloth hit:-10
+77:shot whoosh:-8
+78:stopped snap:-8
+81:tore snap:-10
+84:hit wood:-8
+84:melons splash:-8
+89:bell bell:-6
+89:once bell:-8
+94:singing chime:-14
+95:three chime:-14
+99:shaking chime:-18
+100:closed wood:-8
+111:boom stamp:-12
+112:seventyeight snap:-16
+118:three chime:-18
+119:open chime:-18
+121:leaned creak:-18

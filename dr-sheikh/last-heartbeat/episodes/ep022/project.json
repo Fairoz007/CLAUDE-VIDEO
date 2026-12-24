@@ -1,0 +1,188 @@
+{
+ "score": {
+  "hits": [
+   "1:there",
+   "10:he",
+   "18:it",
+   "32:so",
+   "54:they",
+   "68:she",
+   "86:they",
+   "109:all",
+   "115:so",
+   "121:and"
+  ],
+  "calm": [
+   [
+    "37:layan",
+    "53:frightened"
+   ],
+   [
+    "93:the",
+    "108:know"
+   ]
+  ],
+  "quiet": [
+   [
+    "59:they",
+    "67:table"
+   ],
+   [
+    "115:so",
+    "121:too"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "room",
+   "from": "1:there",
+   "to": "53:frightened",
+   "db": -44.0
+  },
+  {
+   "name": "wind",
+   "from": "54:they",
+   "to": "85:whole",
+   "db": -44.0
+  },
+  {
+   "name": "rain",
+   "from": "87:it",
+   "to": "87:moved",
+   "db": -22.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "tick",
+   "at": "4:shook",
+   "db": -10.0
+  },
+  {
+   "name": "wood",
+   "at": "13:hit",
+   "db": -6.0
+  },
+  {
+   "name": "creak",
+   "at": "13:rolled",
+   "db": -16.0
+  },
+  {
+   "name": "snap",
+   "at": "15:fell",
+   "db": -6.0
+  },
+  {
+   "name": "rise",
+   "at": "18:sound",
+   "db": -16.0
+  },
+  {
+   "name": "stamp",
+   "at": "68:stamped",
+   "db": -2.0
+  },
+  {
+   "name": "thunder",
+   "at": "68:stamped",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "69:came",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "73:ducked",
+   "db": -12.0
+  },
+  {
+   "name": "hit",
+   "at": "73:cloth",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "77:shot",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "78:stopped",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "81:tore",
+   "db": -10.0
+  },
+  {
+   "name": "wood",
+   "at": "84:hit",
+   "db": -8.0
+  },
+  {
+   "name": "splash",
+   "at": "84:melons",
+   "db": -8.0
+  },
+  {
+   "name": "bell",
+   "at": "89:bell",
+   "db": -6.0
+  },
+  {
+   "name": "bell",
+   "at": "89:once",
+   "db": -8.0
+  },
+  {
+   "name": "chime",
+   "at": "94:singing",
+   "db": -14.0
+  },
+  {
+   "name": "chime",
+   "at": "95:three",
+   "db": -14.0
+  },
+  {
+   "name": "chime",
+   "at": "99:shaking",
+   "db": -18.0
+  },
+  {
+   "name": "wood",
+   "at": "100:closed",
+   "db": -8.0
+  },
+  {
+   "name": "stamp",
+   "at": "111:boom",
+   "db": -12.0
+  },
+  {
+   "name": "snap",
+   "at": "112:seventyeight",
+   "db": -16.0
+  },
+  {
+   "name": "chime",
+   "at": "118:three",
+   "db": -18.0
+  },
+  {
+   "name": "chime",
+   "at": "119:open",
+   "db": -18.0
+  },
+  {
+   "name": "creak",
+   "at": "121:leaned",
+   "db": -18.0
+  }
+ ]
+}
