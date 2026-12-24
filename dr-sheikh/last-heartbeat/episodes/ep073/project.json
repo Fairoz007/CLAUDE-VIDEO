@@ -1,0 +1,170 @@
+{
+ "score": {
+  "hits": [
+   "47:hit",
+   "52:every",
+   "57:oclock",
+   "58:understood"
+  ],
+  "calm": [
+   [
+    "8:she",
+    "9:wrong"
+   ],
+   [
+    "37:washed",
+    "37:notice"
+   ]
+  ],
+  "quiet": [
+   [
+    "30:heart",
+    "31:suppers"
+   ],
+   [
+    "58:sat",
+    "59:heart"
+   ],
+   [
+    "62:something",
+    "65:round"
+   ],
+   [
+    "70:let",
+    "72:careful"
+   ],
+   [
+    "74:she",
+    "76:nabda"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:have",
+   "to": "30:heart",
+   "db": -46.0
+  },
+  {
+   "name": "wind",
+   "from": "57:oclock",
+   "to": "84:ten",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "chime",
+   "at": "6:bow",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "12:gone",
+   "db": -2.0
+  },
+  {
+   "name": "tick",
+   "at": "13:knocked",
+   "db": -1.0
+  },
+  {
+   "name": "wood",
+   "at": "13:noise",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "25:ran",
+   "db": -1.0
+  },
+  {
+   "name": "rise",
+   "at": "28:tent",
+   "db": -6.0
+  },
+  {
+   "name": "stamp",
+   "at": "41:feet",
+   "db": -2.0
+  },
+  {
+   "name": "wood",
+   "at": "46:pole",
+   "db": -3.0
+  },
+  {
+   "name": "creak",
+   "at": "47:pulled",
+   "db": 0.0
+  },
+  {
+   "name": "hit",
+   "at": "47:hit",
+   "db": 0.0
+  },
+  {
+   "name": "whoosh",
+   "at": "48:foooh",
+   "db": 0.0
+  },
+  {
+   "name": "whoosh",
+   "at": "49:up",
+   "db": -3.0
+  },
+  {
+   "name": "hit",
+   "at": "50:bang",
+   "db": 0.0
+  },
+  {
+   "name": "hit",
+   "at": "50:bang",
+   "db": 0.0,
+   "off": 1.0
+  },
+  {
+   "name": "hit",
+   "at": "50:bang",
+   "db": -1.0,
+   "off": 2.0
+  },
+  {
+   "name": "stone",
+   "at": "58:sat",
+   "db": -5.0
+  },
+  {
+   "name": "tick",
+   "at": "59:tapped",
+   "db": -4.0
+  },
+  {
+   "name": "chime",
+   "at": "63:tea",
+   "db": -7.0
+  },
+  {
+   "name": "chime",
+   "at": "65:bow",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "76:out",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "82:beat",
+   "db": -2.0
+  },
+  {
+   "name": "boom",
+   "at": "84:ten",
+   "db": 0.0
+  }
+ ]
+}
