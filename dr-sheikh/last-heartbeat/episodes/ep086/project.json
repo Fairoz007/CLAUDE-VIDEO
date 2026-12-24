@@ -1,0 +1,166 @@
+{
+ "score": {
+  "hits": [],
+  "calm": [
+   [
+    "25:hassan",
+    "35:right"
+   ],
+   [
+    "59:roof",
+    "65:walk"
+   ]
+  ],
+  "quiet": [
+   [
+    "52:noura",
+    "57:it"
+   ],
+   [
+    "97:you",
+    "104:empty"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "20:very",
+   "to": "24:one",
+   "db": -46.0
+  },
+  {
+   "name": "wind",
+   "from": "93:no",
+   "to": "104:empty",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "tick",
+   "at": "7:hook",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "7:then",
+   "db": -2.0
+  },
+  {
+   "name": "pop",
+   "at": "8:sat",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "18:hm",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "22:barrel",
+   "db": -4.0
+  },
+  {
+   "name": "chime",
+   "at": "35:butterfly",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "48:fog",
+   "db": -10.0
+  },
+  {
+   "name": "chime",
+   "at": "49:light",
+   "db": -4.0
+  },
+  {
+   "name": "chime",
+   "at": "50:blue",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "53:one",
+   "db": -6.0
+  },
+  {
+   "name": "chime",
+   "at": "56:trembling",
+   "db": -12.0
+  },
+  {
+   "name": "rise",
+   "at": "64:arm",
+   "db": -8.0
+  },
+  {
+   "name": "chime",
+   "at": "64:one",
+   "db": -4.0
+  },
+  {
+   "name": "rise",
+   "at": "74:grow",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "75:out",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "75:gone",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "78:closed",
+   "db": -6.0
+  },
+  {
+   "name": "creak",
+   "at": "88:pulled",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "92:out",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "96:out",
+   "db": -4.0
+  },
+  {
+   "name": "chime",
+   "at": "97:edge",
+   "db": -12.0
+  },
+  {
+   "name": "chime",
+   "at": "105:something",
+   "db": 0.0
+  },
+  {
+   "name": "rise",
+   "at": "108:arm",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "111:sat",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "112:called",
+   "db": -6.0
+  }
+ ]
+}

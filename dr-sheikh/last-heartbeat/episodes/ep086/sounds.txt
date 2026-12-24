@@ -1,0 +1,31 @@
+bed wind 20:very 24:one -46
+bed wind 93:no 104:empty -48
+calm 25:hassan 35:right
+calm 59:roof 65:walk
+quiet 52:noura 57:it
+quiet 97:you 104:empty
+7:hook tick:-4
+7:then pop:-2
+8:sat pop:-8
+18:hm pop:-8
+22:barrel wood:-4
+35:butterfly chime:-10
+48:fog whoosh:-10
+49:light chime:-4
+50:blue chime:-6
+53:one tick:-6
+56:trembling chime:-12
+64:arm rise:-8
+64:one chime:-4
+74:grow rise:-6
+75:out tick:-6
+75:gone tick:-6
+78:closed pop:-6
+88:pulled creak:-6
+92:out boom:-6
+96:out tick:-4
+97:edge chime:-12
+105:something chime:0
+108:arm rise:-8
+111:sat pop:-4
+112:called boom:-6
