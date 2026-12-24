@@ -17,3 +17,4 @@
 | S1E11 | last-heartbeat/episodes/ep011 | The Walking Dunes (12:29) + 12 vertical Shorts | 2026-12-24 |
 | S1E12 | last-heartbeat/episodes/ep012 | Never Insult a Camel (12:36) + 12 vertical Shorts | 2026-12-24 |
 | S1E13 | last-heartbeat/episodes/ep013 | The Empty Village (13:43) + 12 vertical Shorts | 2026-12-24 |
+| S1E14 | last-heartbeat/episodes/ep014 | Harder (11:42) + 12 vertical Shorts | 2026-12-24 |
