@@ -1,0 +1,35 @@
+bed wind 25:she 36:one -42
+bed room 37:that 58:up -44
+hits 1:pot 9:in 25:she 31:at 37:that 45:she 53:the 59:he 68:the 82:and 89:she 106:layan
+calm 1:dr 8:that
+calm 89:she 105:mask
+quiet 37:that 44:heart
+quiet 106:layan 112:it
+3:three chime:-14
+3:began chime:-16
+6:drop tick:-8
+12:door wood:-6
+33:boom stamp:-12
+34:seventyseven snap:-16
+41:song chime:-16
+43:boots stamp:-14
+48:opening creak:-10
+52:sand rise:-14
+54:shoulder wood:-4
+55:king wood:-8
+56:sword whoosh:-8
+56:stuck wood:-4
+59:half snap:-6
+60:broke splash:-10
+70:chair wood:-10
+70:book hit:-12
+71:up rise:-14
+74:go rise:-18
+75:hands hit:-6
+77:slid whoosh:-10
+78:landed tick:-6
+84:undid snap:-8
+86:poured whoosh:-14
+86:stopped bell:-18
+99:tied tick:-10
+112:told creak:-14
