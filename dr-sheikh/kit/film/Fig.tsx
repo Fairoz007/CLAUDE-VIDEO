@@ -76,7 +76,7 @@ export const Fig: React.FC<FigProps> = ({ who, pose = {}, x = 0, y = 0, s = 1, f
     const a = split(armSvg(mk(-1), L, -1, handL), L, -330), b = split(armSvg(mk(1), R, 1, handR), R, -330);
     g = D.layanC({ lean: p.lean * 0.9 + sway, head: head - 1, Q, back: a.back + b.back, front: a.front + b.front }); lean = 0;
   }
-  let robeC = '#25287a'; if (!kid && who !== 'sheikh') { kneel = clamp(p.kneel || 0); robeC = (p as any).c ? (p as any).c.b : who === 'salim' ? '#e6d8bc' : typeof who === 'number' ? (who % 2 === 0 ? TOWN[who % TOWN.length].y : TOWN[who % TOWN.length].b) : '#7a4632'; }
+  let robeC = '#25287a'; if (!kid && who !== 'sheikh') { kneel = clamp(p.kneel || 0); robeC = (p as any).c ? (p as any).c.b : who === 'salim' ? '#e6d8bc' : who === 'maysa' ? '#d8708e' : typeof who === 'number' ? (who % 2 === 0 ? TOWN[who % TOWN.length].y : TOWN[who % TOWN.length].b) : '#7a4632'; }
   const html = D.DEFS + legs + `<g transform="translate(0,${drop + kneel * 268 + p.headY * (kid ? 0.6 : 0.4)}) rotate(${lean}) scale(1,${1 + br * 0.0035})">${g}</g>`;
   const robe = kneel > 0.02 ? D.T(0, 0, [1, kneel], D.cloth('M-176,4 C-190,-50 -130,-190 -70,-246 L84,-252 C140,-226 156,-176 206,-150 C262,-120 268,-40 250,4 Q40,22 -176,4 Z', robeC, 'M-60,-230 Q-110,-120 -120,-10 M10,-230 Q0,-110 -10,-4 M80,-236 Q130,-150 200,-120 M110,-90 Q150,-50 160,-6', 'M-90,-200 Q-140,-110 -156,-30') + D.line('M-170,-8 Q40,12 246,-8', who === 'sheikh' ? '#5cc4de' : '#d9a24a', 4)) : '';
   const all = kneel > 0.02 ? `<clipPath id="${id}kn"><rect x="-900" y="-1400" width="1800" height="1396"/></clipPath><g clip-path="url(#${id}kn)">${html}</g>${robe}` : html;

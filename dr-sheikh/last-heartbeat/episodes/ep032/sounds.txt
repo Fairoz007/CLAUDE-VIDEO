@@ -1,0 +1,43 @@
+bed wind 1:she 97:grey -42
+hits 1:wrong 12:yes 18:nothing 34:win 54:white 67:once 80:finger 94:hurt 97:grey
+calm 31:garden 33:hands
+calm 84:sat 92:bottle
+quiet 13:nobody 14:mouth
+quiet 56:silent 60:foot
+quiet 69:still 76:pushed
+quiet 95:nobody 97:grey
+3:shoes wood:-14
+7:touched chime:-10
+7:flower chime:-12
+23:turned whoosh:-10
+24:spear rise:-14 hit:-8
+25:up hit:-8
+25:another hit:-9
+26:every hit:-9
+28:two hit:-9
+31:grew chime:-8 rise:-14
+33:clap snap:-14
+36:over whoosh:-6
+36:under whoosh:-6
+36:cut snap:-6 creak:-10
+37:touched tick:-8
+37:sat boom:-10 creak:-10
+46:out tick:-12
+54:flat stamp:-10
+54:white rise:-10
+55:ran whoosh:-10
+60:lifted tick:-16
+65:lifted whoosh:-10
+65:thirty hit:-6 creak:-10
+67:once whoosh:-6
+69:beat boom:-6 chime:-10
+75:opened pop:-14
+76:pushed tick:-8
+77:beat boom:-10
+78:hit hit:-4 snap:-6
+78:back stamp:-12
+81:ringing bell:-14
+83:down wood:-12
+91:falling chime:-14
+91:bells chime:-14
+96:ran tick:-18
