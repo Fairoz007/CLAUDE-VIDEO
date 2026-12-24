@@ -1,0 +1,30 @@
+bed wind 33:dark 40:two -46
+bed wind 41:nobody 65:broke -46
+hits 45:right 49:middle
+hits 55:hundred 66:down
+calm 5:steps 16:more
+quiet 21:know 32:tea
+quiet 68:still 75:down
+quiet 84:something 87:heart
+calm 82:pieces 83:stones
+6:cold tick:-8
+35:something rise:-5
+36:well snap:-6
+45:swept whoosh:-3
+45:fell splash:-9
+48:twice wood:-2
+49:hit whoosh:-2
+56:knock wood:-3
+56:knock#1 wood:-3
+56:knock#2 wood:-3
+56:sat chime:-8
+58:name tick:-5
+64:pushing wood:-5
+65:big boom:-3
+65:broke crack:0
+67:goat chime:-9
+73:hand chime:-7
+76:let whoosh:-3
+78:out tick:-6
+84:slow boom:-7
+85:beating boom:-12

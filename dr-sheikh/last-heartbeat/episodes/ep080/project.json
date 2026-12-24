@@ -1,0 +1,157 @@
+{
+ "score": {
+  "hits": [
+   "45:right",
+   "49:middle",
+   "55:hundred",
+   "66:down"
+  ],
+  "calm": [
+   [
+    "5:steps",
+    "16:more"
+   ],
+   [
+    "82:pieces",
+    "83:stones"
+   ]
+  ],
+  "quiet": [
+   [
+    "21:know",
+    "32:tea"
+   ],
+   [
+    "68:still",
+    "75:down"
+   ],
+   [
+    "84:something",
+    "87:heart"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "33:dark",
+   "to": "40:two",
+   "db": -46.0
+  },
+  {
+   "name": "wind",
+   "from": "41:nobody",
+   "to": "65:broke",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "tick",
+   "at": "6:cold",
+   "db": -8.0
+  },
+  {
+   "name": "rise",
+   "at": "35:something",
+   "db": -5.0
+  },
+  {
+   "name": "snap",
+   "at": "36:well",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "45:swept",
+   "db": -3.0
+  },
+  {
+   "name": "splash",
+   "at": "45:fell",
+   "db": -9.0
+  },
+  {
+   "name": "wood",
+   "at": "48:twice",
+   "db": -2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "49:hit",
+   "db": -2.0
+  },
+  {
+   "name": "wood",
+   "at": "56:knock",
+   "db": -3.0
+  },
+  {
+   "name": "wood",
+   "at": "56:knock",
+   "db": -3.0,
+   "off": 1.0
+  },
+  {
+   "name": "wood",
+   "at": "56:knock",
+   "db": -3.0,
+   "off": 2.0
+  },
+  {
+   "name": "chime",
+   "at": "56:sat",
+   "db": -8.0
+  },
+  {
+   "name": "tick",
+   "at": "58:name",
+   "db": -5.0
+  },
+  {
+   "name": "wood",
+   "at": "64:pushing",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "65:big",
+   "db": -3.0
+  },
+  {
+   "name": "crack",
+   "at": "65:broke",
+   "db": 0.0
+  },
+  {
+   "name": "chime",
+   "at": "67:goat",
+   "db": -9.0
+  },
+  {
+   "name": "chime",
+   "at": "73:hand",
+   "db": -7.0
+  },
+  {
+   "name": "whoosh",
+   "at": "76:let",
+   "db": -3.0
+  },
+  {
+   "name": "tick",
+   "at": "78:out",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "84:slow",
+   "db": -7.0
+  },
+  {
+   "name": "boom",
+   "at": "85:beating",
+   "db": -12.0
+  }
+ ]
+}
