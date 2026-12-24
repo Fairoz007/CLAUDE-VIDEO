@@ -278,5 +278,41 @@
    "style": 0.2,
    "speed": 0.88
   }
+ },
+ "HERALD": {
+  "engine": "elevenlabs",
+  "voice": "Daniel",
+  "id": "onwK4e9ZLuTAKqWW03F9",
+  "style": "as a proud, very correct royal herald, calling out loudly",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "speed": 1.0
+  }
+ },
+ "IDRIS": {
+  "engine": "elevenlabs",
+  "voice": "George",
+  "id": "JBFqnCBsd6RMkjVDRZzb",
+  "style": "as a huge, gentle, polite soldier, deep and slow",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "speed": 0.95
+  }
+ },
+ "DANA": {
+  "engine": "elevenlabs",
+  "voice": "Bella",
+  "id": "hpp4J3VqNfWAUOO0d1Us",
+  "style": "as a small, fierce young soldier who is hiding that she is ill",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.4,
+   "speed": 1.0
+  }
  }
 }
