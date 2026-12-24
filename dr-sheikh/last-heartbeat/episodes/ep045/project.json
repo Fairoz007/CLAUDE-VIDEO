@@ -1,0 +1,144 @@
+{
+ "score": {
+  "hits": [
+   "1:yours",
+   "13:nothing",
+   "30:good",
+   "36:house",
+   "43:first",
+   "56:crack",
+   "76:bit",
+   "79:stopped",
+   "85:proud"
+  ],
+  "calm": [
+   [
+    "2:breakfast",
+    "10:isnt"
+   ],
+   [
+    "65:sheikh",
+    "72:thing"
+   ]
+  ],
+  "quiet": [
+   [
+    "50:close",
+    "54:sleep"
+   ],
+   [
+    "57:up",
+    "58:flags"
+   ],
+   [
+    "60:next",
+    "64:hand"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "77:lamps",
+   "to": "85:proud",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "boom",
+   "at": "12:horn",
+   "db": -8.0
+  },
+  {
+   "name": "splash",
+   "at": "16:butter",
+   "db": -14.0
+  },
+  {
+   "name": "wood",
+   "at": "29:tap",
+   "db": -2.0
+  },
+  {
+   "name": "wood",
+   "at": "29:tap",
+   "db": -2.0,
+   "off": 1.0
+  },
+  {
+   "name": "wood",
+   "at": "29:tap",
+   "db": -1.0,
+   "off": 2.0
+  },
+  {
+   "name": "bell",
+   "at": "35:bong",
+   "db": -4.0
+  },
+  {
+   "name": "stone",
+   "at": "36:hit",
+   "db": -4.0
+  },
+  {
+   "name": "stone",
+   "at": "37:met",
+   "db": -6.0
+  },
+  {
+   "name": "chime",
+   "at": "38:tink",
+   "db": -8.0
+  },
+  {
+   "name": "chime",
+   "at": "38:tink",
+   "db": -8.0,
+   "off": 1.0
+  },
+  {
+   "name": "chime",
+   "at": "38:tink",
+   "db": -7.0,
+   "off": 2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "39:jumped",
+   "db": -8.0
+  },
+  {
+   "name": "stone",
+   "at": "43:hit",
+   "db": -3.0,
+   "off": 1.0
+  },
+  {
+   "name": "stone",
+   "at": "49:left",
+   "db": -8.0
+  },
+  {
+   "name": "stone",
+   "at": "49:back",
+   "db": -6.0
+  },
+  {
+   "name": "snap",
+   "at": "56:crack",
+   "db": -1.0
+  },
+  {
+   "name": "chime",
+   "at": "71:took",
+   "db": -14.0
+  },
+  {
+   "name": "creak",
+   "at": "80:move",
+   "db": -14.0
+  }
+ ]
+}

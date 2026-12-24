@@ -1,0 +1,25 @@
+bed wind 77:lamps 85:proud -44
+hits 1:yours 13:nothing 30:good 36:house 43:first 56:crack 76:bit 79:stopped 85:proud
+calm 2:breakfast 10:isnt
+calm 65:sheikh 72:thing
+quiet 50:close 54:sleep
+quiet 57:up 58:flags
+quiet 60:next 64:hand
+12:horn boom:-8
+16:butter splash:-14
+29:tap wood:-2
+29:tap#1 wood:-2
+29:tap#2 wood:-1
+35:bong bell:-4
+36:hit stone:-4
+37:met stone:-6
+38:tink chime:-8
+38:tink#1 chime:-8
+38:tink#2 chime:-7
+39:jumped whoosh:-8
+43:hit#1 stone:-3
+49:left stone:-8
+49:back stone:-6
+56:crack snap:-1
+71:took chime:-14
+80:move creak:-14
