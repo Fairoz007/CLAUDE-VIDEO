@@ -1,0 +1,163 @@
+{
+ "score": {
+  "hits": [
+   "14:nothing",
+   "44:eyes",
+   "51:fell",
+   "70:palm",
+   "82:seven"
+  ],
+  "calm": [
+   [
+    "7:polite",
+    "21:closed"
+   ],
+   [
+    "28:layan",
+    "33:thank"
+   ]
+  ],
+  "quiet": [
+   [
+    "40:layan",
+    "45:nothing"
+   ],
+   [
+    "71:behind",
+    "82:old"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:worst",
+   "to": "82:old",
+   "db": -52.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wood",
+   "at": "2:knock",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "2:three",
+   "db": -6.0
+  },
+  {
+   "name": "creak",
+   "at": "3:opened",
+   "db": -8.0
+  },
+  {
+   "name": "creak",
+   "at": "7:opened",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "12:receipt",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "17:receipt",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "21:closed",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "33:thank",
+   "db": -7.0
+  },
+  {
+   "name": "tick",
+   "at": "33:thank",
+   "db": -7.0,
+   "off": 1.0
+  },
+  {
+   "name": "tick",
+   "at": "33:thank",
+   "db": -7.0,
+   "off": 2.0
+  },
+  {
+   "name": "bell",
+   "at": "34:ting",
+   "db": -9.0
+  },
+  {
+   "name": "tick",
+   "at": "39:receipt",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "51:fell",
+   "db": -3.0
+  },
+  {
+   "name": "hit",
+   "at": "52:caught",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "57:sword",
+   "db": -6.0
+  },
+  {
+   "name": "creak",
+   "at": "60:bent",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "61:go",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "61:arrow",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "63:fell",
+   "db": -10.0
+  },
+  {
+   "name": "stamp",
+   "at": "70:red",
+   "db": -3.0
+  },
+  {
+   "name": "tick",
+   "at": "71:clink",
+   "db": -3.0
+  },
+  {
+   "name": "wood",
+   "at": "77:book",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "79:out",
+   "db": -3.0
+  },
+  {
+   "name": "stamp",
+   "at": "80:stopped",
+   "db": -4.0
+  }
+ ]
+}

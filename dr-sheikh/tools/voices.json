@@ -399,5 +399,17 @@
    "style": 0.05,
    "speed": 0.9
   }
+ },
+ "TAX": {
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "id": "nPczCjzI2devNBz1zQrb",
+  "style": "very soft, very polite and friendly, never in a hurry, a little too kind",
+  "settings": {
+   "stability": 0.8,
+   "similarity_boost": 0.8,
+   "style": 0.05,
+   "speed": 0.92
+  }
  }
 }

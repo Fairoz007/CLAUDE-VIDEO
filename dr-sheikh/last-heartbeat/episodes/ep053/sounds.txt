@@ -1,0 +1,30 @@
+bed wind 1:worst 82:old -52
+hits 14:nothing 44:eyes 51:fell 70:palm 82:seven
+calm 7:polite 21:closed
+calm 28:layan 33:thank
+quiet 40:layan 45:nothing
+quiet 71:behind 82:old
+2:knock wood:-6
+2:three wood:-6
+3:opened creak:-8
+7:opened creak:-4
+12:receipt tick:-6
+17:receipt tick:-6
+21:closed wood:-6
+33:thank tick:-7
+33:thank#1 tick:-7
+33:thank#2 tick:-7
+34:ting bell:-9
+39:receipt tick:-8
+51:fell whoosh:-3
+52:caught hit:-6
+57:sword whoosh:-6
+60:bent creak:-8
+61:go snap:-5
+61:arrow whoosh:-6
+63:fell wood:-10
+70:red stamp:-3
+71:clink tick:-3
+77:book wood:-6
+79:out tick:-3
+80:stopped stamp:-4
