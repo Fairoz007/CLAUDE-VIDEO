@@ -1,0 +1,36 @@
+bed wind 1:ten 42:morning -36
+bed wind 43:and 61:together -40
+bed wind 93:the 103:way -40
+hits 1:ten 7:still 15:then 24:can 36:all 53:why 62:boom 72:it 83:layan 91:it 103:and
+calm 47:dr 54:doctor
+quiet 58:she 61:together
+quiet 96:layan 103:way
+1:stamp stamp:-10
+6:threw whoosh:-16
+13:breaks#1 snap:-14
+25:tried whoosh:-16
+25:fell tick:-10
+35:cups#1 tick:-12
+35:cups#2 tick:-12
+49:one tick:-14
+49:other tick:-14
+60:heart rise:-14
+62:boom boom:-4 stamp:-4 thunder:-10
+63:crack snap:-10
+64:crack snap:-4
+66:two snap:-8
+66:ten snap:-6 pop:-8
+66:hundred snap:-4 hit:-10
+67:bells bell:-10
+67:hammers hit:-10
+67:sea splash:-12
+68:sang chime:-8 rise:-12
+69:flood whoosh:-6 thunder:-14
+70:pulled whoosh:-8
+72:turned whoosh:-8
+72:over#1 whoosh:-10
+78:banged wood:-6 hit:-10
+85:out tick:-12
+91:it boom:-10 whoosh:-6
+91:blew whoosh:-10
+102:ground stamp:-18
