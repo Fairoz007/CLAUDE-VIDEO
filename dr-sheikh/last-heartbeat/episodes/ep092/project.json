@@ -1,0 +1,199 @@
+{
+ "score": {
+  "hits": [
+   "18:boom",
+   "30:stopped",
+   "40:everybody",
+   "47:bridge",
+   "64:crack",
+   "75:stop"
+  ],
+  "calm": [
+   [
+    "31:holding",
+    "37:plop"
+   ],
+   [
+    "48:talia",
+    "60:heavy"
+   ]
+  ],
+  "quiet": [
+   [
+    "76:over",
+    "79:wait"
+   ],
+   [
+    "82:felt",
+    "91:hand"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:who",
+   "to": "30:round",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "80:hand",
+   "to": "91:hand",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "bell",
+   "at": "2:horn",
+   "db": -2.0
+  },
+  {
+   "name": "bell",
+   "at": "2:sixty",
+   "db": -2.0
+  },
+  {
+   "name": "hit",
+   "at": "6:late",
+   "db": -10.0
+  },
+  {
+   "name": "pop",
+   "at": "13:something",
+   "db": -12.0
+  },
+  {
+   "name": "boom",
+   "at": "18:boom",
+   "db": 0.0
+  },
+  {
+   "name": "boom",
+   "at": "22:cistern",
+   "db": -2.0
+  },
+  {
+   "name": "boom",
+   "at": "29:boom",
+   "db": -2.0
+  },
+  {
+   "name": "tick",
+   "at": "32:click",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "32:click",
+   "db": -6.0,
+   "off": 1.0
+  },
+  {
+   "name": "tick",
+   "at": "32:click",
+   "db": -6.0,
+   "off": 2.0
+  },
+  {
+   "name": "pop",
+   "at": "37:plop",
+   "db": 0.0
+  },
+  {
+   "name": "whoosh",
+   "at": "41:go",
+   "db": -2.0
+  },
+  {
+   "name": "pop",
+   "at": "44:pop",
+   "db": 0.0
+  },
+  {
+   "name": "thunder",
+   "at": "45:cloud",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "47:ran",
+   "db": -6.0
+  },
+  {
+   "name": "chime",
+   "at": "57:down",
+   "db": -8.0
+  },
+  {
+   "name": "splash",
+   "at": "59:go",
+   "db": -6.0
+  },
+  {
+   "name": "crack",
+   "at": "64:crack",
+   "db": -4.0
+  },
+  {
+   "name": "crack",
+   "at": "64:crack",
+   "db": -4.0,
+   "off": 1.0
+  },
+  {
+   "name": "crack",
+   "at": "64:crack",
+   "db": -4.0,
+   "off": 2.0
+  },
+  {
+   "name": "boom",
+   "at": "69:boom",
+   "db": 2.0
+  },
+  {
+   "name": "wood",
+   "at": "71:clack",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "71:clack",
+   "db": -4.0,
+   "off": 1.0
+  },
+  {
+   "name": "wood",
+   "at": "71:clack",
+   "db": -4.0,
+   "off": 2.0
+  },
+  {
+   "name": "stone",
+   "at": "72:wall",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "76:eight",
+   "db": -6.0
+  },
+  {
+   "name": "thunder",
+   "at": "82:growling",
+   "db": -6.0
+  },
+  {
+   "name": "crack",
+   "at": "88:crunch",
+   "db": -2.0
+  },
+  {
+   "name": "stone",
+   "at": "89:hold",
+   "db": -4.0
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+bed wind 1:who 30:round -48
+hits 18:boom 30:stopped
+calm 31:holding 37:plop
+hits 40:everybody 47:bridge
+calm 48:talia 60:heavy
+hits 64:crack 75:stop
+quiet 76:over 79:wait
+quiet 82:felt 91:hand
+bed wind 80:hand 91:hand -46
+2:horn bell:-2
+2:sixty bell:-2
+6:late hit:-10
+13:something pop:-12
+18:boom boom:0
+22:cistern boom:-2
+29:boom boom:-2
+32:click tick:-6
+32:click#1 tick:-6
+32:click#2 tick:-6
+37:plop pop:0
+41:go whoosh:-2
+44:pop pop:0
+45:cloud thunder:-6
+47:ran wood:-6
+57:down chime:-8
+59:go splash:-6
+64:crack crack:-4
+64:crack#1 crack:-4
+64:crack#2 crack:-4
+69:boom boom:2
+71:clack wood:-4
+71:clack#1 wood:-4
+71:clack#2 wood:-4
+72:wall stone:-6
+76:eight tick:-6
+82:growling thunder:-6
+88:crunch crack:-2
+89:hold stone:-4
