@@ -62,7 +62,7 @@ export const Fig: React.FC<FigProps> = ({ who, pose = {}, x = 0, y = 0, s = 1, f
     g = D.maysa({ head, Q, back: a.back, front: a.front + armSvg(mk(1), R, 1, handR, hold === 'staff' ? D.T(0, 152, 1, D.STAFF) : '') });
   } else if (typeof who === 'number' && who % 2 === 0) {
     const c: any = (p as any).c || TOWN[who % TOWN.length], mk = (sd: number): Arm => ({ S: [sd * 78, -544], L1: 118, L2: 116, w: [29, 26, 27], c: c.y, skin: c.sk, hs: 1 });
-    g = D.townsman({ c, head, Q, back: armSvg(mk(-1), L, -1, handL) + armSvg(mk(1), R, 1, handR), front: '' });
+    g = D.townsman({ bald: (p as any).bald, c, head, Q, back: armSvg(mk(-1), L, -1, handL) + armSvg(mk(1), R, 1, handR), front: '' });
   } else if (!kid) {
     const c: any = (p as any).c || (typeof who === 'number' ? TOWN[who % TOWN.length] : null), mk = (sd: number): Arm => ({ S: [sd * 62, -532], L1: 116, L2: 114, w: [27, 25, 26], c: c ? c.b : '#7a4632', skin: c ? c.sk : '#a96f49', hs: 0.95 });
     g = D.noura({ c, head, Q, back: armSvg(mk(-1), L, -1, handL) + armSvg(mk(1), R, 1, handR), front: hold === 'orb' ? D.orb(f) : '' });

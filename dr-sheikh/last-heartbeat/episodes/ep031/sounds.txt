@@ -1,0 +1,40 @@
+bed wind 1:ten 49:side -42
+bed wind 50:at 113:away -42
+hits 1:shouting 18:moved 21:nabda 31:law 45:two 56:ran 88:hand 94:circle 105:out 107:woman 110:doctor 113:away
+calm 95:give 100:hand
+quiet 22:nobody 23:surprised
+quiet 88:and 92:stick
+quiet 96:nobody 98:eyes
+quiet 111:layan 113:away
+4:shut wood:-12
+18:moved creak:-10
+30:stopped tick:-10
+32:draws whoosh:-14
+44:hand pop:-12
+50:drew whoosh:-14
+52:shield stamp:-12
+57:like hit:-4 boom:-12
+58:feet stamp:-10
+60:peel tick:-14
+67:deep boom:-8 creak:-12
+67:rolled thunder:-8
+72:pushed pop:-8
+73:shoe stamp:-10
+74:one bell:-12
+80:once whoosh:-6
+80:hat pop:-12
+80:twice whoosh:-6 snap:-10
+80:three whoosh:-6
+80:sat hit:-12
+82:caught hit:-8
+84:smoke rise:-16
+87:off pop:-10
+89:grey chime:-14
+97:held chime:-12
+99:teeth tick:-12
+102:over whoosh:-18
+105:out tick:-12
+106:opened stamp:-12
+107:shone chime:-10
+107:white creak:-12
+108:one stamp:-4
