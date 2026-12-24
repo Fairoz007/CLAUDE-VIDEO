@@ -1,0 +1,36 @@
+bed wind 1:cup 59:teapot -40
+hits 2:tower 26:tick 33:edge 45:upside 57:opened 70:houses 81:fell 82:noise 85:home 99:shape
+calm 14:still 22:drink
+calm 87:layan 92:eyes
+quiet 8:father 9:hear
+quiet 25:wet 26:tick
+quiet 76:ended 80:prisoner
+quiet 98:ring 99:shape
+2:standing rise:-8
+23:salt tick:-16
+26:tick tick:-6
+27:grew rise:-12
+28:noise chime:-8
+31:fall rise:-8
+33:over whoosh:-6
+35:whistled whoosh:-12
+39:hit hit:-6
+42:burst pop:-6
+45:up whoosh:-8
+45:cloud pop:-10
+47:arch whoosh:-8
+49:past whoosh:-10
+52:one#1 wood:-8
+52:then wood:-8
+57:opened snap:-6 wood:-8
+60:river splash:-6 rise:-10
+70:hole whoosh:-14
+75:sew tick:-14
+81:fell whoosh:-6
+82:noise boom:-4
+83:duck pop:-10
+85:water splash:-6
+86:wells splash:-12
+88:double pop:-10
+97:hats pop:-10
+99:shape chime:-14

@@ -1,0 +1,205 @@
+{
+ "score": {
+  "hits": [
+   "2:tower",
+   "26:tick",
+   "33:edge",
+   "45:upside",
+   "57:opened",
+   "70:houses",
+   "81:fell",
+   "82:noise",
+   "85:home",
+   "99:shape"
+  ],
+  "calm": [
+   [
+    "14:still",
+    "22:drink"
+   ],
+   [
+    "87:layan",
+    "92:eyes"
+   ]
+  ],
+  "quiet": [
+   [
+    "8:father",
+    "9:hear"
+   ],
+   [
+    "25:wet",
+    "26:tick"
+   ],
+   [
+    "76:ended",
+    "80:prisoner"
+   ],
+   [
+    "98:ring",
+    "99:shape"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:cup",
+   "to": "59:teapot",
+   "db": -40.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "rise",
+   "at": "2:standing",
+   "db": -8.0
+  },
+  {
+   "name": "tick",
+   "at": "23:salt",
+   "db": -16.0
+  },
+  {
+   "name": "tick",
+   "at": "26:tick",
+   "db": -6.0
+  },
+  {
+   "name": "rise",
+   "at": "27:grew",
+   "db": -12.0
+  },
+  {
+   "name": "chime",
+   "at": "28:noise",
+   "db": -8.0
+  },
+  {
+   "name": "rise",
+   "at": "31:fall",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "33:over",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "35:whistled",
+   "db": -12.0
+  },
+  {
+   "name": "hit",
+   "at": "39:hit",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "42:burst",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "45:up",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "45:cloud",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "47:arch",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "49:past",
+   "db": -10.0
+  },
+  {
+   "name": "wood",
+   "at": "52:one",
+   "db": -8.0,
+   "off": 1.0
+  },
+  {
+   "name": "wood",
+   "at": "52:then",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "57:opened",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "57:opened",
+   "db": -8.0
+  },
+  {
+   "name": "splash",
+   "at": "60:river",
+   "db": -6.0
+  },
+  {
+   "name": "rise",
+   "at": "60:river",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "70:hole",
+   "db": -14.0
+  },
+  {
+   "name": "tick",
+   "at": "75:sew",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "81:fell",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "82:noise",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "83:duck",
+   "db": -10.0
+  },
+  {
+   "name": "splash",
+   "at": "85:water",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "86:wells",
+   "db": -12.0
+  },
+  {
+   "name": "pop",
+   "at": "88:double",
+   "db": -10.0
+  },
+  {
+   "name": "pop",
+   "at": "97:hats",
+   "db": -10.0
+  },
+  {
+   "name": "chime",
+   "at": "99:shape",
+   "db": -14.0
+  }
+ ]
+}
