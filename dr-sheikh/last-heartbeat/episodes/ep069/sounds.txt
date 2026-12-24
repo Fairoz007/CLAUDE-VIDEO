@@ -1,0 +1,31 @@
+bed wind 42:outside 44:chewing -46
+bed wind 72:standing 86:name -50
+hits 36:war 38:hat
+hits 59:swept 61:six
+calm 24:salim 29:door
+quiet 41:gate 44:chewing
+quiet 51:nobody 51:quiet
+quiet 70:quiet 74:nobody
+quiet 79:softly 80:kneel
+2:sat creak:-5
+5:curtain whoosh:-6
+22:sweeping whoosh:-9
+35:flew whoosh:-4
+35:four hit:-6
+36:three whoosh:-5
+37:riding whoosh:-4
+43:rows boom:-10
+46:marching boom:-7
+48:hit hit:-5
+52:ran whoosh:-6
+60:row hit:-4
+60:row#1 hit:-4
+60:tapped pop:-5
+61:arrow whoosh:-3
+63:shut stone:-4
+69:crack crack:-2
+75:finger stone:-6
+76:down boom:0
+80:kneel bell:-8
+82:out tick:-5
+84:bent creak:-8

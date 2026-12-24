@@ -1,0 +1,161 @@
+{
+ "score": {
+  "hits": [
+   "36:war",
+   "38:hat",
+   "59:swept",
+   "61:six"
+  ],
+  "calm": [
+   [
+    "24:salim",
+    "29:door"
+   ]
+  ],
+  "quiet": [
+   [
+    "41:gate",
+    "44:chewing"
+   ],
+   [
+    "51:nobody",
+    "51:quiet"
+   ],
+   [
+    "70:quiet",
+    "74:nobody"
+   ],
+   [
+    "79:softly",
+    "80:kneel"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "42:outside",
+   "to": "44:chewing",
+   "db": -46.0
+  },
+  {
+   "name": "wind",
+   "from": "72:standing",
+   "to": "86:name",
+   "db": -50.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "creak",
+   "at": "2:sat",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "5:curtain",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "22:sweeping",
+   "db": -9.0
+  },
+  {
+   "name": "whoosh",
+   "at": "35:flew",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "35:four",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "36:three",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "37:riding",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "43:rows",
+   "db": -10.0
+  },
+  {
+   "name": "boom",
+   "at": "46:marching",
+   "db": -7.0
+  },
+  {
+   "name": "hit",
+   "at": "48:hit",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "52:ran",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "60:row",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "60:row",
+   "db": -4.0,
+   "off": 1.0
+  },
+  {
+   "name": "pop",
+   "at": "60:tapped",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "61:arrow",
+   "db": -3.0
+  },
+  {
+   "name": "stone",
+   "at": "63:shut",
+   "db": -4.0
+  },
+  {
+   "name": "crack",
+   "at": "69:crack",
+   "db": -2.0
+  },
+  {
+   "name": "stone",
+   "at": "75:finger",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "76:down",
+   "db": 0.0
+  },
+  {
+   "name": "bell",
+   "at": "80:kneel",
+   "db": -8.0
+  },
+  {
+   "name": "tick",
+   "at": "82:out",
+   "db": -5.0
+  },
+  {
+   "name": "creak",
+   "at": "84:bent",
+   "db": -8.0
+  }
+ ]
+}

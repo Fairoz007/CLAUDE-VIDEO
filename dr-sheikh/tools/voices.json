@@ -423,5 +423,17 @@
    "style": 0.35,
    "speed": 1.02
   }
+ },
+ "CROWN": {
+  "engine": "elevenlabs",
+  "voice": "Daniel",
+  "id": "onwK4e9ZLuTAKqWW03F9",
+  "style": "very soft, very low and calm, like somebody who has never had to say a thing twice",
+  "settings": {
+   "stability": 0.85,
+   "similarity_boost": 0.8,
+   "style": 0.05,
+   "speed": 0.8
+  }
  }
 }
