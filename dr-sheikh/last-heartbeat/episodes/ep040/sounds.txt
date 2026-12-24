@@ -1,0 +1,25 @@
+bed wind 1:three 88:now -46
+hits 1:secret 24:all 28:stood 51:promise 58:crown 66:hit 75:feet 83:listening 88:now
+calm 1:fire 9:yet
+quiet 17:promised 20:minute
+quiet 24:sand 26:fires
+quiet 51:string 54:him
+quiet 71:four 78:them
+26:fires pop:-16
+28:stood creak:-8 rise:-12
+36:down pop:-10
+37:stopped snap:-10
+38:wall rise:-10
+38:bump hit:-6
+38:bump#1 hit:-6
+38:bump#2 hit:-6
+43:bump hit:-4
+46:bong bell:-10
+46:bing chime:-6
+55:tall rise:-10
+58:hit hit:-6
+58:goat pop:-10
+66:jumped whoosh:-8
+66:hit boom:-6
+80:blew rise:-10
+82:dropped whoosh:-12

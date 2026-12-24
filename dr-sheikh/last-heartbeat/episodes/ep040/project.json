@@ -1,0 +1,146 @@
+{
+ "score": {
+  "hits": [
+   "1:secret",
+   "24:all",
+   "28:stood",
+   "51:promise",
+   "58:crown",
+   "66:hit",
+   "75:feet",
+   "83:listening",
+   "88:now"
+  ],
+  "calm": [
+   [
+    "1:fire",
+    "9:yet"
+   ]
+  ],
+  "quiet": [
+   [
+    "17:promised",
+    "20:minute"
+   ],
+   [
+    "24:sand",
+    "26:fires"
+   ],
+   [
+    "51:string",
+    "54:him"
+   ],
+   [
+    "71:four",
+    "78:them"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:three",
+   "to": "88:now",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "at": "26:fires",
+   "db": -16.0
+  },
+  {
+   "name": "creak",
+   "at": "28:stood",
+   "db": -8.0
+  },
+  {
+   "name": "rise",
+   "at": "28:stood",
+   "db": -12.0
+  },
+  {
+   "name": "pop",
+   "at": "36:down",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "37:stopped",
+   "db": -10.0
+  },
+  {
+   "name": "rise",
+   "at": "38:wall",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "38:bump",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "38:bump",
+   "db": -6.0,
+   "off": 1.0
+  },
+  {
+   "name": "hit",
+   "at": "38:bump",
+   "db": -6.0,
+   "off": 2.0
+  },
+  {
+   "name": "hit",
+   "at": "43:bump",
+   "db": -4.0
+  },
+  {
+   "name": "bell",
+   "at": "46:bong",
+   "db": -10.0
+  },
+  {
+   "name": "chime",
+   "at": "46:bing",
+   "db": -6.0
+  },
+  {
+   "name": "rise",
+   "at": "55:tall",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "58:hit",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "58:goat",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "66:jumped",
+   "db": -8.0
+  },
+  {
+   "name": "boom",
+   "at": "66:hit",
+   "db": -6.0
+  },
+  {
+   "name": "rise",
+   "at": "80:blew",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "82:dropped",
+   "db": -12.0
+  }
+ ]
+}
