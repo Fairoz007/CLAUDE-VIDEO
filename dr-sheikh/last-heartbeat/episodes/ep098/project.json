@@ -1,0 +1,155 @@
+{
+ "score": {
+  "hits": [
+   "34:left",
+   "37:up",
+   "38:said",
+   "41:house",
+   "46:arrow",
+   "51:hopped"
+  ],
+  "calm": [
+   [
+    "18:mask",
+    "30:tightly"
+   ],
+   [
+    "52:mountain",
+    "54:minutes"
+   ],
+   [
+    "78:step",
+    "85:everywhere"
+   ]
+  ],
+  "quiet": [
+   [
+    "1:seven",
+    "11:mask"
+   ],
+   [
+    "12:hands",
+    "16:open"
+   ],
+   [
+    "31:small",
+    "33:market"
+   ],
+   [
+    "55:horn",
+    "61:count"
+   ],
+   [
+    "62:quite",
+    "76:himself"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "6:said",
+   "to": "17:thinking",
+   "db": -50.0
+  },
+  {
+   "name": "wind",
+   "from": "62:quite",
+   "to": "85:everywhere",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wood",
+   "at": "3:floor",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "4:rolled",
+   "db": -16.0
+  },
+  {
+   "name": "snap",
+   "at": "16:open",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "18:off",
+   "db": -12.0
+  },
+  {
+   "name": "stone",
+   "at": "31:lid",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "35:jumped",
+   "db": -2.0
+  },
+  {
+   "name": "thunder",
+   "at": "36:wave",
+   "db": -6.0
+  },
+  {
+   "name": "crack",
+   "at": "40:shot",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "46:arrow",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "46:nailed",
+   "db": -3.0
+  },
+  {
+   "name": "rise",
+   "at": "51:oven",
+   "db": -12.0
+  },
+  {
+   "name": "stone",
+   "at": "52:mountain",
+   "db": -4.0
+  },
+  {
+   "name": "rise",
+   "at": "55:blew",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "56:stopped",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "60:over",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "60:corner",
+   "db": -7.0
+  },
+  {
+   "name": "stone",
+   "at": "71:stones",
+   "db": -8.0
+  },
+  {
+   "name": "tick",
+   "at": "77:out",
+   "db": -4.0,
+   "off": 1.0
+  }
+ ]
+}

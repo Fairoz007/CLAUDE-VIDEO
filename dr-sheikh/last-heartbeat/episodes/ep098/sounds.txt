@@ -1,0 +1,31 @@
+quiet 1:seven 11:mask
+quiet 12:hands 16:open
+calm 18:mask 30:tightly
+quiet 31:small 33:market
+hits 34:left 37:up
+hits 38:said 41:house
+hits 46:arrow 51:hopped
+calm 52:mountain 54:minutes
+quiet 55:horn 61:count
+quiet 62:quite 76:himself
+calm 78:step 85:everywhere
+bed wind 6:said 17:thinking -50
+bed wind 62:quite 85:everywhere -48
+3:floor wood:-8
+4:rolled wood:-16
+16:open snap:-8
+18:off pop:-12
+31:lid stone:-4
+35:jumped boom:-2
+36:wave thunder:-6
+40:shot crack:-3
+46:arrow whoosh:-6
+46:nailed hit:-3
+51:oven rise:-12
+52:mountain stone:-4
+55:blew rise:-6
+56:stopped boom:-5
+60:over boom:-8
+60:corner wood:-7
+71:stones stone:-8
+77:out#1 tick:-4
