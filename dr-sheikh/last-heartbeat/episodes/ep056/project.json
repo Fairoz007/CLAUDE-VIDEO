@@ -1,0 +1,198 @@
+{
+ "score": {
+  "hits": [
+   "6:screamed",
+   "15:ping",
+   "52:once",
+   "66:drum",
+   "72:book"
+  ],
+  "calm": [
+   [
+    "50:crying",
+    "51:bite"
+   ],
+   [
+    "63:arms",
+    "65:thank"
+   ],
+   [
+    "77:this",
+    "79:everybody"
+   ]
+  ],
+  "quiet": [
+   [
+    "73:letters",
+    "77:writing"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:they",
+   "to": "16:whistled",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "tick",
+   "at": "2:sharpening",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "8:broke",
+   "db": -5.0
+  },
+  {
+   "name": "snap",
+   "at": "14:broke",
+   "db": -5.0
+  },
+  {
+   "name": "pop",
+   "at": "15:ping",
+   "db": -2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "23:pigeon",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "30:sat",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "31:ping",
+   "db": -3.0
+  },
+  {
+   "name": "pop",
+   "at": "31:ping",
+   "db": -3.0,
+   "off": 1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "32:running",
+   "db": -7.0
+  },
+  {
+   "name": "whoosh",
+   "at": "38:jumped",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "42:heaviest",
+   "db": -5.0
+  },
+  {
+   "name": "splash",
+   "at": "47:bowl",
+   "db": -7.0
+  },
+  {
+   "name": "whoosh",
+   "at": "47:dry",
+   "db": -9.0
+  },
+  {
+   "name": "pop",
+   "at": "52:buttons",
+   "db": -1.0
+  },
+  {
+   "name": "pop",
+   "at": "52:once",
+   "db": -1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "53:two",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "55:sleeves",
+   "db": -5.0
+  },
+  {
+   "name": "snap",
+   "at": "55:straight",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "56:spoon",
+   "db": -5.0
+  },
+  {
+   "name": "tick",
+   "at": "60:step",
+   "db": -7.0
+  },
+  {
+   "name": "stone",
+   "at": "60:drag",
+   "db": -10.0
+  },
+  {
+   "name": "boom",
+   "at": "66:drum",
+   "db": -2.0
+  },
+  {
+   "name": "rise",
+   "at": "66:rained",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "67:wind",
+   "db": -9.0
+  },
+  {
+   "name": "wood",
+   "at": "68:opened",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "70:out",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "71:falling",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "71:open",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "75:turned",
+   "db": -9.0
+  },
+  {
+   "name": "whoosh",
+   "at": "75:next",
+   "db": -9.0
+  },
+  {
+   "name": "whoosh",
+   "at": "75:next",
+   "db": -9.0,
+   "off": 1.0
+  }
+ ]
+}

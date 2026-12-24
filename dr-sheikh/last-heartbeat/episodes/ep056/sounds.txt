@@ -1,0 +1,37 @@
+bed wind 1:they 16:whistled -48
+hits 6:screamed 15:ping 52:once 66:drum 72:book
+calm 50:crying 51:bite
+calm 63:arms 65:thank
+calm 77:this 79:everybody
+quiet 73:letters 77:writing
+2:sharpening tick:-8
+8:broke snap:-5
+14:broke snap:-5
+15:ping pop:-2
+23:pigeon whoosh:-8
+30:sat pop:-6
+31:ping pop:-3
+31:ping#1 pop:-3
+32:running whoosh:-7
+38:jumped whoosh:-6
+42:heaviest hit:-5
+47:bowl splash:-7
+47:dry whoosh:-9
+52:buttons pop:-1
+52:once pop:-1
+53:two whoosh:-4
+55:sleeves whoosh:-5
+55:straight snap:-6
+56:spoon pop:-5
+60:step tick:-7
+60:drag stone:-10
+66:drum boom:-2
+66:rained rise:-8
+67:wind whoosh:-9
+68:opened wood:-6
+70:out tick:-3
+71:falling whoosh:-6
+71:open hit:-3
+75:turned whoosh:-9
+75:next whoosh:-9
+75:next#1 whoosh:-9
