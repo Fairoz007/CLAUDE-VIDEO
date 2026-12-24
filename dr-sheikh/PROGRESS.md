@@ -15,3 +15,4 @@
 | S1E9 | last-heartbeat/episodes/ep009 | The Hundred-Day Oath (12:26) + 12 vertical Shorts | 2026-12-24 |
 | S1E10 | last-heartbeat/episodes/ep010 | The Old Man's Story (12:22) + 12 vertical Shorts | 2026-12-24 |
 | S1E11 | last-heartbeat/episodes/ep011 | The Walking Dunes (12:29) + 12 vertical Shorts | 2026-12-24 |
+| S1E12 | last-heartbeat/episodes/ep012 | Never Insult a Camel (12:36) + 12 vertical Shorts | 2026-12-24 |
