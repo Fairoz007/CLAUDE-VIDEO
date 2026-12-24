@@ -1,0 +1,32 @@
+bed wind 2:desert 3:word -40
+bed wind 38:coming 41:alone -44
+bed wind 47:went 62:snow -44
+hits 47:went 50:held
+hits 57:crack 61:powder
+hits 70:wall 74:standing
+quiet 23:crumbs 26:day
+quiet 30:face 34:answer
+quiet 77:quietly 79:saw
+quiet 82:quiet 82:all
+quiet 92:knelt 94:twice
+calm 4:celebrating 7:wet
+calm 17:angry 18:who
+1:door creak:-4
+8:out pop:-6
+15:shut wood:-2
+27:horn creak:-3
+29:jumped pop:-6
+46:sky rise:0
+47:plates chime:-2
+50:bang boom:0
+57:crack crack:0
+59:finger whoosh:-6
+60:fell crack:0
+61:shot whoosh:-4
+67:bells bell:0
+68:loud bell:-1
+69:bells bell:-3
+74:jumped whoosh:-3
+74:wall boom:0
+80:ten boom:-6
+91:out tick:-6

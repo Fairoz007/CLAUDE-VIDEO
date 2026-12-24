@@ -1,0 +1,161 @@
+{
+ "score": {
+  "hits": [
+   "47:went",
+   "50:held",
+   "57:crack",
+   "61:powder",
+   "70:wall",
+   "74:standing"
+  ],
+  "calm": [
+   [
+    "4:celebrating",
+    "7:wet"
+   ],
+   [
+    "17:angry",
+    "18:who"
+   ]
+  ],
+  "quiet": [
+   [
+    "23:crumbs",
+    "26:day"
+   ],
+   [
+    "30:face",
+    "34:answer"
+   ],
+   [
+    "77:quietly",
+    "79:saw"
+   ],
+   [
+    "82:quiet",
+    "82:all"
+   ],
+   [
+    "92:knelt",
+    "94:twice"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "2:desert",
+   "to": "3:word",
+   "db": -40.0
+  },
+  {
+   "name": "wind",
+   "from": "38:coming",
+   "to": "41:alone",
+   "db": -44.0
+  },
+  {
+   "name": "wind",
+   "from": "47:went",
+   "to": "62:snow",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "creak",
+   "at": "1:door",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "8:out",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "15:shut",
+   "db": -2.0
+  },
+  {
+   "name": "creak",
+   "at": "27:horn",
+   "db": -3.0
+  },
+  {
+   "name": "pop",
+   "at": "29:jumped",
+   "db": -6.0
+  },
+  {
+   "name": "rise",
+   "at": "46:sky",
+   "db": 0.0
+  },
+  {
+   "name": "chime",
+   "at": "47:plates",
+   "db": -2.0
+  },
+  {
+   "name": "boom",
+   "at": "50:bang",
+   "db": 0.0
+  },
+  {
+   "name": "crack",
+   "at": "57:crack",
+   "db": 0.0
+  },
+  {
+   "name": "whoosh",
+   "at": "59:finger",
+   "db": -6.0
+  },
+  {
+   "name": "crack",
+   "at": "60:fell",
+   "db": 0.0
+  },
+  {
+   "name": "whoosh",
+   "at": "61:shot",
+   "db": -4.0
+  },
+  {
+   "name": "bell",
+   "at": "67:bells",
+   "db": 0.0
+  },
+  {
+   "name": "bell",
+   "at": "68:loud",
+   "db": -1.0
+  },
+  {
+   "name": "bell",
+   "at": "69:bells",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "74:jumped",
+   "db": -3.0
+  },
+  {
+   "name": "boom",
+   "at": "74:wall",
+   "db": 0.0
+  },
+  {
+   "name": "boom",
+   "at": "80:ten",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "91:out",
+   "db": -6.0
+  }
+ ]
+}
