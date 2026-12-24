@@ -1,0 +1,170 @@
+{
+ "score": {
+  "hits": [
+   "33:out",
+   "37:other",
+   "48:fell",
+   "61:kicked",
+   "70:coughed"
+  ],
+  "calm": [
+   [
+    "10:evening",
+    "17:yes"
+   ],
+   [
+    "63:shawl",
+    "65:hair"
+   ],
+   [
+    "70:smiled",
+    "73:yellow"
+   ]
+  ],
+  "quiet": [
+   [
+    "23:next",
+    "24:forty"
+   ],
+   [
+    "27:hundred",
+    "28:nothing"
+   ],
+   [
+    "71:only",
+    "73:yellow"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "18:wind",
+   "to": "23:laughed",
+   "db": -46.0
+  },
+  {
+   "name": "wind",
+   "from": "32:tenth",
+   "to": "48:oranges",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wood",
+   "at": "6:close",
+   "db": -7.0
+  },
+  {
+   "name": "pop",
+   "at": "9:tooth",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "18:wind",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "22:goat",
+   "db": -9.0
+  },
+  {
+   "name": "pop",
+   "at": "26:soup",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "26:water",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "26:garlic",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "26:honey",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "26:frog",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "35:open",
+   "db": -3.0
+  },
+  {
+   "name": "hit",
+   "at": "41:mattress",
+   "db": -4.0
+  },
+  {
+   "name": "rise",
+   "at": "42:laughed",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "43:goat",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "43:cupboard",
+   "db": -5.0
+  },
+  {
+   "name": "snap",
+   "at": "47:tore",
+   "db": -3.0
+  },
+  {
+   "name": "stone",
+   "at": "48:climbed",
+   "db": -9.0
+  },
+  {
+   "name": "snap",
+   "at": "48:fell",
+   "db": -4.0
+  },
+  {
+   "name": "splash",
+   "at": "48:landed",
+   "db": -5.0
+  },
+  {
+   "name": "tick",
+   "at": "57:out",
+   "db": -3.0
+  },
+  {
+   "name": "wood",
+   "at": "61:open",
+   "db": -3.0
+  },
+  {
+   "name": "rise",
+   "at": "65:down",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "67:danced",
+   "db": -9.0
+  },
+  {
+   "name": "wood",
+   "at": "67:opened",
+   "db": -6.0
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+bed wind 18:wind 23:laughed -46
+bed wind 32:tenth 48:oranges -48
+hits 33:out 37:other 48:fell 61:kicked 70:coughed
+calm 10:evening 17:yes
+calm 63:shawl 65:hair
+calm 70:smiled 73:yellow
+quiet 23:next 24:forty
+quiet 27:hundred 28:nothing
+quiet 71:only 73:yellow
+6:close wood:-7
+9:tooth pop:-4
+18:wind whoosh:-6
+22:goat pop:-9
+26:soup pop:-6
+26:water splash:-8
+26:garlic pop:-6
+26:honey pop:-6
+26:frog pop:-4
+35:open wood:-3
+41:mattress hit:-4
+42:laughed rise:-10
+43:goat whoosh:-8
+43:cupboard wood:-5
+47:tore snap:-3
+48:climbed stone:-9
+48:fell snap:-4
+48:landed splash:-5
+57:out tick:-3
+61:open wood:-3
+65:down rise:-8
+67:danced wood:-9
+67:opened wood:-6

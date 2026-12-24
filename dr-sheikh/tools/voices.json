@@ -411,5 +411,17 @@
    "style": 0.05,
    "speed": 0.92
   }
+ },
+ "DOCTOR": {
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "id": "nPczCjzI2devNBz1zQrb",
+  "style": "the same man seven years younger, no mask, warm, quick, always about to laugh",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.02
+  }
  }
 }
