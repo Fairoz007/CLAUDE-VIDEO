@@ -1,0 +1,27 @@
+bed wind 1:how 14:said -48
+quiet 1:how 3:crown
+calm 4:beaten 12:six
+quiet 13:landing 17:fish
+calm 18:everybody 28:wall
+hits 29:arrow 32:other
+calm 33:turned 43:light
+quiet 44:dark 46:twins
+calm 47:toe 51:sound
+hits 56:places 59:once
+calm 60:cold 65:toe
+quiet 66:whisper 78:eyes
+7:hat pop:-12
+12:out tick:-4
+30:met tick:-2
+31:again tick:-4
+40:fist hit:-12
+47:toe hit:-10
+54:kicked hit:-6
+56:one#1 pop:-6
+59:boots boom:-2
+59:wind whoosh:-2
+63:laughed chime:-10
+69:jumped pop:-6
+69:broke crack:0
+74:found wood:-12
+77:bite wood:-10

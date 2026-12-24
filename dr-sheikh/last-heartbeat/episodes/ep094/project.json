@@ -1,0 +1,136 @@
+{
+ "score": {
+  "hits": [
+   "29:arrow",
+   "32:other",
+   "56:places",
+   "59:once"
+  ],
+  "calm": [
+   [
+    "4:beaten",
+    "12:six"
+   ],
+   [
+    "18:everybody",
+    "28:wall"
+   ],
+   [
+    "33:turned",
+    "43:light"
+   ],
+   [
+    "47:toe",
+    "51:sound"
+   ],
+   [
+    "60:cold",
+    "65:toe"
+   ]
+  ],
+  "quiet": [
+   [
+    "1:how",
+    "3:crown"
+   ],
+   [
+    "13:landing",
+    "17:fish"
+   ],
+   [
+    "44:dark",
+    "46:twins"
+   ],
+   [
+    "66:whisper",
+    "78:eyes"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:how",
+   "to": "14:said",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "at": "7:hat",
+   "db": -12.0
+  },
+  {
+   "name": "tick",
+   "at": "12:out",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "30:met",
+   "db": -2.0
+  },
+  {
+   "name": "tick",
+   "at": "31:again",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "40:fist",
+   "db": -12.0
+  },
+  {
+   "name": "hit",
+   "at": "47:toe",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "54:kicked",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "56:one",
+   "db": -6.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "59:boots",
+   "db": -2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "59:wind",
+   "db": -2.0
+  },
+  {
+   "name": "chime",
+   "at": "63:laughed",
+   "db": -10.0
+  },
+  {
+   "name": "pop",
+   "at": "69:jumped",
+   "db": -6.0
+  },
+  {
+   "name": "crack",
+   "at": "69:broke",
+   "db": 0.0
+  },
+  {
+   "name": "wood",
+   "at": "74:found",
+   "db": -12.0
+  },
+  {
+   "name": "wood",
+   "at": "77:bite",
+   "db": -10.0
+  }
+ ]
+}
