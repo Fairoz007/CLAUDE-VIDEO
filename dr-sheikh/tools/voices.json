@@ -327,6 +327,18 @@
    "speed": 0.84
   }
  },
+ "TALIA": {
+  "engine": "elevenlabs",
+  "voice": "Matilda",
+  "id": "XrExE9yKIg1WjnnlVkGX",
+  "style": "as a cold, lonely woman, quiet and slow",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "speed": 0.95
+  }
+ },
  "VISITOR": {
   "engine": "elevenlabs",
   "voice": "Bella",

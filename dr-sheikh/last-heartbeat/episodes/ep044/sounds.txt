@@ -1,0 +1,25 @@
+bed wind 85:cup 91:him -44
+hits 16:won 28:fire 33:first 55:broke 64:gold 73:wins 78:that 91:him
+calm 9:cot 16:won
+calm 74:fadil 82:laugh
+quiet 47:bird 48:bird
+quiet 62:baby 63:window
+quiet 86:door 90:waited
+2:that hit:-8
+22:hard snap:-8
+26:bong bell:-4
+26:blew whoosh:-6
+28:hit boom:-6
+36:slid whoosh:-8
+37:threw whoosh:-10
+37:caught splash:-8
+38:through splash:-8
+51:tick tick:-2
+53:tick tick:-2
+53:tick#1 snap:-2
+55:broke stone:-2
+57:jumped whoosh:-6
+59:black splash:-8
+64:gold rise:-8
+68:cork#0 pop:-3
+80:oven creak:-18

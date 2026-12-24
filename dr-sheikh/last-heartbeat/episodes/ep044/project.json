@@ -1,0 +1,140 @@
+{
+ "score": {
+  "hits": [
+   "16:won",
+   "28:fire",
+   "33:first",
+   "55:broke",
+   "64:gold",
+   "73:wins",
+   "78:that",
+   "91:him"
+  ],
+  "calm": [
+   [
+    "9:cot",
+    "16:won"
+   ],
+   [
+    "74:fadil",
+    "82:laugh"
+   ]
+  ],
+  "quiet": [
+   [
+    "47:bird",
+    "48:bird"
+   ],
+   [
+    "62:baby",
+    "63:window"
+   ],
+   [
+    "86:door",
+    "90:waited"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "85:cup",
+   "to": "91:him",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "hit",
+   "at": "2:that",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "22:hard",
+   "db": -8.0
+  },
+  {
+   "name": "bell",
+   "at": "26:bong",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "26:blew",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "28:hit",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "36:slid",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "37:threw",
+   "db": -10.0
+  },
+  {
+   "name": "splash",
+   "at": "37:caught",
+   "db": -8.0
+  },
+  {
+   "name": "splash",
+   "at": "38:through",
+   "db": -8.0
+  },
+  {
+   "name": "tick",
+   "at": "51:tick",
+   "db": -2.0
+  },
+  {
+   "name": "tick",
+   "at": "53:tick",
+   "db": -2.0
+  },
+  {
+   "name": "snap",
+   "at": "53:tick",
+   "db": -2.0,
+   "off": 1.0
+  },
+  {
+   "name": "stone",
+   "at": "55:broke",
+   "db": -2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "57:jumped",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "59:black",
+   "db": -8.0
+  },
+  {
+   "name": "rise",
+   "at": "64:gold",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "68:cork",
+   "db": -3.0,
+   "off": 0.0
+  },
+  {
+   "name": "creak",
+   "at": "80:oven",
+   "db": -18.0
+  }
+ ]
+}
