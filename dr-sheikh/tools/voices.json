@@ -13,94 +13,270 @@
   "note": "Chosen by Fairoz 2026-12-22 (sample 1)"
  },
  "SHEIKH": {
-  "voice": "Algenib",
+  "engine": "elevenlabs",
+  "voice": "Brian",
+  "id": "nPczCjzI2devNBz1zQrb",
   "style": "in a calm, low, slow voice, a tired king who is also a doctor",
+  "settings": {
+   "stability": 0.65,
+   "similarity_boost": 0.8,
+   "style": 0.1,
+   "speed": 0.85
+  },
   "fx": "mask"
  },
  "LAYAN": {
-  "voice": "Leda",
-  "style": "as a brave, excited twelve-year-old girl, bright and fast"
+  "engine": "elevenlabs",
+  "voice": "Lulu",
+  "id": "ocZQ262SsZb9RIxcQBOj",
+  "style": "as a brave, excited twelve-year-old girl, bright and fast",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.0
+  }
  },
  "SALIM": {
-  "voice": "Fenrir",
-  "style": "as a big, warm old captain with a deep round voice, loud and defiant"
+  "engine": "elevenlabs",
+  "voice": "Harry",
+  "id": "SOYHLrjzK2X1ezoPC6cr",
+  "style": "as a big, warm old captain with a deep round voice, loud and defiant",
+  "settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "speed": 1.0
+  }
  },
  "MAYSA": {
-  "voice": "Kore",
-  "style": "as a proud queen, clear, cool and commanding"
+  "engine": "elevenlabs",
+  "voice": "Lily",
+  "id": "pFZP5JQG7iQjIQuC4Bku",
+  "style": "as a proud queen, clear, cool and commanding",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "speed": 0.95
+  }
  },
  "NOURA": {
-  "voice": "Sulafat",
-  "style": "in a warm, quiet, gentle voice, tired but kind"
+  "engine": "elevenlabs",
+  "voice": "Sarah",
+  "id": "EXAVITQu4vr4xnSDxMaL",
+  "style": "in a warm, quiet, gentle voice, tired but kind",
+  "settings": {
+   "stability": 0.6,
+   "similarity_boost": 0.8,
+   "style": 0.1,
+   "speed": 0.9
+  }
  },
  "ECHO": {
-  "voice": "Algenib",
+  "engine": "elevenlabs",
+  "voice": "River",
+  "id": "SAz9YHcvj6GT2YYXdXww",
   "style": "in a low soft whisper, like a lonely child who is happy to be found",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "speed": 0.8
+  },
   "fx": "sky"
  },
  "FISHERMAN": {
-  "voice": "Achird",
-  "style": "as a terrified fisherman, shouting and out of breath"
+  "engine": "elevenlabs",
+  "voice": "Chris",
+  "id": "iP95p4xoKVk53GoZ742B",
+  "style": "as a terrified fisherman, shouting and out of breath",
+  "settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.05
+  }
  },
  "FADIL": {
-  "voice": "Umbriel",
-  "style": "as a gentle, worried young baker, soft and a little breathless"
+  "engine": "elevenlabs",
+  "voice": "Will",
+  "id": "bIHbv24MWmeRgasZH58o",
+  "style": "as a gentle, worried young baker, soft and a little breathless",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "speed": 0.95
+  }
  },
  "JABER": {
-  "voice": "Orus",
-  "style": "as a strong, quiet pearl diver and loving father, soft and serious"
+  "engine": "elevenlabs",
+  "voice": "Eric",
+  "id": "cjVigY5qzO86Huf0OWal",
+  "style": "as a strong, quiet pearl diver and loving father, soft and serious",
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "speed": 0.92
+  }
  },
  "WOMAN": {
-  "voice": "Gacrux",
-  "style": "as an angry market woman, loud and quick"
+  "engine": "elevenlabs",
+  "voice": "Alice",
+  "id": "Xb7hH8MSUJpSbSDYk0k2",
+  "style": "as an angry market woman, loud and quick",
+  "settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "speed": 1.05
+  }
  },
  "OLDMAN": {
-  "voice": "Charon",
-  "style": "as a cheerful old man, loud and shaky"
+  "engine": "elevenlabs",
+  "voice": "Callum",
+  "id": "N2lVS1w4EtoT3dr4eOWO",
+  "style": "as a cheerful old man, loud and shaky",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.4,
+   "speed": 0.88
+  }
  },
  "SELLER": {
-  "voice": "Puck",
-  "style": "as a panicking cart seller, shouting"
+  "engine": "elevenlabs",
+  "voice": "Liam",
+  "id": "TX3LPaxmHKxFdv7VOQHJ",
+  "style": "as a panicking cart seller, shouting",
+  "settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.05
+  }
  },
  "HATTER": {
-  "voice": "Iapetus",
-  "style": "as a nervous hat seller, polite"
+  "engine": "elevenlabs",
+  "voice": "Roger",
+  "id": "CwhRBWXzGAHq8TQ4Fs17",
+  "style": "as a nervous hat seller, polite",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "speed": 1.0
+  }
  },
  "BOY": {
-  "voice": "Zephyr",
-  "style": "as a delighted five-year-old boy"
+  "engine": "elevenlabs",
+  "voice": "Jessica",
+  "id": "cgSgspJ2msm6clMCkdW9",
+  "style": "as a delighted five-year-old boy",
+  "settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "speed": 1.05
+  }
  },
  "THIEF": {
-  "voice": "Despina",
-  "style": "as a tired, frightened mother, fierce and out of breath"
+  "engine": "elevenlabs",
+  "voice": "Bella",
+  "id": "hpp4J3VqNfWAUOO0d1Us",
+  "style": "as a tired, frightened mother, fierce and out of breath",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.4,
+   "speed": 1.0
+  }
  },
  "REEM": {
-  "voice": "Aoede",
-  "style": "as a quick, teasing young woman of twenty-five"
+  "engine": "elevenlabs",
+  "voice": "Laura",
+  "id": "FGY2WhTYpPnrIDTdsKH5",
+  "style": "as a quick, teasing young woman of twenty-five",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.4,
+   "speed": 1.0
+  }
  },
  "RAMI": {
-  "voice": "Sadachbia",
-  "style": "as a lively, slightly offended young man of twenty-five"
+  "engine": "elevenlabs",
+  "voice": "Liam",
+  "id": "TX3LPaxmHKxFdv7VOQHJ",
+  "style": "as a lively, slightly offended young man of twenty-five",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.4,
+   "speed": 1.0
+  }
  },
  "TARIQ": {
-  "voice": "Zubenelgenubi",
-  "style": "as a proud young scout who is trying to sound brave"
+  "engine": "elevenlabs",
+  "voice": "Charlie",
+  "id": "IKne3meq5aSn9XLyUdCD",
+  "style": "as a proud young scout who is trying to sound brave",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.4,
+   "speed": 1.0
+  }
  },
  "VILLAGER": {
-  "voice": "Alnilam",
-  "style": "as a plain, stubborn desert farmer"
+  "engine": "elevenlabs",
+  "voice": "Chris",
+  "id": "iP95p4xoKVk53GoZ742B",
+  "style": "as a plain, stubborn desert farmer",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "speed": 0.95
+  }
  },
  "HAMMER": {
-  "voice": "Charon",
+  "engine": "elevenlabs",
+  "voice": "Adam",
+  "id": "pNInz6obpgDQGcFmaJgB",
   "style": "in an extremely deep, slow, heavy voice, like a millstone",
+  "settings": {
+   "stability": 0.6,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "speed": 0.75
+  },
   "fx": "sky"
  },
  "ZAHRA": {
-  "voice": "Erinome",
-  "style": "as a sharp, cool young archer who uses very few words"
+  "engine": "elevenlabs",
+  "voice": "Emmaline",
+  "id": "nDJIICjR9zfJExIFeSCN",
+  "style": "as a sharp, cool young archer who uses very few words",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "speed": 1.0
+  }
  },
  "WIFE": {
-  "voice": "Vindemiatrix",
-  "style": "as a small, calm old wife, dry and loving"
+  "engine": "elevenlabs",
+  "voice": "Matilda",
+  "id": "XrExE9yKIg1WjnnlVkGX",
+  "style": "as a small, calm old wife, dry and loving",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "speed": 0.88
+  }
  }
 }

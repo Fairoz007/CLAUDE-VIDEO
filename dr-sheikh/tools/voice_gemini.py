@@ -30,11 +30,31 @@ def lines(md, short=None):
             out.append({'who': who, 'text': l, 'scene': scene, 'gap': pause if pause is not None else (SCENE_GAP if first and out else GAP)}); first = False
     return out
 
+WORDS = {}
+def times(f, text, ls):
+    """ElevenLabs takes: the time of every word, from the recording itself or (older takes) from its forced alignment; kept beside the take."""
+    j = f.with_suffix('.words.json'); toks = text.split()
+    if text in WORDS and len(WORDS[text]) == len(toks): j.write_text(json.dumps(WORDS[text]))
+    if not j.exists():
+        mp3 = subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', str(f), '-f', 'mp3', '-'], capture_output=True, check=True).stdout; b = '----drsheikh7'
+        body = (f'--{b}\r\nContent-Disposition: form-data; name="text"\r\n\r\n{text}\r\n--{b}\r\nContent-Disposition: form-data; name="file"; filename="a.mp3"\r\nContent-Type: audio/mpeg\r\n\r\n').encode() + mp3 + f'\r\n--{b}--\r\n'.encode()
+        d = json.load(urllib.request.urlopen(urllib.request.Request('https://api.elevenlabs.io/v1/forced-alignment', body, {'xi-api-key': 'proxy', 'Content-Type': f'multipart/form-data; boundary={b}'}), timeout=200)); w = [[x['start'], x['end']] for x in d['words'] if x['text'].strip()]
+        print(f"  {f.stem}: timed {len(w)} of {len(toks)} words, loss {d.get('loss', 0):.2f}")
+        if len(w) != len(toks): return None
+        j.write_text(json.dumps(w))
+    it = iter(json.loads(j.read_text())); return [[t for w in l.split() for t in [next(it)] if spoken(w)] for l in ls]
+
 def ask(text, v):
     if v.get('engine') == 'elevenlabs':                                   # the proxy adds the key; counts against the monthly characters
-        r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{v['id']}?output_format=pcm_24000", json.dumps({'text': re.sub(r'\bSheikh\b', NAME, text), 'model_id': 'eleven_multilingual_v2', 'voice_settings': v['settings']}).encode(), {'xi-api-key': 'proxy', 'Content-Type': 'application/json'})
+        r = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{v['id']}/with-timestamps?output_format=pcm_24000", json.dumps({'text': re.sub(r'\bSheikh\b', NAME, text), 'model_id': 'eleven_multilingual_v2', 'voice_settings': v['settings']}).encode(), {'xi-api-key': 'proxy', 'Content-Type': 'application/json'})
         for t in range(8):
-            try: return urllib.request.urlopen(r, timeout=200).read(), f'ElevenLabs, {len(text)} characters'
+            try:
+                d = json.load(urllib.request.urlopen(r, timeout=200)); al = d['alignment']; ws, cur = [], None
+                for c, p, q in zip(al['characters'], al['character_start_times_seconds'], al['character_end_times_seconds']):
+                    if c.isspace(): cur = None
+                    elif cur is None: cur = [p, q]; ws.append(cur)
+                    else: cur[1] = q
+                WORDS[text] = ws; return base64.b64decode(d['audio_base64']), f'ElevenLabs, {len(text)} characters'
             except urllib.error.HTTPError as e:
                 if e.code == 429: time.sleep(8); continue                      # two at a time on the free plan
                 sys.exit(f'ElevenLabs HTTP {e.code}: {e.read().decode()[:300]}')
@@ -158,11 +178,12 @@ def main():
     def first(r):                                                          # record and check all characters side by side
         v = V[r[0]]; text = '\n\n'.join(x['text'] for x in r[1]); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text] + ([v['settings'], NAME if 'Sheikh' in text else ''] if 'settings' in v else [])).encode()).hexdigest()[:14] + '.pcm')
         if not f.exists(): b, m = ask(text, v); f.write_bytes(b); print(f'  {r[0]}: {len(b) / 48000:.1f} s from {m}')
+        if v.get('engine') == 'elevenlabs' and tempo == 1 and times(f, text, [x['text'] for x in r[1]]): f.with_suffix('.ok').touch(); return
         if not f.with_suffix('.ok').exists() and heard(f.read_bytes(), text): f.with_suffix('.ok').touch()
     draft = '--draft' in sys.argv                                         # draw before all voices exist: a missing take becomes silence with guessed word times
     if '--cast' in sys.argv: list(map(first, [r for r in req if V[r[0]].get('engine') != 'elevenlabs'])); return    # only the Gemini characters, one by one
     if '--narrator' in sys.argv: list(map(first, [r for r in req if r[0] == 'NARRATOR'])); return      # only the approved narrator, before the cast is chosen
-    if not draft: list(ThreadPoolExecutor(4).map(first, req))
+    if not draft: list(ThreadPoolExecutor(2).map(first, req))
     for who, xs in req:
         v = V[who]; text = '\n\n'.join(x['text'] for x in xs); f = cache / (hashlib.sha1(json.dumps([v['voice'], v['style'], text] + ([v['settings'], NAME if 'Sheikh' in text else ''] if 'settings' in v else [])).encode()).hexdigest()[:14] + '.pcm')
         if draft and not f.with_suffix('.ok').exists():
@@ -174,6 +195,7 @@ def main():
                 t0 += 0.5
             raw = b'\0' * (int(t0 * 24000) * 2); print('  DRAFT, no voice yet:', who)
         else: T = None
+        if not T and v.get('engine') == 'elevenlabs' and tempo == 1 and f.exists(): raw = f.read_bytes(); T = times(f, text, [x['text'] for x in xs])
         for t in range(0 if T else 2):
             if not f.exists(): b, m = ask(text, v); f.write_bytes(b); print(f'  {who}: {len(b) / 48000:.1f} s from {m}')
             raw = tight(f.read_bytes(), tempo); ok = f.with_suffix('.ok').exists() or heard(raw, text); T = align(raw, [x['text'] for x in xs]) if ok else None

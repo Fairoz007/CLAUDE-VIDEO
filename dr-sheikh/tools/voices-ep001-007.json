@@ -1,0 +1,106 @@
+{
+ "NARRATOR": {
+  "engine": "elevenlabs",
+  "voice": "Bill",
+  "id": "pqHfZKP75CvOlQylNhV4",
+  "style": "sweet old storyteller",
+  "settings": {
+   "stability": 0.6,
+   "similarity_boost": 0.8,
+   "style": 0.15,
+   "speed": 0.88
+  },
+  "note": "Chosen by Fairoz 2026-12-22 (sample 1)"
+ },
+ "SHEIKH": {
+  "voice": "Algenib",
+  "style": "in a calm, low, slow voice, a tired king who is also a doctor",
+  "fx": "mask"
+ },
+ "LAYAN": {
+  "voice": "Leda",
+  "style": "as a brave, excited twelve-year-old girl, bright and fast"
+ },
+ "SALIM": {
+  "voice": "Fenrir",
+  "style": "as a big, warm old captain with a deep round voice, loud and defiant"
+ },
+ "MAYSA": {
+  "voice": "Kore",
+  "style": "as a proud queen, clear, cool and commanding"
+ },
+ "NOURA": {
+  "voice": "Sulafat",
+  "style": "in a warm, quiet, gentle voice, tired but kind"
+ },
+ "ECHO": {
+  "voice": "Algenib",
+  "style": "in a low soft whisper, like a lonely child who is happy to be found",
+  "fx": "sky"
+ },
+ "FISHERMAN": {
+  "voice": "Achird",
+  "style": "as a terrified fisherman, shouting and out of breath"
+ },
+ "FADIL": {
+  "voice": "Umbriel",
+  "style": "as a gentle, worried young baker, soft and a little breathless"
+ },
+ "JABER": {
+  "voice": "Orus",
+  "style": "as a strong, quiet pearl diver and loving father, soft and serious"
+ },
+ "WOMAN": {
+  "voice": "Gacrux",
+  "style": "as an angry market woman, loud and quick"
+ },
+ "OLDMAN": {
+  "voice": "Charon",
+  "style": "as a cheerful old man, loud and shaky"
+ },
+ "SELLER": {
+  "voice": "Puck",
+  "style": "as a panicking cart seller, shouting"
+ },
+ "HATTER": {
+  "voice": "Iapetus",
+  "style": "as a nervous hat seller, polite"
+ },
+ "BOY": {
+  "voice": "Zephyr",
+  "style": "as a delighted five-year-old boy"
+ },
+ "THIEF": {
+  "voice": "Despina",
+  "style": "as a tired, frightened mother, fierce and out of breath"
+ },
+ "REEM": {
+  "voice": "Aoede",
+  "style": "as a quick, teasing young woman of twenty-five"
+ },
+ "RAMI": {
+  "voice": "Sadachbia",
+  "style": "as a lively, slightly offended young man of twenty-five"
+ },
+ "TARIQ": {
+  "voice": "Zubenelgenubi",
+  "style": "as a proud young scout who is trying to sound brave"
+ },
+ "VILLAGER": {
+  "voice": "Alnilam",
+  "style": "as a plain, stubborn desert farmer"
+ },
+ "HAMMER": {
+  "voice": "Charon",
+  "style": "in an extremely deep, slow, heavy voice, like a millstone",
+  "fx": "sky"
+ },
+ "ZAHRA": {
+  "voice": "Erinome",
+  "style": "as a sharp, cool young archer who uses very few words"
+ },
+ "WIFE": {
+  "voice": "Vindemiatrix",
+  "style": "as a small, calm old wife, dry and loving"
+ }
+}
