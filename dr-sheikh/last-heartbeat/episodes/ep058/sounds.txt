@@ -1,0 +1,36 @@
+bed wind 11:last 16:salt -48
+bed wind 43:noise 57:highest -44
+hits 13:fast 43:doors 46:no 50:chimney 53:half
+calm 5:long 10:hair
+calm 35:pockets 40:breathed
+calm 58:cold 66:lid
+quiet 5:cold 6:sorry
+quiet 39:nobody 39:again
+quiet 69:yes 72:crying
+13:chair wood:-4
+16:threw splash:-9
+23:thread rise:-9
+28:out tick:-3
+29:two pop:-6
+29:seven pop:-6
+29:twelve pop:-6
+30:summer pop:-6
+32:thirty pop:-6
+32:sixty pop:-6
+40:yellow chime:-5
+43:noise boom:-3
+44:turning whoosh:-6
+47:out whoosh:-7
+49:jumped whoosh:-7
+49:jumped#1 whoosh:-7
+49:line snap:-8
+50:threw whoosh:-4
+51:open wood:-5
+51:hail stone:-7
+52:slid whoosh:-7
+52:caught bell:-8
+53:half tick:-2
+57:lid wood:-9
+59:stopped whoosh:-9
+65:open chime:-7
+70:closed wood:-3

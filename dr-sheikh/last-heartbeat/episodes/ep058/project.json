@@ -1,0 +1,191 @@
+{
+ "score": {
+  "hits": [
+   "13:fast",
+   "43:doors",
+   "46:no",
+   "50:chimney",
+   "53:half"
+  ],
+  "calm": [
+   [
+    "5:long",
+    "10:hair"
+   ],
+   [
+    "35:pockets",
+    "40:breathed"
+   ],
+   [
+    "58:cold",
+    "66:lid"
+   ]
+  ],
+  "quiet": [
+   [
+    "5:cold",
+    "6:sorry"
+   ],
+   [
+    "39:nobody",
+    "39:again"
+   ],
+   [
+    "69:yes",
+    "72:crying"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "11:last",
+   "to": "16:salt",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "43:noise",
+   "to": "57:highest",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wood",
+   "at": "13:chair",
+   "db": -4.0
+  },
+  {
+   "name": "splash",
+   "at": "16:threw",
+   "db": -9.0
+  },
+  {
+   "name": "rise",
+   "at": "23:thread",
+   "db": -9.0
+  },
+  {
+   "name": "tick",
+   "at": "28:out",
+   "db": -3.0
+  },
+  {
+   "name": "pop",
+   "at": "29:two",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "29:seven",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "29:twelve",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "30:summer",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "32:thirty",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "32:sixty",
+   "db": -6.0
+  },
+  {
+   "name": "chime",
+   "at": "40:yellow",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "43:noise",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "44:turning",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "47:out",
+   "db": -7.0
+  },
+  {
+   "name": "whoosh",
+   "at": "49:jumped",
+   "db": -7.0
+  },
+  {
+   "name": "whoosh",
+   "at": "49:jumped",
+   "db": -7.0,
+   "off": 1.0
+  },
+  {
+   "name": "snap",
+   "at": "49:line",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "50:threw",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "51:open",
+   "db": -5.0
+  },
+  {
+   "name": "stone",
+   "at": "51:hail",
+   "db": -7.0
+  },
+  {
+   "name": "whoosh",
+   "at": "52:slid",
+   "db": -7.0
+  },
+  {
+   "name": "bell",
+   "at": "52:caught",
+   "db": -8.0
+  },
+  {
+   "name": "tick",
+   "at": "53:half",
+   "db": -2.0
+  },
+  {
+   "name": "wood",
+   "at": "57:lid",
+   "db": -9.0
+  },
+  {
+   "name": "whoosh",
+   "at": "59:stopped",
+   "db": -9.0
+  },
+  {
+   "name": "chime",
+   "at": "65:open",
+   "db": -7.0
+  },
+  {
+   "name": "wood",
+   "at": "70:closed",
+   "db": -3.0
+  }
+ ]
+}
