@@ -1,0 +1,23 @@
+bed wind 78:night 101:blink -44
+hits 1:stone 13:anybody 35:pairs 50:boom 53:gold 65:fountain 77:same 101:blink
+calm 23:kind 25:more
+calm 78:lamps 90:learning
+quiet 12:true 13:careful
+quiet 32:do 33:think
+quiet 95:back 101:kind
+1:ate pop:-12
+1:ate#1 snap:-8
+20:slide whoosh:-10
+22:walked wood:-4
+27:stood creak:-12
+33:fell creak:-10
+40:jump stone:-10
+46:jumped whoosh:-6
+50:boom boom:-2
+51:glass chime:-8
+53:gold chime:-6
+61:step stone:-8
+65:round whoosh:-8
+65:sat splash:-4
+66:fish whoosh:-12
+89:spat pop:-10

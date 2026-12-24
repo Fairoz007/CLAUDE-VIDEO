@@ -1,0 +1,129 @@
+{
+ "score": {
+  "hits": [
+   "1:stone",
+   "13:anybody",
+   "35:pairs",
+   "50:boom",
+   "53:gold",
+   "65:fountain",
+   "77:same",
+   "101:blink"
+  ],
+  "calm": [
+   [
+    "23:kind",
+    "25:more"
+   ],
+   [
+    "78:lamps",
+    "90:learning"
+   ]
+  ],
+  "quiet": [
+   [
+    "12:true",
+    "13:careful"
+   ],
+   [
+    "32:do",
+    "33:think"
+   ],
+   [
+    "95:back",
+    "101:kind"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "78:night",
+   "to": "101:blink",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "at": "1:ate",
+   "db": -12.0
+  },
+  {
+   "name": "snap",
+   "at": "1:ate",
+   "db": -8.0,
+   "off": 1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "20:slide",
+   "db": -10.0
+  },
+  {
+   "name": "wood",
+   "at": "22:walked",
+   "db": -4.0
+  },
+  {
+   "name": "creak",
+   "at": "27:stood",
+   "db": -12.0
+  },
+  {
+   "name": "creak",
+   "at": "33:fell",
+   "db": -10.0
+  },
+  {
+   "name": "stone",
+   "at": "40:jump",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "46:jumped",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "50:boom",
+   "db": -2.0
+  },
+  {
+   "name": "chime",
+   "at": "51:glass",
+   "db": -8.0
+  },
+  {
+   "name": "chime",
+   "at": "53:gold",
+   "db": -6.0
+  },
+  {
+   "name": "stone",
+   "at": "61:step",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "65:round",
+   "db": -8.0
+  },
+  {
+   "name": "splash",
+   "at": "65:sat",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "66:fish",
+   "db": -12.0
+  },
+  {
+   "name": "pop",
+   "at": "89:spat",
+   "db": -10.0
+  }
+ ]
+}
