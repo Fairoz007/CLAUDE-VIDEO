@@ -1,0 +1,32 @@
+bed wind 73:rode 106:kneeling -46
+hits 48:first 58:winning
+hits 65:jumped 67:side
+calm 36:taught 37:shoe
+calm 89:hundred 89:street
+quiet 14:girl 17:stay
+quiet 63:only 64:broom
+quiet 96:all 97:cold
+quiet 99:sand 104:help
+1:furious stamp:-6
+3:landing tick:-10
+5:magic pop:-6
+11:eleven pop:-6
+19:broom whoosh:-8
+26:sat creak:-6
+29:click wood:-4
+34:stood stamp:-3
+44:picked whoosh:-4
+46:simsim whoosh:-3
+47:place hit:-5
+51:ear whoosh:-3
+52:hugged hit:-6
+52:swept whoosh:-3
+57:curtain whoosh:-4
+62:stepped creak:-3
+64:dropped wood:-1
+65:landed hit:-4
+77:arrow whoosh:-4
+77:sand hit:-7
+87:shut boom:-3
+88:out tick:-5
+94:blew boom:-4

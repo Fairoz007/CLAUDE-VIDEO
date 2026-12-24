@@ -1,0 +1,163 @@
+{
+ "score": {
+  "hits": [
+   "48:first",
+   "58:winning",
+   "65:jumped",
+   "67:side"
+  ],
+  "calm": [
+   [
+    "36:taught",
+    "37:shoe"
+   ],
+   [
+    "89:hundred",
+    "89:street"
+   ]
+  ],
+  "quiet": [
+   [
+    "14:girl",
+    "17:stay"
+   ],
+   [
+    "63:only",
+    "64:broom"
+   ],
+   [
+    "96:all",
+    "97:cold"
+   ],
+   [
+    "99:sand",
+    "104:help"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "73:rode",
+   "to": "106:kneeling",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "stamp",
+   "at": "1:furious",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "3:landing",
+   "db": -10.0
+  },
+  {
+   "name": "pop",
+   "at": "5:magic",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "11:eleven",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "19:broom",
+   "db": -8.0
+  },
+  {
+   "name": "creak",
+   "at": "26:sat",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "29:click",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "34:stood",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "44:picked",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "46:simsim",
+   "db": -3.0
+  },
+  {
+   "name": "hit",
+   "at": "47:place",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "51:ear",
+   "db": -3.0
+  },
+  {
+   "name": "hit",
+   "at": "52:hugged",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "52:swept",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "57:curtain",
+   "db": -4.0
+  },
+  {
+   "name": "creak",
+   "at": "62:stepped",
+   "db": -3.0
+  },
+  {
+   "name": "wood",
+   "at": "64:dropped",
+   "db": -1.0
+  },
+  {
+   "name": "hit",
+   "at": "65:landed",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "77:arrow",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "77:sand",
+   "db": -7.0
+  },
+  {
+   "name": "boom",
+   "at": "87:shut",
+   "db": -3.0
+  },
+  {
+   "name": "tick",
+   "at": "88:out",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "94:blew",
+   "db": -4.0
+  }
+ ]
+}
