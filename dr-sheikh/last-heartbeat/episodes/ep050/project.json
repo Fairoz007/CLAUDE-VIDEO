@@ -1,0 +1,130 @@
+{
+ "score": {
+  "hits": [
+   "8:fell",
+   "27:this",
+   "36:seven",
+   "51:seven",
+   "63:arrow",
+   "74:tock",
+   "93:fifty",
+   "95:him"
+  ],
+  "calm": [
+   [
+    "2:first",
+    "22:ceiling"
+   ]
+  ],
+  "quiet": [
+   [
+    "46:evening",
+    "55:tomorrow"
+   ],
+   [
+    "71:quiet",
+    "73:waited"
+   ],
+   [
+    "85:secret",
+    "95:him"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:morning",
+   "to": "95:him",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "snap",
+   "at": "6:crack",
+   "db": -5.0
+  },
+  {
+   "name": "splash",
+   "at": "7:boiling",
+   "db": -12.0
+  },
+  {
+   "name": "wood",
+   "at": "8:fell",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "13:missed",
+   "db": -7.0
+  },
+  {
+   "name": "pop",
+   "at": "19:fish",
+   "db": -8.0
+  },
+  {
+   "name": "creak",
+   "at": "23:door",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "57:rip",
+   "db": -6.0
+  },
+  {
+   "name": "snap",
+   "at": "58:rip",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "63:zip",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "63:arrow",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "68:zip",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "68:zip",
+   "db": -5.0,
+   "off": 1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "68:jumped",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "70:closed",
+   "db": -6.0
+  },
+  {
+   "name": "rise",
+   "at": "71:horn",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "74:tock",
+   "db": -1.0
+  },
+  {
+   "name": "pop",
+   "at": "93:out",
+   "db": -7.0
+  }
+ ]
+}
