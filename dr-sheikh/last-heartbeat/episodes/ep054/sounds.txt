@@ -1,0 +1,37 @@
+bed wind 35:roofs 78:hide -48
+hits 13:no 36:chair 47:five 64:crack 74:hand 78:nothing
+calm 17:nine 21:his
+calm 22:layan 28:saw
+calm 71:looked 74:hand
+quiet 27:read 28:saw
+quiet 72:carried 78:hide
+12:closed wood:-4
+15:strike bell:-4
+18:head hit:-7
+20:eleven bell:-7
+36:threw whoosh:-5
+36:forgot pop:-5
+36:sticks wood:-4
+37:threw whoosh:-5
+37:shut creak:-5
+38:pulled whoosh:-5
+40:stood rise:-9
+40:rolled whoosh:-5
+41:shot snap:-4
+41:pat tick:-4
+43:blew whoosh:-2
+45:glove pop:-6
+45:flew whoosh:-4
+46:jumped whoosh:-6
+47:clock tick:-3
+48:threw whoosh:-6
+51:crack snap:-2
+56:jumped whoosh:-6
+61:hat pop:-6
+61:flew whoosh:-4
+64:crack snap:-1
+66:threw whoosh:-3
+66:basket hit:-7
+73:struck bell:-3
+73:out tick:-3
+75:page tick:-6

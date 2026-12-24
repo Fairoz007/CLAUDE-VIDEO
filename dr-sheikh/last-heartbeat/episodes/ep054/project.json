@@ -1,0 +1,196 @@
+{
+ "score": {
+  "hits": [
+   "13:no",
+   "36:chair",
+   "47:five",
+   "64:crack",
+   "74:hand",
+   "78:nothing"
+  ],
+  "calm": [
+   [
+    "17:nine",
+    "21:his"
+   ],
+   [
+    "22:layan",
+    "28:saw"
+   ],
+   [
+    "71:looked",
+    "74:hand"
+   ]
+  ],
+  "quiet": [
+   [
+    "27:read",
+    "28:saw"
+   ],
+   [
+    "72:carried",
+    "78:hide"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "35:roofs",
+   "to": "78:hide",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wood",
+   "at": "12:closed",
+   "db": -4.0
+  },
+  {
+   "name": "bell",
+   "at": "15:strike",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "18:head",
+   "db": -7.0
+  },
+  {
+   "name": "bell",
+   "at": "20:eleven",
+   "db": -7.0
+  },
+  {
+   "name": "whoosh",
+   "at": "36:threw",
+   "db": -5.0
+  },
+  {
+   "name": "pop",
+   "at": "36:forgot",
+   "db": -5.0
+  },
+  {
+   "name": "wood",
+   "at": "36:sticks",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "37:threw",
+   "db": -5.0
+  },
+  {
+   "name": "creak",
+   "at": "37:shut",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "38:pulled",
+   "db": -5.0
+  },
+  {
+   "name": "rise",
+   "at": "40:stood",
+   "db": -9.0
+  },
+  {
+   "name": "whoosh",
+   "at": "40:rolled",
+   "db": -5.0
+  },
+  {
+   "name": "snap",
+   "at": "41:shot",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "41:pat",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "43:blew",
+   "db": -2.0
+  },
+  {
+   "name": "pop",
+   "at": "45:glove",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "45:flew",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "46:jumped",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "47:clock",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "48:threw",
+   "db": -6.0
+  },
+  {
+   "name": "snap",
+   "at": "51:crack",
+   "db": -2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "56:jumped",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "61:hat",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "61:flew",
+   "db": -4.0
+  },
+  {
+   "name": "snap",
+   "at": "64:crack",
+   "db": -1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "66:threw",
+   "db": -3.0
+  },
+  {
+   "name": "hit",
+   "at": "66:basket",
+   "db": -7.0
+  },
+  {
+   "name": "bell",
+   "at": "73:struck",
+   "db": -3.0
+  },
+  {
+   "name": "tick",
+   "at": "73:out",
+   "db": -3.0
+  },
+  {
+   "name": "tick",
+   "at": "75:page",
+   "db": -6.0
+  }
+ ]
+}
