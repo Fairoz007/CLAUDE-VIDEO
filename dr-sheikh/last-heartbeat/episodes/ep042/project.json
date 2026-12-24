@@ -1,0 +1,164 @@
+{
+ "score": {
+  "hits": [
+   "6:fiftynine",
+   "10:round",
+   "28:ran",
+   "36:one",
+   "68:bang",
+   "75:finger",
+   "80:stopped",
+   "92:was",
+   "96:gone"
+  ],
+  "calm": [
+   [
+    "60:small",
+    "62:back"
+   ],
+   [
+    "83:sat",
+    "87:watching"
+   ]
+  ],
+  "quiet": [
+   [
+    "35:shut",
+    "35:ground"
+   ],
+   [
+    "67:waited",
+    "71:fall"
+   ],
+   [
+    "80:held",
+    "82:me"
+   ],
+   [
+    "88:plates",
+    "94:crow"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:the",
+   "to": "40:shut",
+   "db": -46.0
+  },
+  {
+   "name": "wind",
+   "from": "88:they",
+   "to": "96:gone",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "at": "13:sat",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "15:wind",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "16:blew",
+   "db": -10.0
+  },
+  {
+   "name": "pop",
+   "at": "18:plop",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "23:chair",
+   "db": -8.0
+  },
+  {
+   "name": "creak",
+   "at": "27:stood",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "28:over",
+   "db": -10.0
+  },
+  {
+   "name": "pop",
+   "at": "33:cork",
+   "db": -6.0
+  },
+  {
+   "name": "thunder",
+   "at": "33:thunder",
+   "db": -4.0
+  },
+  {
+   "name": "snap",
+   "at": "36:arrow",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "37:pop",
+   "db": -2.0
+  },
+  {
+   "name": "tick",
+   "at": "43:stopped",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "51:ran",
+   "db": -12.0
+  },
+  {
+   "name": "stone",
+   "at": "54:cups",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "65:jumped",
+   "db": -6.0
+  },
+  {
+   "name": "chime",
+   "at": "69:hanging",
+   "db": -10.0
+  },
+  {
+   "name": "pop",
+   "at": "72:pushed",
+   "db": -10.0
+  },
+  {
+   "name": "wood",
+   "at": "74:benches",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "80:needle",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "80:sat",
+   "db": -8.0
+  },
+  {
+   "name": "stamp",
+   "at": "95:loud",
+   "db": -6.0
+  }
+ ]
+}

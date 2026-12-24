@@ -1,0 +1,30 @@
+bed wind 1:the 40:shut -46
+bed wind 88:they 96:gone -46
+hits 6:fiftynine 10:round 28:ran 36:one 68:bang 75:finger 80:stopped 92:was 96:gone
+calm 60:small 62:back
+calm 83:sat 87:watching
+quiet 35:shut 35:ground
+quiet 67:waited 71:fall
+quiet 80:held 82:me
+quiet 88:plates 94:crow
+13:sat pop:-14
+15:wind whoosh:-6
+16:blew whoosh:-10
+18:plop pop:-8
+23:chair pop:-8
+27:stood creak:-8
+28:over whoosh:-10
+33:cork pop:-6
+33:thunder thunder:-4
+36:arrow snap:-6
+37:pop pop:-2
+43:stopped tick:-10
+51:ran whoosh:-12
+54:cups stone:-8
+65:jumped whoosh:-6
+69:hanging chime:-10
+72:pushed pop:-10
+74:benches wood:-6
+80:needle whoosh:-10
+80:sat tick:-8
+95:loud stamp:-6
