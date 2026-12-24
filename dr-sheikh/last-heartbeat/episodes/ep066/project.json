@@ -1,0 +1,141 @@
+{
+ "score": {
+  "hits": [
+   "38:something",
+   "49:doorway"
+  ],
+  "calm": [
+   [
+    "26:first",
+    "28:morning"
+   ],
+   [
+    "65:nobody",
+    "66:day"
+   ],
+   [
+    "90:sheikh",
+    "93:too"
+   ]
+  ],
+  "quiet": [
+   [
+    "6:it",
+    "7:words"
+   ],
+   [
+    "23:asked",
+    "24:sorry"
+   ],
+   [
+    "62:why",
+    "64:me"
+   ],
+   [
+    "78:layan",
+    "78:bag"
+   ],
+   [
+    "95:foot",
+    "96:time"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:tell",
+   "to": "57:it",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "58:layan",
+   "to": "96:time",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "stone",
+   "at": "34:knocked",
+   "db": -6.0
+  },
+  {
+   "name": "crack",
+   "at": "34:wall",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "38:zip",
+   "db": -3.0
+  },
+  {
+   "name": "hit",
+   "at": "39:arrow",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "54:egg",
+   "db": -10.0
+  },
+  {
+   "name": "splash",
+   "at": "56:licked",
+   "db": -14.0
+  },
+  {
+   "name": "splash",
+   "at": "56:licked",
+   "db": -14.0,
+   "off": 1.0
+  },
+  {
+   "name": "crack",
+   "at": "69:through",
+   "db": -6.0
+  },
+  {
+   "name": "crack",
+   "at": "70:crick",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "71:off",
+   "db": -3.0
+  },
+  {
+   "name": "hit",
+   "at": "73:thud",
+   "db": -1.0
+  },
+  {
+   "name": "boom",
+   "at": "75:wall",
+   "db": -3.0
+  },
+  {
+   "name": "pop",
+   "at": "76:sorry",
+   "db": -8.0
+  },
+  {
+   "name": "tick",
+   "at": "83:lamps",
+   "db": -5.0
+  },
+  {
+   "name": "splash",
+   "at": "94:back",
+   "db": -9.0
+  },
+  {
+   "name": "splash",
+   "at": "94:more",
+   "db": -9.0
+  }
+ ]
+}

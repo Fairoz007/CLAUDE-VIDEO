@@ -1,0 +1,27 @@
+bed wind 1:tell 57:it -48
+bed wind 58:layan 96:time -48
+hits 38:something 49:doorway
+calm 26:first 28:morning
+calm 65:nobody 66:day
+calm 90:sheikh 93:too
+quiet 6:it 7:words
+quiet 23:asked 24:sorry
+quiet 62:why 64:me
+quiet 78:layan 78:bag
+quiet 95:foot 96:time
+34:knocked stone:-6
+34:wall crack:-10
+38:zip whoosh:-3
+39:arrow hit:-4
+54:egg pop:-10
+56:licked splash:-14
+56:licked#1 splash:-14
+69:through crack:-6
+70:crick crack:-3
+71:off whoosh:-3
+73:thud hit:-1
+75:wall boom:-3
+76:sorry pop:-8
+83:lamps tick:-5
+94:back splash:-9
+94:more splash:-9
