@@ -1,0 +1,45 @@
+// The end of the season: he lies there, everybody holds hands, the well from the side, swallows with Gifts, the boy Samir, the wall by the sea (first used in Episode 100).
+import React from 'react';
+import { clamp, lerp, ramp, rnd } from '../engine/core';
+import { EMO } from '../engine/acting';
+import { L } from '../engine/stage';
+import { Glow, Raw, Sea } from './epkit';
+import { Tn } from './actkit';
+import { R8 } from './facekit';
+import { prn, lampS } from './climbkit';
+import { SkyL } from './lhkit';
+import { lampRows } from './friendkit';
+// @ts-ignore
+import * as D from './lhdesign';
+const O = '#1a1020';
+/** he lies on his side: feet at -1190, head at -765. q 1 lying, 0 kneeling at x0 */
+export const LyS: React.FC<any> = ({ f, q = 1, gy = 0.85, so = {}, li = {}, la, lx = -575, x0 = -1050, over, g = 0.02, ...p }) => <R8 f={f} coat={0} jar={0} horn={null} g={g} hands={0} gy={gy} sx={lerp(x0, -1190, q)} sy={lerp(235, 236, q)} rot={84 * q} ex={-960} so={{ kneel: 0.8 * Math.max(0, 1 - q * 2), lids: 0.6, eyeX: 0, turn: 0, eyeY: 0, browUp: 6, lhx: lerp(-80, -120, q), lhy: lerp(-120, -300, q), rhx: lerp(80, 40, q), rhy: lerp(-130, -200, q), open: 0, ...so }} li={li && { y: 196, look: 0.8, lx: -50, ly: -60, rx: 96, ry: -28, ...li }} la={la === null ? null : { sit: 1, hipY: 130, lfx: -10, rfx: 10, eyeX: -0.6, eyeY: 0.4, open: 0, browUp: 8, lhx: -124, lhy: -28, rhx: 90, rhy: -150, ...(la || {}) }} lx={lx} over={over} {...p} />;
+/** people in a row, hand in hand. ns townspeople numbers */
+export const Link: React.FC<any> = ({ f, ns, x0 = -700, dx = 176, y = 140, s = 0.9, o = {}, sn = -1 }) => <>{ns.map((n: any, i: number) => { const kid = n === 'girl' || n === 'boy', h = dx / 2 / (1.05 * s) + 3, sz = sn >= 0 ? Math.max(0, 1 - Math.abs(sn - i) * 1.4) : 0; return <Tn key={i} f={f + i * 11} n={n} x={x0 + i * dx} y={y} s={s} o={{ ...EMO.neutral, open: sz > 0.5 ? 0.5 : 0, lids: sz > 0.3 ? 0.9 : 0.1, lean: sz * 5, lhx: -h, lhy: kid ? -180 : -172, rhx: h, rhy: kid ? -180 : -172, eyeX: Math.sin(i * 3) * 0.5, ...(typeof o === 'function' ? o(i) : o) }} />; })}</>;
+/** small grey prints running from x0 to x1 at height y, getting smaller */
+export const runP = (f: number, q: number, x0: number, x1: number, y = -10, n = 7, s0 = 0.55, s1 = 0.3) => q <= 0 || q >= 1 ? '' : Array.from({ length: n }, (_, i) => { const u = clamp(q * 2.4 - (i / n) * 1.4); return u <= 0 || u >= 1 ? '' : D.T(lerp(x0, x1, u), y - Math.abs(Math.sin(f / 3 + i)) * 14 + Math.sin(u * 3.14) * 6, lerp(s0, s1, u), prn('#6a6688'), x1 > x0 ? 90 : -90); }).join('');
+/** the well from the side: stairs from wall to wall, and a long, long row of people. t 0 top .. 1 bottom */
+const FL = 16, HS = 180, WX = 640;
+const pos = (t: number) => { const k = clamp(t) * FL, i = Math.min(FL - 1, Math.floor(k)), u = k - i, a = i % 2 ? 1 : -1; return [lerp(a * WX, -a * WX, u), -FL * HS / 2 + i * HS + u * HS] as const; };
+const CC = ['#c86a4a', '#4a86a8', '#8a5aa0', '#c8a04a', '#5a9a6a', '#d8d0c0', '#b84a5a', '#3a6a7a'];
+export const ShaftV: React.FC<any> = ({ f, fill = 1, grey = -1, lit = 0, wave = -1, children, dn = 1 }) => <><rect x={-300} y={-300} width={5000} height={5000} fill="#17102c" /><L><Raw d={() => {
+  let o = `<rect x="${-WX - 90}" y="-3000" width="${WX * 2 + 180}" height="6000" fill="${lit > 0.5 ? '#7a5a86' : '#3a2f62'}" stroke="${O}" stroke-width="10"/>`;
+  for (let r = -16; r < 17; r++) for (let i = -4; i <= 4; i++) if ((i * 5 + r * 3) % 4 === 0) o += `<rect x="${i * 160 - 50}" y="${r * 104}" width="110" height="44" rx="8" fill="${lit > 0.5 ? '#8a6a94' : '#443872'}"/>`;
+  for (let i = 0; i < FL; i++) { const a = pos((i + 0.0001) / FL), b = pos((i + 0.9999) / FL); o += D.cloth(`M${a[0]},${a[1]} L${b[0]},${b[1]} V${b[1] + 30} L${a[0]},${a[1] + 30} Z`, lit > 0.5 ? '#c89a8a' : '#6a5a96', Array.from({ length: 13 }, (_, k) => { const p = pos((i + (k + 1) / 14) / FL); return `M${p[0]},${p[1]} v22`; }).join(' ')); }
+  const N = FL * 17; let pr: any = null;
+  for (let j = 0; j < N; j++) { const t = (j + 0.5) / N; if (t > fill) break; const [x, y0] = pos(t), hop = wave >= 0 ? Math.max(0, 1 - Math.abs((1 - t) - wave) * 9) * 26 : 0, y = y0 - hop + Math.sin(f / 7 + j) * 1.5, c = CC[(j * 5 + (j >> 3)) % 8], sk = ['#a56d46', '#8a5638', '#c08a60'][j % 3]; if (pr && Math.abs(pr[0] - x) < 130) o += `<path d="M${pr[0]},${pr[1] - 26} Q${(pr[0] + x) / 2},${(pr[1] + y) / 2 - 14} ${x},${y - 26}" stroke="${O}" stroke-width="6" fill="none"/>`; pr = [x, y]; o += `<path d="M${x - 17},${y} L${x - 9},${y - 44} Q${x},${y - 54} ${x + 9},${y - 44} L${x + 17},${y} Z" fill="${c}" stroke="${O}" stroke-width="4" stroke-linejoin="round"/><circle cx="${x}" cy="${y - 60}" r="13" fill="${sk}" stroke="${O}" stroke-width="4"/><path d="M${x - 13},${y - 63} a13,13 0 0 1 26,0 Z" fill="${CC[(j * 3 + 2) % 8]}" stroke="${O}" stroke-width="3"/>`; }
+  if (grey >= 0) for (let i = 0; i < 46; i++) { const u = grey * 1.5 - (i / 46) * 0.5; if (u <= 0 || u >= 1) continue; const [x, y] = pos(1 - u); o += D.T(x, y - 30 - Math.abs(Math.sin(f / 3 + i)) * 12, lerp(1.1, 0.22, u), prn('#a8a4c8')); }
+  return o; }} />{lit > 0 && [-900, -300, 300, 900].map((y) => <Glow key={y} x={0} y={y} r={760} color="#ffb060" o={0.4 * lit} />)}{children}</L></>;
+/** a swallow with a Gift on its back */
+export const swal = (f: number, c = '#ffd86a', i = 0) => { const w = Math.sin(f / 3 + i * 2) * 0.5 + 0.35; return `<circle r="62" fill="${c}" opacity=".25"/>` + D.cloth(`M-6,-4 C-24,${-46 * w - 14} -70,${-64 * w - 6} -112,${-46 * w} C-74,${-20 * w + 6} -40,8 -4,14 Z`, c) + D.cloth(`M6,-4 C24,${-46 * w - 14} 70,${-64 * w - 6} 112,${-46 * w} C74,${-20 * w + 6} 40,8 4,14 Z`, c) + D.cloth('M0,-34 C18,-30 20,10 6,30 L26,74 L0,48 L-26,74 L-6,30 C-20,10 -18,-30 0,-34 Z', '#fff4d0') + '<circle cx="-7" cy="-16" r="4" fill="#1a1020"/><circle cx="7" cy="-16" r="4" fill="#1a1020"/>'; };
+export const Swarm: React.FC<any> = ({ f, n = 14, w = 2200, h = 1000, y = -400, s = 0.7, dir = -1 }) => <Raw d={() => Array.from({ length: n }, (_, i) => { const u = (f / 150 + rnd(i + 3)) % 1; return D.T((u - 0.5) * w * dir + Math.sin(f / 20 + i) * 40, y + (rnd(i + 9) - 0.5) * h - u * 260, s * (0.6 + rnd(i) * 0.7), swal(f, ['#ffd86a', '#8ae0f0', '#ff9ab0', '#b0f090'][i % 4], i), dir * 60); }).join('')} />;
+/** the boy, about seven, sand-coloured shirt. bl = blanket round him */
+export const Sam: React.FC<any> = ({ f, x = 0, y = 150, s = 0.84, o = {}, bl = 0 }) => <>{bl > 0 && <Raw x={x} y={y} s={s} d={() => D.cloth('M-104,-6 C-110,-120 -84,-214 -36,-232 H36 C84,-214 110,-120 104,-6 Q0,14 -104,-6 Z', '#5a7ac0')} />}<Tn f={f} n="boy" x={x} y={y} s={s} o={{ ...EMO.happy, open: 0, eyeX: 0, ...o }} />{bl > 0 && <Raw x={x} y={y} s={s} d={() => D.cloth('M-40,-214 C-92,-196 -112,-110 -106,-4 Q-60,8 -22,-2 C-34,-90 -26,-150 -4,-186 Z', '#6a8ad0', 'M-70,-150 Q-84,-80 -76,-10') + D.cloth('M40,-214 C92,-196 112,-110 106,-4 Q60,8 22,-2 C34,-90 26,-150 4,-186 Z', '#6a8ad0', 'M70,-150 Q84,-80 76,-10')} />}</>;
+export const EVE: any = { top: '#2c2a6e', mid: '#a8567e', low: '#ffa860', sun: '#fff0c0', far: '#6a4a7a', wall: '#a87070', sand: '#9a6a5a', rim: '#ffd0a0' };
+export const NIG: any = { top: '#0b1446', mid: '#1c2e6e', low: '#3a5494', sun: '#3a5494', far: '#22306a', wall: '#7a82b4', sand: '#5a6096', rim: '#dfe8ff' };
+/** the wall by the sea, everybody in front of it. far = the second heart */
+export const SeaWall: React.FC<any> = ({ f, night = 0, lamps = 100, far = 0, wall = 1, children }) => <><SkyL m={night ? NIG : EVE} f={f} sx={360} sy={-150} r={95} />{far > 0 && <L p={0.5}><Raw x={-150} y={-96} d={() => { const p = Math.pow(Math.max(0, Math.sin(f / 3.4)), 3); return [[330, 0.16], [230, 0.24], [140, 0.4], [70, 0.8]].map(([q, o]) => `<circle r="${(q as number) * (0.72 + p * 0.5)}" fill="${(q as number) > 200 ? '#ff5a4a' : (q as number) > 100 ? '#ff8a5a' : '#ffe0b0'}" opacity="${far * (o as number) * (0.55 + p * 0.45)}"/>`).join(''); }} /></L>}<L p={0.5}><Sea y={-90} f={f} m={0.6} h={42} k={0} seed={3} /></L><L p={0.8}><Sea y={-30} f={f} m={0.7} h={60} k={0} seed={6} /></L><L>{lamps > 0 && <Raw y={-60} d={() => lampRows(f, lamps)} />}{wall > 0 && <Raw d={() => D.cloth('M-3000,-20 H3000 V230 H-3000 Z', night ? '#5a5a9a' : '#b07a72', Array.from({ length: 30 }, (_, i) => `M${-1500 + i * 104},${i % 2 ? 10 : 70} v46`).join(' ')) + D.cloth('M-3000,-46 H3000 V-10 H-3000 Z', night ? '#7474b4' : '#d09a84') + `<path d="M-3000,230 H3000 V3000 H-3000 Z" fill="${night ? '#3e3e78' : '#86586a'}"/>`} />}{children}</L></>;
+/** bed: back and front part */
+export const bedB = () => D.cloth('M-420,190 V-250 Q-420,-290 -380,-290 Q-340,-290 -340,-250 V190 Z', '#8a5630') + D.cloth('M-340,30 H360 V130 H-340 Z', '#fff4e4') + D.cloth('M-330,-90 C-350,-20 -330,40 -300,44 H-170 C-150,10 -160,-90 -190,-100 Z', '#ffffff');
+export const bedF = () => D.cloth('M-160,20 C0,-30 240,-10 370,24 V150 H-170 Z', '#4a7ab0', 'M-60,10 Q-70,80 -60,146 M100,-4 Q90,70 100,146 M250,6 Q240,80 250,146') + D.cloth('M-420,130 H400 V170 H-420 Z', '#8a5630') + D.cloth('M340,190 V-60 H396 V190 Z', '#8a5630');
+void lampS; void ramp;

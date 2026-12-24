@@ -1,0 +1,32 @@
+calm 1:somebody 8:bathtub
+calm 9:hand 20:forty
+quiet 21:bottom 24:somebody
+calm 25:ran 30:gone
+calm 31:eyes 33:floor
+quiet 34:heart 36:quietly
+hits 41:boom 43:sky
+calm 44:remember 49:suhail
+quiet 50:ears 58:frightening
+calm 59:goat 69:hot
+quiet 70:morning 73:samir
+calm 74:evening 78:closed
+hits 82:another 83:fast
+bed wind 34:heart 40:nine -50
+bed wind 74:evening 83:fast -48
+4:sneezed pop:-10
+17:sneezed hit:-8
+17:button bell:-10
+25:ran rise:-14
+35:out tick:-4
+41:boom boom:-1
+42:cups chime:-10
+43:lit chime:-8
+44:gifts whoosh:-12
+45:sat pop:-12
+58:loud chime:-12
+66:button bell:-10
+78:boom#0 boom:-16
+78:boom#1 boom:-16
+78:boom#2 boom:-16
+83:heart boom:-10
+83:fast boom:-6

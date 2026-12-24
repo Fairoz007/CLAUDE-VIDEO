@@ -1,0 +1,162 @@
+{
+ "score": {
+  "hits": [
+   "41:boom",
+   "43:sky",
+   "82:another",
+   "83:fast"
+  ],
+  "calm": [
+   [
+    "1:somebody",
+    "8:bathtub"
+   ],
+   [
+    "9:hand",
+    "20:forty"
+   ],
+   [
+    "25:ran",
+    "30:gone"
+   ],
+   [
+    "31:eyes",
+    "33:floor"
+   ],
+   [
+    "44:remember",
+    "49:suhail"
+   ],
+   [
+    "59:goat",
+    "69:hot"
+   ],
+   [
+    "74:evening",
+    "78:closed"
+   ]
+  ],
+  "quiet": [
+   [
+    "21:bottom",
+    "24:somebody"
+   ],
+   [
+    "34:heart",
+    "36:quietly"
+   ],
+   [
+    "50:ears",
+    "58:frightening"
+   ],
+   [
+    "70:morning",
+    "73:samir"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "34:heart",
+   "to": "40:nine",
+   "db": -50.0
+  },
+  {
+   "name": "wind",
+   "from": "74:evening",
+   "to": "83:fast",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "at": "4:sneezed",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "17:sneezed",
+   "db": -8.0
+  },
+  {
+   "name": "bell",
+   "at": "17:button",
+   "db": -10.0
+  },
+  {
+   "name": "rise",
+   "at": "25:ran",
+   "db": -14.0
+  },
+  {
+   "name": "tick",
+   "at": "35:out",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "41:boom",
+   "db": -1.0
+  },
+  {
+   "name": "chime",
+   "at": "42:cups",
+   "db": -10.0
+  },
+  {
+   "name": "chime",
+   "at": "43:lit",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "44:gifts",
+   "db": -12.0
+  },
+  {
+   "name": "pop",
+   "at": "45:sat",
+   "db": -12.0
+  },
+  {
+   "name": "chime",
+   "at": "58:loud",
+   "db": -12.0
+  },
+  {
+   "name": "bell",
+   "at": "66:button",
+   "db": -10.0
+  },
+  {
+   "name": "boom",
+   "at": "78:boom",
+   "db": -16.0,
+   "off": 0.0
+  },
+  {
+   "name": "boom",
+   "at": "78:boom",
+   "db": -16.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "78:boom",
+   "db": -16.0,
+   "off": 2.0
+  },
+  {
+   "name": "boom",
+   "at": "83:heart",
+   "db": -10.0
+  },
+  {
+   "name": "boom",
+   "at": "83:fast",
+   "db": -6.0
+  }
+ ]
+}
