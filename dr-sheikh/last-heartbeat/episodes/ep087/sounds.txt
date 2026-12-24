@@ -1,0 +1,37 @@
+bed wind 1:say 4:suhail -46
+bed wind 10:problem 98:name -50
+hits 58:knelt 72:sand
+calm 33:hook 46:too
+quiet 75:layan 98:name
+4:suhail boom:-4
+5:stopped tick:-6
+14:heard chime:-10
+17:crack crack:2
+19:lantern pop:-8
+21:one pop:-4
+21:ten pop:-4
+21:ran rise:0
+22:burning chime:-2
+26:word boom:-2
+29:moved chime:-8
+33:coats whoosh:-4
+34:knees crack:-6
+41:crack crack:-4
+54:shoulder tick:-8
+58:flat hit:0
+64:slapped hit:0
+66:boom boom:0
+66:boom#1 boom:2
+68:flew whoosh:0
+68:railing wood:0
+70:pot bell:-6
+71:spat splash:-6
+77:down bell:-8
+78:fist whoosh:-8
+83:shining chime:-2
+85:back chime:-4
+86:crack crack:4
+87:fell wood:-2
+87:fell#1 whoosh:-6
+89:out tick:-4
+98:name boom:-8
