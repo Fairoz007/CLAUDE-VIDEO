@@ -1,0 +1,195 @@
+{
+ "score": {
+  "hits": [
+   "50:doors",
+   "52:straight",
+   "54:sorry",
+   "57:pudding",
+   "61:onions",
+   "61:tock#5",
+   "62:guards",
+   "65:all",
+   "67:came",
+   "68:plop"
+  ],
+  "calm": [
+   [
+    "11:zahra",
+    "13:hers"
+   ],
+   [
+    "18:idea",
+    "20:them"
+   ],
+   [
+    "73:smelled",
+    "77:obey"
+   ]
+  ],
+  "quiet": [
+   [
+    "22:bald",
+    "23:known"
+   ],
+   [
+    "83:crown",
+    "85:go"
+   ],
+   [
+    "88:want",
+    "90:said"
+   ],
+   [
+    "94:nothing",
+    "98:closed"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "27:third",
+   "to": "32:loaves",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "82:cold",
+   "to": "90:said",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "bell",
+   "at": "2:bell",
+   "db": 0.0
+  },
+  {
+   "name": "bell",
+   "at": "2:bell",
+   "db": -3.0,
+   "off": 1.0
+  },
+  {
+   "name": "tick",
+   "at": "27:knock",
+   "db": -1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "31:legs",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "40:sneezed",
+   "db": 0.0
+  },
+  {
+   "name": "bell",
+   "at": "49:bell",
+   "db": 0.0
+  },
+  {
+   "name": "whoosh",
+   "at": "54:sorry",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "55:stick",
+   "db": 0.0
+  },
+  {
+   "name": "splash",
+   "at": "57:pudding",
+   "db": 0.0
+  },
+  {
+   "name": "hit",
+   "at": "61:tock",
+   "db": -5.0
+  },
+  {
+   "name": "hit",
+   "at": "61:tock",
+   "db": -5.0,
+   "off": 1.0
+  },
+  {
+   "name": "hit",
+   "at": "61:tock",
+   "db": -5.0,
+   "off": 2.0
+  },
+  {
+   "name": "hit",
+   "at": "61:tock",
+   "db": -5.0,
+   "off": 3.0
+  },
+  {
+   "name": "hit",
+   "at": "61:tock",
+   "db": -5.0,
+   "off": 4.0
+  },
+  {
+   "name": "hit",
+   "at": "61:tock",
+   "db": -4.0,
+   "off": 5.0
+  },
+  {
+   "name": "rise",
+   "at": "66:lifted",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "67:came",
+   "db": 0.0
+  },
+  {
+   "name": "splash",
+   "at": "68:plop",
+   "db": 1.0
+  },
+  {
+   "name": "rise",
+   "at": "70:glow",
+   "db": -5.0
+  },
+  {
+   "name": "wood",
+   "at": "78:chair",
+   "db": -4.0
+  },
+  {
+   "name": "crack",
+   "at": "81:crack",
+   "db": 0.0
+  },
+  {
+   "name": "chime",
+   "at": "82:cold",
+   "db": -8.0
+  },
+  {
+   "name": "creak",
+   "at": "89:bent",
+   "db": -3.0
+  },
+  {
+   "name": "tick",
+   "at": "91:out",
+   "db": -5.0
+  },
+  {
+   "name": "wood",
+   "at": "98:closed",
+   "db": -1.0
+  }
+ ]
+}

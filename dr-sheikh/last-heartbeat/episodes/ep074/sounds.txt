@@ -1,0 +1,39 @@
+bed wind 27:third 32:loaves -48
+bed wind 82:cold 90:said -46
+hits 50:doors 52:straight
+hits 54:sorry 57:pudding
+hits 61:onions 61:tock#5
+hits 62:guards 65:all
+hits 67:came 68:plop
+quiet 22:bald 23:known
+quiet 83:crown 85:go
+quiet 88:want 90:said
+quiet 94:nothing 98:closed
+calm 11:zahra 13:hers
+calm 18:idea 20:them
+calm 73:smelled 77:obey
+2:bell bell:0
+2:bell#1 bell:-3
+27:knock tick:-1
+31:legs whoosh:-4
+40:sneezed pop:0
+49:bell bell:0
+54:sorry whoosh:-4
+55:stick hit:0
+57:pudding splash:0
+61:tock hit:-5
+61:tock#1 hit:-5
+61:tock#2 hit:-5
+61:tock#3 hit:-5
+61:tock#4 hit:-5
+61:tock#5 hit:-4
+66:lifted rise:-3
+67:came whoosh:0
+68:plop splash:1
+70:glow rise:-5
+78:chair wood:-4
+81:crack crack:0
+82:cold chime:-8
+89:bent creak:-3
+91:out tick:-5
+98:closed wood:-1
