@@ -5,6 +5,7 @@ import { Glow, Raw } from './epkit';
 import { HeartRoom, Lit } from './heartkit';
 import { Team } from './deepkit';
 import { EMO } from '../engine/acting';
+import { Fz } from './beatkit';
 // @ts-ignore
 import * as D from './lhdesign';
 const O = '#1a1020', SA = '#e0b468';
@@ -27,10 +28,10 @@ export const mount = (f: number, k: number) => k <= 0 ? '' : `<g opacity="${0.92
 export const hot = (f: number, k: number, x0: number, x1: number) => k <= 0 ? '' : `<g opacity="${k}"><path d="M${x0},160 H${x1} L${x1 + 120},330 H${x0 - 120} Z" fill="#ff7a30" opacity="${0.6 + Math.sin(f / 5) * 0.1}"/>` + Array.from({ length: 8 }, (_, i) => { const u = (f / 40 + i / 8) % 1; return `<path d="M${lerp(x0, x1, (i + 0.5) / 8)},${220 - u * 150} q18,-18 0,-38 q-18,-18 0,-38" fill="none" stroke="#ffd0a0" stroke-width="9" stroke-linecap="round" opacity="${Math.sin(u * 3.14)}"/>`; }).join('') + '</g>';
 /** the room as it is now: grey heart, no folds, two of them and the girl. so/la/li = poses, or null */
 export const EX = -1240, SY = 140;
-export const R8: React.FC<any> = ({ f, g = 0.92, b = 0, sx = -820, lx = 120, ex = EX, so = {}, la = {}, li = {}, coat = 1, face = 1, mask = 0, rot = 0, sy = SY, horn = [-600, 236, 150], jar = 1, back, front, children, goS = 0, still = 0, thrown = 0 }) => { const F = still || f; return <HeartRoom f={F} b={b} g={g} hands={1} fold={0} wm={0.6} back={back} front={front}>
+export const R8: React.FC<any> = ({ f, hands = 1, g = 0.92, b = 0, sx = -820, lx = 120, ex = EX, so = {}, la = {}, li = {}, coat = 1, face = 1, mask = 0, rot = 0, sy = SY, horn = [-600, 236, 150], jar = 1, back, front, children, goS = 0, still = 0, thrown = 0, gy = 0, over }) => { const F = still || f; return <HeartRoom f={F} b={b} g={g} hands={hands} fold={0} wm={0.6} back={back} front={front}>
   {jar > 0 && <Raw x={-1100} y={214} s={0.62} d={() => jarX()} />}{li && <Lit f={F} x={ex} y={214} s={0.88} glow={0.15} look={0.8} lx={-70} ly={-80} rx={78} ry={-84} {...li} />}
   {horn && !thrown && <Raw x={horn[0]} y={horn[1]} s={0.72} r={horn[2]} d={() => D.T(-60, 0, 1, D.horn)} />}
-  {so && <g transform={`rotate(${rot} ${sx} ${sy})`}><Team f={F} go={goS} p={{ so: [sx, sy, { eyeX: -0.8, turn: -0.4, eyeY: 0.3, face, nc: coat ? 0 : 1, ...so }] }} />{!coat && <Raw x={sx + 72} y={sy - 268 + (so.kneel || 0) * 112} s={0.9} d={() => D.cloth('M-17,-15 L16,-17 L18,15 L-15,17 Z', '#c8a068', 'M-11,-9 L11,-10 M-9,10 L12,9')} />}</g>}
+  {so && <Fz k={gy}><g transform={`rotate(${rot} ${sx} ${sy})`}><Team f={F} go={goS} p={{ so: [sx, sy, { eyeX: -0.8, turn: -0.4, eyeY: 0.3, face, nc: coat ? 0 : 1, ...so }] }} />{!coat && <Raw x={sx + 72} y={sy - 268 + (so.kneel || 0) * 112} s={0.9} d={() => D.cloth('M-17,-15 L16,-17 L18,15 L-15,17 Z', '#c8a068', 'M-11,-9 L11,-10 M-9,10 L12,9')} />}</g></Fz>}{over}
   {la && <Team f={F} p={{ la: [lx, 176, { ...EMO.worried, open: 0, eyeX: -0.7, turn: -0.4, ...la }] }} />}{la && mask > 0 && <Raw x={lx + (la.lx0 ?? 0)} y={176 - 178} s={0.62} d={() => maskO()} />}{children}</HeartRoom>; };
 const jarX = () => jarRef();
 import { jarM } from './heartkit';

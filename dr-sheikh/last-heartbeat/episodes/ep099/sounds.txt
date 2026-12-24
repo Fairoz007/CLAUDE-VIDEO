@@ -1,0 +1,26 @@
+calm 1:somebody 13:fitted
+calm 14:heart 20:ashamed
+quiet 21:fell 32:heavy
+hits 33:angry 42:work
+quiet 43:flight 49:sit
+hits 50:ran 64:bread
+calm 65:bottom 68:fingers
+quiet 69:steepest 73:string
+hits 74:string 81:shoe
+quiet 82:others 98:carry
+bed wind 24:heart 27:swinging -48
+bed wind 77:father 98:help -46
+14:ran rise:-14
+21:fell stone:-10
+26:one#1 tick:-4
+40:ran whoosh:-12
+53:slipped whoosh:-14
+54:biscuit pop:-10
+57:threw whoosh:-8
+63:ping bell:-10
+69:gave stone:-12
+75:misses whoosh:-4
+78:arrow hit:-6
+78:twitched pop:-10
+81:pulled rise:-12
+94:squeak creak:-12

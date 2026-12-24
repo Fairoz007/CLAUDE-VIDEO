@@ -1,0 +1,131 @@
+{
+ "score": {
+  "hits": [
+   "33:angry",
+   "42:work",
+   "50:ran",
+   "64:bread",
+   "74:string",
+   "81:shoe"
+  ],
+  "calm": [
+   [
+    "1:somebody",
+    "13:fitted"
+   ],
+   [
+    "14:heart",
+    "20:ashamed"
+   ],
+   [
+    "65:bottom",
+    "68:fingers"
+   ]
+  ],
+  "quiet": [
+   [
+    "21:fell",
+    "32:heavy"
+   ],
+   [
+    "43:flight",
+    "49:sit"
+   ],
+   [
+    "69:steepest",
+    "73:string"
+   ],
+   [
+    "82:others",
+    "98:carry"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "24:heart",
+   "to": "27:swinging",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "77:father",
+   "to": "98:help",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "rise",
+   "at": "14:ran",
+   "db": -14.0
+  },
+  {
+   "name": "stone",
+   "at": "21:fell",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "26:one",
+   "db": -4.0,
+   "off": 1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "40:ran",
+   "db": -12.0
+  },
+  {
+   "name": "whoosh",
+   "at": "53:slipped",
+   "db": -14.0
+  },
+  {
+   "name": "pop",
+   "at": "54:biscuit",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "57:threw",
+   "db": -8.0
+  },
+  {
+   "name": "bell",
+   "at": "63:ping",
+   "db": -10.0
+  },
+  {
+   "name": "stone",
+   "at": "69:gave",
+   "db": -12.0
+  },
+  {
+   "name": "whoosh",
+   "at": "75:misses",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "78:arrow",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "78:twitched",
+   "db": -10.0
+  },
+  {
+   "name": "rise",
+   "at": "81:pulled",
+   "db": -12.0
+  },
+  {
+   "name": "creak",
+   "at": "94:squeak",
+   "db": -12.0
+  }
+ ]
+}
