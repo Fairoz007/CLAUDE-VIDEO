@@ -1,0 +1,35 @@
+bed wind 1:the 100:nineteen -44
+hits 1:tied 9:yes 19:did 37:bare 59:nobody 66:move 80:nothing 95:wall 100:nineteen
+calm 27:take 30:teacher
+calm 47:shoes 48:bread
+calm 76:alone 81:head
+quiet 6:mouth 9:yes
+quiet 36:empty 37:feet
+quiet 90:nobody 93:ground
+quiet 97:eye 100:nineteen
+3:cloth tick:-18
+15:stood stamp:-14
+20:rope tick:-14
+31:stood stamp:-12
+40:back pop:-14
+46:pan hit:-14 bell:-14
+46:waved hit:-14 bell:-14
+47:put wood:-14
+52:fell wood:-4 hit:-8
+58:one stamp:-6
+58:two stamp:-6
+62:three whoosh:-12
+62:ten whoosh:-10
+62:thirty hit:-8
+66:creaked creak:-6
+68:clap snap:-4 whoosh:-10
+70:arrow whoosh:-6 wood:-6
+75:ran whoosh:-10
+75:hit hit:-12
+83:noise creak:-6 rise:-16
+86:out tick:-12
+91:pull whoosh:-14
+94:tap#0 wood:-6
+94:tap#1 wood:-6
+94:tap#2 wood:-6
+96:hole tick:-14
