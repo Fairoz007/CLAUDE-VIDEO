@@ -1,0 +1,30 @@
+bed wind 1:what 5:lid -48
+bed wind 29:night 56:voice -47
+hits 38:fought 42:roll 56:voice 75:cheered
+calm 6:morning 11:quiet
+calm 48:oranges 49:open
+calm 67:left 68:warm
+quiet 12:it 13:cheered
+quiet 24:broke 26:oh
+quiet 44:lost 44:lost
+quiet 53:quiet 55:please
+quiet 78:not 81:night
+13:hit pop:-6
+20:spoon wood:-9
+31:cut snap:-6
+34:door#1 wood:-4
+36:bed wood:-6
+38:bent creak:-3
+38:slapped hit:-4
+40:wall hit:-6
+41:locked wood:-5
+41:key chime:-9
+42:roll whoosh:-5
+51:hole stone:-7
+54:back rise:-9
+60:out tick:-3
+67:tore snap:-4
+69:knock wood:-3
+72:knife tick:-7
+75:opened wood:-5
+81:closed wood:-6

@@ -1,0 +1,158 @@
+{
+ "score": {
+  "hits": [
+   "38:fought",
+   "42:roll",
+   "56:voice",
+   "75:cheered"
+  ],
+  "calm": [
+   [
+    "6:morning",
+    "11:quiet"
+   ],
+   [
+    "48:oranges",
+    "49:open"
+   ],
+   [
+    "67:left",
+    "68:warm"
+   ]
+  ],
+  "quiet": [
+   [
+    "12:it",
+    "13:cheered"
+   ],
+   [
+    "24:broke",
+    "26:oh"
+   ],
+   [
+    "44:lost",
+    "44:lost"
+   ],
+   [
+    "53:quiet",
+    "55:please"
+   ],
+   [
+    "78:not",
+    "81:night"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:what",
+   "to": "5:lid",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "29:night",
+   "to": "56:voice",
+   "db": -47.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "at": "13:hit",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "20:spoon",
+   "db": -9.0
+  },
+  {
+   "name": "snap",
+   "at": "31:cut",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "34:door",
+   "db": -4.0,
+   "off": 1.0
+  },
+  {
+   "name": "wood",
+   "at": "36:bed",
+   "db": -6.0
+  },
+  {
+   "name": "creak",
+   "at": "38:bent",
+   "db": -3.0
+  },
+  {
+   "name": "hit",
+   "at": "38:slapped",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "40:wall",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "41:locked",
+   "db": -5.0
+  },
+  {
+   "name": "chime",
+   "at": "41:key",
+   "db": -9.0
+  },
+  {
+   "name": "whoosh",
+   "at": "42:roll",
+   "db": -5.0
+  },
+  {
+   "name": "stone",
+   "at": "51:hole",
+   "db": -7.0
+  },
+  {
+   "name": "rise",
+   "at": "54:back",
+   "db": -9.0
+  },
+  {
+   "name": "tick",
+   "at": "60:out",
+   "db": -3.0
+  },
+  {
+   "name": "snap",
+   "at": "67:tore",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "69:knock",
+   "db": -3.0
+  },
+  {
+   "name": "tick",
+   "at": "72:knife",
+   "db": -7.0
+  },
+  {
+   "name": "wood",
+   "at": "75:opened",
+   "db": -5.0
+  },
+  {
+   "name": "wood",
+   "at": "81:closed",
+   "db": -6.0
+  }
+ ]
+}
