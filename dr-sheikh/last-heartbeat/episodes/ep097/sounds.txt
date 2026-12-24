@@ -1,0 +1,23 @@
+quiet 1:humming 10:fever
+calm 13:sitting 17:tired
+quiet 18:lifted 22:hurting
+calm 23:stood 37:answered
+quiet 38:song 47:read
+quiet 48:heart 53:colder
+calm 54:layan 60:ill
+quiet 61:thought 78:jar
+bed wind 9:grey 12:there -48
+bed wind 65:folds 78:jar -47
+6:boom boom:-1
+7:beat boom:-8
+18:horn snap:-14
+24:boom boom:-1
+43:gone whoosh:-14
+51:boom boom:-7
+52:out tick:-4
+64:let whoosh:-10
+65:folds whoosh:-6
+66:tremble tick:-14
+72:dark stone:-8
+75:jar wood:-10
+77:put wood:-12

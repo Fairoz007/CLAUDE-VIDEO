@@ -1,0 +1,122 @@
+{
+ "score": {
+  "hits": [],
+  "calm": [
+   [
+    "13:sitting",
+    "17:tired"
+   ],
+   [
+    "23:stood",
+    "37:answered"
+   ],
+   [
+    "54:layan",
+    "60:ill"
+   ]
+  ],
+  "quiet": [
+   [
+    "1:humming",
+    "10:fever"
+   ],
+   [
+    "18:lifted",
+    "22:hurting"
+   ],
+   [
+    "38:song",
+    "47:read"
+   ],
+   [
+    "48:heart",
+    "53:colder"
+   ],
+   [
+    "61:thought",
+    "78:jar"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "9:grey",
+   "to": "12:there",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "65:folds",
+   "to": "78:jar",
+   "db": -47.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "boom",
+   "at": "6:boom",
+   "db": -1.0
+  },
+  {
+   "name": "boom",
+   "at": "7:beat",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "18:horn",
+   "db": -14.0
+  },
+  {
+   "name": "boom",
+   "at": "24:boom",
+   "db": -1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "43:gone",
+   "db": -14.0
+  },
+  {
+   "name": "boom",
+   "at": "51:boom",
+   "db": -7.0
+  },
+  {
+   "name": "tick",
+   "at": "52:out",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "64:let",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "65:folds",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "66:tremble",
+   "db": -14.0
+  },
+  {
+   "name": "stone",
+   "at": "72:dark",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "75:jar",
+   "db": -10.0
+  },
+  {
+   "name": "wood",
+   "at": "77:put",
+   "db": -12.0
+  }
+ ]
+}

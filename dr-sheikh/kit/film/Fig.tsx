@@ -53,7 +53,7 @@ export const Fig: React.FC<FigProps> = ({ who, pose = {}, x = 0, y = 0, s = 1, f
     const mk = (sd: number): Arm => ({ S: [sd * 88, -546], L1: 122, L2: 120, w: [33, 30, 31], c: '#25287a', skin: '#7a4e30', hs: 1.05, cuff: '#5cc4de' }), up = hold === 'horn', ha = hornAng ?? 20, H = reach([88, -546], R, 240);
     const horn = up ? D.T(-Math.cos(ha / DEG) * 84, -Math.sin(ha / DEG) * 84, [1, 1], D.T(0, 0, 1.12, D.horn, ha)) : '';
     const a = split(armSvg(mk(-1), L, -1, handL), L, -620), b = split(armSvg(mk(1), H, 1, handR, horn), H, -600);
-    g = D.sheikh('C', { head, sway: Math.sin(t * 1.5) * 3.2 + Math.sin(t * 2.7) * 1.4 - p.lean * 0.5, back: a.back + b.back, front: a.front + b.front }); drop = p.hipY * 0.5; kneel = clamp(p.kneel || 0);
+    g = D.sheikh((p as any).face ? 'F' : 'C', { Q, head, sway: Math.sin(t * 1.5) * 3.2 + Math.sin(t * 2.7) * 1.4 - p.lean * 0.5, back: a.back + b.back, front: a.front + b.front }); drop = p.hipY * 0.5; kneel = clamp(p.kneel || 0);
   } else if (who === 'salim') {
     const mk = (sd: number): Arm => ({ S: [sd * 134, -524], L1: 128, L2: 126, w: [43, 36, 29], c: '#4a2a30', skin: '#a86c44', hs: 1.3 });
     g = D.salim({ bald: (p as any).bald, nosash: (p as any).nosash, head, Q, back: armSvg(mk(-1), [L[0] * 1.12, L[1]], -1, handL) + armSvg(mk(1), [R[0] * 1.12, R[1]], 1, handR, hold === 'shield' ? D.SHIELD : ''), front: '' });
