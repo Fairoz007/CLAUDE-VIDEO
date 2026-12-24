@@ -1,0 +1,33 @@
+bed wind 32:sun 39:pull -46
+bed wind 81:happy 89:worse -48
+hits 47:throne 49:make
+hits 55:throne 58:stones
+hits 64:glow 69:carrying
+quiet 6:crate 7:flag
+quiet 35:quiet 36:knelt
+quiet 68:moment 68:all
+quiet 82:where 89:worse
+calm 19:rain 20:crate
+calm 74:tell 80:thread
+10:opened wood:-3
+12:bald pop:-6
+15:second wood:-3
+19:drop pop:-4
+29:jumped whoosh:-5
+31:enough boom:-4
+33:kneel boom:-1
+37:kneel boom:0
+47:throne stone:-1
+54:elbows snap:-4
+55:down whoosh:0
+56:dong bell:1
+58:pushed stone:-3
+64:glow rise:-4
+66:flew whoosh:-1
+67:tick tick:0
+69:broke crack:1
+69:fell thunder:-3
+70:spike chime:-6
+77:stopped tick:-3
+90:wind whoosh:-6
+91:out tick:-5
