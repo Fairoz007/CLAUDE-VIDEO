@@ -1,0 +1,35 @@
+bed wind 1:only 29:wall -42
+bed room 26:after 29:wall -46
+bed wind 30:inside 101:flame -40
+hits 1:only 11:so 21:she 30:inside 38:layan 46:she 54:she 61:it 67:thump 74:a 79:she 88:an 93:it
+calm 1:only 10:me
+quiet 33:then 37:sleep
+quiet 47:and 53:lost
+quiet 94:when 101:flame
+18:stamped stamp:-14
+24:stamped stamp:-14
+28:threw whoosh:-14
+34:looked rise:-20
+47:already rise:-16
+44:ran tick:-14
+60:face hit:-8
+62:closer rise:-18
+63:closer rise:-14
+66:stamped stamp:-10
+66:twice stamp:-8
+67:thump stamp:-6
+72:through wood:-4
+72:jam snap:-10
+74:shot whoosh:-8
+76:kicked#1 hit:-10
+76:kicked#2 hit:-8
+77:shut whoosh:-12
+79:blew whoosh:-10
+84:boom stamp:-12
+85:seventyfive snap:-16
+88:arrow whoosh:-8
+88:stuck wood:-10
+90:red rise:-18
+92:tore snap:-10
+93:it whoosh:-10
+101:pinched tick:-8
