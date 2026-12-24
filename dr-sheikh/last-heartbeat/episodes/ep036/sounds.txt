@@ -1,0 +1,35 @@
+bed wind 1:river 103:wall -42
+hits 1:furniture 18:jug 28:patient 45:five 50:run 58:bath 67:circle 71:away 89:cup 103:wall
+calm 31:drank 38:asking
+calm 82:lamps 83:time
+quiet 37:voice 38:asking
+quiet 68:nothing 68:happened
+quiet 101:harder 101:anything
+quiet 103:without 103:wall
+3:two splash:-10
+18:bumped wood:-8
+18:cork pop:-12
+23:splash splash:-8
+40:walking stone:-16
+42:head splash:-8 boom:-12
+45:another splash:-8
+49:hit hit:-4 splash:-8
+49:king whoosh:-10
+49:down wood:-8
+51:red wood:-12
+51:blue wood:-12
+51:onions wood:-12
+52:landed wood:-10
+53:door wood:-10
+53:bed pop:-10
+53:cloth whoosh:-10
+57:bottom splash:-10
+60:broken wood:-10
+66:opened tick:-12
+67:threw whoosh:-10
+69:straw splash:-16
+70:blew whoosh:-12
+71:away whoosh:-6
+75:stopped pop:-14
+85:fell hit:-10 splash:-14
+103:climb rise:-8

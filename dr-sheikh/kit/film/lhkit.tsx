@@ -18,6 +18,7 @@ export const M: Record<'dusk' | 'sunset' | 'night' | 'grey' | 'salt', Mood> = {
 export const SkyL: React.FC<{ m: Mood; f: number; sx?: number; sy?: number; r?: number; stars?: boolean; horizon?: number }> = ({ m, f, sx = 260, sy = -760, r = 110, stars, horizon = -150 }) => {
   const { W, H } = useStage();
   return <><rect width={W} height={H} fill={m.low} /><L p={0.14}>
+    <rect x={-3400} y={horizon - 5000} width={6800} height={3110} fill={m.top} />
     <Grad x={-3400} y={horizon - 1900} w={6800} h={1980} stops={[[0, m.top], [0.58, m.mid], [1, m.low]]} /><rect x={-3400} y={horizon + 78} width={6800} height={1800} fill={m.low} />
     {stars && Array.from({ length: 70 }, (_, i) => <circle key={i} cx={(rnd(i) - 0.5) * 2800} cy={horizon - 380 - rnd(i + 99) * 1000} r={1.5 + rnd(i + 7) * 3} fill="#fff" opacity={0.3 + 0.6 * Math.abs(Math.sin(f / 22 + i))} />)}
     <Glow x={sx} y={sy} r={r * 5} color={m.sun} o={0.55} /><circle cx={sx} cy={sy} r={r} fill={m.sun} />
