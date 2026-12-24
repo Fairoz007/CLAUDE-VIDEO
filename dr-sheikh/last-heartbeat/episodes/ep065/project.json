@@ -1,0 +1,194 @@
+{
+ "score": {
+  "hits": [
+   "26:wall",
+   "31:eyes",
+   "57:flamingos",
+   "60:line",
+   "67:back",
+   "72:ears"
+  ],
+  "calm": [
+   [
+    "2:morning",
+    "3:feet"
+   ],
+   [
+    "80:lay",
+    "83:thank"
+   ]
+  ],
+  "quiet": [
+   [
+    "34:hand",
+    "37:trick"
+   ],
+   [
+    "63:queen",
+    "66:afraid"
+   ],
+   [
+    "91:lifted",
+    "93:splash"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:queen",
+   "to": "56:it",
+   "db": -46.0
+  },
+  {
+   "name": "wind",
+   "from": "61:crack",
+   "to": "96:first",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "stone",
+   "at": "12:knocked",
+   "db": -5.0
+  },
+  {
+   "name": "stone",
+   "at": "12:twice",
+   "db": -5.0
+  },
+  {
+   "name": "crack",
+   "at": "13:stood",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "14:wall",
+   "db": -8.0
+  },
+  {
+   "name": "crack",
+   "at": "14:plates",
+   "db": -7.0
+  },
+  {
+   "name": "stone",
+   "at": "25:knocked",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "25:harder",
+   "db": -6.0
+  },
+  {
+   "name": "crack",
+   "at": "26:right",
+   "db": -6.0
+  },
+  {
+   "name": "crack",
+   "at": "27:wall",
+   "db": -6.0
+  },
+  {
+   "name": "crack",
+   "at": "28:front",
+   "db": -8.0
+  },
+  {
+   "name": "crack",
+   "at": "30:left",
+   "db": -5.0
+  },
+  {
+   "name": "hit",
+   "at": "30:got",
+   "db": -3.0
+  },
+  {
+   "name": "crack",
+   "at": "33:right",
+   "db": -9.0
+  },
+  {
+   "name": "crack",
+   "at": "33:left",
+   "db": -8.0,
+   "off": 0.0
+  },
+  {
+   "name": "hit",
+   "at": "33:walked",
+   "db": -5.0
+  },
+  {
+   "name": "pop",
+   "at": "52:blue",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "57:woke",
+   "db": -4.0
+  },
+  {
+   "name": "crack",
+   "at": "61:crack",
+   "db": -1.0
+  },
+  {
+   "name": "pop",
+   "at": "67:shoe",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "79:came",
+   "db": -3.0
+  },
+  {
+   "name": "stone",
+   "at": "84:knocked",
+   "db": -4.0
+  },
+  {
+   "name": "crack",
+   "at": "86:left",
+   "db": -7.0
+  },
+  {
+   "name": "crack",
+   "at": "86:right",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "86:behind",
+   "db": -5.0
+  },
+  {
+   "name": "tick",
+   "at": "87:thirtyfive",
+   "db": -4.0
+  },
+  {
+   "name": "splash",
+   "at": "93:splash",
+   "db": -7.0
+  },
+  {
+   "name": "splash",
+   "at": "93:more",
+   "db": -8.0
+  },
+  {
+   "name": "splash",
+   "at": "93:more",
+   "db": -9.0,
+   "off": 1.0
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+bed wind 1:queen 56:it -46
+bed wind 61:crack 96:first -48
+hits 26:wall 31:eyes
+hits 57:flamingos 60:line
+hits 67:back 72:ears
+calm 2:morning 3:feet
+calm 80:lay 83:thank
+quiet 34:hand 37:trick
+quiet 63:queen 66:afraid
+quiet 91:lifted 93:splash
+12:knocked stone:-5
+12:twice stone:-5
+13:stood crack:-5
+14:wall boom:-8
+14:plates crack:-7
+25:knocked stone:-4
+25:harder boom:-6
+26:right crack:-6
+27:wall crack:-6
+28:front crack:-8
+30:left crack:-5
+30:got hit:-3
+33:right crack:-9
+33:left#0 crack:-8
+33:walked hit:-5
+52:blue pop:-3
+57:woke whoosh:-4
+61:crack crack:-1
+67:shoe pop:-6
+79:came splash:-3
+84:knocked stone:-4
+86:left crack:-7
+86:right crack:-6
+86:behind boom:-5
+87:thirtyfive tick:-4
+93:splash splash:-7
+93:more splash:-8
+93:more#1 splash:-9
