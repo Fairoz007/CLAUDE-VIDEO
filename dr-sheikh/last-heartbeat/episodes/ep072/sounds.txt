@@ -1,0 +1,33 @@
+bed wind 91:bell 96:weapon -44
+hits 24:blew 25:camel
+hits 64:whole 66:stop
+quiet 7:nobody 8:say
+quiet 34:nobody 38:nobody
+quiet 71:still 73:shaking
+quiet 81:sorry 82:real
+quiet 90:wasnt 92:hand
+calm 53:green 57:something
+calm 84:sat 88:worked
+11:floors pop:-6
+15:stamped tick:-3
+16:stamped stamp:-1
+17:fell stone:-1
+23:candle rise:-6
+24:blew whoosh:0
+28:spat pop:-3
+33:ting chime:-1
+44:ran whoosh:-5
+45:slid whoosh:-4
+46:stone hit:-3
+46:camel hit:-4
+46:stone#1 hit:-3
+48:cork pop:0
+53:opened chime:-6
+60:standing pop:-3
+62:grew rise:-5
+64:tipped boom:-1
+65:wave whoosh:-3
+74:sat stone:-4
+83:flower chime:-6
+84:out tick:-5
+91:stopped tick:-6

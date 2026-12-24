@@ -1,0 +1,168 @@
+{
+ "score": {
+  "hits": [
+   "24:blew",
+   "25:camel",
+   "64:whole",
+   "66:stop"
+  ],
+  "calm": [
+   [
+    "53:green",
+    "57:something"
+   ],
+   [
+    "84:sat",
+    "88:worked"
+   ]
+  ],
+  "quiet": [
+   [
+    "7:nobody",
+    "8:say"
+   ],
+   [
+    "34:nobody",
+    "38:nobody"
+   ],
+   [
+    "71:still",
+    "73:shaking"
+   ],
+   [
+    "81:sorry",
+    "82:real"
+   ],
+   [
+    "90:wasnt",
+    "92:hand"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "91:bell",
+   "to": "96:weapon",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "at": "11:floors",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "15:stamped",
+   "db": -3.0
+  },
+  {
+   "name": "stamp",
+   "at": "16:stamped",
+   "db": -1.0
+  },
+  {
+   "name": "stone",
+   "at": "17:fell",
+   "db": -1.0
+  },
+  {
+   "name": "rise",
+   "at": "23:candle",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "24:blew",
+   "db": 0.0
+  },
+  {
+   "name": "pop",
+   "at": "28:spat",
+   "db": -3.0
+  },
+  {
+   "name": "chime",
+   "at": "33:ting",
+   "db": -1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "44:ran",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "45:slid",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "46:stone",
+   "db": -3.0
+  },
+  {
+   "name": "hit",
+   "at": "46:camel",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "46:stone",
+   "db": -3.0,
+   "off": 1.0
+  },
+  {
+   "name": "pop",
+   "at": "48:cork",
+   "db": 0.0
+  },
+  {
+   "name": "chime",
+   "at": "53:opened",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "60:standing",
+   "db": -3.0
+  },
+  {
+   "name": "rise",
+   "at": "62:grew",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "64:tipped",
+   "db": -1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "65:wave",
+   "db": -3.0
+  },
+  {
+   "name": "stone",
+   "at": "74:sat",
+   "db": -4.0
+  },
+  {
+   "name": "chime",
+   "at": "83:flower",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "84:out",
+   "db": -5.0
+  },
+  {
+   "name": "tick",
+   "at": "91:stopped",
+   "db": -6.0
+  }
+ ]
+}
