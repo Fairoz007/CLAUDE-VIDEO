@@ -1,0 +1,171 @@
+{
+ "score": {
+  "hits": [
+   "58:yesterday",
+   "69:coats",
+   "72:stamped",
+   "74:open"
+  ],
+  "calm": [
+   [
+    "35:lie",
+    "38:orange"
+   ],
+   [
+    "77:apple",
+    "77:minute"
+   ]
+  ],
+  "quiet": [
+   [
+    "10:quiet",
+    "13:know"
+   ],
+   [
+    "51:ask",
+    "52:lid"
+   ],
+   [
+    "78:quiet",
+    "81:time"
+   ],
+   [
+    "85:round",
+    "86:box"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:one",
+   "to": "7:one",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "31:while",
+   "to": "44:hand",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "stone",
+   "at": "3:clack",
+   "db": -3.0
+  },
+  {
+   "name": "stone",
+   "at": "4:clack",
+   "db": -3.0
+  },
+  {
+   "name": "boom",
+   "at": "18:boom",
+   "db": -3.0
+  },
+  {
+   "name": "chime",
+   "at": "24:white",
+   "db": -10.0
+  },
+  {
+   "name": "crack",
+   "at": "39:crack",
+   "db": -5.0
+  },
+  {
+   "name": "rise",
+   "at": "41:opened",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "44:hand",
+   "db": -9.0
+  },
+  {
+   "name": "pop",
+   "at": "47:hat",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "47:nose",
+   "db": -7.0
+  },
+  {
+   "name": "thunder",
+   "at": "55:enough",
+   "db": -5.0
+  },
+  {
+   "name": "chime",
+   "at": "57:light",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "59:everything",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "61:threw",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "61:threw",
+   "db": -6.0,
+   "off": 1.0
+  },
+  {
+   "name": "pop",
+   "at": "62:falls",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "65:shot",
+   "db": -3.0
+  },
+  {
+   "name": "boom",
+   "at": "72:stamped",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "72:stamped",
+   "db": -4.0,
+   "off": 1.0
+  },
+  {
+   "name": "rise",
+   "at": "74:open",
+   "db": -4.0
+  },
+  {
+   "name": "chime",
+   "at": "75:gold",
+   "db": -4.0
+  },
+  {
+   "name": "crack",
+   "at": "77:bit",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "82:out",
+   "db": -3.0
+  },
+  {
+   "name": "bell",
+   "at": "84:red",
+   "db": -6.0
+  }
+ ]
+}

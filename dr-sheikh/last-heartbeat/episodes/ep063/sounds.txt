@@ -1,0 +1,33 @@
+bed wind 1:one 7:one -48
+bed wind 31:while 44:hand -46
+hits 58:yesterday 69:coats
+hits 72:stamped 74:open
+calm 35:lie 38:orange
+calm 77:apple 77:minute
+quiet 10:quiet 13:know
+quiet 51:ask 52:lid
+quiet 78:quiet 81:time
+quiet 85:round 86:box
+3:clack stone:-3
+4:clack stone:-3
+18:boom boom:-3
+24:white chime:-10
+39:crack crack:-5
+41:opened rise:-6
+44:hand splash:-9
+47:hat pop:-8
+47:nose pop:-7
+55:enough thunder:-5
+57:light chime:-6
+59:everything hit:-4
+61:threw whoosh:-6
+61:threw#1 whoosh:-6
+62:falls pop:-5
+65:shot whoosh:-3
+72:stamped boom:-4
+72:stamped#1 boom:-4
+74:open rise:-4
+75:gold chime:-4
+77:bit crack:-10
+82:out tick:-3
+84:red bell:-6
