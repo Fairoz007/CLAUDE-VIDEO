@@ -1,0 +1,44 @@
+bed wind 14:night 58:sun -50
+bed wind 92:quiet 96:know -50
+hits 37:five 39:hood
+calm 1:goodbye 3:nothing
+calm 9:saddle 13:never
+quiet 40:arrow 47:tomatoes
+quiet 66:thought 69:yes
+calm 85:hill 89:alone
+3:nothing wood:-8
+14:scratch tick:-2
+14:scratch#1 tick:-2
+14:scratch#2 tick:-2
+17:hammer tick:-6
+23:torch whoosh:-6
+26:apple crack:-10
+33:cat pop:-6
+34:flew whoosh:-2
+35:flame#0 snap:0
+38:one snap:0
+38:two snap:0
+38:three snap:0
+38:door hit:-4
+38:straight snap:-2
+39:rained chime:-10
+42:crunch crack:0
+46:pulled creak:-6
+57:sand whoosh:-10
+59:out tick:-6
+61:bird pop:-8
+63:down stone:-2
+69:yes chime:-10
+70:click tick:0
+71:rain stone:-10
+71:sides stone:-10
+72:tomato#1 pop:-4
+74:shuts wood:-4
+75:boom boom:0
+75:boom#1 boom:0
+75:boom#2 boom:0
+81:broke crack:0
+81:broke wood:0
+84:middle pop:-4
+85:drank splash:-10
+90:pot pop:-6

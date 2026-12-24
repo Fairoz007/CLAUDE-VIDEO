@@ -1,0 +1,138 @@
+{
+ "score": {
+  "hits": [
+   "50:fought",
+   "56:stone"
+  ],
+  "calm": [
+   [
+    "1:leave",
+    "4:cheek"
+   ],
+   [
+    "17:thing",
+    "18:sister"
+   ]
+  ],
+  "quiet": [
+   [
+    "25:quiet",
+    "27:out"
+   ],
+   [
+    "66:won",
+    "70:cup"
+   ],
+   [
+    "81:evening",
+    "88:nabda"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "74:half",
+   "to": "80:worst",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "81:evening",
+   "to": "88:nabda",
+   "db": -50.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "rise",
+   "at": "8:slowly",
+   "db": -8.0
+  },
+  {
+   "name": "boom",
+   "at": "9:thousand",
+   "db": -8.0
+  },
+  {
+   "name": "crack",
+   "at": "14:open",
+   "db": -2.0
+  },
+  {
+   "name": "rise",
+   "at": "14:rise",
+   "db": -4.0
+  },
+  {
+   "name": "bell",
+   "at": "23:box",
+   "db": -3.0
+  },
+  {
+   "name": "tick",
+   "at": "27:out",
+   "db": -6.0
+  },
+  {
+   "name": "creak",
+   "at": "39:table",
+   "db": -2.0
+  },
+  {
+   "name": "boom",
+   "at": "40:down",
+   "db": -2.0
+  },
+  {
+   "name": "pop",
+   "at": "46:swapped",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "49:ran",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "52:threw",
+   "db": -3.0
+  },
+  {
+   "name": "crack",
+   "at": "52:froze",
+   "db": -6.0
+  },
+  {
+   "name": "creak",
+   "at": "57:pulled",
+   "db": 0.0
+  },
+  {
+   "name": "pop",
+   "at": "57:tooth",
+   "db": 0.0
+  },
+  {
+   "name": "rise",
+   "at": "64:up",
+   "db": -4.0
+  },
+  {
+   "name": "splash",
+   "at": "67:raining",
+   "db": -14.0
+  },
+  {
+   "name": "chime",
+   "at": "70:softly",
+   "db": -10.0
+  },
+  {
+   "name": "splash",
+   "at": "86:full",
+   "db": -14.0
+  }
+ ]
+}

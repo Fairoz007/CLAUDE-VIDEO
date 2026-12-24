@@ -1,0 +1,26 @@
+bed wind 74:half 80:worst -48
+bed wind 81:evening 88:nabda -50
+hits 50:fought 56:stone
+calm 1:leave 4:cheek
+calm 17:thing 18:sister
+quiet 25:quiet 27:out
+quiet 66:won 70:cup
+quiet 81:evening 88:nabda
+8:slowly rise:-8
+9:thousand boom:-8
+14:open crack:-2
+14:rise rise:-4
+23:box bell:-3
+27:out tick:-6
+39:table creak:-2
+40:down boom:-2
+46:swapped pop:-3
+49:ran whoosh:-4
+52:threw whoosh:-3
+52:froze crack:-6
+57:pulled creak:0
+57:tooth pop:0
+64:up rise:-4
+67:raining splash:-14
+70:softly chime:-10
+86:full splash:-14
