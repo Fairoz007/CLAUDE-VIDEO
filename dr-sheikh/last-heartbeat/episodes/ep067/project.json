@@ -1,0 +1,201 @@
+{
+ "score": {
+  "hits": [
+   "16:low",
+   "20:right",
+   "57:really",
+   "59:say",
+   "60:something",
+   "65:lie"
+  ],
+  "calm": [
+   [
+    "32:hurt",
+    "36:him"
+   ],
+   [
+    "83:ring",
+    "92:boom"
+   ]
+  ],
+  "quiet": [
+   [
+    "33:sound",
+    "34:boom"
+   ],
+   [
+    "51:left",
+    "53:real"
+   ],
+   [
+    "68:didnt",
+    "70:glass"
+   ],
+   [
+    "77:hand",
+    "82:yes"
+   ],
+   [
+    "93:woke",
+    "94:there"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:bowed",
+   "to": "41:one",
+   "db": -50.0
+  },
+  {
+   "name": "wind",
+   "from": "42:game",
+   "to": "94:there",
+   "db": -50.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "1:wasnt",
+   "db": -3.0
+  },
+  {
+   "name": "splash",
+   "at": "2:sitting",
+   "db": -4.0
+  },
+  {
+   "name": "splash",
+   "at": "16:sat",
+   "db": -4.0
+  },
+  {
+   "name": "splash",
+   "at": "18:sat",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "20:finger",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "24:five",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "24:six",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "24:seven",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "34:boom",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "34:boom",
+   "db": -7.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "37:boom",
+   "db": -9.0
+  },
+  {
+   "name": "boom",
+   "at": "44:boom",
+   "db": -10.0
+  },
+  {
+   "name": "boom",
+   "at": "50:boom",
+   "db": -10.0
+  },
+  {
+   "name": "boom",
+   "at": "50:boom",
+   "db": -10.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "52:boom",
+   "db": -9.0
+  },
+  {
+   "name": "pop",
+   "at": "54:pulled",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "58:fast",
+   "db": -4.0
+  },
+  {
+   "name": "splash",
+   "at": "58:kicked",
+   "db": -3.0
+  },
+  {
+   "name": "splash",
+   "at": "59:fell",
+   "db": -5.0
+  },
+  {
+   "name": "splash",
+   "at": "59:fell",
+   "db": -5.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "68:boom",
+   "db": -9.0
+  },
+  {
+   "name": "boom",
+   "at": "68:boom",
+   "db": -9.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "68:boom",
+   "db": -5.0,
+   "off": 2.0
+  },
+  {
+   "name": "splash",
+   "at": "71:lying",
+   "db": -1.0
+  },
+  {
+   "name": "tick",
+   "at": "91:lamps",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "92:boom",
+   "db": -13.0
+  },
+  {
+   "name": "boom",
+   "at": "92:boom",
+   "db": -15.0,
+   "off": 1.0
+  }
+ ]
+}

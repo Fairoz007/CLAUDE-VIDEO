@@ -1,0 +1,39 @@
+bed wind 1:bowed 41:one -50
+bed wind 42:game 94:there -50
+hits 16:low 20:right
+hits 57:really 59:say
+hits 60:something 65:lie
+calm 32:hurt 36:him
+calm 83:ring 92:boom
+quiet 33:sound 34:boom
+quiet 51:left 53:real
+quiet 68:didnt 70:glass
+quiet 77:hand 82:yes
+quiet 93:woke 94:there
+1:wasnt whoosh:-3
+2:sitting splash:-4
+16:sat splash:-4
+18:sat splash:-4
+20:finger pop:-6
+24:five splash:-6
+24:six splash:-6
+24:seven splash:-5
+34:boom boom:-6
+34:boom#1 boom:-7
+37:boom boom:-9
+44:boom boom:-10
+50:boom boom:-10
+50:boom#1 boom:-10
+52:boom boom:-9
+54:pulled pop:-6
+58:fast whoosh:-4
+58:kicked splash:-3
+59:fell splash:-5
+59:fell#1 splash:-5
+68:boom boom:-9
+68:boom#1 boom:-9
+68:boom#2 boom:-5
+71:lying splash:-1
+91:lamps tick:-5
+92:boom boom:-13
+92:boom#1 boom:-15
