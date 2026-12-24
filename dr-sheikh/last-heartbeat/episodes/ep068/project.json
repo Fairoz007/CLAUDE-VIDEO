@@ -1,0 +1,141 @@
+{
+ "score": {
+  "hits": [
+   "22:once",
+   "23:left",
+   "30:threw",
+   "32:dong",
+   "36:good",
+   "40:stopped"
+  ],
+  "calm": [
+   [
+    "50:sheikh",
+    "53:thorn"
+   ],
+   [
+    "66:cloths",
+    "72:lid"
+   ]
+  ],
+  "quiet": [
+   [
+    "20:hand",
+    "21:nothing"
+   ],
+   [
+    "57:nobody",
+    "64:carry"
+   ],
+   [
+    "81:desert",
+    "84:half"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:layan",
+   "to": "88:sitting",
+   "db": -50.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "at": "11:clink",
+   "db": -6.0
+  },
+  {
+   "name": "creak",
+   "at": "12:rope",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "22:all",
+   "db": -3.0
+  },
+  {
+   "name": "hit",
+   "at": "27:sat",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "28:swung",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "30:threw",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "32:rock",
+   "db": -3.0
+  },
+  {
+   "name": "bell",
+   "at": "32:dong",
+   "db": -2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "37:left",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "37:right",
+   "db": -5.0
+  },
+  {
+   "name": "pop",
+   "at": "37:button",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "38:under",
+   "db": -5.0
+  },
+  {
+   "name": "tick",
+   "at": "52:mouse",
+   "db": -5.0
+  },
+  {
+   "name": "pop",
+   "at": "65:thorn",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "68:shorter",
+   "db": -5.0
+  },
+  {
+   "name": "pop",
+   "at": "76:button",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "85:fell",
+   "db": -7.0
+  },
+  {
+   "name": "creak",
+   "at": "87:opened",
+   "db": -3.0
+  },
+  {
+   "name": "boom",
+   "at": "88:nobody",
+   "db": -9.0
+  }
+ ]
+}

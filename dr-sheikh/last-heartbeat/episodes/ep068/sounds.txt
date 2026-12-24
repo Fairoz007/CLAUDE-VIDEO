@@ -1,0 +1,28 @@
+bed wind 1:layan 88:sitting -50
+hits 22:once 23:left
+hits 30:threw 32:dong
+hits 36:good 40:stopped
+calm 50:sheikh 53:thorn
+calm 66:cloths 72:lid
+quiet 20:hand 21:nothing
+quiet 57:nobody 64:carry
+quiet 81:desert 84:half
+11:clink pop:-6
+12:rope creak:-5
+22:all whoosh:-3
+27:sat hit:-6
+28:swung whoosh:-4
+30:threw whoosh:-4
+32:rock hit:-3
+32:dong bell:-2
+37:left whoosh:-5
+37:right whoosh:-5
+37:button pop:-4
+38:under whoosh:-5
+52:mouse tick:-5
+65:thorn pop:-4
+68:shorter tick:-5
+76:button pop:-6
+85:fell hit:-7
+87:opened creak:-3
+88:nobody boom:-9
