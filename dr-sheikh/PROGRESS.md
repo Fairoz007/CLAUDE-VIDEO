@@ -11,3 +11,4 @@
 | S1E5 | last-heartbeat/episodes/ep005 | First Lesson (11:07) + 12 vertical Shorts | 2026-12-23 |
 | S1E6 | last-heartbeat/episodes/ep006 | Behind the Wall (12:25) + 12 vertical Shorts | 2026-12-23 |
 | S1E7 | last-heartbeat/episodes/ep007 | The Man Who Ate the Kitchen (12:34) + 12 vertical Shorts | 2026-12-23 |
+| S1E8 | last-heartbeat/episodes/ep008 | The Hot Hands of Fadil (12:41) + 12 vertical Shorts | 2026-12-24 |
