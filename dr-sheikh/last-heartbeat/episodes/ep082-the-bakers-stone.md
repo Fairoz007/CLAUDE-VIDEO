@@ -176,7 +176,7 @@ BOY: I'm ready! Where are we going?
 
 ```narration
 And everybody was quiet. And everybody wanted to hear that.
-And Dr. Sheikh looked to the north, and that's desert. And he looked to the south, and that's desert, too. And in the west, there's the big canyon, and it's full of sand.
+And Dr. Sheikh looked to the north, and that's desert. And he looked to the south, and that's desert, too. And in the west, that's where the grey wind comes from.
 And in the east, there's one land with water in it. And it's belonged to our enemy for a hundred years.
 And he said the truth. He's getting better at it.
 SHEIKH: I don't know.

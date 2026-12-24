@@ -1,0 +1,185 @@
+{
+ "score": {
+  "hits": [
+   "41:ran",
+   "52:go"
+  ],
+  "calm": [
+   [
+    "1:would",
+    "3:word"
+   ],
+   [
+    "83:gate",
+    "86:half"
+   ]
+  ],
+  "quiet": [
+   [
+    "7:sheikh",
+    "14:cats"
+   ],
+   [
+    "66:worse",
+    "74:home"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "2:front",
+   "to": "3:word",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "91:stood",
+   "to": "102:walking",
+   "db": -52.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "creak",
+   "at": "9:open",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "21:loaf",
+   "db": -8.0
+  },
+  {
+   "name": "boom",
+   "at": "28:door",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "32:ring",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "33:gave",
+   "db": -8.0,
+   "off": 1.0
+  },
+  {
+   "name": "pop",
+   "at": "40:handkerchief",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "41:shield",
+   "db": 0.0
+  },
+  {
+   "name": "boom",
+   "at": "43:step",
+   "db": -2.0
+  },
+  {
+   "name": "creak",
+   "at": "44:lifted",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "46:step",
+   "db": -2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "53:go",
+   "db": 0.0
+  },
+  {
+   "name": "whoosh",
+   "at": "56:arms",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "57:fell",
+   "db": 2.0
+  },
+  {
+   "name": "pop",
+   "at": "57:caught",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "63:page",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "67:out",
+   "db": -6.0
+  },
+  {
+   "name": "chime",
+   "at": "70:eight",
+   "db": -10.0
+  },
+  {
+   "name": "splash",
+   "at": "74:poured",
+   "db": -8.0
+  },
+  {
+   "name": "chime",
+   "at": "74:turned",
+   "db": -6.0
+  },
+  {
+   "name": "creak",
+   "at": "80:screamed",
+   "db": 2.0
+  },
+  {
+   "name": "hit",
+   "at": "81:stuck",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "83:open",
+   "db": -8.0
+  },
+  {
+   "name": "chime",
+   "at": "84:cup",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "87:wrote",
+   "db": -8.0
+  },
+  {
+   "name": "crack",
+   "at": "91:cracked",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "94:deep",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "94:took",
+   "db": 0.0
+  },
+  {
+   "name": "splash",
+   "at": "97:cried",
+   "db": -14.0
+  }
+ ]
+}

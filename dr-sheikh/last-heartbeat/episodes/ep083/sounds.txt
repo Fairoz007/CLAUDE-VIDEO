@@ -1,0 +1,35 @@
+bed wind 2:front 3:word -48
+bed wind 91:stood 102:walking -52
+hits 41:ran 52:go
+calm 1:would 3:word
+quiet 7:sheikh 14:cats
+quiet 66:worse 74:home
+calm 83:gate 86:half
+9:open creak:-4
+21:loaf hit:-8
+28:door boom:-6
+32:ring whoosh:-8
+33:gave#1 wood:-8
+40:handkerchief pop:-10
+41:shield hit:0
+43:step boom:-2
+44:lifted creak:-4
+46:step boom:-2
+53:go whoosh:0
+56:arms whoosh:-4
+57:fell boom:2
+57:caught pop:-4
+63:page whoosh:-10
+67:out tick:-6
+70:eight chime:-10
+74:poured splash:-8
+74:turned chime:-6
+80:screamed creak:2
+81:stuck hit:-4
+83:open boom:-8
+84:cup chime:-10
+87:wrote tick:-8
+91:cracked crack:-4
+94:deep whoosh:-6
+94:took splash:0
+97:cried splash:-14
