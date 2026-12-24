@@ -1,0 +1,161 @@
+{
+ "score": {
+  "hits": [
+   "50:tomato",
+   "52:defend"
+  ],
+  "calm": [
+   [
+    "14:first",
+    "20:rain"
+   ],
+   [
+    "39:fever",
+    "41:last"
+   ],
+   [
+    "63:bottle",
+    "68:away"
+   ]
+  ],
+  "quiet": [
+   [
+    "10:nobody",
+    "10:now"
+   ],
+   [
+    "30:us",
+    "31:look"
+   ],
+   [
+    "44:nothing",
+    "46:weather"
+   ],
+   [
+    "57:front",
+    "58:onion"
+   ],
+   [
+    "70:stopped",
+    "72:rain"
+   ],
+   [
+    "74:made",
+    "75:that"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:queen",
+   "to": "13:place",
+   "db": -50.0
+  },
+  {
+   "name": "wind",
+   "from": "76:stables",
+   "to": "80:salt",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "rise",
+   "at": "3:king",
+   "db": -12.0
+  },
+  {
+   "name": "hit",
+   "at": "11:kicked",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "11:rolled",
+   "db": -6.0
+  },
+  {
+   "name": "stone",
+   "at": "14:stone",
+   "db": -4.0
+  },
+  {
+   "name": "chime",
+   "at": "17:up",
+   "db": -10.0
+  },
+  {
+   "name": "stone",
+   "at": "20:tock",
+   "db": -5.0
+  },
+  {
+   "name": "stone",
+   "at": "20:tock",
+   "db": -7.0,
+   "off": 1.0
+  },
+  {
+   "name": "stone",
+   "at": "20:tock",
+   "db": -9.0,
+   "off": 2.0
+  },
+  {
+   "name": "bell",
+   "at": "25:big",
+   "db": -10.0
+  },
+  {
+   "name": "stone",
+   "at": "40:closed",
+   "db": -3.0
+  },
+  {
+   "name": "thunder",
+   "at": "47:broke",
+   "db": -5.0
+  },
+  {
+   "name": "splash",
+   "at": "50:hit",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "51:onion",
+   "db": -5.0
+  },
+  {
+   "name": "hit",
+   "at": "51:shoe",
+   "db": -7.0
+  },
+  {
+   "name": "splash",
+   "at": "51:water",
+   "db": -4.0
+  },
+  {
+   "name": "snap",
+   "at": "61:broke",
+   "db": -3.0
+  },
+  {
+   "name": "chime",
+   "at": "61:rolled",
+   "db": -14.0
+  },
+  {
+   "name": "tick",
+   "at": "73:out",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "79:rode",
+   "db": -7.0
+  }
+ ]
+}

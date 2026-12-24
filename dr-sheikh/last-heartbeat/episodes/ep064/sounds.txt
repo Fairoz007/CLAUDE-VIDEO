@@ -1,0 +1,31 @@
+bed wind 1:queen 13:place -50
+bed wind 76:stables 80:salt -44
+hits 50:tomato 52:defend
+calm 14:first 20:rain
+calm 39:fever 41:last
+calm 63:bottle 68:away
+quiet 10:nobody 10:now
+quiet 30:us 31:look
+quiet 44:nothing 46:weather
+quiet 57:front 58:onion
+quiet 70:stopped 72:rain
+quiet 74:made 75:that
+3:king rise:-12
+11:kicked hit:-8
+11:rolled whoosh:-6
+14:stone stone:-4
+17:up chime:-10
+20:tock stone:-5
+20:tock#1 stone:-7
+20:tock#2 stone:-9
+25:big bell:-10
+40:closed stone:-3
+47:broke thunder:-5
+50:hit splash:-4
+51:onion pop:-5
+51:shoe hit:-7
+51:water splash:-4
+61:broke snap:-3
+61:rolled chime:-14
+73:out tick:-3
+79:rode whoosh:-7
