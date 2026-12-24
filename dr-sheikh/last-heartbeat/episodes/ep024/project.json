@@ -1,0 +1,181 @@
+{
+ "score": {
+  "hits": [
+   "1:five",
+   "8:i",
+   "14:so",
+   "21:and",
+   "30:layan",
+   "40:that",
+   "48:it",
+   "59:he",
+   "66:and",
+   "78:dr",
+   "84:then",
+   "91:fadil",
+   "96:zahra"
+  ],
+  "calm": [
+   [
+    "1:five",
+    "47:whistle"
+   ],
+   [
+    "96:zahra",
+    "107:enough"
+   ]
+  ],
+  "quiet": [
+   [
+    "66:and",
+    "77:too"
+   ],
+   [
+    "92:there",
+    "95:bookcase"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "room",
+   "from": "1:five",
+   "to": "29:times",
+   "db": -44.0
+  },
+  {
+   "name": "wind",
+   "from": "30:layan",
+   "to": "47:whistle",
+   "db": -44.0
+  },
+  {
+   "name": "room",
+   "from": "48:it",
+   "to": "107:enough",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "tick",
+   "at": "16:feather",
+   "db": -14.0
+  },
+  {
+   "name": "rise",
+   "at": "19:hand",
+   "db": -18.0
+  },
+  {
+   "name": "wood",
+   "at": "59:pushed",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "59:broke",
+   "db": -2.0
+  },
+  {
+   "name": "wood",
+   "at": "59:broke",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "61:it",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "61:threw",
+   "db": -12.0
+  },
+  {
+   "name": "hit",
+   "at": "61:burst",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "63:past",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "63:back",
+   "db": -12.0
+  },
+  {
+   "name": "wood",
+   "at": "65:go",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "67:stopped",
+   "db": -10.0
+  },
+  {
+   "name": "stamp",
+   "at": "73:boom",
+   "db": -12.0
+  },
+  {
+   "name": "snap",
+   "at": "75:seventysix",
+   "db": -16.0
+  },
+  {
+   "name": "stamp",
+   "at": "77:jumped",
+   "db": -14.0
+  },
+  {
+   "name": "splash",
+   "at": "78:he",
+   "db": -14.0
+  },
+  {
+   "name": "hit",
+   "at": "79:hole",
+   "db": -12.0
+  },
+  {
+   "name": "tick",
+   "at": "86:twenty",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "86:seventeen",
+   "db": -8.0
+  },
+  {
+   "name": "stone",
+   "at": "91:took",
+   "db": -14.0
+  },
+  {
+   "name": "stone",
+   "at": "91:another",
+   "db": -14.0
+  },
+  {
+   "name": "rise",
+   "at": "95:holes",
+   "db": -18.0
+  },
+  {
+   "name": "tick",
+   "at": "98:straight",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "105:wind",
+   "db": -18.0
+  }
+ ]
+}

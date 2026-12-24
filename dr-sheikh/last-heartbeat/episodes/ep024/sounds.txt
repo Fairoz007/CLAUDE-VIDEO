@@ -1,0 +1,31 @@
+bed room 1:five 29:times -44
+bed wind 30:layan 47:whistle -44
+bed room 48:it 107:enough -44
+hits 1:five 8:i 14:so 21:and 30:layan 40:that 48:it 59:he 66:and 78:dr 84:then 91:fadil 96:zahra
+calm 1:five 47:whistle
+quiet 66:and 77:too
+quiet 92:there 95:bookcase
+calm 96:zahra 107:enough
+16:feather tick:-14
+19:hand rise:-18
+59:pushed wood:-8
+59:broke snap:-2 wood:-4
+61:it whoosh:-8
+61:threw whoosh:-12
+61:burst hit:-6
+63:past whoosh:-10
+63:back whoosh:-12
+65:go wood:-10
+67:stopped tick:-10
+73:boom stamp:-12
+75:seventysix snap:-16
+77:jumped stamp:-14
+78:he splash:-14
+79:hole hit:-12
+86:twenty tick:-10
+86:seventeen tick:-8
+91:took stone:-14
+91:another stone:-14
+95:holes rise:-18
+98:straight tick:-14
+105:wind whoosh:-18
