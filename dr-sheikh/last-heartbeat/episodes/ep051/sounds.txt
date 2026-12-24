@@ -1,0 +1,27 @@
+bed wind 1:people 78:nothing -50
+hits 24:click 31:morning 43:hammer 53:hit 67:hammer 76:looking 78:nothing
+calm 6:library 14:flat
+quiet 40:quiet 44:him
+quiet 60:shouted 63:were
+quiet 71:sitting 78:nothing
+11:bumped pop:-5
+24:click wood:-2
+28:broke stone:-6
+33:foot wood:-10
+43:wall wood:-3
+47:sneezed whoosh:-3
+49:rustle whoosh:-10
+49:rustle#1 whoosh:-10
+49:rustle#2 whoosh:-10
+51:hit boom:-3
+52:hit boom:-3
+53:hit boom:-1
+54:fell wood:-2
+54:fell#1 wood:-2
+54:boom boom:-4
+54:boom#1 boom:-4
+54:boom#2 boom:-4
+55:fell wood:-2
+66:hit hit:-3
+67:hammer boom:0
+68:sand whoosh:-9
