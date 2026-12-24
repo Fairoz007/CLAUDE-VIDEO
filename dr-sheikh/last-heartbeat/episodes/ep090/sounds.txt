@@ -1,0 +1,25 @@
+bed wind 1:what 32:wind -50
+bed wind 84:night 100:him -48
+calm 1:what 32:moving
+calm 33:small 83:water
+quiet 84:night 97:flowers
+12:clink bell:-10
+12:clink#1 bell:-10
+12:clink#2 bell:-10
+19:table pop:-10
+25:tied chime:-10
+32:stuck wood:-6
+46:put pop:-12
+55:boom boom:-6
+59:boom stamp:-4
+59:boom#1 stamp:-4
+59:boom#2 stamp:-4
+59:boom#3 stamp:-4
+62:heart boom:-6
+65:bones boom:-8
+71:boom boom:4
+72:jumped bell:-8
+75:out tick:-4
+98:turned snap:0
+99:masks boom:-2
+100:him boom:0
