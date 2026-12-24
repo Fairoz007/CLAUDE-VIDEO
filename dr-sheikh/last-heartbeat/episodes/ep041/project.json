@@ -1,0 +1,173 @@
+{
+ "score": {
+  "hits": [
+   "7:dripped",
+   "15:hadid",
+   "52:sixty",
+   "56:one",
+   "64:cushion",
+   "74:fell",
+   "82:standing",
+   "96:again",
+   "101:hearts"
+  ],
+  "calm": [
+   [
+    "21:thin",
+    "26:fall"
+   ],
+   [
+    "47:boy",
+    "50:others"
+   ]
+  ],
+  "quiet": [
+   [
+    "78:quiet",
+    "78:cold"
+   ],
+   [
+    "81:noise",
+    "83:those"
+   ],
+   [
+    "94:hear",
+    "95:birds"
+   ],
+   [
+    "96:stopped",
+    "101:hearts"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:on",
+   "to": "52:sixty",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "at": "7:dripped",
+   "db": -10.0
+  },
+  {
+   "name": "thunder",
+   "at": "11:bottle",
+   "db": -14.0
+  },
+  {
+   "name": "creak",
+   "at": "12:up",
+   "db": -10.0
+  },
+  {
+   "name": "boom",
+   "at": "15:hadid",
+   "db": -10.0
+  },
+  {
+   "name": "rise",
+   "at": "18:picked",
+   "db": -12.0
+  },
+  {
+   "name": "whoosh",
+   "at": "28:took",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "29:turned",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "54:ceiling",
+   "db": -14.0
+  },
+  {
+   "name": "rise",
+   "at": "61:moved",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "64:threw",
+   "db": -8.0
+  },
+  {
+   "name": "hit",
+   "at": "66:hit",
+   "db": -6.0
+  },
+  {
+   "name": "stone",
+   "at": "66:fell",
+   "db": -10.0
+  },
+  {
+   "name": "pop",
+   "at": "67:cork",
+   "db": -4.0
+  },
+  {
+   "name": "thunder",
+   "at": "68:thunder",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "70:round",
+   "db": -10.0
+  },
+  {
+   "name": "pop",
+   "at": "71:turned",
+   "db": -10.0
+  },
+  {
+   "name": "wood",
+   "at": "71:sat",
+   "db": -6.0
+  },
+  {
+   "name": "stone",
+   "at": "74:stop",
+   "db": -10.0
+  },
+  {
+   "name": "boom",
+   "at": "74:fell",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "78:shoe",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "79:down",
+   "db": -8.0
+  },
+  {
+   "name": "chime",
+   "at": "82:air",
+   "db": -10.0
+  },
+  {
+   "name": "creak",
+   "at": "85:opened",
+   "db": -10.0
+  },
+  {
+   "name": "bell",
+   "at": "95:drums",
+   "db": -16.0
+  }
+ ]
+}

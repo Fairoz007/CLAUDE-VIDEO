@@ -1,0 +1,32 @@
+bed wind 1:on 52:sixty -48
+hits 7:dripped 15:hadid 52:sixty 56:one 64:cushion 74:fell 82:standing 96:again 101:hearts
+calm 21:thin 26:fall
+calm 47:boy 50:others
+quiet 78:quiet 78:cold
+quiet 81:noise 83:those
+quiet 94:hear 95:birds
+quiet 96:stopped 101:hearts
+7:dripped pop:-10
+11:bottle thunder:-14
+12:up creak:-10
+15:hadid boom:-10
+18:picked rise:-12
+28:took whoosh:-8
+29:turned pop:-8
+54:ceiling pop:-14
+61:moved rise:-14
+64:threw whoosh:-8
+66:hit hit:-6
+66:fell stone:-10
+67:cork pop:-4
+68:thunder thunder:-6
+70:round whoosh:-10
+71:turned pop:-10
+71:sat wood:-6
+74:stop stone:-10
+74:fell boom:-4
+78:shoe whoosh:-10
+79:down whoosh:-8
+82:air chime:-10
+85:opened creak:-10
+95:drums bell:-16

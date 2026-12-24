@@ -142,7 +142,7 @@ SHEIKH: Good evening, mother. Where does it hurt?
 ```narration
 She came up close. She looked at the shells on his mask. She looked at his hands. And Dr. Sheikh stood very still, like somebody who is waiting for the rain.
 There was only one other person who was near enough to hear. She was sitting up in the leaves, in the dark, with her eyes closed. And Zahra never misses. Not even a word.
-WOMAN: It is you. I was in the third bed, by the window. We were all as grey as ashes. And you held my hand, and you told us that it was gone for ever.
+GRAN: It is you. I was in the third bed, by the window. We were all as grey as ashes. And you held my hand, and you told us that it was gone for ever.
 And she pointed at the leaves, and at the sand on the ground.
-WOMAN: So what is that, Doctor? You promised it was cured.
+GRAN: So what is that, Doctor? You promised it was cured.
 ```

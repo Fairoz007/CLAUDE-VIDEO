@@ -36,7 +36,7 @@ export const TOWN = [{ y: '#d8c39a', b: '#2f8c86', sk: '#b07850', st: '#a83a2c' 
   { y: '#5a9a8a', b: '#a8483a', sk: '#a06844', hc: '#24130e' }, { y: '#3f7d5c', b: '#e8c05a', sk: '#8a5a38', st: '#f0e2c0' }];
 
 export const Fig: React.FC<FigProps> = ({ who, pose = {}, x = 0, y = 0, s = 1, frame: f = 0, handL = 'relaxed', handR = 'relaxed', hold, hornAng, shadow = true }) => {
-  const id = 'q' + useId().replace(/[^a-zA-Z0-9]/g, ''), p: P = { ...REST, ...pose }, seed = typeof who === 'number' ? 70 + who : ({ sheikh: 4, layan: 13, salim: 31, maysa: 22, noura: 41, boy: 51, girl: 57 } as any)[who], kid = who === 'layan' || who === 'boy' || who === 'girl';
+  const id = 'q' + useId().replace(/[^a-zA-Z0-9]/g, ''), p: P = { ...REST, ...pose }, seed = typeof who === 'number' ? 70 + who : ({ sheikh: 4, layan: 13, salim: 31, maysa: 22, noura: 41, boy: 51, girl: 57, saif: 63 } as any)[who], kid = who === 'layan' || who === 'boy' || who === 'girl' || who === 'saif';
   const t = f / 30, br = Math.sin(t * 1.9 + seed), sway = noise(t * 0.45, seed) * 1.1, trem = p.tremble ? noise(f * 0.9, seed + 5) * 4 * p.tremble : 0;
   let bl = p.blink; if (bl < 0) { const per = 70 + Math.floor(rnd(seed * 3.1) * 70), h = (f + Math.floor(rnd(seed) * per)) % per; bl = h < 2 ? h / 2 : h < 3 ? 1 : h < 5 ? 1 - (h - 3) / 2 : 0; }
   const base = Math.max(0, p.lids - 0.14), lids = clamp(base + bl * (1 - base)), tk = clamp(p.talk), tf = Math.floor(f / 2) * 2;
@@ -44,7 +44,7 @@ export const Fig: React.FC<FigProps> = ({ who, pose = {}, x = 0, y = 0, s = 1, f
   const Q = { lids, ex: clamp(p.eyeX + p.turn * 0.4, -1, 1), ey: clamp(p.eyeY, -1, 1), open: mouth, round: tk > 0.01 ? clamp(Math.sin(tf * 0.21 + seed)) : p.round, smile: p.smile, bi: -p.browIn * 0.45, bu: p.browUp * 0.45, tear: p.tear, turn: p.turn };
   const head = p.headTilt + sway * 0.7 + tk * Math.sin(f * 0.22 + seed) * 2.4 + p.lean * 0.3, K = kid ? 1.05 : 1.57, KX = kid ? 1.12 : 1.66, sc = kid ? 0.82 : 0.637;
   const at = (hx: number, hy: number): V => [hx * KX + trem, (hy + (kid ? 44 : 0)) * K - br * 1.4], L = at(p.lhx, p.lhy), R = at(p.rhx, p.rhy);
-  if (who === 'boy') D.kidCol('#c9b27a', '#a83a4a', '#a56d46', 1); else if (who === 'girl') D.kidCol('#7a56a8', '#e0a030', '#c08a60', 2); else D.kidCol();
+  if (who === 'boy') D.kidCol('#c9b27a', '#a83a4a', '#a56d46', 1); else if (who === 'saif') D.kidCol('#e4edf2', '#4a86a8', '#a87850', 3); else if (who === 'girl') D.kidCol('#7a56a8', '#e0a030', '#c08a60', 2); else D.kidCol();
   D.begin(id, lids, clamp(p.eyeX + p.turn * 0.5, -1, 1), tk * mouth);
   let g = '', legs = '', lean = p.lean * 0.55 + sway * 0.35, drop = 0, kneel = 0;
   /** arms in front of the head only when the hand is up there */
