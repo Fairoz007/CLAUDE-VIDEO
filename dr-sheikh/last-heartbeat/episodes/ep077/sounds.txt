@@ -1,0 +1,35 @@
+bed wind 2:standing 25:hand -46
+bed wind 31:echo 46:five -42
+hits 34:five 35:beat
+hits 37:grew 39:three
+hits 55:six 58:other
+quiet 14:father 19:you
+quiet 49:stood 53:away
+quiet 74:beat 85:years
+quiet 88:world 89:stones
+quiet 95:caught 101:moving
+calm 4:layan 8:hugged
+calm 65:left 70:right
+22:growing rise:-3
+27:boom boom:0
+30:went whoosh:-2
+35:beat boom:0
+36:rained stone:-2
+38:brought whoosh:0
+39:three boom:0
+41:four boom:0
+42:falling whoosh:-3
+43:caught pop:-3
+46:five boom:-1
+55:six boom:0
+56:broke thunder:-1
+57:seven boom:0
+58:cracked crack:0
+64:eight boom:0
+73:nine boom:0
+78:shook bell:-6
+83:ten boom:0
+84:broke chime:-4
+87:stone bell:-5
+93:shook bell:-9
+97:out tick:-6

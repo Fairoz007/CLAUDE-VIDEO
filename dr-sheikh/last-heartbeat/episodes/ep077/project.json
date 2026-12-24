@@ -1,0 +1,175 @@
+{
+ "score": {
+  "hits": [
+   "34:five",
+   "35:beat",
+   "37:grew",
+   "39:three",
+   "55:six",
+   "58:other"
+  ],
+  "calm": [
+   [
+    "4:layan",
+    "8:hugged"
+   ],
+   [
+    "65:left",
+    "70:right"
+   ]
+  ],
+  "quiet": [
+   [
+    "14:father",
+    "19:you"
+   ],
+   [
+    "49:stood",
+    "53:away"
+   ],
+   [
+    "74:beat",
+    "85:years"
+   ],
+   [
+    "88:world",
+    "89:stones"
+   ],
+   [
+    "95:caught",
+    "101:moving"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "2:standing",
+   "to": "25:hand",
+   "db": -46.0
+  },
+  {
+   "name": "wind",
+   "from": "31:echo",
+   "to": "46:five",
+   "db": -42.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "rise",
+   "at": "22:growing",
+   "db": -3.0
+  },
+  {
+   "name": "boom",
+   "at": "27:boom",
+   "db": 0.0
+  },
+  {
+   "name": "whoosh",
+   "at": "30:went",
+   "db": -2.0
+  },
+  {
+   "name": "boom",
+   "at": "35:beat",
+   "db": 0.0
+  },
+  {
+   "name": "stone",
+   "at": "36:rained",
+   "db": -2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "38:brought",
+   "db": 0.0
+  },
+  {
+   "name": "boom",
+   "at": "39:three",
+   "db": 0.0
+  },
+  {
+   "name": "boom",
+   "at": "41:four",
+   "db": 0.0
+  },
+  {
+   "name": "whoosh",
+   "at": "42:falling",
+   "db": -3.0
+  },
+  {
+   "name": "pop",
+   "at": "43:caught",
+   "db": -3.0
+  },
+  {
+   "name": "boom",
+   "at": "46:five",
+   "db": -1.0
+  },
+  {
+   "name": "boom",
+   "at": "55:six",
+   "db": 0.0
+  },
+  {
+   "name": "thunder",
+   "at": "56:broke",
+   "db": -1.0
+  },
+  {
+   "name": "boom",
+   "at": "57:seven",
+   "db": 0.0
+  },
+  {
+   "name": "crack",
+   "at": "58:cracked",
+   "db": 0.0
+  },
+  {
+   "name": "boom",
+   "at": "64:eight",
+   "db": 0.0
+  },
+  {
+   "name": "boom",
+   "at": "73:nine",
+   "db": 0.0
+  },
+  {
+   "name": "bell",
+   "at": "78:shook",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "83:ten",
+   "db": 0.0
+  },
+  {
+   "name": "chime",
+   "at": "84:broke",
+   "db": -4.0
+  },
+  {
+   "name": "bell",
+   "at": "87:stone",
+   "db": -5.0
+  },
+  {
+   "name": "bell",
+   "at": "93:shook",
+   "db": -9.0
+  },
+  {
+   "name": "tick",
+   "at": "97:out",
+   "db": -6.0
+  }
+ ]
+}
