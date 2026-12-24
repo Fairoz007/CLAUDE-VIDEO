@@ -1,0 +1,31 @@
+bed wind 1:how 99:cracked -46
+bed wind 100:happened 108:right -44
+hits 33:stood 48:morning
+hits 87:alone 94:stood
+calm 74:hundred 86:rope
+quiet 15:somebody 26:stayed
+quiet 100:happened 108:right
+1:shut wood:-6
+35:boom boom:4
+36:doors wood:0
+38:boom boom:4
+39:pushed boom:-2
+43:bite pop:-8
+46:shook wood:-4
+46:fell stone:-2
+49:keyhole whoosh:-10
+60:rattling wood:-2
+70:kick hit:-6
+70:rolled whoosh:-8
+73:fitted pop:-4
+83:boom hit:-6
+83:boom#1 hit:-6
+90:trees stone:-4
+94:mountain boom:0
+97:once chime:-8
+97:twice chime:-8
+97:three chime:-8
+99:cracked crack:6
+100:book boom:6
+102:out tick:-4
+108:struck bell:0

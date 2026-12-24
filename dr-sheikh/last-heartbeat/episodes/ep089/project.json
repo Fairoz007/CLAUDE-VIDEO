@@ -1,0 +1,163 @@
+{
+ "score": {
+  "hits": [
+   "33:stood",
+   "48:morning",
+   "87:alone",
+   "94:stood"
+  ],
+  "calm": [
+   [
+    "74:hundred",
+    "86:rope"
+   ]
+  ],
+  "quiet": [
+   [
+    "15:somebody",
+    "26:stayed"
+   ],
+   [
+    "100:happened",
+    "108:right"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:how",
+   "to": "99:cracked",
+   "db": -46.0
+  },
+  {
+   "name": "wind",
+   "from": "100:happened",
+   "to": "108:right",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wood",
+   "at": "1:shut",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "35:boom",
+   "db": 4.0
+  },
+  {
+   "name": "wood",
+   "at": "36:doors",
+   "db": 0.0
+  },
+  {
+   "name": "boom",
+   "at": "38:boom",
+   "db": 4.0
+  },
+  {
+   "name": "boom",
+   "at": "39:pushed",
+   "db": -2.0
+  },
+  {
+   "name": "pop",
+   "at": "43:bite",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "46:shook",
+   "db": -4.0
+  },
+  {
+   "name": "stone",
+   "at": "46:fell",
+   "db": -2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "49:keyhole",
+   "db": -10.0
+  },
+  {
+   "name": "wood",
+   "at": "60:rattling",
+   "db": -2.0
+  },
+  {
+   "name": "hit",
+   "at": "70:kick",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "70:rolled",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "73:fitted",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "83:boom",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "83:boom",
+   "db": -6.0,
+   "off": 1.0
+  },
+  {
+   "name": "stone",
+   "at": "90:trees",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "94:mountain",
+   "db": 0.0
+  },
+  {
+   "name": "chime",
+   "at": "97:once",
+   "db": -8.0
+  },
+  {
+   "name": "chime",
+   "at": "97:twice",
+   "db": -8.0
+  },
+  {
+   "name": "chime",
+   "at": "97:three",
+   "db": -8.0
+  },
+  {
+   "name": "crack",
+   "at": "99:cracked",
+   "db": 6.0
+  },
+  {
+   "name": "boom",
+   "at": "100:book",
+   "db": 6.0
+  },
+  {
+   "name": "tick",
+   "at": "102:out",
+   "db": -4.0
+  },
+  {
+   "name": "bell",
+   "at": "108:struck",
+   "db": 0.0
+  }
+ ]
+}
