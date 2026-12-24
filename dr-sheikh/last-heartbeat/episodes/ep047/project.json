@@ -1,0 +1,147 @@
+{
+ "score": {
+  "hits": [
+   "1:friends",
+   "42:boom",
+   "43:boom",
+   "64:chin",
+   "74:big",
+   "83:hers",
+   "94:crack",
+   "96:you"
+  ],
+  "calm": [
+   [
+    "13:and",
+    "19:open"
+   ]
+  ],
+  "quiet": [
+   [
+    "49:he",
+    "52:why"
+   ],
+   [
+    "78:it",
+    "86:yours"
+   ],
+   [
+    "93:quiet",
+    "96:you"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "87:he",
+   "to": "96:you",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "bell",
+   "at": "28:bong",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "31:ran",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "33:turn",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "34:jump",
+   "db": -9.0
+  },
+  {
+   "name": "whoosh",
+   "at": "35:slide",
+   "db": -8.0
+  },
+  {
+   "name": "boom",
+   "at": "42:boom",
+   "db": -3.0
+  },
+  {
+   "name": "boom",
+   "at": "43:boom",
+   "db": -3.0
+  },
+  {
+   "name": "pop",
+   "at": "44:out",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "56:got",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "58:fell",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "64:chin",
+   "db": -5.0
+  },
+  {
+   "name": "whoosh",
+   "at": "74:breathing",
+   "db": -8.0
+  },
+  {
+   "name": "boom",
+   "at": "80:boom",
+   "db": -9.0
+  },
+  {
+   "name": "boom",
+   "at": "80:boom",
+   "db": -11.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "80:boom",
+   "db": -9.0,
+   "off": 2.0
+  },
+  {
+   "name": "boom",
+   "at": "80:boom",
+   "db": -11.0,
+   "off": 3.0
+  },
+  {
+   "name": "boom",
+   "at": "84:left",
+   "db": -10.0
+  },
+  {
+   "name": "boom",
+   "at": "84:boom",
+   "db": -10.0
+  },
+  {
+   "name": "chime",
+   "at": "89:lamps",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "94:crack",
+   "db": -4.0
+  }
+ ]
+}
