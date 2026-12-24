@@ -1,0 +1,37 @@
+bed wind 1:what 20:home -50
+bed wind 21:back 107:forward -46
+hits 28:back 49:line
+calm 84:woman 98:twelve
+quiet 1:what 8:ran
+8:ran whoosh:-8
+9:walking thunder:-10
+17:cats pop:-8
+21:crunch stone:-4
+25:ow hit:-8
+26:blink snap:-6
+30:blink snap:0
+33:boom boom:2
+36:blink snap:0
+36:blink#1 snap:0
+37:hit hit:0
+42:blink snap:0
+46:blink snap:-2
+46:blink#1 snap:-2
+46:goat bell:-8
+47:fortyone pop:-6
+48:fortytwo pop:-6
+54:sat hit:-10
+67:fell hit:-10
+69:lifted rise:-6
+72:hand stone:-10
+75:sand wood:-2
+76:click tick:4
+82:knocked wood:0
+84:down wood:-4
+85:dominoes wood:-4
+89:hit hit:-4
+97:cat pop:-10
+98:out tick:-4
+100:knocked wood:-6
+106:dark thunder:-6
+107:leaning boom:0

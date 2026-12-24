@@ -1,0 +1,198 @@
+{
+ "score": {
+  "hits": [
+   "28:back",
+   "49:line"
+  ],
+  "calm": [
+   [
+    "84:woman",
+    "98:twelve"
+   ]
+  ],
+  "quiet": [
+   [
+    "1:what",
+    "8:ran"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:what",
+   "to": "20:home",
+   "db": -50.0
+  },
+  {
+   "name": "wind",
+   "from": "21:back",
+   "to": "107:forward",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "8:ran",
+   "db": -8.0
+  },
+  {
+   "name": "thunder",
+   "at": "9:walking",
+   "db": -10.0
+  },
+  {
+   "name": "pop",
+   "at": "17:cats",
+   "db": -8.0
+  },
+  {
+   "name": "stone",
+   "at": "21:crunch",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "25:ow",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "26:blink",
+   "db": -6.0
+  },
+  {
+   "name": "snap",
+   "at": "30:blink",
+   "db": 0.0
+  },
+  {
+   "name": "boom",
+   "at": "33:boom",
+   "db": 2.0
+  },
+  {
+   "name": "snap",
+   "at": "36:blink",
+   "db": 0.0
+  },
+  {
+   "name": "snap",
+   "at": "36:blink",
+   "db": 0.0,
+   "off": 1.0
+  },
+  {
+   "name": "hit",
+   "at": "37:hit",
+   "db": 0.0
+  },
+  {
+   "name": "snap",
+   "at": "42:blink",
+   "db": 0.0
+  },
+  {
+   "name": "snap",
+   "at": "46:blink",
+   "db": -2.0
+  },
+  {
+   "name": "snap",
+   "at": "46:blink",
+   "db": -2.0,
+   "off": 1.0
+  },
+  {
+   "name": "bell",
+   "at": "46:goat",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "47:fortyone",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "48:fortytwo",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "54:sat",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "67:fell",
+   "db": -10.0
+  },
+  {
+   "name": "rise",
+   "at": "69:lifted",
+   "db": -6.0
+  },
+  {
+   "name": "stone",
+   "at": "72:hand",
+   "db": -10.0
+  },
+  {
+   "name": "wood",
+   "at": "75:sand",
+   "db": -2.0
+  },
+  {
+   "name": "tick",
+   "at": "76:click",
+   "db": 4.0
+  },
+  {
+   "name": "wood",
+   "at": "82:knocked",
+   "db": 0.0
+  },
+  {
+   "name": "wood",
+   "at": "84:down",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "85:dominoes",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "89:hit",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "97:cat",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "98:out",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "100:knocked",
+   "db": -6.0
+  },
+  {
+   "name": "thunder",
+   "at": "106:dark",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "107:leaning",
+   "db": 0.0
+  }
+ ]
+}
