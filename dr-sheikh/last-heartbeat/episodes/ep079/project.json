@@ -1,0 +1,158 @@
+{
+ "score": {
+  "hits": [
+   "38:storm",
+   "39:held",
+   "54:storm",
+   "56:worse"
+  ],
+  "calm": [
+   [
+    "4:grey",
+    "9:everybody"
+   ],
+   [
+    "35:hands",
+    "37:underneath"
+   ],
+   [
+    "40:underneath",
+    "43:night"
+   ]
+  ],
+  "quiet": [
+   [
+    "13:turn",
+    "18:round"
+   ],
+   [
+    "59:still",
+    "66:good"
+   ],
+   [
+    "70:read",
+    "72:lean"
+   ],
+   [
+    "75:you",
+    "78:hour"
+   ],
+   [
+    "89:looked",
+    "91:you"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "3:nabda",
+   "to": "34:room",
+   "db": -42.0
+  },
+  {
+   "name": "wind",
+   "from": "53:storm",
+   "to": "56:worse",
+   "db": -40.0
+  },
+  {
+   "name": "wind",
+   "from": "74:storm",
+   "to": "83:ground",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "chime",
+   "at": "2:up",
+   "db": -6.0
+  },
+  {
+   "name": "chime",
+   "at": "8:tuesday",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "15:up",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "15:down",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "28:out",
+   "db": -6.0
+  },
+  {
+   "name": "chime",
+   "at": "36:light",
+   "db": -5.0
+  },
+  {
+   "name": "rise",
+   "at": "37:out",
+   "db": -3.0
+  },
+  {
+   "name": "boom",
+   "at": "38:hit",
+   "db": 0.0
+  },
+  {
+   "name": "pop",
+   "at": "41:bread",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "45:flickered",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "53:soup",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "54:threw",
+   "db": -2.0
+  },
+  {
+   "name": "wood",
+   "at": "56:elbows",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "63:flickered",
+   "db": -3.0
+  },
+  {
+   "name": "tick",
+   "at": "65:gone",
+   "db": -3.0
+  },
+  {
+   "name": "bell",
+   "at": "78:bell",
+   "db": -9.0
+  },
+  {
+   "name": "tick",
+   "at": "80:lamp",
+   "db": -5.0
+  },
+  {
+   "name": "wood",
+   "at": "86:knees",
+   "db": -8.0
+  }
+ ]
+}

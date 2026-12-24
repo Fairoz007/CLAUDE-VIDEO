@@ -1,0 +1,31 @@
+bed wind 3:nabda 34:room -42
+bed wind 53:storm 56:worse -40
+bed wind 74:storm 83:ground -44
+hits 38:storm 39:held
+hits 54:storm 56:worse
+quiet 13:turn 18:round
+quiet 59:still 66:good
+quiet 70:read 72:lean
+quiet 75:you 78:hour
+quiet 89:looked 91:you
+calm 4:grey 9:everybody
+calm 35:hands 37:underneath
+calm 40:underneath 43:night
+2:up chime:-6
+8:tuesday chime:-6
+15:up tick:-4
+15:down tick:-4
+28:out tick:-6
+36:light chime:-5
+37:out rise:-3
+38:hit boom:0
+41:bread pop:-6
+45:flickered tick:-4
+53:soup tick:-5
+54:threw boom:-2
+56:elbows wood:-4
+63:flickered tick:-3
+65:gone tick:-3
+78:bell bell:-9
+80:lamp tick:-5
+86:knees wood:-8
