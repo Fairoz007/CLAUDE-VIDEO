@@ -1,0 +1,177 @@
+{
+ "score": {
+  "hits": [
+   "18:shut",
+   "25:arena",
+   "33:went",
+   "34:taught"
+  ],
+  "calm": [
+   [
+    "48:stay",
+    "53:true"
+   ],
+   [
+    "64:one",
+    "68:down"
+   ],
+   [
+    "75:looked",
+    "76:move"
+   ]
+  ],
+  "quiet": [
+   [
+    "3:layan",
+    "3:layan"
+   ],
+   [
+    "40:looked",
+    "40:nobody"
+   ],
+   [
+    "53:counted",
+    "53:true"
+   ],
+   [
+    "66:looked",
+    "66:time"
+   ],
+   [
+    "82:long",
+    "83:me"
+   ],
+   [
+    "90:then",
+    "90:not"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "2:closed",
+   "to": "6:dear",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "46:quiet",
+   "to": "59:back",
+   "db": -47.0
+  },
+  {
+   "name": "wind",
+   "from": "78:light",
+   "to": "90:not",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "snap",
+   "at": "1:broke",
+   "db": -3.0
+  },
+  {
+   "name": "hit",
+   "at": "8:hits",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "14:hit",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "15:ear",
+   "db": -6.0
+  },
+  {
+   "name": "snap",
+   "at": "19:crack",
+   "db": -3.0
+  },
+  {
+   "name": "snap",
+   "at": "21:both",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "24:argument",
+   "db": -4.0
+  },
+  {
+   "name": "creak",
+   "at": "26:window",
+   "db": -7.0
+  },
+  {
+   "name": "whoosh",
+   "at": "29:flew",
+   "db": -8.0
+  },
+  {
+   "name": "hit",
+   "at": "38:arm",
+   "db": -5.0
+  },
+  {
+   "name": "hit",
+   "at": "38:stomach",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "38:flew",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "44:tapped",
+   "db": -3.0
+  },
+  {
+   "name": "creak",
+   "at": "45:creak",
+   "db": -2.0
+  },
+  {
+   "name": "snap",
+   "at": "45:fell",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "62:stamped",
+   "db": -3.0
+  },
+  {
+   "name": "rise",
+   "at": "62:jumped",
+   "db": -9.0
+  },
+  {
+   "name": "wood",
+   "at": "62:rain",
+   "db": -3.0
+  },
+  {
+   "name": "wood",
+   "at": "67:hit",
+   "db": -8.0
+  },
+  {
+   "name": "tick",
+   "at": "77:out",
+   "db": -3.0
+  },
+  {
+   "name": "chime",
+   "at": "86:rings",
+   "db": -14.0
+  }
+ ]
+}

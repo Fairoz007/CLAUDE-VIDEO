@@ -1,0 +1,35 @@
+bed wind 2:closed 6:dear -48
+bed wind 46:quiet 59:back -47
+bed wind 78:light 90:not -46
+hits 18:shut 25:arena
+hits 33:went 34:taught
+calm 48:stay 53:true
+calm 64:one 68:down
+calm 75:looked 76:move
+quiet 3:layan 3:layan
+quiet 40:looked 40:nobody
+quiet 53:counted 53:true
+quiet 66:looked 66:time
+quiet 82:long 83:me
+quiet 90:then 90:not
+1:broke snap:-3
+8:hits hit:-6
+14:hit wood:-4
+15:ear hit:-6
+19:crack snap:-3
+21:both snap:-4
+24:argument wood:-4
+26:window creak:-7
+29:flew whoosh:-8
+38:arm hit:-5
+38:stomach hit:-4
+38:flew whoosh:-6
+44:tapped tick:-3
+45:creak creak:-2
+45:fell snap:-4
+62:stamped boom:-3
+62:jumped rise:-9
+62:rain wood:-3
+67:hit wood:-8
+77:out tick:-3
+86:rings chime:-14
