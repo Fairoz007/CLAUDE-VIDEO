@@ -1,0 +1,34 @@
+bed wind 26:did 31:bottom -46
+hits 1:carried 28:moved 34:lid 44:stand 70:exactly 80:sister
+calm 20:goat 25:please
+calm 75:giant 80:sister
+quiet 28:something 30:climbing
+quiet 72:nobody 73:knocking
+2:pulled whoosh:-8
+4:struck bell:-6
+22:knock wood:-4
+31:down stone:-8
+32:dancing splash:-8
+32:drawer wood:-7
+39:shake creak:-5
+40:one bell:-5
+44:forgot creak:-3
+45:lean creak:-4
+46:pushed stone:-4
+47:stopped hit:-5
+51:number pop:-7
+53:song pop:-7
+53:coffee pop:-7
+57:pulled whoosh:-8
+62:fell stone:-4
+62:another stone:-5
+67:tap tick:-4
+67:tap#1 tick:-4
+67:tap#2 tick:-4
+69:knees creak:-3
+70:down thunder:-2
+70:floors stone:-3
+70:exactly bell:0
+71:out tick:-3
+73:knocking tick:-3
+75:lift creak:-6

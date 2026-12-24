@@ -1,0 +1,184 @@
+{
+ "score": {
+  "hits": [
+   "1:carried",
+   "28:moved",
+   "34:lid",
+   "44:stand",
+   "70:exactly",
+   "80:sister"
+  ],
+  "calm": [
+   [
+    "20:goat",
+    "25:please"
+   ],
+   [
+    "75:giant",
+    "80:sister"
+   ]
+  ],
+  "quiet": [
+   [
+    "28:something",
+    "30:climbing"
+   ],
+   [
+    "72:nobody",
+    "73:knocking"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "26:did",
+   "to": "31:bottom",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "2:pulled",
+   "db": -8.0
+  },
+  {
+   "name": "bell",
+   "at": "4:struck",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "22:knock",
+   "db": -4.0
+  },
+  {
+   "name": "stone",
+   "at": "31:down",
+   "db": -8.0
+  },
+  {
+   "name": "splash",
+   "at": "32:dancing",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "32:drawer",
+   "db": -7.0
+  },
+  {
+   "name": "creak",
+   "at": "39:shake",
+   "db": -5.0
+  },
+  {
+   "name": "bell",
+   "at": "40:one",
+   "db": -5.0
+  },
+  {
+   "name": "creak",
+   "at": "44:forgot",
+   "db": -3.0
+  },
+  {
+   "name": "creak",
+   "at": "45:lean",
+   "db": -4.0
+  },
+  {
+   "name": "stone",
+   "at": "46:pushed",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "47:stopped",
+   "db": -5.0
+  },
+  {
+   "name": "pop",
+   "at": "51:number",
+   "db": -7.0
+  },
+  {
+   "name": "pop",
+   "at": "53:song",
+   "db": -7.0
+  },
+  {
+   "name": "pop",
+   "at": "53:coffee",
+   "db": -7.0
+  },
+  {
+   "name": "whoosh",
+   "at": "57:pulled",
+   "db": -8.0
+  },
+  {
+   "name": "stone",
+   "at": "62:fell",
+   "db": -4.0
+  },
+  {
+   "name": "stone",
+   "at": "62:another",
+   "db": -5.0
+  },
+  {
+   "name": "tick",
+   "at": "67:tap",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "67:tap",
+   "db": -4.0,
+   "off": 1.0
+  },
+  {
+   "name": "tick",
+   "at": "67:tap",
+   "db": -4.0,
+   "off": 2.0
+  },
+  {
+   "name": "creak",
+   "at": "69:knees",
+   "db": -3.0
+  },
+  {
+   "name": "thunder",
+   "at": "70:down",
+   "db": -2.0
+  },
+  {
+   "name": "stone",
+   "at": "70:floors",
+   "db": -3.0
+  },
+  {
+   "name": "bell",
+   "at": "70:exactly",
+   "db": 0.0
+  },
+  {
+   "name": "tick",
+   "at": "71:out",
+   "db": -3.0
+  },
+  {
+   "name": "tick",
+   "at": "73:knocking",
+   "db": -3.0
+  },
+  {
+   "name": "creak",
+   "at": "75:lift",
+   "db": -6.0
+  }
+ ]
+}
