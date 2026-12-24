@@ -124,3 +124,4 @@ export const DEFS=`<defs>${[2,4,8].map(n=>`<filter id="b${n}" x="-60%" y="-60%" 
 export const orb=f=>`<ellipse cx="0" cy="-446" rx="${100+Math.sin(f/7)*8}" ry="82" fill="#ffd66a" opacity=".6" filter="url(#b8)"/>${T(-15,-420,1,hand('open','#a96f49'),16)}${T(15,-420,[-1,1],hand('open','#a96f49'),-16)}<circle cx="0" cy="-482" r="${24+Math.sin(f/5)*3}" fill="#ffe9a4" filter="url(#b4)"/><circle cx="0" cy="-482" r="13" fill="#fffbe8"/>${Array.from({length:12},(_,i)=>{const q=(f/50+i/12)%1;return `<circle cx="${Math.sin(i*2.1+f*.03)*(20+q*70)}" cy="${-490-q*150}" r="${3.6*(1-q)}" fill="#fff0b0"/>`}).join('')}`;
 export const begin=(px,bl=0,lk=0,tk=0)=>{PX=px;U=0;BL=bl;LK=lk;TK=tk};
 export {T,limb,line,hand,face,horn,bare,spark,cloth,dk,lt,sheikh,layanC,salim,maysa,noura,townsman,echo,simsim,SHIELD,STAFF,SK,OR,TL,CR};
+export const maskC=()=>MASK.C();

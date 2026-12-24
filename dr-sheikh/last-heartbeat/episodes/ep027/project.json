@@ -1,0 +1,204 @@
+{
+ "score": {
+  "hits": [
+   "1:ten",
+   "18:but",
+   "35:so",
+   "49:and",
+   "62:then",
+   "70:and",
+   "86:they",
+   "94:it"
+  ],
+  "calm": [
+   [
+    "2:they",
+    "8:down"
+   ]
+  ],
+  "quiet": [
+   [
+    "18:but",
+    "21:dad"
+   ],
+   [
+    "76:everything",
+    "80:second"
+   ],
+   [
+    "98:layan",
+    "101:face"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:ten",
+   "to": "48:one",
+   "db": -40.0
+  },
+  {
+   "name": "wind",
+   "from": "49:and",
+   "to": "85:it",
+   "db": -38.0
+  },
+  {
+   "name": "wind",
+   "from": "86:they",
+   "to": "101:face",
+   "db": -40.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "snap",
+   "at": "12:break",
+   "db": -14.0,
+   "off": 1.0
+  },
+  {
+   "name": "snap",
+   "at": "12:break",
+   "db": -12.0,
+   "off": 2.0
+  },
+  {
+   "name": "boom",
+   "at": "14:second",
+   "db": -14.0
+  },
+  {
+   "name": "tick",
+   "at": "24:tapped",
+   "db": -14.0,
+   "off": 1.0
+  },
+  {
+   "name": "tick",
+   "at": "24:tapped",
+   "db": -14.0,
+   "off": 2.0
+  },
+  {
+   "name": "snap",
+   "at": "29:clap",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "29:places",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "42:jumped",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "44:clap",
+   "db": -6.0
+  },
+  {
+   "name": "snap",
+   "at": "46:clap",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "49:hand",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "55:dropped",
+   "db": -12.0
+  },
+  {
+   "name": "snap",
+   "at": "56:clap",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "56:threw",
+   "db": -12.0,
+   "off": 2.0
+  },
+  {
+   "name": "snap",
+   "at": "57:clap",
+   "db": -8.0,
+   "off": 1.0
+  },
+  {
+   "name": "snap",
+   "at": "57:clap",
+   "db": -8.0,
+   "off": 2.0
+  },
+  {
+   "name": "snap",
+   "at": "57:clap",
+   "db": -8.0,
+   "off": 3.0
+  },
+  {
+   "name": "rise",
+   "at": "64:gold",
+   "db": -14.0
+  },
+  {
+   "name": "snap",
+   "at": "67:fired",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "67:rock",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "74:cracked",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "75:hit",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "75:jumped",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "78:nothing",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "81:caught",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "89:seventythree",
+   "db": -16.0
+  },
+  {
+   "name": "rise",
+   "at": "97:light",
+   "db": -14.0
+  },
+  {
+   "name": "boom",
+   "at": "101:face",
+   "db": -8.0
+  }
+ ]
+}
