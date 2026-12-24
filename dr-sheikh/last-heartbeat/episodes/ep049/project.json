@@ -1,0 +1,234 @@
+{
+ "score": {
+  "hits": [
+   "6:jumped",
+   "14:boom",
+   "29:open",
+   "47:stamped",
+   "73:boom",
+   "85:fall",
+   "93:face",
+   "99:horn"
+  ],
+  "calm": [],
+  "quiet": [
+   [
+    "57:help",
+    "62:alone"
+   ],
+   [
+    "90:layan",
+    "99:horn"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:roof",
+   "to": "99:horn",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "snap",
+   "at": "2:crick",
+   "db": -3.0
+  },
+  {
+   "name": "stone",
+   "at": "3:stone",
+   "db": -8.0
+  },
+  {
+   "name": "stone",
+   "at": "3:fell",
+   "db": -3.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "6:step",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "7:sword",
+   "db": -8.0
+  },
+  {
+   "name": "stone",
+   "at": "12:loose",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "14:boom",
+   "db": 0.0
+  },
+  {
+   "name": "stone",
+   "at": "23:stones",
+   "db": -9.0
+  },
+  {
+   "name": "pop",
+   "at": "24:swapped",
+   "db": -8.0
+  },
+  {
+   "name": "creak",
+   "at": "29:door",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "29:fell",
+   "db": -3.0
+  },
+  {
+   "name": "whoosh",
+   "at": "35:shot",
+   "db": -7.0
+  },
+  {
+   "name": "pop",
+   "at": "35:off",
+   "db": -6.0
+  },
+  {
+   "name": "rise",
+   "at": "38:poured",
+   "db": -11.0
+  },
+  {
+   "name": "boom",
+   "at": "41:step",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "47:stamped",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "48:boom",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "48:boom",
+   "db": -2.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "50:boom",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "50:boom",
+   "db": -2.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "55:boom",
+   "db": -5.0
+  },
+  {
+   "name": "boom",
+   "at": "55:boom",
+   "db": -3.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "67:boom",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "67:boom",
+   "db": -4.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "69:boom",
+   "db": -7.0
+  },
+  {
+   "name": "boom",
+   "at": "69:boom",
+   "db": -5.0,
+   "off": 1.0
+  },
+  {
+   "name": "stone",
+   "at": "72:cracked",
+   "db": -4.0
+  },
+  {
+   "name": "bell",
+   "at": "73:boom",
+   "db": -9.0
+  },
+  {
+   "name": "boom",
+   "at": "76:boom",
+   "db": -3.0
+  },
+  {
+   "name": "boom",
+   "at": "76:boom",
+   "db": -1.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "76:boom",
+   "db": -3.0,
+   "off": 2.0
+  },
+  {
+   "name": "boom",
+   "at": "76:boom",
+   "db": 0.0,
+   "off": 3.0
+  },
+  {
+   "name": "rise",
+   "at": "78:sink",
+   "db": -7.0
+  },
+  {
+   "name": "pop",
+   "at": "83:swapped",
+   "db": -6.0
+  },
+  {
+   "name": "stone",
+   "at": "84:arch",
+   "db": -1.0
+  },
+  {
+   "name": "thunder",
+   "at": "85:fall",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "97:out",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "98:noise",
+   "db": -4.0
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+bed wind 1:roof 99:horn -44
+hits 6:jumped 14:boom 29:open 47:stamped 73:boom 85:fall 93:face 99:horn
+quiet 57:help 62:alone
+quiet 90:layan 99:horn
+2:crick snap:-3
+3:stone stone:-8
+3:fell#1 stone:-3
+6:step boom:-4
+7:sword wood:-8
+12:loose stone:-4
+14:boom boom:0
+23:stones stone:-9
+24:swapped pop:-8
+29:door creak:-6
+29:fell wood:-3
+35:shot whoosh:-7
+35:off pop:-6
+38:poured rise:-11
+41:step boom:-5
+47:stamped boom:-4
+48:boom boom:-4
+48:boom#1 boom:-2
+50:boom boom:-4
+50:boom#1 boom:-2
+55:boom boom:-5
+55:boom#1 boom:-3
+67:boom boom:-6
+67:boom#1 boom:-4
+69:boom boom:-7
+69:boom#1 boom:-5
+72:cracked stone:-4
+73:boom bell:-9
+76:boom boom:-3
+76:boom#1 boom:-1
+76:boom#2 boom:-3
+76:boom#3 boom:0
+78:sink rise:-7
+83:swapped pop:-6
+84:arch stone:-1
+85:fall thunder:-4
+97:out pop:-8
+98:noise wood:-4
