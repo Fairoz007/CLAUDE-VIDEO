@@ -1,0 +1,155 @@
+{
+ "score": {
+  "hits": [
+   "42:ran",
+   "50:ground",
+   "57:two",
+   "80:city",
+   "87:rows",
+   "95:blue"
+  ],
+  "calm": [
+   [
+    "18:somebody",
+    "34:me"
+   ]
+  ],
+  "quiet": [
+   [
+    "81:stop",
+    "86:us"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:how",
+   "to": "17:coat",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "35:bridge",
+   "to": "41:supper",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "at": "18:coughed",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "27:proud",
+   "db": -14.0
+  },
+  {
+   "name": "tick",
+   "at": "38:one",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "38:two",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "40:point",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "44:hit",
+   "db": 0.0
+  },
+  {
+   "name": "whoosh",
+   "at": "45:threw",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "46:sat",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "54:nobody",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "61:smack",
+   "db": 0.0
+  },
+  {
+   "name": "wood",
+   "at": "62:rolled",
+   "db": -12.0
+  },
+  {
+   "name": "whoosh",
+   "at": "67:ducked",
+   "db": -4.0
+  },
+  {
+   "name": "snap",
+   "at": "68:shot",
+   "db": -4.0
+  },
+  {
+   "name": "chime",
+   "at": "72:took",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "77:ran",
+   "db": -4.0
+  },
+  {
+   "name": "bell",
+   "at": "78:dong",
+   "db": 0.0
+  },
+  {
+   "name": "creak",
+   "at": "83:up",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "89:boom",
+   "db": 2.0
+  },
+  {
+   "name": "creak",
+   "at": "92:rope",
+   "db": -2.0
+  },
+  {
+   "name": "crack",
+   "at": "93:broke",
+   "db": 0.0
+  },
+  {
+   "name": "bell",
+   "at": "101:horn",
+   "db": -2.0
+  },
+  {
+   "name": "bell",
+   "at": "101:another",
+   "db": -2.0
+  },
+  {
+   "name": "boom",
+   "at": "101:more",
+   "db": -4.0
+  }
+ ]
+}

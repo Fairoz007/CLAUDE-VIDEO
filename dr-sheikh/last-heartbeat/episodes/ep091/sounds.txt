@@ -1,0 +1,30 @@
+bed wind 1:how 17:coat -48
+bed wind 35:bridge 41:supper -46
+hits 42:ran 50:ground
+calm 18:somebody 34:me
+hits 57:two 80:city
+quiet 81:stop 86:us
+hits 87:rows 95:blue
+18:coughed pop:-10
+27:proud hit:-14
+38:one tick:-4
+38:two tick:-4
+40:point whoosh:-6
+44:hit boom:0
+45:threw whoosh:-6
+46:sat hit:-6
+54:nobody boom:-10
+61:smack hit:0
+62:rolled wood:-12
+67:ducked whoosh:-4
+68:shot snap:-4
+72:took chime:-6
+77:ran whoosh:-4
+78:dong bell:0
+83:up creak:-6
+89:boom boom:2
+92:rope creak:-2
+93:broke crack:0
+101:horn bell:-2
+101:another bell:-2
+101:more boom:-4
