@@ -1,0 +1,31 @@
+bed wind 73:lamps 82:it -44
+hits 1:over 20:was 24:chicken 34:tick 41:badly 61:neck 68:splat 72:broke 82:it
+calm 2:nobody 9:first
+quiet 63:them 66:wouldnt
+quiet 74:where 82:it
+1:over hit:-8
+14:bong bell:-4
+17:threw whoosh:-8
+26:round whoosh:-8
+27:bonk hit:-1
+29:tick tick:-2
+33:fell whoosh:-10
+34:tick tick:-1
+43:hit wood:-4
+43:hit#1 wood:-4
+44:threw whoosh:-10
+46:bucket chime:-10
+48:tick tick:-3
+48:tick#1 tick:-2
+48:tick#2 tick:-1
+51:shot whoosh:-8
+51:right hit:-10
+59:table wood:-8
+60:fell wood:-6
+68:splat splash:-1
+71:light rise:-6
+72:broke chime:-1
+72:broke snap:-4
+76:clapping pop:-4
+77:one pop:-4
+77:one#1 pop:-3

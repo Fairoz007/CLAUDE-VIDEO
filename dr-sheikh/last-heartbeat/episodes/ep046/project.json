@@ -1,0 +1,175 @@
+{
+ "score": {
+  "hits": [
+   "1:over",
+   "20:was",
+   "24:chicken",
+   "34:tick",
+   "41:badly",
+   "61:neck",
+   "68:splat",
+   "72:broke",
+   "82:it"
+  ],
+  "calm": [
+   [
+    "2:nobody",
+    "9:first"
+   ]
+  ],
+  "quiet": [
+   [
+    "63:them",
+    "66:wouldnt"
+   ],
+   [
+    "74:where",
+    "82:it"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "73:lamps",
+   "to": "82:it",
+   "db": -44.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "hit",
+   "at": "1:over",
+   "db": -8.0
+  },
+  {
+   "name": "bell",
+   "at": "14:bong",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "17:threw",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "26:round",
+   "db": -8.0
+  },
+  {
+   "name": "hit",
+   "at": "27:bonk",
+   "db": -1.0
+  },
+  {
+   "name": "tick",
+   "at": "29:tick",
+   "db": -2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "33:fell",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "34:tick",
+   "db": -1.0
+  },
+  {
+   "name": "wood",
+   "at": "43:hit",
+   "db": -4.0
+  },
+  {
+   "name": "wood",
+   "at": "43:hit",
+   "db": -4.0,
+   "off": 1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "44:threw",
+   "db": -10.0
+  },
+  {
+   "name": "chime",
+   "at": "46:bucket",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "48:tick",
+   "db": -3.0
+  },
+  {
+   "name": "tick",
+   "at": "48:tick",
+   "db": -2.0,
+   "off": 1.0
+  },
+  {
+   "name": "tick",
+   "at": "48:tick",
+   "db": -1.0,
+   "off": 2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "51:shot",
+   "db": -8.0
+  },
+  {
+   "name": "hit",
+   "at": "51:right",
+   "db": -10.0
+  },
+  {
+   "name": "wood",
+   "at": "59:table",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "60:fell",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "68:splat",
+   "db": -1.0
+  },
+  {
+   "name": "rise",
+   "at": "71:light",
+   "db": -6.0
+  },
+  {
+   "name": "chime",
+   "at": "72:broke",
+   "db": -1.0
+  },
+  {
+   "name": "snap",
+   "at": "72:broke",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "76:clapping",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "77:one",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "77:one",
+   "db": -3.0,
+   "off": 1.0
+  }
+ ]
+}
