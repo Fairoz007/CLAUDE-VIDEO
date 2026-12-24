@@ -1,0 +1,35 @@
+bed wind 1:in 101:sock -40
+hits 1:up 13:belt 22:war 44:other 56:all 74:jumped 85:layan 95:closed 101:sock
+calm 14:breakfast 18:thank
+calm 31:there 32:shoes
+calm 98:omar 100:shoe
+quiet 30:closed 31:are
+quiet 93:one 94:no
+quiet 95:closed 97:spoke
+quiet 101:dark 101:sock
+2:soup splash:-12 rise:-14
+2:tea splash:-14
+3:noise rise:-10 splash:-10
+7:fell splash:-8 pop:-6
+19:stuck splash:-8
+27:hard hit:-10
+34:up rise:-14
+38:left whoosh:-12
+40:baker whoosh:-12
+40:camel whoosh:-10
+55:tight hit:-6 creak:-10
+61:brick stone:-10
+62:arrows whoosh:-8 wood:-14
+63:captain#1 hit:-4 boom:-10
+68:cry rise:-16
+71:sand wood:-10
+74:jumped whoosh:-8
+81:back stamp:-10
+81:hat stamp:-10 pop:-12
+82:caught snap:-10
+89:river rise:-10
+92:shoe creak:-14
+95:off pop:-8 whoosh:-10
+95:closed splash:-6 boom:-8
+96:bump hit:-6
+101:fell splash:-10

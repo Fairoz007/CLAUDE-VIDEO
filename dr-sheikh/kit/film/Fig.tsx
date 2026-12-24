@@ -59,7 +59,7 @@ export const Fig: React.FC<FigProps> = ({ who, pose = {}, x = 0, y = 0, s = 1, f
     g = D.salim({ bald: (p as any).bald, head, Q, back: armSvg(mk(-1), [L[0] * 1.12, L[1]], -1, handL) + armSvg(mk(1), [R[0] * 1.12, R[1]], 1, handR, hold === 'shield' ? D.SHIELD : ''), front: '' });
   } else if (who === 'maysa') {
     const mk = (sd: number): Arm => ({ S: [sd * 66, -542], L1: 112, L2: 110, w: [28, 25, 27], c: '#d8708e', skin: '#b5794f', hs: 0.95, cuff: '#cfd8e8' }), a = split(armSvg(mk(-1), L, -1, handL), L, -640);
-    g = D.maysa({ head, Q, back: a.back, front: a.front + armSvg(mk(1), R, 1, handR, hold === 'staff' ? D.T(0, 152, 1, D.STAFF) : '') });
+    g = D.maysa({ nocrown: (p as any).nocrown, head, Q, back: a.back, front: a.front + armSvg(mk(1), R, 1, handR, hold === 'staff' ? D.T(0, 152, 1, D.STAFF) : '') });
   } else if (typeof who === 'number' && who % 2 === 0) {
     const c: any = (p as any).c || TOWN[who % TOWN.length], mk = (sd: number): Arm => ({ S: [sd * 78, -544], L1: 118, L2: 116, w: [29, 26, 27], c: c.y, skin: c.sk, hs: 1 });
     g = D.townsman({ bald: (p as any).bald, c, head, Q, back: armSvg(mk(-1), L, -1, handL) + armSvg(mk(1), R, 1, handR), front: '' });

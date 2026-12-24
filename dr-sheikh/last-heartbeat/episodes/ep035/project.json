@@ -1,0 +1,234 @@
+{
+ "score": {
+  "hits": [
+   "1:up",
+   "13:belt",
+   "22:war",
+   "44:other",
+   "56:all",
+   "74:jumped",
+   "85:layan",
+   "95:closed",
+   "101:sock"
+  ],
+  "calm": [
+   [
+    "14:breakfast",
+    "18:thank"
+   ],
+   [
+    "31:there",
+    "32:shoes"
+   ],
+   [
+    "98:omar",
+    "100:shoe"
+   ]
+  ],
+  "quiet": [
+   [
+    "30:closed",
+    "31:are"
+   ],
+   [
+    "93:one",
+    "94:no"
+   ],
+   [
+    "95:closed",
+    "97:spoke"
+   ],
+   [
+    "101:dark",
+    "101:sock"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:in",
+   "to": "101:sock",
+   "db": -40.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "splash",
+   "at": "2:soup",
+   "db": -12.0
+  },
+  {
+   "name": "rise",
+   "at": "2:soup",
+   "db": -14.0
+  },
+  {
+   "name": "splash",
+   "at": "2:tea",
+   "db": -14.0
+  },
+  {
+   "name": "rise",
+   "at": "3:noise",
+   "db": -10.0
+  },
+  {
+   "name": "splash",
+   "at": "3:noise",
+   "db": -10.0
+  },
+  {
+   "name": "splash",
+   "at": "7:fell",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "7:fell",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "19:stuck",
+   "db": -8.0
+  },
+  {
+   "name": "hit",
+   "at": "27:hard",
+   "db": -10.0
+  },
+  {
+   "name": "rise",
+   "at": "34:up",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "38:left",
+   "db": -12.0
+  },
+  {
+   "name": "whoosh",
+   "at": "40:baker",
+   "db": -12.0
+  },
+  {
+   "name": "whoosh",
+   "at": "40:camel",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "55:tight",
+   "db": -6.0
+  },
+  {
+   "name": "creak",
+   "at": "55:tight",
+   "db": -10.0
+  },
+  {
+   "name": "stone",
+   "at": "61:brick",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "62:arrows",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "62:arrows",
+   "db": -14.0
+  },
+  {
+   "name": "hit",
+   "at": "63:captain",
+   "db": -4.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "63:captain",
+   "db": -10.0,
+   "off": 1.0
+  },
+  {
+   "name": "rise",
+   "at": "68:cry",
+   "db": -16.0
+  },
+  {
+   "name": "wood",
+   "at": "71:sand",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "74:jumped",
+   "db": -8.0
+  },
+  {
+   "name": "stamp",
+   "at": "81:back",
+   "db": -10.0
+  },
+  {
+   "name": "stamp",
+   "at": "81:hat",
+   "db": -10.0
+  },
+  {
+   "name": "pop",
+   "at": "81:hat",
+   "db": -12.0
+  },
+  {
+   "name": "snap",
+   "at": "82:caught",
+   "db": -10.0
+  },
+  {
+   "name": "rise",
+   "at": "89:river",
+   "db": -10.0
+  },
+  {
+   "name": "creak",
+   "at": "92:shoe",
+   "db": -14.0
+  },
+  {
+   "name": "pop",
+   "at": "95:off",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "95:off",
+   "db": -10.0
+  },
+  {
+   "name": "splash",
+   "at": "95:closed",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "95:closed",
+   "db": -8.0
+  },
+  {
+   "name": "hit",
+   "at": "96:bump",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "101:fell",
+   "db": -10.0
+  }
+ ]
+}
