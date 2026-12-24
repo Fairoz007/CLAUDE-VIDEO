@@ -1,0 +1,42 @@
+bed wind 1:how 25:one -46
+bed wind 57:sky 76:tick -48
+hits 28:they 56:heavy
+calm 13:cook 18:asked
+quiet 57:sky 67:air
+quiet 72:maysa 76:tick
+calm 77:tear 84:flowers
+3:threw whoosh:-6
+9:edge whoosh:-8
+12:coughed pop:-4
+15:hill stone:-6
+20:tick tick:4
+21:point chime:-8
+22:grew chime:-10
+25:crack crack:-8
+27:crunch crack:2
+29:break crack:-2
+30:gone boom:0
+30:leaned creak:0
+33:shoulders hit:-2
+34:ran whoosh:-4
+34:swept whoosh:0
+36:together pop:-6
+40:foot splash:-10
+44:tick tick:2
+44:tick#1 tick:2
+44:tick#2 tick:2
+44:pillar chime:-6
+49:banged hit:-4
+49:pan hit:-6
+51:came boom:-6
+52:tick chime:2
+57:out tick:-6
+63:elbow pop:-4
+64:fall whoosh:-6
+75:fell pop:-6
+76:tick tick:6
+78:step chime:-6
+78:faster rise:-4
+80:held boom:-8
+85:stopped tick:-4
+89:stood boom:0

@@ -1,0 +1,221 @@
+{
+ "score": {
+  "hits": [
+   "28:they",
+   "56:heavy"
+  ],
+  "calm": [
+   [
+    "13:cook",
+    "18:asked"
+   ],
+   [
+    "77:tear",
+    "84:flowers"
+   ]
+  ],
+  "quiet": [
+   [
+    "57:sky",
+    "67:air"
+   ],
+   [
+    "72:maysa",
+    "76:tick"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:how",
+   "to": "25:one",
+   "db": -46.0
+  },
+  {
+   "name": "wind",
+   "from": "57:sky",
+   "to": "76:tick",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "3:threw",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "9:edge",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "12:coughed",
+   "db": -4.0
+  },
+  {
+   "name": "stone",
+   "at": "15:hill",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "20:tick",
+   "db": 4.0
+  },
+  {
+   "name": "chime",
+   "at": "21:point",
+   "db": -8.0
+  },
+  {
+   "name": "chime",
+   "at": "22:grew",
+   "db": -10.0
+  },
+  {
+   "name": "crack",
+   "at": "25:crack",
+   "db": -8.0
+  },
+  {
+   "name": "crack",
+   "at": "27:crunch",
+   "db": 2.0
+  },
+  {
+   "name": "crack",
+   "at": "29:break",
+   "db": -2.0
+  },
+  {
+   "name": "boom",
+   "at": "30:gone",
+   "db": 0.0
+  },
+  {
+   "name": "creak",
+   "at": "30:leaned",
+   "db": 0.0
+  },
+  {
+   "name": "hit",
+   "at": "33:shoulders",
+   "db": -2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "34:ran",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "34:swept",
+   "db": 0.0
+  },
+  {
+   "name": "pop",
+   "at": "36:together",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "40:foot",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "44:tick",
+   "db": 2.0
+  },
+  {
+   "name": "tick",
+   "at": "44:tick",
+   "db": 2.0,
+   "off": 1.0
+  },
+  {
+   "name": "tick",
+   "at": "44:tick",
+   "db": 2.0,
+   "off": 2.0
+  },
+  {
+   "name": "chime",
+   "at": "44:pillar",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "49:banged",
+   "db": -4.0
+  },
+  {
+   "name": "hit",
+   "at": "49:pan",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "51:came",
+   "db": -6.0
+  },
+  {
+   "name": "chime",
+   "at": "52:tick",
+   "db": 2.0
+  },
+  {
+   "name": "tick",
+   "at": "57:out",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "63:elbow",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "64:fall",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "75:fell",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "76:tick",
+   "db": 6.0
+  },
+  {
+   "name": "chime",
+   "at": "78:step",
+   "db": -6.0
+  },
+  {
+   "name": "rise",
+   "at": "78:faster",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "80:held",
+   "db": -8.0
+  },
+  {
+   "name": "tick",
+   "at": "85:stopped",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "89:stood",
+   "db": 0.0
+  }
+ ]
+}
