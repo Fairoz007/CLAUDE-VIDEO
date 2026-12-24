@@ -1,0 +1,34 @@
+bed wind 1:there 51:smile -36
+bed wind 52:they 76:water -42
+bed wind 77:layan 98:read -42
+hits 1:there 7:dr 22:layan 37:she 52:they 67:crack 77:layan 84:it
+calm 45:they 56:down
+quiet 57:nobody 66:more
+quiet 72:and 76:water
+quiet 89:the 98:read
+4:pulled whoosh:-6
+21:dust whoosh:-10
+27:step#1 stamp:-14
+27:step#2 tick:-14
+27:step#3 stamp:-14
+27:step#4 tick:-14
+34:sugar snap:-16
+35:foot stamp:-8
+36:open whoosh:-10
+37:boom#1 stamp:-14
+37:boom#2 stamp:-14
+50:spark snap:-12
+53:clap snap:-10
+63:crunch snap:-12
+67:crack snap:-5
+72:broke snap:-12
+75:light snap:-16
+79:arrow whoosh:-8
+79:clap#1 snap:-6
+79:clap#2 snap:-6
+80:swung whoosh:-8
+81:sand rise:-14
+83:down#1 hit:-6
+83:down#2 boom:-6
+86:seventytwo snap:-16
+94:lid rise:-12

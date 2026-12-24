@@ -1,0 +1,196 @@
+{
+ "score": {
+  "hits": [
+   "1:there",
+   "7:dr",
+   "22:layan",
+   "37:she",
+   "52:they",
+   "67:crack",
+   "77:layan",
+   "84:it"
+  ],
+  "calm": [
+   [
+    "45:they",
+    "56:down"
+   ]
+  ],
+  "quiet": [
+   [
+    "57:nobody",
+    "66:more"
+   ],
+   [
+    "72:and",
+    "76:water"
+   ],
+   [
+    "89:the",
+    "98:read"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:there",
+   "to": "51:smile",
+   "db": -36.0
+  },
+  {
+   "name": "wind",
+   "from": "52:they",
+   "to": "76:water",
+   "db": -42.0
+  },
+  {
+   "name": "wind",
+   "from": "77:layan",
+   "to": "98:read",
+   "db": -42.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": "4:pulled",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "21:dust",
+   "db": -10.0
+  },
+  {
+   "name": "stamp",
+   "at": "27:step",
+   "db": -14.0,
+   "off": 1.0
+  },
+  {
+   "name": "tick",
+   "at": "27:step",
+   "db": -14.0,
+   "off": 2.0
+  },
+  {
+   "name": "stamp",
+   "at": "27:step",
+   "db": -14.0,
+   "off": 3.0
+  },
+  {
+   "name": "tick",
+   "at": "27:step",
+   "db": -14.0,
+   "off": 4.0
+  },
+  {
+   "name": "snap",
+   "at": "34:sugar",
+   "db": -16.0
+  },
+  {
+   "name": "stamp",
+   "at": "35:foot",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "36:open",
+   "db": -10.0
+  },
+  {
+   "name": "stamp",
+   "at": "37:boom",
+   "db": -14.0,
+   "off": 1.0
+  },
+  {
+   "name": "stamp",
+   "at": "37:boom",
+   "db": -14.0,
+   "off": 2.0
+  },
+  {
+   "name": "snap",
+   "at": "50:spark",
+   "db": -12.0
+  },
+  {
+   "name": "snap",
+   "at": "53:clap",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "63:crunch",
+   "db": -12.0
+  },
+  {
+   "name": "snap",
+   "at": "67:crack",
+   "db": -5.0
+  },
+  {
+   "name": "snap",
+   "at": "72:broke",
+   "db": -12.0
+  },
+  {
+   "name": "snap",
+   "at": "75:light",
+   "db": -16.0
+  },
+  {
+   "name": "whoosh",
+   "at": "79:arrow",
+   "db": -8.0
+  },
+  {
+   "name": "snap",
+   "at": "79:clap",
+   "db": -6.0,
+   "off": 1.0
+  },
+  {
+   "name": "snap",
+   "at": "79:clap",
+   "db": -6.0,
+   "off": 2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "80:swung",
+   "db": -8.0
+  },
+  {
+   "name": "rise",
+   "at": "81:sand",
+   "db": -14.0
+  },
+  {
+   "name": "hit",
+   "at": "83:down",
+   "db": -6.0,
+   "off": 1.0
+  },
+  {
+   "name": "boom",
+   "at": "83:down",
+   "db": -6.0,
+   "off": 2.0
+  },
+  {
+   "name": "snap",
+   "at": "86:seventytwo",
+   "db": -16.0
+  },
+  {
+   "name": "rise",
+   "at": "94:lid",
+   "db": -12.0
+  }
+ ]
+}
