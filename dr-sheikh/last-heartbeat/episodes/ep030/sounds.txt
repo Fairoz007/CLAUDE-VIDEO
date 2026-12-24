@@ -1,0 +1,49 @@
+bed wind 1:layan 30:shoe -42
+bed wind 38:it 47:limping -40
+bed wind 48:that 107:eyes -42
+bed wind 115:in 124:thousand -38
+hits 1:layan 28:promise 47:dr 63:teacher 75:there 96:still 106:nothing 120:horn 124:flags
+calm 14:he 30:shoe
+calm 110:and 114:seventy
+quiet 18:will 21:worse
+quiet 64:but 66:tap
+quiet 93:she 95:beat
+5:jumped pop:-14
+39:trod#1 stamp:-14
+42:trod stamp:-12
+45:trod stamp:-12
+45:twice stamp:-12
+52:shoes tick:-12
+59:hit pop:-10
+61:eleven pop:-14
+66:tap#1 tick:-10
+66:tap#2 tick:-10
+66:tap#3 tick:-10
+69:threw whoosh:-14
+69:caught snap:-12
+76:low rise:-14
+84:stamp stamp:-6
+85:fist whoosh:-8
+86:stamp#1 stamp:-6
+86:stamp#2 stamp:-6
+87:touched tick:-10
+87:fell hit:-10
+88:stamped#1 stamp:-9
+88:stamped#2 stamp:-9
+89:six hit:-10
+89:seven hit:-10
+89:eight hit:-10
+90:sliding whoosh:-12
+91:slipped whoosh:-12
+94:thump stamp:-14
+95:jumped whoosh:-8
+96:still boom:-10 chime:-14
+97:blew whoosh:-10
+98:beat boom:-10
+103:creaked creak:-10
+109:bell bell:-12
+114:out tick:-12
+118:even stamp:-16
+118:step stamp:-14
+119:sound thunder:-10 rise:-10
+123:flap whoosh:-10

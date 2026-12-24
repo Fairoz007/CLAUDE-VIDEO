@@ -1,0 +1,32 @@
+// The King learns to listen with his feet: bare toes, a scarf over the eyes, figs, the night camp, a soldier that slides, ten thousand white flags.
+import React from 'react';
+import { clamp, lerp, mix, rnd } from '../engine/core';
+import { L } from '../engine/stage';
+import { Glow, Raw } from './epkit';
+import { Sh } from './actkit';
+import { Desert } from './ironkit';
+import { MOONY } from './roofkit';
+import { Rg } from './footkit';
+// @ts-ignore
+import * as D from './lhdesign';
+export const fig = () => D.cloth('M0,-40 C8,-26 36,-14 34,12 C32,36 -32,36 -34,12 C-36,-14 -8,-26 0,-40 Z', '#7a3a78', 'M-12,-18 Q-22,6 -12,28 M12,-18 Q22,6 12,28', 'M-18,-8 Q-26,6 -20,18') + D.line('M0,-38 q4,-12 12,-14', '#4a7a3a', 7);
+/** one long bony foot from the side, heel at 0,0, toes to the right */
+export const footL = (sk = '#7a4e30', curl = 0) => D.cloth(`M-34,0 C-44,-40 -24,-70 4,-70 C30,-66 60,-38 112,-26 L120,0 Z`, sk, 'M20,-52 L70,-24 M34,-44 L84,-18') + [0, 1, 2, 3].map((i) => D.T(112 + i * 13, -10 + i * 1.5, 1, D.limb([-6, 0], [16 - i * 2, -3 - curl * 12], [34 - i * 5, 3], 11 - i, 10 - i, 8 - i, sk, 0))).join('');
+/** the feet of the King, from the front */
+export const toes = () => [-1, 1].map((k) => D.T(k * 34, 4, 0.62, D.cloth('M-40,-20 C-46,10 -40,24 0,26 C40,24 46,10 40,-20 Z', '#7a4e30', '') + [-2, -1, 0, 1, 2].map((i) => D.limb([i * 16, 4], [i * 18, 20], [i * 20, 34 - Math.abs(i) * 3], 9, 9, 8, '#7a4e30', 0)).join(''))).join('');
+export const shoeK = () => D.cloth('M-60,0 V-46 C-40,-60 -10,-50 6,-34 L76,-22 C100,-16 104,0 96,0 Z', '#5a3a2a', 'M-50,-14 H80');
+export const band = (f: number) => D.cloth('M-54,-14 Q0,2 54,-14 L54,18 Q0,34 -54,18 Z', '#1f8c96', 'M-40,2 Q0,16 40,2', '') + D.cloth(`M48,-8 C84,-14 ${100 + Math.sin(f / 9) * 10},4 ${112 + Math.sin(f / 9) * 14},34 L84,30 C80,14 66,10 50,10 Z`, '#18707a', '');
+/** Dr. Sheikh, barefoot, with or without the scarf */
+export const ShB: React.FC<any> = ({ f, x = 0, y = 115, o = {}, blind = 1, bare = 1, ...r }) => <><Sh f={f} x={x} y={y} o={{ ...o, lids: blind ? 0.9 : o.lids || 0 }} {...r} />{bare > 0 && <Raw x={x} y={y + 2} d={toes} />}{blind > 0 && <Raw x={x + (o.lean || 0) * 2.6 + (o.turn || 0) * 8} y={y - 466} r={(o.headTilt || 0) + (o.lean || 0) * 0.4} d={() => band(f)} />}</>;
+/** somebody asleep in a blanket. foot of it at 0,0 */
+export const sleeper = (c: string, hair: string, sk: string) => D.cloth('M-170,0 C-190,-60 -120,-96 -40,-92 C60,-104 170,-70 190,0 Z', c, 'M-90,-80 Q-100,-40 -90,-6 M20,-90 Q30,-40 20,-4', '') + D.T(-176, -44, 1, `<circle r="44" fill="${sk}" stroke="#1a1020" stroke-width="6"/>` + D.cloth('M-46,-6 C-50,-60 50,-60 46,-6 Q0,-30 -46,-6 Z', hair, '') + '<path d="M-22,6 q8,8 16,0 M8,6 q8,8 16,0" stroke="#1a1020" stroke-width="5" fill="none"/>');
+export const NAVY = '#1c2560';
+/** the camp in the night desert */
+export const Camp: React.FC<any> = ({ f, mood = MOONY, moon = true, back, children, asleep = true }) => <Desert f={f} mood={mood} sun={false}>{moon && <><Glow x={-420} y={-760} r={420} color="#dfe8ff" o={0.5} /><Raw x={-420} y={-760} s={1.5} d={() => '<circle r="64" fill="#fff8dc"/><circle cx="-18" cy="-12" r="11" fill="#e8dcb8"/><circle cx="22" cy="18" r="8" fill="#e8dcb8"/>'} /></>}<Raw d={() => [-3, -2, -1, 0, 1, 2, 3].map((i) => D.cloth(`M${i * 700 - 560},40 C${i * 700 - 260},${-60 - (Math.abs(i) % 2) * 50} ${i * 700 + 100},${-70} ${i * 700 + 560},40 Z`, mix(mood.sand, '#22306a', 0.22), '')).join('')} />{back}{asleep && <Raw y={40} s={0.82} d={() => D.T(-1080, 0, 1, sleeper('#8a3a3a', '#fff8ec', '#a86c44')) + D.T(-1500, 10, 1, sleeper('#2f7f86', '#2f8c86', '#8e5b3c')) + D.T(1140, 0, 1, sleeper('#2f62c0', '#f0b030', '#b57c54')) + D.T(1560, 14, 1, sleeper('#a83a34', '#fff0d0', '#b57c54'))} />}{children}</Desert>;
+/** the ninth soldier: up 0 = flat and sliding, 1 = as tall as a door. No face */
+export const Slider: React.FC<any> = ({ f, x, y = 100, up = 0, s = 1, dir = 1, reach = 0 }) => <Raw x={x} y={y} s={[s * dir, s]} d={() => { const h = up * 520, c = '#8a84ac', d = '#6a648e', w = Math.sin(f / 5) * 8; return `<ellipse cx="0" cy="6" rx="${lerp(330, 190, up)}" ry="26" fill="#22285a" opacity=".5"/>` + (up > 0.4 ? D.limb([-90, -h * 0.72], [-190, -h * 0.55], [-170, -h * 0.28], 46, 40, 36, d, 0) : '') + D.cloth(`M${lerp(-330, -170, up)},6 C${lerp(-240, -170, up)},${-30 - h * 0.5} ${lerp(-120, -140, up)},${-46 - h + w} ${lerp(0, 0, up)},${-52 - h} C${lerp(140, 140, up)},${-46 - h - w} ${lerp(250, 170, up)},${-30 - h * 0.5} ${lerp(330, 170, up)},6 Q0,34 ${lerp(-330, -170, up)},6 Z`, c, `M${lerp(-200, -90, up)},${-14 - h * 0.3} q60,-16 120,0 t120,0`, '') + (up > 0.4 ? D.limb([90, -h * 0.76], [lerp(200, 240, reach), lerp(-h * 0.5, -h * 0.9, reach)], [lerp(190, 400, reach), lerp(-h * 0.22, -h * 0.66, reach)], 50, 44, 42, c, 0) : ''); }} />;
+/** the ground cut open at night, with somebody's rings coming in */
+export const March: React.FC<any> = ({ f, x0 = -1500, x1 = 900, n = 26, k = 1 }) => <>{Array.from({ length: n }, (_, i) => { const p = 26, t = Math.floor(f / p) * p; return <Rg key={i} f={f} x={lerp(x1, 2600, i / n)} y={96 + (i % 4) * 26} at={t} big={0.5 * k} />; })}</>;
+/** white flags all along the horizon. k = how clearly they are flags (0 = a line of snow) */
+export const Flags: React.FC<any> = ({ f, k = 1, y = 0, rows = 6 }) => <Raw y={y} d={() => Array.from({ length: rows }, (_, r) => { const s = 0.16 + r * 0.11, n = Math.floor(150 / (1 + r * 0.8)), y0 = r * 24; return `<rect x="-3600" y="${y0 - 14}" width="7200" height="${24 + r * 4}" fill="${mix('#f8faff', mix('#8a6a78', '#c0907a', r / rows), k)}"/>` + Array.from({ length: n }, (_, i) => { const q = rnd(i * 1.7 + r * 50), x = -3300 + (i + (r % 2) * 0.5) * (6600 / n) + q * 26, w = Math.sin(f / 5 + i * 1.3 + r) * 16 * k, h = lerp(20, 210 + q * 110, k); return `<g transform="translate(${x.toFixed(0)},${y0}) scale(${s})"><path d="M0,30 V${-h}" stroke="#5a4a5a" stroke-width="${12 * k}"/>` + (k > 0.3 ? `<circle cx="-22" cy="${-46}" r="24" fill="#e8dcd8" stroke="#5a4a5a" stroke-width="5"/><path d="M-60,40 Q-60,-22 -22,-24 Q16,-22 16,40 Z" fill="#d8d4e4" stroke="#5a4a5a" stroke-width="5"/>` : '') + `<path d="M0,${-h} C50,${-h - 20 + w} 90,${-h + 20 - w} 150,${-h + w} V${-h + 96 + w} C90,${-h + 116 - w} 50,${-h + 76 + w} 0,${-h + 96} Z" fill="${r % 2 ? '#ffffff' : '#f0f4ff'}" stroke="#8a86a8" stroke-width="5" stroke-opacity="${k}"/></g>`; }).join(''); }).join('')} />;
+export const ln = clamp; export { L };
