@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "hook": "Who took his voice?",
+  "a": 1,
+  "b": 10
+ },
+ {
+  "n": 2,
+  "hook": "A fight about a donkey",
+  "a": 11,
+  "b": 18
+ },
+ {
+  "n": 3,
+  "hook": "The city learns a new language",
+  "a": 19,
+  "b": 27
+ },
+ {
+  "n": 4,
+  "hook": "The worst laugh in the world",
+  "a": 28,
+  "b": 35
+ },
+ {
+  "n": 5,
+  "hook": "Why is he so good at this?",
+  "a": 36,
+  "b": 46
+ },
+ {
+  "n": 6,
+  "hook": "She almost asked him",
+  "a": 47,
+  "b": 55
+ },
+ {
+  "n": 7,
+  "hook": "The bell makes no sound",
+  "a": 56,
+  "b": 64
+ },
+ {
+  "n": 8,
+  "hook": "Is the heart still there?",
+  "a": 65,
+  "b": 72
+ },
+ {
+  "n": 9,
+  "hook": "They climb without a sound",
+  "a": 73,
+  "b": 83
+ },
+ {
+  "n": 10,
+  "hook": "How do you wake a silent city?",
+  "a": 84,
+  "b": 93
+ },
+ {
+  "n": 11,
+  "hook": "A battle with no noise",
+  "a": 94,
+  "b": 104
+ },
+ {
+  "n": 12,
+  "hook": "One guard is missing",
+  "a": 105,
+  "b": 119
+ }
+]
