@@ -1,0 +1,40 @@
+bed wind 1:there 45:off -44
+bed wind 63:the 83:nothing -44
+bed wind 84:she 94:walk -36
+hits 1:there 8:and 14:everybody 22:it 27:so 37:because 42:how 53:after 57:up 63:the 74:then 84:she
+calm 1:there 7:purpose
+quiet 36:it 40:hair
+quiet 80:it 83:nothing
+calm 84:she 88:all
+3:left hit:-16
+3:right hit:-16
+3:eleven rise:-18
+15:boom#1 stamp:-14
+15:boom#2 stamp:-14
+17:step#1 stamp:-14
+17:step#2 tick:-14
+17:step#3 stamp:-14
+17:step#4 tick:-14
+29:down stamp:-12
+29:ducked whoosh:-10
+30:down stamp:-12
+30:jumped whoosh:-10
+32:heavy#1 stamp:-12
+32:light#1 tick:-12
+32:heavy#2 stamp:-12
+32:light#2 tick:-12
+33:heavy stamp:-10
+34:backwards hit:-8
+40:touched rise:-14
+41:threw whoosh:-8
+41:landed hit:-14
+45:pulled snap:-12
+48:jumped whoosh:-12
+51:took snap:-12
+56:push whoosh:-10
+69:stamped stamp:-6
+70:boom stamp:-10
+72:wall hit:-6
+73:seventyfour snap:-16
+74:gone wood:-10
+83:down wood:-12
