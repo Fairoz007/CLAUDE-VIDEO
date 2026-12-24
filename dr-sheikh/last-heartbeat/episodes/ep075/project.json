@@ -1,0 +1,167 @@
+{
+ "score": {
+  "hits": [
+   "49:pulled",
+   "51:came",
+   "53:banged",
+   "56:shelf#1"
+  ],
+  "calm": [
+   [
+    "14:first",
+    "16:did"
+   ],
+   [
+    "70:light",
+    "74:asleep"
+   ],
+   [
+    "86:shoe",
+    "88:words"
+   ]
+  ],
+  "quiet": [
+   [
+    "9:hot",
+    "10:anybody"
+   ],
+   [
+    "24:quiet",
+    "25:other"
+   ],
+   [
+    "59:brave",
+    "60:try"
+   ],
+   [
+    "77:quiet",
+    "82:me"
+   ],
+   [
+    "85:nobody",
+    "85:waiting"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "35:out",
+   "to": "35:light",
+   "db": -46.0
+  },
+  {
+   "name": "wind",
+   "from": "58:outside",
+   "to": "60:try",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wood",
+   "at": "2:closes",
+   "db": -2.0
+  },
+  {
+   "name": "rise",
+   "at": "11:hot",
+   "db": -6.0
+  },
+  {
+   "name": "chime",
+   "at": "16:did",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "19:curtains",
+   "db": -6.0
+  },
+  {
+   "name": "bell",
+   "at": "20:bell",
+   "db": -1.0
+  },
+  {
+   "name": "wood",
+   "at": "34:moved",
+   "db": -8.0
+  },
+  {
+   "name": "rise",
+   "at": "35:up",
+   "db": -3.0
+  },
+  {
+   "name": "creak",
+   "at": "51:table",
+   "db": -1.0
+  },
+  {
+   "name": "crack",
+   "at": "53:crack",
+   "db": 0.0
+  },
+  {
+   "name": "hit",
+   "at": "55:ow",
+   "db": -6.0
+  },
+  {
+   "name": "crack",
+   "at": "56:down",
+   "db": -1.0
+  },
+  {
+   "name": "splash",
+   "at": "56:sack",
+   "db": -3.0
+  },
+  {
+   "name": "rise",
+   "at": "57:glow",
+   "db": -5.0
+  },
+  {
+   "name": "wood",
+   "at": "64:over",
+   "db": -4.0
+  },
+  {
+   "name": "whoosh",
+   "at": "66:ran",
+   "db": -2.0
+  },
+  {
+   "name": "pop",
+   "at": "67:caught",
+   "db": -6.0
+  },
+  {
+   "name": "crack",
+   "at": "89:crack",
+   "db": -3.0
+  },
+  {
+   "name": "snap",
+   "at": "90:spikes",
+   "db": -3.0
+  },
+  {
+   "name": "boom",
+   "at": "98:against",
+   "db": -3.0
+  },
+  {
+   "name": "boom",
+   "at": "99:pushed",
+   "db": -5.0
+  },
+  {
+   "name": "tick",
+   "at": "100:lamps",
+   "db": -5.0
+  }
+ ]
+}
