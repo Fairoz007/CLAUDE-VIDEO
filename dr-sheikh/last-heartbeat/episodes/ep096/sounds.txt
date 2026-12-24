@@ -1,0 +1,33 @@
+bed wind 1:anger 16:three -46
+quiet 1:anger 8:wall
+hits 2:standing 10:heart
+quiet 11:hurry 26:opened
+hits 29:hammer 34:walked
+calm 40:warm 51:bird
+calm 53:closer 65:biscuit
+quiet 67:three 78:wont
+calm 79:knelt 87:goat
+quiet 89:light 94:humming
+bed wind 67:darker 91:shadows -47
+2:hitting stone:-1
+3:fell stone:0
+5:hammer boom:-4
+9:big boom:-3
+9:little tick:-6
+15:cow stone:-1
+24:belt whoosh:-10
+27:tapped tick:-6
+29:turned stone:-4
+31:harder boom:-1
+37:stopped stone:-8
+44:sand rise:-14
+50:sock pop:-8
+52:sat boom:-1
+52:sigh whoosh:-6
+60:snored wood:-10
+63:growled stone:-10
+66:out tick:-4
+77:ran chime:-8
+88:closed pop:-12
+92:boom boom:-10
+93:locked creak:-8

@@ -1,0 +1,168 @@
+{
+ "score": {
+  "hits": [
+   "2:standing",
+   "10:heart",
+   "29:hammer",
+   "34:walked"
+  ],
+  "calm": [
+   [
+    "40:warm",
+    "51:bird"
+   ],
+   [
+    "53:closer",
+    "65:biscuit"
+   ],
+   [
+    "79:knelt",
+    "87:goat"
+   ]
+  ],
+  "quiet": [
+   [
+    "1:anger",
+    "8:wall"
+   ],
+   [
+    "11:hurry",
+    "26:opened"
+   ],
+   [
+    "67:three",
+    "78:wont"
+   ],
+   [
+    "89:light",
+    "94:humming"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:anger",
+   "to": "16:three",
+   "db": -46.0
+  },
+  {
+   "name": "wind",
+   "from": "67:darker",
+   "to": "91:shadows",
+   "db": -47.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "stone",
+   "at": "2:hitting",
+   "db": -1.0
+  },
+  {
+   "name": "stone",
+   "at": "3:fell",
+   "db": 0.0
+  },
+  {
+   "name": "boom",
+   "at": "5:hammer",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "9:big",
+   "db": -3.0
+  },
+  {
+   "name": "tick",
+   "at": "9:little",
+   "db": -6.0
+  },
+  {
+   "name": "stone",
+   "at": "15:cow",
+   "db": -1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "24:belt",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "27:tapped",
+   "db": -6.0
+  },
+  {
+   "name": "stone",
+   "at": "29:turned",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "31:harder",
+   "db": -1.0
+  },
+  {
+   "name": "stone",
+   "at": "37:stopped",
+   "db": -8.0
+  },
+  {
+   "name": "rise",
+   "at": "44:sand",
+   "db": -14.0
+  },
+  {
+   "name": "pop",
+   "at": "50:sock",
+   "db": -8.0
+  },
+  {
+   "name": "boom",
+   "at": "52:sat",
+   "db": -1.0
+  },
+  {
+   "name": "whoosh",
+   "at": "52:sigh",
+   "db": -6.0
+  },
+  {
+   "name": "wood",
+   "at": "60:snored",
+   "db": -10.0
+  },
+  {
+   "name": "stone",
+   "at": "63:growled",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "66:out",
+   "db": -4.0
+  },
+  {
+   "name": "chime",
+   "at": "77:ran",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "88:closed",
+   "db": -12.0
+  },
+  {
+   "name": "boom",
+   "at": "92:boom",
+   "db": -10.0
+  },
+  {
+   "name": "creak",
+   "at": "93:locked",
+   "db": -8.0
+  }
+ ]
+}
