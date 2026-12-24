@@ -1,0 +1,144 @@
+{
+ "score": {
+  "hits": [
+   "34:five",
+   "36:table",
+   "44:boom",
+   "47:dust"
+  ],
+  "calm": [
+   [
+    "52:heap",
+    "58:shut"
+   ],
+   [
+    "74:opened",
+    "79:nodded"
+   ]
+  ],
+  "quiet": [
+   [
+    "9:quiet",
+    "10:live"
+   ],
+   [
+    "19:think",
+    "21:outside"
+   ],
+   [
+    "59:dark",
+    "62:lid"
+   ],
+   [
+    "72:quiet",
+    "73:screamed"
+   ],
+   [
+    "90:listening",
+    "91:friend"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:never",
+   "to": "58:shut",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "at": "1:home",
+   "db": -8.0
+  },
+  {
+   "name": "boom",
+   "at": "13:burped",
+   "db": -3.0
+  },
+  {
+   "name": "pop",
+   "at": "23:knees",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "25:boom",
+   "db": -2.0
+  },
+  {
+   "name": "boom",
+   "at": "26:boom",
+   "db": -3.0
+  },
+  {
+   "name": "stone",
+   "at": "28:stood",
+   "db": -2.0
+  },
+  {
+   "name": "whoosh",
+   "at": "35:swing",
+   "db": -4.0
+  },
+  {
+   "name": "boom",
+   "at": "40:stamped",
+   "db": -1.0
+  },
+  {
+   "name": "stamp",
+   "at": "44:boom",
+   "db": -1.0
+  },
+  {
+   "name": "stamp",
+   "at": "44:boom",
+   "db": -1.0,
+   "off": 1.0
+  },
+  {
+   "name": "hit",
+   "at": "45:fell",
+   "db": -5.0
+  },
+  {
+   "name": "snap",
+   "at": "47:clapped",
+   "db": -2.0
+  },
+  {
+   "name": "stamp",
+   "at": "49:boom",
+   "db": -4.0
+  },
+  {
+   "name": "stamp",
+   "at": "49:boom",
+   "db": -6.0,
+   "off": 1.0
+  },
+  {
+   "name": "wood",
+   "at": "62:noise",
+   "db": -3.0
+  },
+  {
+   "name": "crack",
+   "at": "71:crack",
+   "db": -1.0
+  },
+  {
+   "name": "pop",
+   "at": "81:dropped",
+   "db": -6.0
+  },
+  {
+   "name": "tick",
+   "at": "84:out",
+   "db": -5.0
+  }
+ ]
+}

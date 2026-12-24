@@ -1,0 +1,28 @@
+bed wind 1:never 58:shut -48
+hits 34:five 36:table
+hits 44:boom 47:dust
+quiet 9:quiet 10:live
+quiet 19:think 21:outside
+quiet 59:dark 62:lid
+quiet 72:quiet 73:screamed
+quiet 90:listening 91:friend
+calm 52:heap 58:shut
+calm 74:opened 79:nodded
+1:home pop:-8
+13:burped boom:-3
+23:knees pop:-6
+25:boom boom:-2
+26:boom boom:-3
+28:stood stone:-2
+35:swing whoosh:-4
+40:stamped boom:-1
+44:boom stamp:-1
+44:boom#1 stamp:-1
+45:fell hit:-5
+47:clapped snap:-2
+49:boom stamp:-4
+49:boom#1 stamp:-6
+62:noise wood:-3
+71:crack crack:-1
+81:dropped pop:-6
+84:out tick:-5
