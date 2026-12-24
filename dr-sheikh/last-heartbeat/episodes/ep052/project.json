@@ -1,0 +1,126 @@
+{
+ "score": {
+  "hits": [
+   "41:hand",
+   "53:bong",
+   "62:loaf",
+   "77:shawl",
+   "82:polite"
+  ],
+  "calm": [
+   [
+    "11:plan",
+    "22:oh"
+   ],
+   [
+    "47:layan",
+    "56:olives"
+   ]
+  ],
+  "quiet": [
+   [
+    "57:afraid",
+    "65:hugging"
+   ],
+   [
+    "73:lentils",
+    "81:chair"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:every",
+   "to": "82:polite",
+   "db": -50.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "at": "18:pot",
+   "db": -9.0
+  },
+  {
+   "name": "whoosh",
+   "at": "24:sniffed",
+   "db": -12.0
+  },
+  {
+   "name": "tick",
+   "at": "29:key",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "33:plates",
+   "db": -8.0
+  },
+  {
+   "name": "tick",
+   "at": "33:spoons",
+   "db": -9.0
+  },
+  {
+   "name": "tick",
+   "at": "33:glasses",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "50:threw",
+   "db": -5.0
+  },
+  {
+   "name": "hit",
+   "at": "50:bucket",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "51:points",
+   "db": -4.0
+  },
+  {
+   "name": "splash",
+   "at": "52:barrel",
+   "db": -3.0
+  },
+  {
+   "name": "bell",
+   "at": "53:bong",
+   "db": 0.0
+  },
+  {
+   "name": "hit",
+   "at": "54:ow",
+   "db": -8.0
+  },
+  {
+   "name": "hit",
+   "at": "56:pillows",
+   "db": -9.0
+  },
+  {
+   "name": "splash",
+   "at": "56:olives",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "67:lit",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "76:wind",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "80:out",
+   "db": -3.0
+  }
+ ]
+}
