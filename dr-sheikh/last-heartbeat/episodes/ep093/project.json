@@ -1,0 +1,152 @@
+{
+ "score": {
+  "hits": [
+   "36:got",
+   "43:excuse"
+  ],
+  "calm": [
+   [
+    "7:late",
+    "30:swallow"
+   ],
+   [
+    "44:standing",
+    "56:evening"
+   ],
+   [
+    "66:mine",
+    "85:four"
+   ]
+  ],
+  "quiet": [
+   [
+    "1:what",
+    "5:eat"
+   ],
+   [
+    "57:lamp",
+    "65:coins"
+   ],
+   [
+    "86:down",
+    "91:harder"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:what",
+   "to": "17:masks",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "57:over",
+   "to": "87:stopped",
+   "db": -48.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "stone",
+   "at": "2:hand",
+   "db": -6.0
+  },
+  {
+   "name": "stone",
+   "at": "2:two",
+   "db": -6.0
+  },
+  {
+   "name": "boom",
+   "at": "11:fell",
+   "db": -2.0
+  },
+  {
+   "name": "thunder",
+   "at": "16:growling",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "19:pulled",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "27:more",
+   "db": -14.0
+  },
+  {
+   "name": "bell",
+   "at": "31:moment",
+   "db": -10.0
+  },
+  {
+   "name": "hit",
+   "at": "39:nothing",
+   "db": -10.0
+  },
+  {
+   "name": "whoosh",
+   "at": "42:through",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "50:nothing",
+   "db": -6.0
+  },
+  {
+   "name": "whoosh",
+   "at": "54:folded",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "57:out",
+   "db": -4.0
+  },
+  {
+   "name": "bell",
+   "at": "65:one",
+   "db": -12.0
+  },
+  {
+   "name": "bell",
+   "at": "65:after",
+   "db": -12.0
+  },
+  {
+   "name": "bell",
+   "at": "65:nine",
+   "db": -10.0
+  },
+  {
+   "name": "pop",
+   "at": "72:pocket",
+   "db": -10.0
+  },
+  {
+   "name": "bell",
+   "at": "81:coin",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "86:coin",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "89:cleared",
+   "db": -14.0
+  },
+  {
+   "name": "boom",
+   "at": "91:harder",
+   "db": 2.0
+  }
+ ]
+}

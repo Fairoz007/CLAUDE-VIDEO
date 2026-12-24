@@ -1,0 +1,29 @@
+bed wind 1:what 17:masks -48
+bed wind 57:over 87:stopped -48
+quiet 1:what 5:eat
+calm 7:late 30:swallow
+hits 36:got 43:excuse
+calm 44:standing 56:evening
+quiet 57:lamp 65:coins
+calm 66:mine 85:four
+quiet 86:down 91:harder
+2:hand stone:-6
+2:two stone:-6
+11:fell boom:-2
+16:growling thunder:-8
+19:pulled pop:-10
+27:more hit:-14
+31:moment bell:-10
+39:nothing hit:-10
+42:through whoosh:-4
+50:nothing tick:-6
+54:folded whoosh:-10
+57:out tick:-4
+65:one bell:-12
+65:after bell:-12
+65:nine bell:-10
+72:pocket pop:-10
+81:coin bell:-10
+86:coin tick:-8
+89:cleared pop:-14
+91:harder boom:2

@@ -56,7 +56,7 @@ export const Fig: React.FC<FigProps> = ({ who, pose = {}, x = 0, y = 0, s = 1, f
     g = D.sheikh('C', { head, sway: Math.sin(t * 1.5) * 3.2 + Math.sin(t * 2.7) * 1.4 - p.lean * 0.5, back: a.back + b.back, front: a.front + b.front }); drop = p.hipY * 0.5; kneel = clamp(p.kneel || 0);
   } else if (who === 'salim') {
     const mk = (sd: number): Arm => ({ S: [sd * 134, -524], L1: 128, L2: 126, w: [43, 36, 29], c: '#4a2a30', skin: '#a86c44', hs: 1.3 });
-    g = D.salim({ bald: (p as any).bald, head, Q, back: armSvg(mk(-1), [L[0] * 1.12, L[1]], -1, handL) + armSvg(mk(1), [R[0] * 1.12, R[1]], 1, handR, hold === 'shield' ? D.SHIELD : ''), front: '' });
+    g = D.salim({ bald: (p as any).bald, nosash: (p as any).nosash, head, Q, back: armSvg(mk(-1), [L[0] * 1.12, L[1]], -1, handL) + armSvg(mk(1), [R[0] * 1.12, R[1]], 1, handR, hold === 'shield' ? D.SHIELD : ''), front: '' });
   } else if (who === 'maysa') {
     const mk = (sd: number): Arm => ({ S: [sd * 66, -542], L1: 112, L2: 110, w: [28, 25, 27], c: '#d8708e', skin: '#b5794f', hs: 0.95, cuff: '#cfd8e8' }), a = split(armSvg(mk(-1), L, -1, handL), L, -640);
     g = D.maysa({ nocrown: (p as any).nocrown, head, Q, back: a.back, front: a.front + armSvg(mk(1), R, 1, handR, hold === 'staff' ? D.T(0, 152, 1, D.STAFF) : '') });
