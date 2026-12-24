@@ -1,0 +1,29 @@
+// The vote: the divided table, the box, the palace gate with the captain's dinner, the big tree, the two piles (Episode 62).
+import React from 'react';
+import { clamp, lerp, rnd } from '../engine/core';
+import { EMO, walk } from '../engine/acting';
+import { Raw } from './epkit';
+import { Cap, Tn } from './actkit';
+import { MOONY } from './roofkit';
+import { Mk, Col } from './greykit';
+// @ts-ignore
+import * as D from './lhdesign';
+const O = '#1a1020', sk = (w = 4) => `stroke="${O}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
+export const NIT: any = { ...MOONY, wall: '#8a88a8', sand: '#7a7a98' };
+export const Gry: React.FC<any> = ({ id = 'g', b = 1, children }) => <Col b={b} id={id} r={1} y={1}>{children}</Col>;
+export const stoneV = (white = 1, s = 1) => `<ellipse rx="${34 * s}" ry="${25 * s}" fill="${white ? '#ffffff' : '#241e2a'}" ${sk(5)}/><path d="M${-16 * s},${-8 * s} q${10 * s},${-8 * s} ${20 * s},${-4 * s}" fill="none" stroke="${white ? '#c8c8d8' : '#5a5468'}" stroke-width="${5 * s}" stroke-linecap="round"/>`;
+export const boxB = () => D.cloth('M-110,-90 H110 V20 H-110 Z', '#a86a3a', 'M-100,-52 H100 M-100,-16 H100 M-40,-86 V16 M40,-86 V16');
+export const tableL = (w = 520) => D.cloth(`M${-w},-128 H${w} L${w + 10},-98 H${-w - 10} Z`, '#b8743a') + [-w + 40, 0, w - 40].map((x) => D.cloth(`M${x - 18},-98 L${x - 12},16 H${x + 14} L${x + 18},-98 Z`, '#8a4e2a')).join('');
+/** the wall of the palace, with its one gate. win = the small open window */
+export const gateP = (win = 1) => D.cloth('M-2600,20 V-900 H2600 V20 Z', '#c8a888', 'M-1500,-300 H-1340 M-900,-700 H-760 M900,-400 H1060 M1400,-650 H1540') + Array.from({ length: 13 }, (_, i) => D.cloth(`M${-2560 + i * 400},-880 v-80 h190 v80 Z`, '#d0b090')).join('') + '<path d="M-330,20 V-440 Q0,-760 330,-440 V20 Z" fill="#6a4a38" stroke="#1a1020" stroke-width="14"/>' + D.cloth('M-300,20 V-430 Q-160,-600 -6,-622 V20 Z', '#8a5a38', 'M-200,-520 V14 M-100,-590 V14') + D.cloth('M300,20 V-430 Q160,-600 6,-622 V20 Z', '#8a5a38', 'M200,-520 V14 M100,-590 V14') + [-1, 1].map((q) => `<circle cx="${q * 44}" cy="-230" r="20" fill="none" stroke="#1a1020" stroke-width="16"/><circle cx="${q * 44}" cy="-230" r="20" fill="none" stroke="#c8a040" stroke-width="8"/>`).join('') + (win ? '<path d="M480,-600 V-740 Q540,-810 600,-740 V-600 Z" fill="#2a2030" stroke="#1a1020" stroke-width="10"/>' : '');
+export const Gate62: React.FC<any> = ({ f, over, children }) => <Mk f={f} X={9000} over={over}><Raw y={30} d={() => gateP()} />{children}</Mk>;
+export const dinner = (f = 0, k = 1) => D.cloth('M-150,-128 H150 L158,-100 H-158 Z', '#b8743a') + D.cloth('M-120,-100 L-114,16 H-90 L-94,-100 Z M120,-100 L114,16 H90 L94,-100 Z', '#8a4e2a') + D.cloth('M-150,-130 H150 L140,-60 L90,-84 L40,-58 L-10,-84 L-60,-58 L-110,-84 L-146,-60 Z', '#ffffff') + D.T(0, -122, 1, D.cloth('M-70,-34 C-64,14 64,14 70,-34 Z', '#c9502e') + `<ellipse cy="-34" rx="70" ry="15" fill="${k ? '#c89050' : '#e8d0a0'}" stroke="#1a1020" stroke-width="4"/>`) + (k ? [0, 1].map((i) => { const v = (f / 50 + i / 2) % 1; return `<path d="M${-16 + i * 30},${-170 - v * 60} q-14,-18 0,-36 q14,-18 0,-36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity="${0.8 * (1 - v)}"/>`; }).join('') : '');
+/** the captain at his table: he stands behind it like a rock; sp = the spoon goes up */
+export const CapT: React.FC<any> = ({ f, x = 0, y = 112, o = {}, sp = 0, table = 1, k = 1, nap = 1 }) => { const p = { lhx: -70, lhy: -200, rhx: 60, rhy: sp ? -340 : -230, ...o }; return <><Cap f={f} x={x} y={y - (table ? 14 : 0)} s={1.08} shield={false} o={{ ...EMO.neutral, open: 0, ...p }} />{nap > 0 && <Raw x={x} y={y - 330 - (table ? 14 : 0)} d={() => D.cloth('M-54,-14 Q0,14 54,-14 L34,76 L0,104 L-34,76 Z', '#ffffff', 'M-20,6 L-12,70 M20,6 L12,70')} />}{table > 0 && <Raw x={x} y={y + 24} d={() => dinner(f, k)} />}{sp >= 0 && <Raw x={x + p.rhx * 1.12} y={y - 14 + p.rhy * 1.08} r={sp ? -50 : 20} d={() => D.line('M0,30 V-26', '#c8ccd8', 9) + '<ellipse cy="-40" rx="14" ry="20" fill="#dfe4ee" stroke="#1a1020" stroke-width="4"/>'} />}</>; };
+/** people who push, one behind the other. dir = 1 pushes to the right */
+export const Push: React.FC<any> = ({ f, x = -200, n = 5, dir = 1, dx = 105, y = 118, slip = 1 }) => <>{Array.from({ length: n }, (_, i) => n - 1 - i).map((i) => <Tn key={i} f={f} n={[6, 12, 8, 4, 10, 1, 13, 2][i % 8]} x={x - dir * i * dx} y={y + (i % 2) * 12} o={{ ...walk(f + i * 5, { cps: slip ? 1.8 : 0.6, dir }).pose, ...EMO.determined, open: 0.2, browAng: -14, lean: dir * 22, eyeX: dir * 0.6, turn: dir * 0.5, lhx: dir * 90, lhy: -300, rhx: dir * 120, rhy: -270 }} />)}</>;
+/** the tree with men on it. L = length, front at 0,0 pointing right */
+export const Ram: React.FC<any> = ({ f, x = 0, y = 116, n = 6, run: rn = 1, sad = 0 }) => <>{Array.from({ length: n }, (_, i) => <Tn key={i} f={f} n={[12, 8, 4, 10, 6, 14, 2][i % 7]} x={x - 230 - i * 130} y={y - 16} o={{ ...(rn ? walk(f + i * 6, { cps: 2.2 * rn, dir: 1 }).pose : {}), ...(sad ? EMO.shocked : EMO.determined), open: sad ? 0.1 : 0.4, lean: rn ? 8 : 0, eyeX: 0.7, lhx: -30, lhy: -230, rhx: 50, rhy: -230 }} />)}<Raw x={x} y={y - 200 + (rn ? Math.sin(f / 2.4) * 5 : 0)} d={() => D.cloth(`M${-200 - n * 130},-56 H-20 Q20,0 -20,56 H${-200 - n * 130} Z`, '#8a5a34', `M${-160 - n * 130},-26 H-60 M${-120 - n * 130},16 H-90 M${-200 - n * 100},36 H-160`) + `<ellipse cx="-14" rx="26" ry="56" fill="#d8a868" ${sk(5)}/><ellipse cx="-14" rx="14" ry="32" fill="none" stroke="#8a5a34" stroke-width="5"/><ellipse cx="-14" rx="5" ry="12" fill="#8a5a34"/>`} /></>;
+/** a heap of stones; k 0..1 how many */
+export const pileV = (white = 1, k = 1) => Array.from({ length: Math.round(36 * k) }, (_, i) => { let r = 0, c = i; while (c >= 8 - r) { c -= 8 - r; r++; } return D.T(-150 + r * 21 + c * 42 + rnd(i) * 8, -r * 30, 0.66, stoneV(white)); }).join('');
+void clamp; void lerp;

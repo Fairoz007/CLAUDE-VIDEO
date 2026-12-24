@@ -1,0 +1,144 @@
+{
+ "score": {
+  "hits": [
+   "50:long",
+   "53:ropes",
+   "67:brought",
+   "68:arms"
+  ],
+  "calm": [
+   [
+    "20:palace",
+    "26:asked"
+   ],
+   [
+    "73:standing",
+    "78:soup"
+   ]
+  ],
+  "quiet": [
+   [
+    "2:nothing",
+    "2:nothing"
+   ],
+   [
+    "19:nobody",
+    "19:window"
+   ],
+   [
+    "48:close",
+    "49:said"
+   ],
+   [
+    "79:window",
+    "80:word"
+   ],
+   [
+    "84:wind",
+    "86:hers"
+   ],
+   [
+    "89:pocket",
+    "89:warm"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:would",
+   "to": "4:stones",
+   "db": -48.0
+  },
+  {
+   "name": "wind",
+   "from": "81:sun",
+   "to": "89:warm",
+   "db": -47.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "stone",
+   "at": "2:clack",
+   "db": -3.0
+  },
+  {
+   "name": "stone",
+   "at": "2:clack",
+   "db": -6.0,
+   "off": 1.0
+  },
+  {
+   "name": "stone",
+   "at": "2:clack",
+   "db": -4.0,
+   "off": 2.0
+  },
+  {
+   "name": "chime",
+   "at": "23:honey",
+   "db": -12.0
+  },
+  {
+   "name": "pop",
+   "at": "45:swapped",
+   "db": -5.0
+  },
+  {
+   "name": "stone",
+   "at": "47:jar",
+   "db": -4.0
+  },
+  {
+   "name": "pop",
+   "at": "47:goat",
+   "db": -6.0
+  },
+  {
+   "name": "splash",
+   "at": "47:drain",
+   "db": -9.0
+  },
+  {
+   "name": "wood",
+   "at": "63:caught",
+   "db": -5.0
+  },
+  {
+   "name": "creak",
+   "at": "64:tight",
+   "db": -5.0
+  },
+  {
+   "name": "wood",
+   "at": "69:arms",
+   "db": -4.0
+  },
+  {
+   "name": "tick",
+   "at": "69:tock",
+   "db": 0.0
+  },
+  {
+   "name": "wood",
+   "at": "75:fell",
+   "db": -6.0
+  },
+  {
+   "name": "pop",
+   "at": "75:rope",
+   "db": -10.0
+  },
+  {
+   "name": "tick",
+   "at": "81:out",
+   "db": -3.0
+  },
+  {
+   "name": "stone",
+   "at": "82:turned",
+   "db": -3.0
+  }
+ ]
+}

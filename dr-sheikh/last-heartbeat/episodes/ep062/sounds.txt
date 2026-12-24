@@ -1,0 +1,28 @@
+bed wind 1:would 4:stones -48
+bed wind 81:sun 89:warm -47
+hits 50:long 53:ropes
+hits 67:brought 68:arms
+calm 20:palace 26:asked
+calm 73:standing 78:soup
+quiet 2:nothing 2:nothing
+quiet 19:nobody 19:window
+quiet 48:close 49:said
+quiet 79:window 80:word
+quiet 84:wind 86:hers
+quiet 89:pocket 89:warm
+2:clack stone:-3
+2:clack#1 stone:-6
+2:clack#2 stone:-4
+23:honey chime:-12
+45:swapped pop:-5
+47:jar stone:-4
+47:goat pop:-6
+47:drain splash:-9
+63:caught wood:-5
+64:tight creak:-5
+69:arms wood:-4
+69:tock tick:0
+75:fell wood:-6
+75:rope pop:-10
+81:out tick:-3
+82:turned stone:-3
