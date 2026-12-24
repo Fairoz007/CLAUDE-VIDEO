@@ -19,3 +19,4 @@
 | S1E13 | last-heartbeat/episodes/ep013 | The Empty Village (13:43) + 12 vertical Shorts | 2026-12-24 |
 | S1E14 | last-heartbeat/episodes/ep014 | Harder (11:42) + 12 vertical Shorts | 2026-12-24 |
 | S1E15 | last-heartbeat/episodes/ep015 | The Long Retreat (13:25) + 12 vertical Shorts | 2026-12-24 |
+| S1E16 | last-heartbeat/episodes/ep016 | The Pass (12:06) + 12 vertical Shorts | 2026-12-24 |
