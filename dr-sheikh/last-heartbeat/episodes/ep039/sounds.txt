@@ -1,0 +1,30 @@
+bed wind 1:in 97:cured -46
+hits 1:hand 13:him 40:door 43:climb 58:left 60:climber 67:baby 80:rain 97:cured
+calm 17:sat 19:leaf
+quiet 34:something 40:door
+quiet 60:it 66:nose
+calm 70:hanging 77:there
+calm 88:evening 92:hurt
+quiet 93:close 97:cured
+2:fist boom:-14
+12:sword whoosh:-12
+13:leaned creak:-8
+17:tapped wood:-14
+19:opened creak:-12
+32:loud hit:-6
+41:arm rise:-10
+42:hit snap:-8 pop:-8
+49:jumped whoosh:-10
+49:places pop:-6
+50:sand#0 hit:-12
+53:one snap:-10
+53:two snap:-10
+53:three snap:-10
+53:four snap:-10
+59:let snap:-8 whoosh:-8
+66:gone pop:-6
+66:arrow hit:-10
+79:let snap:-8 whoosh:-8
+81:three wood:-12
+81:closed creak:-14
+91:cup#0 wood:-10

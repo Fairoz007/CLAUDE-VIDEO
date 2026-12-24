@@ -1,0 +1,180 @@
+{
+ "score": {
+  "hits": [
+   "1:hand",
+   "13:him",
+   "40:door",
+   "43:climb",
+   "58:left",
+   "60:climber",
+   "67:baby",
+   "80:rain",
+   "97:cured"
+  ],
+  "calm": [
+   [
+    "17:sat",
+    "19:leaf"
+   ],
+   [
+    "70:hanging",
+    "77:there"
+   ],
+   [
+    "88:evening",
+    "92:hurt"
+   ]
+  ],
+  "quiet": [
+   [
+    "34:something",
+    "40:door"
+   ],
+   [
+    "60:it",
+    "66:nose"
+   ],
+   [
+    "93:close",
+    "97:cured"
+   ]
+  ]
+ },
+ "beds": [
+  {
+   "name": "wind",
+   "from": "1:in",
+   "to": "97:cured",
+   "db": -46.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "boom",
+   "at": "2:fist",
+   "db": -14.0
+  },
+  {
+   "name": "whoosh",
+   "at": "12:sword",
+   "db": -12.0
+  },
+  {
+   "name": "creak",
+   "at": "13:leaned",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "17:tapped",
+   "db": -14.0
+  },
+  {
+   "name": "creak",
+   "at": "19:opened",
+   "db": -12.0
+  },
+  {
+   "name": "hit",
+   "at": "32:loud",
+   "db": -6.0
+  },
+  {
+   "name": "rise",
+   "at": "41:arm",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "42:hit",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "42:hit",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "49:jumped",
+   "db": -10.0
+  },
+  {
+   "name": "pop",
+   "at": "49:places",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "50:sand",
+   "db": -12.0,
+   "off": 0.0
+  },
+  {
+   "name": "snap",
+   "at": "53:one",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "53:two",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "53:three",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "53:four",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "59:let",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "59:let",
+   "db": -8.0
+  },
+  {
+   "name": "pop",
+   "at": "66:gone",
+   "db": -6.0
+  },
+  {
+   "name": "hit",
+   "at": "66:arrow",
+   "db": -10.0
+  },
+  {
+   "name": "snap",
+   "at": "79:let",
+   "db": -8.0
+  },
+  {
+   "name": "whoosh",
+   "at": "79:let",
+   "db": -8.0
+  },
+  {
+   "name": "wood",
+   "at": "81:three",
+   "db": -12.0
+  },
+  {
+   "name": "creak",
+   "at": "81:closed",
+   "db": -14.0
+  },
+  {
+   "name": "wood",
+   "at": "91:cup",
+   "db": -10.0,
+   "off": 0.0
+  }
+ ]
+}
