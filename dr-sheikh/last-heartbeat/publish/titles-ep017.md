@@ -18,17 +18,17 @@ Subscribe so you don't miss Episode 18.
 
 TIMELINE
 0:00 After a good breakfast
-0:48 A button seller
-1:36 A mountain by the ankles
-2:23 The road was not there
-3:10 We hit it with a cliff
-4:09 It stood up
-5:05 Is it my turn?
-5:48 The canyon went gold
-6:33 One wall left
-7:29 Everything stopped
-8:43 The door says pull
-9:51 I want you to do nothing
+0:42 A button seller
+1:22 A mountain by the ankles
+2:01 The road was not there
+2:39 We hit it with a cliff
+3:27 It stood up
+4:16 Is it my turn?
+4:51 The canyon went gold
+5:28 One wall left
+6:13 Everything stopped
+7:13 The door says pull
+8:09 I want you to do nothing
 
 #DrSheikh #TheLastHeartbeat #animation
 ```
