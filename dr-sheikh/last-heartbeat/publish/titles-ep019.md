@@ -18,17 +18,17 @@ Subscribe so you don't miss Episode 20.
 
 TIMELINE
 0:00 He gave them half
-1:00 Nobody asked him to walk with them
-1:39 A sound like a mosquito
-2:23 The girl in the tree
-3:09 What did you do?
-3:52 I have thirty arrows
-4:33 He walks through the arrows
-5:29 I can't miss
-6:26 She has a Gift
-7:20 She missed!
-8:11 I came here to shoot you
-8:52 I'm staying to watch him
+0:49 Nobody asked him to walk with them
+1:22 A sound like a mosquito
+2:01 The girl in the tree
+2:38 What did you do?
+3:11 I have thirty arrows
+3:43 He walks through the arrows
+4:27 I can't miss
+5:14 She has a Gift
+5:58 She missed!
+6:40 I came here to shoot you
+7:14 I'm staying to watch him
 
 #DrSheikh #TheLastHeartbeat #animation
 ```
