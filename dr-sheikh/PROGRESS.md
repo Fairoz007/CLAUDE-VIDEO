@@ -21,3 +21,4 @@
 | S1E15 | last-heartbeat/episodes/ep015 | The Long Retreat (13:25) + 12 vertical Shorts | 2026-12-24 |
 | S1E16 | last-heartbeat/episodes/ep016 | The Pass (12:06) + 12 vertical Shorts | 2026-12-24 |
 | S1E17 | last-heartbeat/episodes/ep017 | The Battle of the Pass (9:15) + 12 vertical Shorts, Kokoro voices | 2026-12-25 |
+| S1E18 | last-heartbeat/episodes/ep018 | Stand Still (8:45) + 12 vertical Shorts, Kokoro voices | 2026-12-25 |

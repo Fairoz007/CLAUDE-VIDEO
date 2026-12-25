@@ -18,17 +18,17 @@ Subscribe so you don't miss Episode 19.
 
 TIMELINE
 0:00 Do nothing
-0:54 A job for me
-1:33 He isn't empty. He's hungry
-2:46 Tell me a joke
-3:34 Good evening
-4:05 Eight blows
-4:43 Humphrey!
-5:47 It is getting tired
-6:27 Twenty
-7:12 As big as a man
-8:13 I was so angry
-9:31 Why did it have your voice?
+0:47 A job for me
+1:18 He isn't empty. He's hungry
+2:15 Tell me a joke
+2:54 Good evening
+3:22 Eight blows
+3:55 Humphrey!
+4:50 It is getting tired
+5:25 Twenty
+6:04 As big as a man
+6:54 I was so angry
+7:59 Why did it have your voice?
 
 #DrSheikh #TheLastHeartbeat #animation
 ```
