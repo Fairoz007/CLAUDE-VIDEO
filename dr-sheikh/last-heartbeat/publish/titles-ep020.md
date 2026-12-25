@@ -18,17 +18,17 @@ Subscribe so you don't miss Episode 21.
 
 TIMELINE
 0:00 The dunes came home
-0:55 The camel has a chair
-1:41 He always turns his head
-2:31 Who can beat the captain?
-3:28 You left the lamp on
-4:12 One kiss
-5:21 On top of his feet
-6:21 His other side
-7:17 What if it was you?
-8:16 Five words
-9:08 Eighty is a lot
-10:03 There was no stamp
+0:47 The camel has a chair
+1:27 He always turns his head
+2:04 Who can beat the captain?
+2:53 You left the lamp on
+3:29 One kiss
+4:23 On top of his feet
+5:12 His other side
+5:56 What if it was you?
+6:41 Five words
+7:20 Eighty is a lot
+8:06 There was no stamp
 
 #DrSheikh #TheLastHeartbeat #animation
 ```

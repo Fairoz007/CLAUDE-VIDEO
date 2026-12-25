@@ -23,3 +23,4 @@
 | S1E17 | last-heartbeat/episodes/ep017 | The Battle of the Pass (9:15) + 12 vertical Shorts, Kokoro voices | 2026-12-25 |
 | S1E18 | last-heartbeat/episodes/ep018 | Stand Still (8:45) + 12 vertical Shorts, Kokoro voices | 2026-12-25 |
 | S1E19 | last-heartbeat/episodes/ep019 | Your Voice (8:40) + 12 vertical Shorts, Kokoro voices | 2026-12-25 |
+| S1E20 | last-heartbeat/episodes/ep020 | Eighty Lamps (9:13) + 12 vertical Shorts, Kokoro voices | 2026-12-25 |
