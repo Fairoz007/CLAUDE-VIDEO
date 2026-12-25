@@ -42,5 +42,6 @@ def push(eps):
     with ThreadPoolExecutor(3) as x:
         for m in x.map(lambda j: put(*j), jobs): print(m, flush=True)
     print(len(jobs), 'files; https://drive.google.com/drive/folders/' + top)
-if sys.argv[1] == 'push': push([int(x) for x in sys.argv[2:]])
+if __name__ != '__main__': pass
+elif sys.argv[1] == 'push': push([int(x) for x in sys.argv[2:]])
 else: r = auth(*sys.argv[1:]); print(r.stdout, r.stderr[-300:])
