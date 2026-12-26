@@ -33,3 +33,4 @@
 | S1E27 | last-heartbeat/episodes/ep027 | The Valley of Pots (9:36) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E28 | last-heartbeat/episodes/ep028 | The Loudest Silence (9:02) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E29 | last-heartbeat/episodes/ep029 | Break Them All (8:50) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
+| S1E30 | last-heartbeat/episodes/ep030 | Seventy Lamps (8:53) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
