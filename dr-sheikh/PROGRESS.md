@@ -24,3 +24,4 @@
 | S1E18 | last-heartbeat/episodes/ep018 | Stand Still (8:45) + 12 vertical Shorts, Kokoro voices | 2026-12-25 |
 | S1E19 | last-heartbeat/episodes/ep019 | Your Voice (8:40) + 12 vertical Shorts, Kokoro voices | 2026-12-25 |
 | S1E20 | last-heartbeat/episodes/ep020 | Eighty Lamps (9:13) + 12 vertical Shorts, Kokoro voices | 2026-12-25 |
+| S1E21 | last-heartbeat/episodes/ep021 | No Sound (10:47) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
