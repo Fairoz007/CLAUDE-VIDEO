@@ -26,3 +26,4 @@
 | S1E20 | last-heartbeat/episodes/ep020 | Eighty Lamps (9:13) + 12 vertical Shorts, Kokoro voices | 2026-12-25 |
 | S1E21 | last-heartbeat/episodes/ep021 | No Sound (10:47) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E22 | last-heartbeat/episodes/ep022 | The Clay Pots (10:37) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
+| S1E23 | last-heartbeat/episodes/ep023 | The Lullaby (9:42) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
