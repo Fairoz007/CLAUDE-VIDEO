@@ -32,3 +32,4 @@
 | S1E26 | last-heartbeat/episodes/ep026 | Feet in the Dark (9:33) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E27 | last-heartbeat/episodes/ep027 | The Valley of Pots (9:36) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E28 | last-heartbeat/episodes/ep028 | The Loudest Silence (9:02) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
+| S1E29 | last-heartbeat/episodes/ep029 | Break Them All (8:50) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
