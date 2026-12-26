@@ -31,3 +31,4 @@
 | S1E25 | last-heartbeat/episodes/ep025 | Inside the Walls (9:31) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E26 | last-heartbeat/episodes/ep026 | Feet in the Dark (9:33) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E27 | last-heartbeat/episodes/ep027 | The Valley of Pots (9:36) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
+| S1E28 | last-heartbeat/episodes/ep028 | The Loudest Silence (9:02) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
