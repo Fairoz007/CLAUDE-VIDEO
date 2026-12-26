@@ -29,3 +29,4 @@
 | S1E23 | last-heartbeat/episodes/ep023 | The Lullaby (9:42) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E24 | last-heartbeat/episodes/ep024 | The Traitor (9:44) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E25 | last-heartbeat/episodes/ep025 | Inside the Walls (9:31) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
+| S1E26 | last-heartbeat/episodes/ep026 | Feet in the Dark (9:33) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
