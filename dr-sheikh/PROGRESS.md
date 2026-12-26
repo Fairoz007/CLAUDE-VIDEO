@@ -35,3 +35,4 @@
 | S1E29 | last-heartbeat/episodes/ep029 | Break Them All (8:50) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E30 | last-heartbeat/episodes/ep030 | Seventy Lamps (8:53) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E31 | last-heartbeat/episodes/ep031 | Ten Thousand Flags (8:27) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
+| S1E32 | last-heartbeat/episodes/ep032 | The White Garden (8:28) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
