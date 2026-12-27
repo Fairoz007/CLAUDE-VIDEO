@@ -43,3 +43,4 @@
 | S1E37 | last-heartbeat/episodes/ep037 | The Last Drink (8:16) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
 | S1E38 | last-heartbeat/episodes/ep038 | Allies (8:09) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
 | S1E39 | last-heartbeat/episodes/ep039 | The Folded Palms (8:18) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
+| S1E40 | last-heartbeat/episodes/ep040 | Sixty Lamps (8:14) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
