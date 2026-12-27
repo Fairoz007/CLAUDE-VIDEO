@@ -21,7 +21,7 @@ FIND = {'Dr. Sheikh': r'\bSHEIKH:|Dr\. Sheikh', 'Layan': r'Layan|LAYAN:', 'Capta
         'the Hammer': r'Hammer', 'the Whisper': r'Whisper', 'the Glass Twin': r'Glass Twin', 'the Tax Collector': r'TAX:|Tax Collector', 'the Crown': r'CROWN:|the Crown'}
 BASE = ['Dr. Sheikh', 'The Last Heartbeat', 'The Masked Sheikh', 'animated series', 'animation story', 'cartoon for families', 'Arabian adventure', 'desert story', 'bedtime story', '2D animation']
 def block(md, head):
-    m = re.search(re.escape(head) + r'\*\*\s*```\n(.*?)```', md, re.S); return m[1].strip() if m else ''
+    m = re.search(re.escape(head) + r'\*\*[^\n]*\n```\n(.*?)```', md, re.S); return m[1].strip() if m else ''
 SMALL = {'a', 'an', 'the', 'of', 'in', 'on', 'at', 'to', 'and', 'or', 'but', 'for', 'by', 'with', 'from', 'as'}
 def tc(s): return ' '.join(w if (i and w.lower().strip(',') in SMALL) else w[:1].upper() + w[1:] for i, w in enumerate(s.split()))
 for a in sys.argv[1:]:
