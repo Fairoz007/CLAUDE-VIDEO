@@ -14,14 +14,14 @@ and `dr-sheikh/last-heartbeat/season-1-100-episodes.md`.
 | Episodes | State |
 |---|---|
 | 1–38 | Finished: long 16:9 video + 12 vertical Shorts each, in Google Drive, logged in `dr-sheikh/PROGRESS.md`. 1–16 ElevenLabs voices, 17–38 Kokoro voices. |
-| 39 "The Folded Palms" | Voiced (Kokoro). **Long video finished (8:19, flash check clean) and uploaded to Drive** "Episode 39 - …" with `titles-ep039.md`. **Shorts not made yet** (the vertical render was stopped; its pieces were on the old machine and are gone). Not in PROGRESS.md yet. |
-| 40 "Sixty Lamps" | Voiced (Kokoro), prepared (sound mix made) on the old machine only; the voice track (`epNNN/voice.flac`, `timeline.json`) is committed if present. |
+| 39 on | Second session (from 2026-12-27). 39 delivered: long + 12 Shorts in Pending upload. **`dr-sheikh/PROGRESS.md` is the live list**: every delivered episode has a row there; resume from the first one without a row. |
+| 40 "Sixty Lamps" | Voice saved in git (`ep040/voice.flac`), used again by `run.sh`. |
 | 41–100 | Script and film drawn and committed; not voiced. |
 
 All 100 scripts (`dr-sheikh/last-heartbeat/episodes/epNNN-<slug>.md`) and films (`epNNN/film/*.tsx`, `project.json`, `sounds.txt`) are in git.
 Text for every episode: `dr-sheikh/last-heartbeat/publish/titles-epNNN.md`, `text-epNNN.json`, `upload-info-epNNN.txt` (1–40 made so far).
 
-**Resume:** Episode 39 Shorts only (render the vertical film, cut Shorts, deliver), then Episode 40, 41 … 100 (section 5).
+**Resume:** the first episode without a row in PROGRESS.md, up to 100 (section 5, step 3).
 
 ## 2. Story, characters, look
 
