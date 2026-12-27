@@ -52,7 +52,7 @@
   },
   {
    "name": "wind",
-   "from": "53:storm",
+   "from": "54:storm",
    "to": "56:worse",
    "db": -40.0
   },

@@ -48,7 +48,7 @@
  "sfx": [
   {
    "name": "tick",
-   "at": "6:cold",
+   "at": "7:cold",
    "db": -8.0
   },
   {
