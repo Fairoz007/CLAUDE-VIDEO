@@ -3,7 +3,7 @@
 From the brief in season-1-100-episodes.md; one block is one scene. Nine thousand people are still on the wrong side, and they need an hour, and the doors will hold for ten minutes. Captain Salim is still weak, and he sends his soldiers on. He holds all the front doors of Nabda on one washing line, and it pushes, and he pulls. And he gives away his cheese. We do not see what happens to him, and we never say that he is dead (he comes back in Episode 93). The last child is across. Eleven lamps. And there's a red sash on the sand, and it's seven o'clock.
 
 ```narration
-How long can one man hold a door shut?
+If he lets go, nine thousand people are lost. How long can one man hold a door shut?
 ```
 
 ```narration

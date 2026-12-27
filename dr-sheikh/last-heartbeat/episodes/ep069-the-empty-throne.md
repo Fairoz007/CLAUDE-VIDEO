@@ -3,7 +3,7 @@
 From the brief in season-1-100-episodes.md; one block is one scene. Nabda has no ruler, and everybody wants to try the chair. Maysa says no, and Salim says no. Two groups fight for the palace, the hats and the spoons, with cushions and ladles, and the two men who guard the gate have gone to join in. The sand soldiers walk in through the open gate, quietly, in rows. In the end the tall Crown puts its own throne down in the hall, and everybody kneels. Nobody is hurt. Thirty-one lamps.
 
 ```narration
-He only wanted to sit on it for one minute.
+It was the worst idea of his life. He only wanted to sit on it for one minute.
 ```
 
 ```narration

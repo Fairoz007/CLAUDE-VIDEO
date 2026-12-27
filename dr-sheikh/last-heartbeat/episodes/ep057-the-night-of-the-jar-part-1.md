@@ -3,7 +3,7 @@
 From the brief in season-1-100-episodes.md; one block is one scene. Dr. Sheikh tells Layan about the year of the grey fever. We never see the young doctor's face (only his back, his hands, his shadow). He fights through a panicking crowd to reach a child: a baby in a basket, and it is Omar. His sister Noura holds the baby in her yellow shawl, the grey goes out of the baby's fingers, and it goes into her. That gives him the idea of Part 2. Forty-three lamps.
 
 ```narration
-Seven years ago, Dr. Sheikh had no mask. And he laughed all the time.
+This doctor does not remember his own face. Seven years ago, Dr. Sheikh had no mask. And he laughed all the time.
 ```
 
 ```narration

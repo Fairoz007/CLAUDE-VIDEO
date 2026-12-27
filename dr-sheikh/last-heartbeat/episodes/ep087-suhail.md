@@ -3,7 +3,7 @@
 From the brief in season-1-100-episodes.md; one block is one scene. Layan shouts the name of the star that brings the travellers home. But he is deaf, and it is dark. So forty thousand people hold their lamps under their chins, and they all say it at once, slowly, so that a deaf man can see it. He stands up. And then he does something on that narrow bridge that he has never done in his life: he asks for help. The false one knows everything that he knows, but only up to yesterday. He cracks, and he gives the name back. Thirteen lamps. And something small is sitting in the blue coat, and it cries: And what's my name?
 
 ```narration
-Say it out loud, if you know it.
+If nobody says his name, he won't come back. Say it out loud, if you know it.
 ```
 
 ```narration

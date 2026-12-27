@@ -117,6 +117,9 @@ Text for every episode: `dr-sheikh/last-heartbeat/publish/titles-epNNN.md`, `tex
 - Never add/rotate keys, never commit a key, never ask for secrets in chat (use the secure credential form); his email/personal data never
   goes to outside services. Check staged diffs for keys before every commit.
 - Each episode: long video + 10–12 Shorts (he gets 12) + titles/description/timeline/tags/thumbnail prompt file.
+- **Hooks (Fairoz, 2026-12-27):** every upcoming video opens on a negative or shock hook in its first line, so viewers stay. Episodes 41–100 were
+  checked; 57, 64, 69, 82, 84, 87, 89, 90 and 92 got a new first sentence (script + `hook` in `text-epNNN.json`, which also makes the title). If you
+  change a first line, keep the words its shots point at (`cue(1, 'word')`) and the first sentence under 58 letters, not starting with "Dr.".
 - Approval questions go in their own final paragraph, naming action and target.
 
 ## 8. Open questions for Fairoz
@@ -124,5 +127,4 @@ Text for every episode: `dr-sheikh/last-heartbeat/publish/titles-epNNN.md`, `tex
 - Episodes 27 and 28: the "-fixed" files are the right ones (originals had one-frame glitches); the -fixed long videos are already uploaded.
 - Episode length with Kokoro is 8–10 min (he asked 10–15): keep, or slow the voices?
 - Episodes 7–10 leftover Shorts were matched by number; he may want to check them.
-- Music: only Episodes 1–4 have the made-in-code score mixed in; from 5 on only wind and effects (`project.json` has no `music`). Kept the same; add it?
-- Drive sign-in is needed on the new machine before uploads can continue.
+- (Answered 2026-12-27: no music from Episode 41 on; keep wind and effects only, as in Episodes 5–40.)

@@ -3,7 +3,7 @@
 From the brief in season-1-100-episodes.md; one block is one scene. No fight today. There's a table with fifty thousand people at it, from both sides of the canyon, and there's one empty chair. Salim's wife ties the red sash to a spear, and she carries it herself (the knot was still tied: a clue for Episode 93, and nobody explains it here). And Dr. Sheikh teaches every child the only thing that he really knows: the heartbeat. And from a long way down, it answers. Ten lamps. And at sunrise the desert is full of masks.
 
 ```narration
-What do you do with a plate when nobody's sitting there?
+Last night, somebody didn't come home. What do you do with a plate when nobody's sitting there?
 ```
 
 ```narration

@@ -3,7 +3,7 @@
 From the brief in season-1-100-episodes.md; one block is one scene. Sixty Gifted people went away in the night, and they took the water with them. They did leave a note, but the goat ate it. Now they're back, with a cistern full of snow water for everybody, and every Gift from the season joins the battle. Three hundred masks are left, in front of the gate. Eight lamps. And then the ground opens, and something huge and hungry climbs out. (It's Salim, but nobody says so here. His wife looks at the hand.)
 
 ```narration
-Who comes back to a fight that's already lost?
+They're losing, and nobody's coming. Who comes back to a fight that's already lost?
 ```
 
 ```narration

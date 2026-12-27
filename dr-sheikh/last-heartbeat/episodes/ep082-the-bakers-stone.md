@@ -3,7 +3,7 @@
 From the brief in season-1-100-episodes.md; one block is one scene. The city must choose, and this time it isn't about one man. It's about every door in it. Everybody brings one stone from home. In the night, some of them come with torches to burn the voting place, and there's only Zahra in front of it, with twelve arrows and two jam jars on her nose. In the morning nobody wants to be the first. And then a baker pulls a stone out of his own oven. Eighteen lamps. And everybody says yes. And nobody knows where to go.
 
 ```narration
-How do you say goodbye to a door?
+By tomorrow, they could lose every home in the city. How do you say goodbye to a door?
 ```
 
 ```narration

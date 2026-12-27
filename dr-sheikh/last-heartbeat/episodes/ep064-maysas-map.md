@@ -3,7 +3,7 @@
 From the brief in season-1-100-episodes.md; one block is one scene. Maysa reads the old letter to the whole city. Then she puts her map on the ground, and people lay down their voting stones, one for every place that was lost, and the stones make rings, and in the middle of the rings is Nabda. Dr. Sheikh tells the truth himself. Then he walks through eight hundred furious people. He blocks nothing, and he strikes no one. By night he is gone, and Maysa rides after him. Thirty-six lamps.
 
 ```narration
-The queen climbed on the box, and she read a very short letter.
+One very short letter stopped the whole sea. The queen climbed on the box, and she read it.
 ```
 
 ```narration

@@ -3,7 +3,7 @@
 From the brief in season-1-100-episodes.md; one block is one scene. Forty thousand people are walking to a canyon that nobody can cross. Queen Maysa has one night to build a bridge, out of salt, and her Gift drinks her own water. And while she builds in front, the sand soldiers take it apart behind her. Idris is a pillar, Dana is a broom, and Layan finds out what wet salt does to sand. And then there are ten steps missing, and not one drop left. Sixteen lamps. It holds. And on the far side stands Dr. Sheikh. And next to him stands Dr. Sheikh.
 
 ```narration
-How long would it take you to build a bridge?
+If this bridge isn't ready by morning, nobody gets across. How long would it take you to build a bridge?
 ```
 
 ```narration
