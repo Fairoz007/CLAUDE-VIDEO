@@ -46,3 +46,4 @@
 | S1E40 | last-heartbeat/episodes/ep040 | Sixty Lamps (8:14) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
 | S1E41 | last-heartbeat/episodes/ep041 | Sixty Strangers (8:14) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
 | S1E42 | last-heartbeat/episodes/ep042 | Round One (8:07) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
+| S1E43 | last-heartbeat/episodes/ep043 | The Kind Boy (8:10) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
