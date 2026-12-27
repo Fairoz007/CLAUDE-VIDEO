@@ -39,3 +39,4 @@
 | S1E33 | last-heartbeat/episodes/ep033 | The Prisoner King (8:14) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E34 | last-heartbeat/episodes/ep034 | The Trial (8:15) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
 | S1E35 | last-heartbeat/episodes/ep035 | The Rain That Climbed (8:12) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
+| S1E36 | last-heartbeat/episodes/ep036 | The River in the Sky (8:15) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
