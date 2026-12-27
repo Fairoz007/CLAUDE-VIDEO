@@ -3,7 +3,7 @@ quiet 1:how 3:crown
 calm 4:beaten 12:six
 quiet 13:landing 17:fish
 calm 18:everybody 28:wall
-hits 29:arrow 32:other
+hits 29:arrow 32:others
 calm 33:turned 43:light
 quiet 44:dark 46:twins
 calm 47:toe 51:sound

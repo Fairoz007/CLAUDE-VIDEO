@@ -5,7 +5,7 @@ hits 57:oclock 58:understood
 quiet 30:heart 31:suppers
 quiet 58:sat 59:heart
 quiet 62:something 65:round
-quiet 70:let 72:careful
+quiet 70:let 72:carefully
 quiet 74:she 76:nabda
 calm 8:she 9:wrong
 calm 37:washed 37:notice

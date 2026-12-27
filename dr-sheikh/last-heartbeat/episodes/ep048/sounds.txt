@@ -24,6 +24,6 @@ quiet 77:door 84:home
 63:down stone:-6
 73:boom boom:-6
 74:stamped boom:-1
-75:windows splash:-5
+75:window splash:-5
 75:crack stone:-4
 79:out pop:-8

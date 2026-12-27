@@ -11,7 +11,7 @@ calm 74:opened 79:nodded
 1:home pop:-8
 13:burped boom:-3
 23:knees pop:-6
-25:boom boom:-2
+26:boom boom:-2
 26:boom boom:-3
 28:stood stone:-2
 35:swing whoosh:-4

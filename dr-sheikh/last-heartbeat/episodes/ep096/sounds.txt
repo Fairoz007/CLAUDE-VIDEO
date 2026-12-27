@@ -21,7 +21,7 @@ bed wind 67:darker 91:shadows -47
 31:harder boom:-1
 37:stopped stone:-8
 44:sand rise:-14
-50:sock pop:-8
+50:socks pop:-8
 52:sat boom:-1
 52:sigh whoosh:-6
 60:snored wood:-10

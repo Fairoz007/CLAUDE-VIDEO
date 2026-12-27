@@ -1,5 +1,5 @@
 bed wind 3:nabda 34:room -42
-bed wind 53:storm 56:worse -40
+bed wind 54:storm 56:worse -40
 bed wind 74:storm 83:ground -44
 hits 38:storm 39:held
 hits 54:storm 56:worse

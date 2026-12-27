@@ -7,7 +7,7 @@ calm 14:he 30:shoe
 calm 110:and 114:seventy
 quiet 18:will 21:worse
 quiet 64:but 66:tap
-quiet 93:she 95:beat
+quiet 93:she 96:beat
 5:jumped pop:-14
 39:trod#1 stamp:-14
 42:trod stamp:-12

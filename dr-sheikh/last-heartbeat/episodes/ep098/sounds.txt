@@ -3,7 +3,7 @@ quiet 12:hands 16:open
 calm 18:mask 30:tightly
 quiet 31:small 33:market
 hits 34:left 37:up
-hits 38:said 41:house
+hits 38:said 40:house
 hits 46:arrow 51:hopped
 calm 52:mountain 54:minutes
 quiet 55:horn 61:count

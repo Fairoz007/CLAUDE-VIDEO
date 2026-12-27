@@ -7,7 +7,7 @@ quiet 21:know 32:tea
 quiet 68:still 75:down
 quiet 84:something 87:heart
 calm 82:pieces 83:stones
-6:cold tick:-8
+7:cold tick:-8
 35:something rise:-5
 36:well snap:-6
 45:swept whoosh:-3

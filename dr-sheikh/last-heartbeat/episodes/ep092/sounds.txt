@@ -1,5 +1,5 @@
 bed wind 1:who 30:round -48
-hits 18:boom 30:stopped
+hits 18:boom 29:stopped
 calm 31:holding 37:plop
 hits 40:everybody 47:bridge
 calm 48:talia 60:heavy
