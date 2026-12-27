@@ -37,3 +37,4 @@
 | S1E31 | last-heartbeat/episodes/ep031 | Ten Thousand Flags (8:27) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E32 | last-heartbeat/episodes/ep032 | The White Garden (8:28) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
 | S1E33 | last-heartbeat/episodes/ep033 | The Prisoner King (8:14) + 12 vertical Shorts, Kokoro voices | 2026-12-26 |
+| S1E34 | last-heartbeat/episodes/ep034 | The Trial (8:15) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
