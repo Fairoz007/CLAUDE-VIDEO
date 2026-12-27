@@ -1,88 +1,128 @@
-# Dr. Sheikh: The Last Heartbeat – handover for a new session (2026-12-27)
+# Dr. Sheikh: The Last Heartbeat – full handover for a new session (2026-12-27, 10:45 UTC)
 
-Read this first, then `CLAUDE.md` (repo root) and `skills/storybeyond-puppetcast/SKILL.md`.
-Branch: **`claude/modest-rubin-2zbcti`** (develop and push only here; no pull request unless Fairoz asks; `main` untouched).
+Fairoz calls the session that wrote this "a perfect session": the new one must work **exactly the same**. Nothing may be
+missed, lost, deleted or overwritten. Read this whole file, then `CLAUDE.md` (repo root), `skills/storybeyond-puppetcast/SKILL.md`,
+and `dr-sheikh/last-heartbeat/season-1-100-episodes.md`.
 
-## Where everything stands
+- Repo `fairoz007/claude-video`, branch **`claude/modest-rubin-2zbcti`**: develop and push only here, no pull request unless asked, `main` untouched.
+- Commit messages end with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` and the `Claude-Session: <session link>` line.
+  Before each commit check the staged diff has no keys (`git diff --cached | grep -a -c "GOCSPX-\|AQ\.Ab\|sk_[a-z0-9]\{20\}"` must be 0,
+  apart from this file and `tools/run/run.sh`, which only contain that search pattern).
 
-- **Season 1 = 100 episodes.** All 100 scripts and all 100 drawn films are done and committed
-  (`dr-sheikh/last-heartbeat/episodes/epNNN-*.md` + `epNNN/film/`). Story source: `dr-sheikh/last-heartbeat/season-1-100-episodes.md`.
-- **Finished videos: Episodes 1–38** (long 16:9 video + 12 vertical Shorts each), all in Google Drive, logged in `dr-sheikh/PROGRESS.md`.
-  Episode 39: the long video is in its Drive folder; its 12 Shorts were not cut when the old session was stopped, so the new session
-  renders only them (`SHORTSONLY="39"`). The next episode is always the first one without a row in `PROGRESS.md`.
-- Episodes 1–16: ElevenLabs voices. **Episodes 17+: Kokoro voices** (free, offline), approved by Fairoz 2026-12-25:
-  narrator `bm_george` (Narrator One), Sheikh `am_michael`, Layan `af_bella`, Salim `bm_fable`; the full cast is in `dr-sheikh/tools/kokoro_ep.py`.
-  "Sheikh" is spoken with the Arabic kh (phoneme fix `ʃˈeɪk -> ʃˈeɪx` in `kokoro_voice.py`); Fairoz approved it.
-- Episode length with Kokoro is about 8–10 minutes (a little under the 10–15 asked; Fairoz has not asked to change it).
+## 1. Where every episode stands (stopped on Fairoz's order at 10:30 UTC)
 
-## Google Drive
+| Episodes | State |
+|---|---|
+| 1–38 | Finished: long 16:9 video + 12 vertical Shorts each, in Google Drive, logged in `dr-sheikh/PROGRESS.md`. 1–16 ElevenLabs voices, 17–38 Kokoro voices. |
+| 39 "The Folded Palms" | Voiced (Kokoro). **Long video finished (8:19, flash check clean) and uploaded to Drive** "Episode 39 - …" with `titles-ep039.md`. **Shorts not made yet** (the vertical render was stopped; its pieces were on the old machine and are gone). Not in PROGRESS.md yet. |
+| 40 "Sixty Lamps" | Voiced (Kokoro), prepared (sound mix made) on the old machine only; the voice track (`epNNN/voice.flac`, `timeline.json`) is committed if present. |
+| 41–100 | Script and film drawn and committed; not voiced. |
 
-- Folder **Dr. Sheikh** (https://drive.google.com/drive/folders/1bHgaaz3_RphSAXZLkyf-4vbuLeMU_NKa), one folder per episode "Episode N - Title" with `Shorts/`.
-- **Dr. Sheikh / Pending upload** = everything not yet on YouTube:
-  `Long videos/`, `Shorts/` (named "Ep NN - short-KK-....mp4"), `Upload info (titles, descriptions, tags, thumbnail prompts)/`
-  (one `upload-info-epNNN.txt` per episode), and `characters-for-gemini.jpg`.
-  At handover it held: Episode 38 (long + Shorts), and the Shorts not yet uploaded for Episodes 11–17 (see the JSON below) and 18–38.
-- What is on YouTube is kept in `dr-sheikh/notes/youtube-uploaded-2026-12-27.json`
-  (long videos 1–37 uploaded; Shorts: all of 1–10, part of 11–17). Update it after reading the channel, then run
-  `cd dr-sheikh/tools && python3 drive_unpend.py ../notes/youtube-uploaded-2026-12-27.json` (moves uploaded files back to their episode folder)
-  and `python3 drive_pending.py move ../notes/youtube-uploaded-2026-12-27.json` (moves new not-uploaded files in). Nothing is ever deleted.
-- Drive sign-in: `~/.config/story-beyond/drive_client.json` + `drive_token.json` (scope drive.file). **They are not in the repo**:
-  a new container needs Fairoz to sign in again with `python3 dr-sheikh/tools/drive_push.py url` then `code "<address>"`.
-- YouTube channel **The Masked Sheikh** is readable through the Windsor.ai connector (youtube account `274413`; fields video_title,
-  privacy_status, published_at). Its daily quota can run out; it resets at midnight Pacific.
+All 100 scripts (`dr-sheikh/last-heartbeat/episodes/epNNN-<slug>.md`) and films (`epNNN/film/*.tsx`, `project.json`, `sounds.txt`) are in git.
+Text for every episode: `dr-sheikh/last-heartbeat/publish/titles-epNNN.md`, `text-epNNN.json`, `upload-info-epNNN.txt` (1–40 made so far).
 
-## How to resume production (Episode 40 onwards, or 39)
+**Resume:** Episode 39 Shorts only (render the vertical film, cut Shorts, deliver), then Episode 40, 41 … 100 (section 5).
 
-1. One-time set-up in the new container:
-   - Kokoro: `python3 -m venv $S/kok/v && $S/kok/v/bin/pip install kokoro-onnx soundfile pocketsphinx`, then download into `$S/kok/`
-     (huggingface.co is blocked; GitHub works):
-     `https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx` and `.../voices-v1.0.bin`.
-   - PuppetCast render kit at `~/.puppetcast/` (see the skill's set-up steps); Drive sign-in as above.
-   - `export S=$HOME/drsheikh-work; mkdir -p $S`
-   - Write `$S/env` with `export S=...`, `export TRAILER="<this session's Co-Authored-By and Claude-Session lines>"` and, only if a long video is
-     already in Drive without its Shorts, `export SHORTSONLY="39"`; run `. $S/env` before every run.
-2. Run: `bash dr-sheikh/tools/run/run.sh 40 100 >> $S/run.log 2>&1` (as a background task; it stops after 2 hours, then start it
-   again from the next episode not done – finished pieces are kept). Per episode it: voices with Kokoro (`kokoro_ep.py`) → `prep_ep.sh`
-   (film, timing, sound list, music, mix; READY only if `out/mix.wav` exists) → `finish_ep.sh` (render long + vertical, cut 12 Shorts,
-   flash and still checks) → `titles.py` → `drive_push.py push N` → `drive_pending.py move` → PROGRESS row → commit/push.
-   It voices the next episode while the current one renders. Stop with `touch $S/stop-run`.
-3. After each delivered episode: `bash dr-sheikh/tools/run/chk.sh NNN long` and `... shorts`, look at `$S/chkNNN/long.jpg` and `shorts.jpg`,
-   run `flicker.py` on the long video and every Short. A flash value above 12 that is a **one-frame dropout** (people or background vanish
-   for one frame) is a render glitch: fix with ffmpeg `freezeframes` (two inputs, `-filter_complex`) into `...-fixed.mp4`, check, upload with
-   `drive_push.py push N`, and tell Fairoz which files are "-fixed". Moustache shakes, dust and sand are not glitches.
-4. Disk: under 8 GB free, run `python3 dr-sheikh/tools/drive_clean.py <episodes>` (removes local copies only when Drive, including
-   Pending upload, has the same name, size and MD5; Fairoz approved this).
+## 2. Story, characters, look
 
-Since 2026-12-27 `run.sh` uses a voice already saved in `epNNN/voice.flac`, gives no PROGRESS row until Drive has the files, and keeps rendering
-without a Drive sign-in (`run.sh deliver` sends what waits). `drive_push.py` refuses a sign-in that cannot see the real Dr. Sheikh folder.
-Do not edit `run.sh` while it runs.
+- Story source (only one): `dr-sheikh/last-heartbeat/season-1-100-episodes.md` (100 briefs, characters, gifts, fights, rules, Episode 1 model script).
+  Season 2 only after Fairoz reviews Season 1, after a 10-day break.
+- **Approved designs** (`dr-sheikh/last-heartbeat/designs/APPROVED.md`): Dr. Sheikh **mask C** (pale palm leaf, blue shell chevrons) in
+  `1-dr-sheikh-masks.png`; Salim, Maysa, Noura, the Echo, Simsim as in `2-cast-a.png`, `3-cast-b.png`; Layan **option C** (curly little fighter) in
+  `4-layan-options.png`. Drawing code: `designs/design.js`, `layan.js`. Character sheet for thumbnails: `dr-sheikh/last-heartbeat/publish/characters-for-gemini.jpg`.
+  (`dr-sheikh/characters/*.png` are older, not used.)
+- Film kit (all characters, places, props, scene system): `dr-sheikh/kit/film/*.tsx`, `lhdesign.js`; sound effects made in code in `dr-sheikh/kit/sfx/`
+  (`tools/sfx_extra.py` makes boom/stone/crack).
+- Style: `skills/storybeyond-puppetcast` only (Remotion + React SVG, 30 fps, 2D living people with weight, new shot every 2–4 s, one-word pop subtitles,
+  free music/effects made in code, flash and still gates). Long 16:9 and 12 Shorts 9:16 from the same film. Retired styles must not come back.
+- Story rules: never strings/rods/hands from above/puppet stage/wooden joints/toy jokes; no Marvel or other film material; Dr. Sheikh: no metal
+  armour, metal mask, green cloak, spells, scarred face; no Judgement Day, prophets, angels, jinn, prayer, scripture, mosques, boiling seas,
+  falling stars, moving mountains, split moon, sun rising in the west; enemies are sand, sand soldiers have no faces; no blood, gore or deaths;
+  Layan (12) never injured; the Echo never harms a child and never lies; lamp count at the end = 100 − episode number.
 
-Known fixes already in: sound effects boom/stone/crack exist (`dr-sheikh/kit/sfx/`); all sound cues 30–100 point at words in their lines;
-renderer retries a piece with a flash (`TRIES=3`); Episode 19 horn fixed.
+## 3. Voices
 
-## Upload help for Fairoz
+- **Kokoro** (free, offline) for Episode 17 onwards, approved by Fairoz 2026-12-25 ("This is perfect, use this"). Model `kokoro-v1.0.onnx` +
+  `voices-v1.0.bin` from `https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/` (huggingface.co is blocked).
+  Python venv with `kokoro-onnx==0.6.1 onnxruntime soundfile pocketsphinx`.
+- Cast (`dr-sheikh/tools/kokoro_ep.py`, `OWN`): NARRATOR `bm_george` 0.92 (= "Narrator One", Fairoz's pick), SHEIKH `am_michael` 0.9 (mask echo effect),
+  DOCTOR `am_michael` 1.0, LAYAN `af_bella` 1.06, SALIM `bm_fable` 1.06, ECHO `af_sky` 0.86 (sky effect), TAX `am_echo` 0.9, CROWN `bm_daniel` 0.8,
+  BOY `af_jessica` 1.08, SAIF `af_nicole` 0.92; everyone else mapped from their ElevenLabs voice in `voices.json` via `MAP`.
+- Pronunciation fixes (`kokoro_voice.py`, `FIX`): **Sheikh with the Arabic kh** (`ʃˈeɪk → ʃˈeɪx`; Fairoz insisted "Dr. Sheikh, properly"),
+  Layan `ləjˈɑːn`, Salim `sɑːlˈiːm`, Fadil `fˈɑːdɪl`. Word timings by pocketsphinx alignment.
+- ElevenLabs (Episodes 1–16; Bill narrator, Brian Sheikh, Lulu Layan, Harry Salim): credits used up. Never switch between free accounts to get
+  past limits. Do not use Gemini voices ("I need like 11 labs only", then Kokoro).
 
-- `dr-sheikh/notes/prompt-chrome-thumbnails-and-schedule.md` and the shorter prompt (last given in chat) for **Claude in Chrome**:
-  finds every video whose title is still a file name, makes thumbnails in Gemini from `upload-info-epNNN.txt`, sets title/description/tags,
-  and schedules: Episode N on 8 Jan 2027 + (N − 16) days, Shorts the same day, Short K at episode time + K hours.
-- `dr-sheikh/notes/youtube-studio-advice-2026-12-25.md`, `prompt-improve-titles-and-tags.md`.
-- Malayalam edition (separate project, other chat): `dr-sheikh/notes/malayalam-series-full-prompt.md`,
-  starter zip `output/dr-sheikh/dr-sheikh-malayalam-starter-small.zip` (not in git).
+## 4. Google Drive (only moves, never delete)
 
-## Open questions for Fairoz
+- Folder **Dr. Sheikh**: https://drive.google.com/drive/folders/1bHgaaz3_RphSAXZLkyf-4vbuLeMU_NKa
+  - `Episode N - <Title>/` with the long video `dr-sheikh-episode-N-<slug>.mp4` (or `…-fixed.mp4`), `titles-epNNN.md`, and `Shorts/short-KK-<slug>.mp4`.
+  - **`Pending upload/`** = everything not yet on YouTube: `Long videos/`, `Shorts/` (renamed `Ep NN - short-KK-<slug>.mp4`),
+    `Upload info (titles, descriptions, tags, thumbnail prompts)/upload-info-epNNN.txt`, and `characters-for-gemini.jpg`.
+- On YouTube (from the channel, recorded in `dr-sheikh/notes/youtube-uploaded-2026-12-27.json`): long videos 1–37; all Shorts of 1–10;
+  part of 11–17 (numbers in the JSON). Pending upload at handover: Episode 38 (long + Shorts), the other Shorts of 11–17, all Shorts of 18–37.
+  Episode 39's long video is in its episode folder, **not yet moved** into Pending upload (run `drive_pending.py move` once Drive sign-in works).
+- Tools (`dr-sheikh/tools/`): `drive_push.py push N` (upload an episode; skips files already there), `drive_pending.py plan|move <json>`
+  (move not-uploaded files into Pending upload; skips originals whose -fixed copy is there), `drive_unpend.py <json>` (move uploaded files back),
+  `drive_clean.py <episodes>` (remove local copies only when Drive has same name, size and MD5; Fairoz approved). Sign-in files
+  `~/.config/story-beyond/drive_client.json` + `drive_token.json` are **not in git**: a new machine needs Fairoz to sign in again
+  (`python3 dr-sheikh/tools/drive_push.py url`, he opens the link and pastes the localhost address back, then `… code "<address>"`). Never ask for secrets in chat.
+- YouTube channel **The Masked Sheikh** is readable via the Windsor.ai connector (youtube account `274413`; fields `video_title`,
+  `privacy_status`, `published_at`; daily quota resets at midnight Pacific). Fairoz also pastes his YouTube Studio list sometimes.
 
-- Episodes 27 and 28: please upload the "-fixed" files (the originals had one-frame glitches). Both "-fixed" long videos are uploaded already.
-- Music: only Episodes 1–4 have the made-in-code score mixed in; 5 onwards have wind and effects only (`project.json` has no `music`). Kept the same; add it?
-- Episode length (8–10 min with Kokoro): keep, or slow the voices for 10+ minutes?
-- Episodes 7–10: the leftover Shorts were matched by number; Fairoz may want to check them.
+## 5. How to resume production
 
-## Never do
+1. Set-up on the new machine: PuppetCast kit (`bash skills/storybeyond-puppetcast/scripts/setup.sh`), Kokoro venv + model in `$S/kok/`,
+   Drive sign-in. `export S=$HOME/drsheikh-work; mkdir -p $S`.
+2. **Episode 39 Shorts**: `cd output/pc/dr-sheikh-ep039-the-folded-palms` must exist; if not, recreate it: voice with
+   `$S/kok/v/bin/python dr-sheikh/tools/kokoro_ep.py $S/kok dr-sheikh/last-heartbeat/episodes/ep039-the-folded-palms.md` (from `dr-sheikh/tools`),
+   then `bash dr-sheikh/tools/prep_ep.sh 039 the-folded-palms`. Then `bash dr-sheikh/tools/finish_ep.sh 039 the-folded-palms`
+   (it skips the long video if `output/dr-sheikh/ep039/…mp4` exists; otherwise it renders it again, which is fine), check, `titles.py 039`,
+   `drive_push.py push 39`, `drive_pending.py move …json`, PROGRESS row, commit.
+3. Then the loop: `bash dr-sheikh/tools/run/run.sh 40 100 >> $S/run.log 2>&1` as a background task (2-hour limit: restart from the next
+   episode not done; finished pieces are kept; before restarting remove READY of an episode whose `out/mix.wav` is missing). Per episode:
+   Kokoro voice → `prep_ep.sh` (film, timing, sound list, music, mix) → `finish_ep.sh` (render long + vertical, 12 Shorts, flash/still checks)
+   → `titles.py` → `drive_push.py` → `drive_pending.py move` → PROGRESS row → commit/push. It voices the next episode while rendering.
+   Stop: `touch $S/stop-run`. Machine: 4 cores, max 2 render workers.
+   **`run.sh` since 2026-12-27 (second session):** write `$S/env` with `export S=…`, `export TRAILER="<this session's Co-Authored-By and Claude-Session
+   lines>"` and `export SHORTSONLY="39"` (episodes whose long video is already in Drive), and run `. $S/env` before every run; then
+   `run.sh 39 100` does step 2 by itself. A voice saved in `epNNN/voice.flac` is used again. A PROGRESS row is written only when Drive has the files;
+   without a Drive sign-in it keeps rendering and `run.sh deliver` sends what waits. `drive_push.py` refuses a sign-in that cannot see the real
+   Dr. Sheikh folder. Do not edit `run.sh` while it runs.
+4. After every delivered episode: `bash dr-sheikh/tools/run/chk.sh NNN long` and `… shorts`, look at the contact sheets, run `flicker.py`
+   on the long video and every Short. Flash value above 12 that is a **one-frame dropout** (people/background vanish for one frame) =
+   render glitch → ffmpeg `freezeframes` (two inputs, `-filter_complex`) into `…-fixed.mp4`, check, `drive_push.py push N`, tell Fairoz
+   which files are "-fixed". Moustache shakes, dust, sand, fire are not glitches. Renderer already retries flashing pieces (`TRIES=3`).
+5. Disk under 8 GB free → `drive_clean.py` on delivered episodes.
+6. Report to Fairoz in short, plain lines after each episode (length, checks, Drive). Check in every ~45 minutes while a run is going.
 
-- Never upload to YouTube or change videos there yourself (Fairoz uploads; prompts are for Claude in Chrome). Never delete a finished video
-  or any Drive file (only move). Never add/rotate keys or commit a key (check staged diffs for `GOCSPX-`, `AQ.Ab`, `sk_...`).
-  Never put the user's email or personal data in outside requests.
-- Never bring back retired styles; video style is `skills/storybeyond-puppetcast` only.
-- Story rules: no strings/rods/puppet stage, no blood/deaths, sand soldiers have no faces, Layan never injured, no religious content,
-  no Judgement Day signs; lamp count at end = 100 − episode number. Season 2 only after Fairoz reviews Season 1.
-- ElevenLabs: do not switch between free accounts to get past limits. Do not use Gemini voices.
-- Commits end with the Co-Authored-By and Claude-Session lines; push only to `claude/modest-rubin-2zbcti`.
+## 6. Upload text and schedule
+
+- `upload-info-epNNN.txt` (made by `tools/upload_info.py N`): hook-first title (`<first hook sentence> | Dr. Sheikh Ep N`), old-style title,
+  description with timeline + "New episode every day" + `#DrSheikh #TheLastHeartbeat #animation`, tags (10 base + main characters + episode
+  name), pinned comment question, Gemini thumbnail prompt (scene, 3 main characters with looks, 2–4 word title text, "EP N"),
+  and the 12 Shorts titles with description/tags/pinned comment.
+- Schedule rule used by Fairoz: one episode per day, Episode N on **8 Jan 2027 + (N − 16) days** (Episode 16 = 8 Jan, 17 = 9 Jan …),
+  same time of day as Episode 16; its Shorts the same day, Short K at episode time + K hours.
+- Claude in Chrome prompts Fairoz uses: `dr-sheikh/notes/prompt-chrome-schedule-short.md` (the one he wanted: every upload whose title
+  is still a file name → Gemini thumbnail, title, description, tags, schedule) and the long version `prompt-chrome-thumbnails-and-schedule.md`.
+- YouTube advice he saved: `notes/youtube-studio-advice-2026-12-25.md`; title/tag prompt: `notes/prompt-improve-titles-and-tags.md`.
+- Malayalam edition (separate project): `notes/malayalam-series-full-prompt.md`; starter zip was built from these files.
+
+## 7. Fairoz's rules and preferences
+
+- Work non-stop until the 100 episodes are done or he says stop; tell him when finished. Short, simple wording; when silent for long, say in a
+  few words what you're doing. He often writes by voice (typos, misheard words): read for meaning.
+- Never upload to YouTube yourself; give him Chrome prompts instead. Never delete a finished video or any Drive file; move only.
+- Never add/rotate keys, never commit a key, never ask for secrets in chat (use the secure credential form); his email/personal data never
+  goes to outside services. Check staged diffs for keys before every commit.
+- Each episode: long video + 10–12 Shorts (he gets 12) + titles/description/timeline/tags/thumbnail prompt file.
+- Approval questions go in their own final paragraph, naming action and target.
+
+## 8. Open questions for Fairoz
+
+- Episodes 27 and 28: the "-fixed" files are the right ones (originals had one-frame glitches); the -fixed long videos are already uploaded.
+- Episode length with Kokoro is 8–10 min (he asked 10–15): keep, or slow the voices?
+- Episodes 7–10 leftover Shorts were matched by number; he may want to check them.
+- Music: only Episodes 1–4 have the made-in-code score mixed in; from 5 on only wind and effects (`project.json` has no `music`). Kept the same; add it?
+- Drive sign-in is needed on the new machine before uploads can continue.
