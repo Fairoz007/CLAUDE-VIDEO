@@ -16,7 +16,8 @@ const scale = +(process.argv[2] || 1), id = process.argv[3] || (cfg.format === '
 const dir = `out/seg-${id}-${scale}x`; mkdirSync(dir, { recursive: true });
 const pad = (n) => String(n).padStart(5, '0');
 const PY = process.env.PY || path.resolve('../py');
-const flashes = (f) => +execFileSync(PY, ['../flicker.py', f]).toString().split('\n')[0].split(',')[1].trim().split(' ')[0];
+const report = (f) => execFileSync(PY, ['../flicker.py', f]).toString();
+const flashes = (r) => +r.split('\n')[0].split(',')[1].trim().split(' ')[0];
 const segs = []; for (let s = 0; s < total; s += SEG) segs.push([s, Math.min(s + SEG, total) - 1]);
 
 if (!process.env.RESUME && !process.env.ONLY) rmSync(dir, { recursive: true, force: true });
@@ -31,14 +32,15 @@ for (const [s, e] of segs) {
   if (only !== null && s !== only) continue;
   const f = `${dir}/s${pad(s)}-${pad(e)}.mp4`, mark = f.replace('.mp4', '.flashes');
   if (existsSync(f) && existsSync(mark)) continue;
-  let best = Infinity;
+  let best = Infinity, last = '';
   for (let t = 0; t < +(process.env.TRIES || 3) && best > 0; t++) {
     const tmp = f.replace('.mp4', '.try.mp4');
     await renderMedia({ composition, serveUrl, codec: 'h264', outputLocation: tmp, frameRange: [s, e], scale, crf: scale === 1 ? 12 : 16,
       x264Preset: scale === 1 ? 'slow' : undefined, muted: true, concurrency: conc, logLevel: 'error', overwrite: true, ...bx });
-    const n = flashes(tmp);
+    const rep = report(tmp), n = flashes(rep), same = rep === last; last = rep;
     console.log(`frames ${s}-${e} try ${t + 1}: ${n} flashes`);
     if (n < best) { best = n; renameSync(tmp, f); } else rmSync(tmp);
+    if (same) break;   // the very same flashes twice: it is in the drawing, not a browser glitch; a third try would be the same
   }
   writeFileSync(mark, String(best));
 }
