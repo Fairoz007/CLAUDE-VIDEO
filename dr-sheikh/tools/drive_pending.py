@@ -36,7 +36,8 @@ for f in ls(top):
         sh = ls(s['id']); fx = {x['name'].replace('-fixed', '') for x in sh if '-fixed' in x['name']}
         for x in sorted(sh, key=lambda x: x['name']):
             if '-fixed' not in x['name'] and x['name'] in fx: continue          # the fixed copy goes instead
-            if any(t.lower() in x['name'].replace('-', ' ').lower() for t in done_sh.get(n, [])): continue
+            m2 = re.match(r'short-(\d+)', x['name'])
+            if m2 and int(m2[1]) in done_sh.get(n, []): continue
             print('SHORT', n, x['name']); nS += 1; todo.add(n) if MODE == 'move' else None
             if MODE == 'move': move(x['id'], s['id'], SH, f"Ep {n:02d} - {x['name']}")
 if MODE == 'move' and todo:
