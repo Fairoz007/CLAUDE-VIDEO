@@ -8,8 +8,8 @@ Branch: **`claude/modest-rubin-2zbcti`** (develop and push only here; no pull re
 - **Season 1 = 100 episodes.** All 100 scripts and all 100 drawn films are done and committed
   (`dr-sheikh/last-heartbeat/episodes/epNNN-*.md` + `epNNN/film/`). Story source: `dr-sheikh/last-heartbeat/season-1-100-episodes.md`.
 - **Finished videos: Episodes 1–38** (long 16:9 video + 12 vertical Shorts each), all in Google Drive, logged in `dr-sheikh/PROGRESS.md`.
-  Episode 39 was rendering when this was written; the run stops by itself after Episode 39 (`$S/stop-run`). Check `PROGRESS.md`:
-  if S1E39 is there, start from Episode 40, otherwise from 39.
+  Episode 39: the long video is in its Drive folder; its 12 Shorts were not cut when the old session was stopped, so the new session
+  renders only them (`SHORTSONLY="39"`). The next episode is always the first one without a row in `PROGRESS.md`.
 - Episodes 1–16: ElevenLabs voices. **Episodes 17+: Kokoro voices** (free, offline), approved by Fairoz 2026-12-25:
   narrator `bm_george` (Narrator One), Sheikh `am_michael`, Layan `af_bella`, Salim `bm_fable`; the full cast is in `dr-sheikh/tools/kokoro_ep.py`.
   "Sheikh" is spoken with the Arabic kh (phoneme fix `ʃˈeɪk -> ʃˈeɪx` in `kokoro_voice.py`); Fairoz approved it.
@@ -39,6 +39,8 @@ Branch: **`claude/modest-rubin-2zbcti`** (develop and push only here; no pull re
      `https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx` and `.../voices-v1.0.bin`.
    - PuppetCast render kit at `~/.puppetcast/` (see the skill's set-up steps); Drive sign-in as above.
    - `export S=$HOME/drsheikh-work; mkdir -p $S`
+   - Write `$S/env` with `export S=...`, `export TRAILER="<this session's Co-Authored-By and Claude-Session lines>"` and, only if a long video is
+     already in Drive without its Shorts, `export SHORTSONLY="39"`; run `. $S/env` before every run.
 2. Run: `bash dr-sheikh/tools/run/run.sh 40 100 >> $S/run.log 2>&1` (as a background task; it stops after 2 hours, then start it
    again from the next episode not done – finished pieces are kept). Per episode it: voices with Kokoro (`kokoro_ep.py`) → `prep_ep.sh`
    (film, timing, sound list, music, mix; READY only if `out/mix.wav` exists) → `finish_ep.sh` (render long + vertical, cut 12 Shorts,
@@ -50,6 +52,10 @@ Branch: **`claude/modest-rubin-2zbcti`** (develop and push only here; no pull re
    `drive_push.py push N`, and tell Fairoz which files are "-fixed". Moustache shakes, dust and sand are not glitches.
 4. Disk: under 8 GB free, run `python3 dr-sheikh/tools/drive_clean.py <episodes>` (removes local copies only when Drive, including
    Pending upload, has the same name, size and MD5; Fairoz approved this).
+
+Since 2026-12-27 `run.sh` uses a voice already saved in `epNNN/voice.flac`, gives no PROGRESS row until Drive has the files, and keeps rendering
+without a Drive sign-in (`run.sh deliver` sends what waits). `drive_push.py` refuses a sign-in that cannot see the real Dr. Sheikh folder.
+Do not edit `run.sh` while it runs.
 
 Known fixes already in: sound effects boom/stone/crack exist (`dr-sheikh/kit/sfx/`); all sound cues 30–100 point at words in their lines;
 renderer retries a piece with a flash (`TRIES=3`); Episode 19 horn fixed.
@@ -66,6 +72,7 @@ renderer retries a piece with a flash (`TRIES=3`); Episode 19 horn fixed.
 ## Open questions for Fairoz
 
 - Episodes 27 and 28: please upload the "-fixed" files (the originals had one-frame glitches). Both "-fixed" long videos are uploaded already.
+- Music: only Episodes 1–4 have the made-in-code score mixed in; 5 onwards have wind and effects only (`project.json` has no `music`). Kept the same; add it?
 - Episode length (8–10 min with Kokoro): keep, or slow the voices for 10+ minutes?
 - Episodes 7–10: the leftover Shorts were matched by number; Fairoz may want to check them.
 

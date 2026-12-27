@@ -6,6 +6,7 @@ files already there with the same size are skipped; nothing in Drive is ever del
 import json, os, pathlib, re, subprocess, sys, time, requests
 from concurrent.futures import ThreadPoolExecutor
 R = pathlib.Path(__file__).resolve().parents[2]; A = R / 'tools/drive_auth.py'; API = 'https://www.googleapis.com/drive/v3/files'; tok = [None, 0]
+TOP = '1bHgaaz3_RphSAXZLkyf-4vbuLeMU_NKa'          # the one Dr. Sheikh folder; never make a second one
 def auth(*a):
     src = A.read_text().replace('auth/drive"', 'auth/drive.file"'); src = re.sub(r', login_hint="[^"]*"', '', src)
     return subprocess.run([sys.executable, '-c', src, *a], text=True, capture_output=True)
@@ -33,7 +34,8 @@ def put(p, parent):
         if any(int(x.get('size', -1)) == size for x in find(p.name, parent)): return f'sent  {p.name}'
     return f'FAILED  {p.name}  {r.status_code}'
 def push(eps):
-    top = folder('Dr. Sheikh'); jobs = []
+    top = next((x['id'] for x in find('Dr. Sheikh', 'root') if x['id'] == TOP), None); jobs = []
+    if not top: sys.exit('FAILED: this Drive sign-in cannot see the real "Dr. Sheikh" folder (wrong account or wrong app file); nothing sent')
     for n in eps:
         d = R / f'output/dr-sheikh/ep{n:03d}'; md = next((R / 'dr-sheikh/last-heartbeat/episodes').glob(f'ep{n:03d}-*.md'))
         title = md.read_text().split('\n')[0].split(': ')[-1]; e = folder(f'Episode {n} - {title}', top); s = folder('Shorts', e)
