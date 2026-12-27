@@ -26,6 +26,6 @@ for x in $(seq $1 $2); do n=$(printf %03d $x); [ -f $S/stop-run ] && exit; s=$(s
   prep $n || { echo "PREP FAILED $n"; exit 1; }
   until [ $(df --output=avail -B1G . | tail -1) -ge 6 ]; do echo "waiting for disk space $(date -u +%H:%M)" > $S/disk-low; sleep 120; [ -f $S/stop-run ] && exit; done; rm -f $S/disk-low
   [ $x -lt $2 ] && (prep $(printf %03d $((x+1))) > $S/nextprep.log 2>&1 &)
-  only=$(echo " $SHORTSONLY " | grep -c " $x "); SKIPLONG=$only bash dr-sheikh/tools/finish_ep.sh $n $s > $S/r$n.log 2>&1; { [ $only = 1 ] || ls output/dr-sheikh/ep$n/dr-sheikh-episode-*.mp4 >/dev/null 2>&1; } && [ $(ls output/dr-sheikh/ep$n/shorts/*.mp4 | wc -l) -ge 10 ] || { echo "RENDER FAILED $n"; tail -5 $S/r$n.log; exit 1; }
+  only=$(echo " $SHORTSONLY " | grep -c " $x "); SKIPLONG=$only bash dr-sheikh/tools/finish_ep.sh $n $s >> $S/r$n.log 2>&1; { [ $only = 1 ] || ls output/dr-sheikh/ep$n/dr-sheikh-episode-*.mp4 >/dev/null 2>&1; } && [ $(ls output/dr-sheikh/ep$n/shorts/*.mp4 | wc -l) -ge 10 ] || { echo "RENDER FAILED $n"; tail -5 $S/r$n.log; exit 1; }
   touch $S/done$n; wait; waiting
 done; echo ALL DONE
