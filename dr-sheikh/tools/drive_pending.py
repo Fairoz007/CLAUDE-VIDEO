@@ -20,6 +20,9 @@ def move(fid, src, dst, name=None):
 top = P.find('Dr. Sheikh', 'root')[0]['id']
 if MODE == 'move': pend = P.folder('Pending upload', top); LV = P.folder('Long videos', pend); SH = P.folder('Shorts', pend); INFO = P.folder('Upload info (titles, descriptions, tags, thumbnail prompts)', pend); print(P.put(P.R / 'dr-sheikh/last-heartbeat/publish/characters-for-gemini.jpg', pend))
 import subprocess; todo = set()
+_pe = P.find('Pending upload', top); have = set()
+for _sub in (_pe and ls(_pe[0]['id']) or []): have |= {x['name'] for x in ls(_sub['id'])} if _sub['name'] in ('Long videos', 'Shorts') else set()
+fix = lambda name: name[:-4] + '-fixed.mp4'
 done_long = set(up.get('long', [])); shorts_all = set(up.get('shorts_all', [])); done_sh = {int(k): v for k, v in up.get('shorts', {}).items()}
 nL = nS = 0
 for f in ls(top):
@@ -28,14 +31,14 @@ for f in ls(top):
     n = int(m[1]); files = ls(f['id'])
     if n not in done_long:
         vids = [x for x in files if x['name'].endswith('.mp4')]; fixed = [x for x in vids if '-fixed' in x['name']]
-        for x in (fixed or vids)[:1]:
+        for x in [v for v in (fixed or vids)[:1] if fix(v['name']) not in have]:
             print('LONG ', n, x['name']); nL += 1; todo.add(n) if MODE == 'move' else None
             if MODE == 'move': move(x['id'], f['id'], LV)
     s = next((x for x in files if x['name'] == 'Shorts'), None)
     if s and n not in shorts_all:
         sh = ls(s['id']); fx = {x['name'].replace('-fixed', '') for x in sh if '-fixed' in x['name']}
         for x in sorted(sh, key=lambda x: x['name']):
-            if '-fixed' not in x['name'] and x['name'] in fx: continue          # the fixed copy goes instead
+            if '-fixed' not in x['name'] and (x['name'] in fx or f"Ep {n:02d} - {fix(x['name'])}" in have): continue          # the fixed copy goes instead
             m2 = re.match(r'short-(\d+)', x['name'])
             if m2 and int(m2[1]) in done_sh.get(n, []): continue
             print('SHORT', n, x['name']); nS += 1; todo.add(n) if MODE == 'move' else None
