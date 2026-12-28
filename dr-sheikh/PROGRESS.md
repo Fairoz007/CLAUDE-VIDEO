@@ -49,3 +49,4 @@
 | S1E43 | last-heartbeat/episodes/ep043 | The Kind Boy (8:10) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
 | S1E44 | last-heartbeat/episodes/ep044 | Fadil's Fight (7:59) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
 | S1E45 | last-heartbeat/episodes/ep045 | The Glass Twin (8:12) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
+| S1E46 | last-heartbeat/episodes/ep046 | The Perfect Mistake (8:11) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
