@@ -51,3 +51,4 @@
 | S1E45 | last-heartbeat/episodes/ep045 | The Glass Twin (8:12) + 12 vertical Shorts, Kokoro voices | 2026-12-27 |
 | S1E46 | last-heartbeat/episodes/ep046 | The Perfect Mistake (8:11) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
 | S1E47 | last-heartbeat/episodes/ep047 | The Final (8:06) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
+| S1E48 | last-heartbeat/episodes/ep048 | It Has Every Power (8:13) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
