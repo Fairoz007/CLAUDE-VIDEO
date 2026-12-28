@@ -63,3 +63,4 @@
 | S1E57 | last-heartbeat/episodes/ep057 | The Night of the Jar, Part 1 (7:53) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
 | S1E58 | last-heartbeat/episodes/ep058 | The Night of the Jar, Part 2 (7:45) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
 | S1E59 | last-heartbeat/episodes/ep059 | The Night of the Jar, Part 3 (7:38) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
+| S1E60 | last-heartbeat/episodes/ep060 | Forty Lamps (8:42) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
