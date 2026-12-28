@@ -58,3 +58,4 @@
 | S1E52 | last-heartbeat/episodes/ep052 | The Watchers (8:02) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
 | S1E53 | last-heartbeat/episodes/ep053 | The Tax Collector (7:55) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
 | S1E54 | last-heartbeat/episodes/ep054 | The Debt (8:01) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
+| S1E55 | last-heartbeat/episodes/ep055 | The Captain's Secret (7:51) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
