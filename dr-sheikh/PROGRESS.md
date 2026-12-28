@@ -57,3 +57,4 @@
 | S1E51 | last-heartbeat/episodes/ep051 | Clay and Wax (8:04) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
 | S1E52 | last-heartbeat/episodes/ep052 | The Watchers (8:02) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
 | S1E53 | last-heartbeat/episodes/ep053 | The Tax Collector (7:55) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
+| S1E54 | last-heartbeat/episodes/ep054 | The Debt (8:01) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
