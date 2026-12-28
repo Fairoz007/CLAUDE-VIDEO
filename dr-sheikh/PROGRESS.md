@@ -60,3 +60,4 @@
 | S1E54 | last-heartbeat/episodes/ep054 | The Debt (8:01) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
 | S1E55 | last-heartbeat/episodes/ep055 | The Captain's Secret (7:51) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
 | S1E56 | last-heartbeat/episodes/ep056 | You Cannot Take a Gift (7:54) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
+| S1E57 | last-heartbeat/episodes/ep057 | The Night of the Jar, Part 1 (7:53) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
