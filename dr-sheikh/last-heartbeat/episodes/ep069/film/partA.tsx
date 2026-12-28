@@ -12,7 +12,7 @@ import { HMa, Msp } from './lakekit';
 import { Sq } from './mapkit';
 import { DAY, Fountain, hat } from './marketkit';
 import { EVEN, Guard, Yard } from './yardkit';
-import { gateP } from './votekit';
+import { gateP } from './ballotkit';
 import { Desert } from './ironkit';
 import { GOLD } from './dunekit';
 import { spoonW } from './robkit';

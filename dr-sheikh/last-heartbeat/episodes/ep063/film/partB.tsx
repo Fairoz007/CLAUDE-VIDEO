@@ -17,7 +17,7 @@ import { appleB } from './glasskit';
 import { waxSeal } from './epkit';
 import { cock } from './quietkit';
 import { Blu, Coat, Col, Crowd, Mk, burstS, coatD } from './greykit';
-import { Gry, boxB } from './votekit';
+import { Gry, boxB } from './ballotkit';
 import { OR, Sp, Team, TeamS, TX, eggO, featO, footO, rainC, spl } from './orangekit';
 import { Big, EV } from './partA';
 // @ts-ignore

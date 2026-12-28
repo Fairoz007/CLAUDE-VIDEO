@@ -11,7 +11,7 @@ import { Simsim } from './lhkit';
 import { basket } from './marketkit';
 import { FloorC } from './libkit';
 import { Crowd } from './greykit';
-import { boxB, stoneV } from './votekit';
+import { boxB, stoneV } from './ballotkit';
 import { Sp } from './orangekit';
 import { waxSeal } from './epkit';
 import { Dok, MapL, Sq, botl, mapT } from './mapkit';

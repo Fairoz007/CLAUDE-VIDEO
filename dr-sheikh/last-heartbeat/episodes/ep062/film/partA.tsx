@@ -21,7 +21,7 @@ import { Ld } from './yardL';
 import { DAY } from './marketkit';
 import { SkyL } from './lhkit';
 import { Blu, Col, Crowd, Mk, bskt, voteJ } from './greykit';
-import { Gry, NIT, boxB, gateP, stoneV, tableL } from './votekit';
+import { Gry, NIT, boxB, gateP, stoneV, tableL } from './ballotkit';
 // @ts-ignore
 import * as D from './lhdesign';
 const a = -0.12, seq = (p: number, q: number) => Array.from({ length: q - p + 1 }, (_, i) => p + i);

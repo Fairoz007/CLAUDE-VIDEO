@@ -15,7 +15,7 @@ import { stairs } from './rooftopkit';
 import { Titan } from './titankit';
 import { SkyL } from './lhkit';
 import { Blu, Crowd, Mk, voteJ } from './greykit';
-import { Gry, boxB, stoneV } from './votekit';
+import { Gry, boxB, stoneV } from './ballotkit';
 import { OR, Sp, Team, TeamS, TX, dyeJ, halfB, spl } from './orangekit';
 // @ts-ignore
 import * as D from './lhdesign';

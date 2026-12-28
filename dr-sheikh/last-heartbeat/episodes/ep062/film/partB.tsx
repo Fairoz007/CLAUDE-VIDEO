@@ -10,7 +10,7 @@ import { FloorC } from './libkit';
 import { Ld } from './yardL';
 import { EVEN } from './yardkit';
 import { Blu, Crowd, Mk, voteJ } from './greykit';
-import { dinner, CapT, Gate62, Gry, Push, Ram, boxB, pileV, stoneV } from './votekit';
+import { dinner, CapT, Gate62, Gry, Push, Ram, boxB, pileV, stoneV } from './ballotkit';
 // @ts-ignore
 import * as D from './lhdesign';
 const a = -0.12, seq = (p: number, q: number) => Array.from({ length: q - p + 1 }, (_, i) => p + i);

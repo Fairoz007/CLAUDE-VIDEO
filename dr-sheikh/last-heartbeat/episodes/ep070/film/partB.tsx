@@ -15,7 +15,7 @@ import { Msp, bis } from './lakekit';
 import { LampWall } from './friendkit';
 import { hornS } from './robkit';
 import { heapE } from './duelkit';
-import { gateP } from './votekit';
+import { gateP } from './ballotkit';
 import { Corr, HallB, feath, sandH } from './thronekit';
 import { Gd, KHall, Row, Staff, ledge } from './crownkit';
 import { say, wk } from './partA';
