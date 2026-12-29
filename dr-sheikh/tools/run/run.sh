@@ -9,7 +9,7 @@ slug(){ basename $(ls $E/ep$1-*.md) .md | sed "s/^ep$1-//"; }
 prep(){ ( flock 9; n=$1; s=$(slug $n); [ -f output/pc/dr-sheikh-ep$n-$s/READY ] && return; V=voice/dr-sheikh-ep$n-$s
   [ -s $V/voice.wav ] || { [ -s $E/ep$n/voice.flac ] && mkdir -p $V && cp $E/ep$n/timeline.json $V/ && ffmpeg -v error -y -i $E/ep$n/voice.flac -c:a pcm_s16le $V/voice.wav; }
   { [ -s $V/voice.wav ] && [ -s $V/timeline.json ]; } || (cd dr-sheikh/tools && $S/kok/v/bin/python kokoro_ep.py $S/kok ../last-heartbeat/episodes/ep$n-$s.md) || return 1
-  bash dr-sheikh/tools/prep_ep.sh $n $s > $S/prep$n.log 2>&1 && grep -aq "PREP DONE" $S/prep$n.log && { ! grep -a "error TS" $S/prep$n.log; } && [ -s output/pc/dr-sheikh-ep$n-$s/out/mix.wav ] && touch output/pc/dr-sheikh-ep$n-$s/READY ) 9>$S/prep$1.lock; }
+  bash dr-sheikh/tools/prep_ep.sh $n $s > $S/prep$n.log 2>&1 && grep -aq "PREP DONE" $S/prep$n.log && { ! grep -a "error TS\|DRAW ERROR" $S/prep$n.log; } && [ -s output/pc/dr-sheikh-ep$n-$s/out/mix.wav ] && touch output/pc/dr-sheikh-ep$n-$s/READY ) 9>$S/prep$1.lock; }
 deliver(){ n=$1; s=$(slug $n); N=$((10#$n)); O=output/dr-sheikh/ep$n; F=$(ls $O/dr-sheikh-episode-$N-*.mp4 2>/dev/null | head -1)
   [ -s ~/.config/story-beyond/drive_token.json ] || { echo "WAITING $n rendered, Drive sign-in missing"; return; }
   python3 dr-sheikh/tools/titles.py $n; python3 dr-sheikh/tools/drive_push.py push $N > $S/push$n.log 2>&1 && ! grep -q '^FAILED' $S/push$n.log || { echo "PUSH FAILED $n, will try again"; return; }; (cd dr-sheikh/tools && python3 drive_pending.py move ../notes/youtube-uploaded-2026-12-27.json) >> $S/push$n.log 2>&1

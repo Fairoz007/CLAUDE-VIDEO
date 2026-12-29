@@ -7,5 +7,6 @@ python3 tools/new_episode.py $E-$2.md --from $E | tail -3; python3 tools/fit_end
 mkdir -p $E/voice-takes; cp $V/timeline.json $E/; ffmpeg -v error -y -i $V/voice.wav $E/voice.flac
 for k in $(ls $V/gemini/*.ok 2>/dev/null); do b=$(basename $k .ok); [ -f $E/voice-takes/$b.flac ] || ffmpeg -v error -y -f s16le -ar 24000 -ac 1 -i ${k%.ok}.pcm $E/voice-takes/$b.flac; done
 rm -f $W/out/mix.wav $W/out/mix-pre.wav; cd $W; python3 checkep.py || true; (cd remotion && npx tsc --noEmit -p . && echo "tsc clean") || true
+(cd remotion && nice -n 10 node "$R/dr-sheikh/tools/tryfilm.mjs" 15 2>&1 | grep -a "DRAW ERROR\|pictures") || true  # finds scenes that crash, before the real render
 [ "$3" = check ] && exit 0
 python3 music.py music/score.wav | tail -1; ./py mix.py | tail -4; echo "PREP DONE $1"

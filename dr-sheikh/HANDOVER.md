@@ -128,3 +128,10 @@ Text for every episode: `dr-sheikh/last-heartbeat/publish/titles-epNNN.md`, `tex
 - Episode length with Kokoro is 8–10 min (he asked 10–15): keep, or slow the voices?
 - Episodes 7–10 leftover Shorts were matched by number; he may want to check them.
 - (Answered 2026-12-27: no music from Episode 41 on; keep wind and effects only, as in Episodes 5–40.)
+
+## Drawing checks before a render (added 2026-12-29)
+- `prep_ep.sh` type-checks the film and then draws a small picture every half second (`tools/tryfilm.mjs`, about 10 minutes). `error TS` or
+  `DRAW ERROR <second>` in `prepNNN.log` means the film must be fixed first; `run.sh` stops there instead of rendering.
+- Usual cause: a townsperson with `c: {...}` colours that leaves out `y`, `b` or `sk`. Give all three, or `{ ...TOWN[n], sk: ... }`.
+- `kit/film/votekit.tsx` belongs to Ep 82; Ep 62's drawings are in `ballotkit.tsx`. Never reuse a kit file name for new drawings.
+- After changing an episode's film: `tools/sync.sh epNNN`, then `node ../../../../dr-sheikh/tools/tryfilm.mjs` in its `remotion` folder.
