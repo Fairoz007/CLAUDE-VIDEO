@@ -66,3 +66,4 @@
 | S1E60 | last-heartbeat/episodes/ep060 | Forty Lamps (8:42) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
 | S1E61 | last-heartbeat/episodes/ep061 | The Day Red Disappeared (8:39) + 12 vertical Shorts, Kokoro voices | 2026-12-28 |
 | S1E62 | last-heartbeat/episodes/ep062 | The Vote (8:09) + 12 vertical Shorts, Kokoro voices | 2026-12-29 |
+| S1E63 | last-heartbeat/episodes/ep063 | Orange (8:14) + 12 vertical Shorts, Kokoro voices | 2026-12-29 |
