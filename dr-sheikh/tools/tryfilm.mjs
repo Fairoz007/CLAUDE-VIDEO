@@ -5,11 +5,13 @@ import { mkdtempSync, rmSync, existsSync } from 'fs';
 import path from 'path';
 const req = createRequire(path.resolve('package.json'));
 const { bundle } = req('@remotion/bundler'), { renderStill, selectComposition, openBrowser } = req('@remotion/renderer');
+// own temp folder: finish_ep.sh clears Remotion's usual ones in /tmp between its steps
+const dir = mkdtempSync('/tmp/tryfilm-'); process.env.TMPDIR = dir;
 const every = +(process.argv[2] || 15), W = 3;
 const BR = existsSync('/opt/pw-browsers/chromium') ? '/opt/pw-browsers/chromium' : null, bx = BR ? { browserExecutable: BR } : {};
-const serveUrl = await bundle({ entryPoint: path.resolve('src/index.ts') }), composition = await selectComposition({ serveUrl, id: 'Long', ...bx });
+const serveUrl = await bundle({ entryPoint: path.resolve('src/index.ts'), outDir: dir + '/bundle' }), composition = await selectComposition({ serveUrl, id: 'Long', ...bx });
 const frames = []; for (let f = 0; f < composition.durationInFrames; f += every) frames.push(f);
-const dir = mkdtempSync('/tmp/tryfilm-'); let bad = 0, i = 0;
+let bad = 0, i = 0;
 await Promise.all(Array.from({ length: W }, async (_, w) => {
   const b = await openBrowser('chrome', bx);
   while (i < frames.length) { const frame = frames[i++];
