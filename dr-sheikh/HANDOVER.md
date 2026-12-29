@@ -21,6 +21,11 @@ and `dr-sheikh/last-heartbeat/season-1-100-episodes.md`.
 All 100 scripts (`dr-sheikh/last-heartbeat/episodes/epNNN-<slug>.md`) and films (`epNNN/film/*.tsx`, `project.json`, `sounds.txt`) are in git.
 Text for every episode: `dr-sheikh/last-heartbeat/publish/titles-epNNN.md`, `text-epNNN.json`, `upload-info-epNNN.txt` (1–40 made so far).
 
+**PAUSED 2026-12-29 04:12 UTC: Fairoz asked to stop for now and restart next week. Do not start rendering until Fairoz says so.**
+Delivered up to Ep 63. Next is Ep 64: voiced, film fixed and draw-tested; its render had only just begun. Ep 65: voiced, types clean, its
+full draw test was not finished (preparation runs it again). Voices are in git. If the container was replaced, unfinished video pieces,
+`~/drsheikh-work`, `~/.puppetcast` and the Drive sign-in are gone: do the set-up in section 5 first (Fairoz must sign in to Drive again).
+
 **Resume:** the first episode without a row in PROGRESS.md, up to 100 (section 5, step 3).
 
 ## 2. Story, characters, look
